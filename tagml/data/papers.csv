@@ -1,0 +1,131 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Sign and Basis Invariant Networks for Spectral Graph Representation Learning,Derek Lim; Joshua Robinson; Lingxiao Zhao; Tess Smidt; Suvrit Sra; Haggai Maron; Stefanie Jegelka,,,tagml2022.txt
+1,2022,paper,Fast Proximal Gradient Descent for Support Regularized Sparse Graph,Dongfang Sun; Yingzhen Yang,,,tagml2022.txt
+1,2022,paper,The Shape of Words - topological structure in natural language data,Stephen Fitz,,,tagml2022.txt
+1,2022,paper,Stochastic Parallelizable Eigengap Dilation for Large Graph Clustering,Elise van der Pol; Ian Gemp; Yoram Bachrach; Richard Everett,,,tagml2022.txt
+1,2022,paper,Multiresolution Matrix Factorization and Wavelet Networks on Graphs,Truong Son Hy; Risi Kondor,,,tagml2022.txt
+1,2022,paper,A simple and universal rotation equivariant point-cloud network,Ben Finkelshtein; Chaim Baskin; Haggai Maron; Nadav Dym,,,tagml2022.txt
+1,2022,paper,Robust Graph Representation Learning for Local Corruption Recovery,Bingxin Zhou; Yu Guang Wang; Jingwei Liang; Junbin Gao; Shirui Pan; Xiaoqun Zhang,,,tagml2022.txt
+1,2022,paper,Invariance-adapted decomposition and Lasso-type contrastive learning,Masanori Koyama; Takeru Miyato; Kenji Fukumizu,,,tagml2022.txt
+1,2022,paper,EXACT: How to Train Your Accuracy,Ivan Karpukhin; Stanislav Dereka; Sergey Kolesnikov,,,tagml2022.txt
+1,2022,paper,On the Surprising Behaviour of node2vec,Celia Hacker; Bastian Rieck,,,tagml2022.txt
+1,2022,paper,Riemannian Residual Neural Networks,Isay Katsman; Eric Chen; Sidhanth Holalkere; Aaron Lou; Ser Nam Lim; Christopher De Sa,,,tagml2022.txt
+1,2022,paper,The PWLR graph representation: A Persistent Weisfeiler-Lehman scheme with Random walks for graph classification,Sun Woo Park; YUN YOUNG CHOI; U Jin Choi; Youngho Woo,,,tagml2022.txt
+1,2022,paper,Higher-order Clustering and Pooling for Graph Neural Networks,ALEXANDRE DUVAL; Fragkiskos Malliaros,,,tagml2022.txt
+1,2022,paper,Hypergraph Convolutional Networks via Equivalence Between Hypergraphs and Undirected Graphs,Jiying Zhang; fuyang li; Xi Xiao; Tingyang Xu; Yu Rong; Junzhou Huang; Yatao Bian,,,tagml2022.txt
+1,2022,paper,A Geometrical Approach to Finding Difficult Examples in Language,Debo Datta; Shashwat Kumar; Laura Barnes; P. Thomas Fletcher,,,tagml2022.txt
+1,2022,paper,Rethinking Persistent Homology for Visual Recognition,Ekaterina Khramtsova; Guido Zuccon; Xi Wang; Mahsa Baktashmotlagh,,,tagml2022.txt
+1,2022,paper,Sheaf Neural Networks with Connection Laplacians,Federico Barbero; Cristian Bodnar; Haitz Sáez de Ocáriz Borde; Michael Bronstein; Petar Veličković; Pietro Lió,,,tagml2022.txt
+1,2022,paper,Score Matching for Truncated Density Estimation of Spherical Distributions,Daniel Williams; Song Liu,,,tagml2022.txt
+1,2022,paper,Local distance preserving autoencoders using continuous kNN graphs,Nutan Chen; Patrick van der Smagt; Botond Cseke,,,tagml2022.txt
+1,2022,paper,Riemannian CUR Decompositions for Robust Principal Component Analysis,Keaton Hamm; Mohamed Meskini; HanQin Cai,,,tagml2022.txt
+1,2022,paper,"For Manifold Learning, Deep Neural Networks can be Locality Sensitive Hash Functions",Nishanth Dikkala; Gal Kaplun; Rina Panigrahy,,,tagml2022.txt
+1,2022,paper,Nearest Class-Center Simplification through Intermediate Layers,Ido Ben Shaul; Shai Dekel,,,tagml2022.txt
+1,2022,paper,Deoscillated Adaptive Graph Collaborative Filtering,Zhiwei Liu; Lin Meng; Fei Jiang; Jiawei Zhang; Philip Yu,,,tagml2022.txt
+1,2022,paper,Robust Lp-Norm Linear Discriminant Analysis with Proxy Matrix Optimization,Navya Nagananda; Breton Minnehan; Andreas Savakis,,,tagml2022.txt
+1,2022,paper,A Topological characterisation of Weisfeiler-Leman equivalence classes,Jacob Bamberger,,,tagml2022.txt
+1,2022,paper,GALE: Globally Assessing Local Explanations,Peter Xenopoulos; Gromit Yeuk-Yin Chan; Harish Doraiswamy; Luis Nonato; Brian Barr; Claudio Silva,,,tagml2022.txt
+1,2022,paper,Neural Geometric Embedding Flows,Aaron Lou; Yang Song; Jiaming Song; Stefano Ermon,,,tagml2022.txt
+1,2022,paper,Neural Implicit Manifold Learning for Topology-Aware Generative Modelling,Brendan Ross; Gabriel Loaiza-Ganem; Anthony Caterini; Jesse Cresswell,,,tagml2022.txt
+1,2022,paper,Geodesic Properties of a Generalized Wasserstein Embedding for Time Series Analysis,Shiying Li; Abu Hasnat Mohammad Rubaiyat; Gustavo Rohde,,,tagml2022.txt
+1,2022,paper,Evaluating Disentanglement in Generative Models Without Knowledge of Latent Factors,Chester Holtz; Gal Mishne; Alexander Cloninger,,,tagml2022.txt
+1,2022,paper,The Power of Recursion in Graph Neural Networks for Counting Substructures,Behrooz Tahmasebi; Derek Lim; Stefanie Jegelka,,,tagml2022.txt
+1,2022,paper,The Manifold Scattering Transform for High-Dimensional Point Cloud Data,Joyce Chew; Holly Steach; Siddharth Viswanath; Deanna Needell; Smita Krishnaswamy; Michael Perlmutter,,,tagml2022.txt
+1,2022,paper,Zeroth-Order Topological Insights into Iterative Magnitude Pruning,Aishwarya H. Balwani; Jakob Krzyston,,,tagml2022.txt
+1,2022,paper,Approximate Equivariance SO(3) Needlet Convolution,Kai Yi; Yu Guang Wang; Bingxin Zhou; Pietro Lió; Yanan Fan; Jan Hamann,,,tagml2022.txt
+1,2022,session,Talks and panels,,,,tagml2022.txt
+1,2022,talk,The Memory of Persistence,Bastian Rieck,Talks and panels,,tagml2022.txt
+1,2022,talk,A Brief History of Geometric Data Science,Michael Kirby,Talks and panels,,tagml2022.txt
+1,2022,talk,Equivariant Machine Learning with Classical Invariant Theory,Soledad Villar,Talks and panels,,tagml2022.txt
+1,2022,talk,Recent Advances in Equivariant Learning,Shubhendu Trivedi,Talks and panels,,tagml2022.txt
+1,2022,talk,Geometric Properties of Graph Convolutional Networks from the Perspective of Sheaves and the Neural Tangent Kernel,Thomas Gebhart,Talks and panels,,tagml2022.txt
+1,2022,session,Organizers,,,,tagml2022.txt
+1,2022,talk,Organizing committee,Tegan Emerson (organizer); Tim Doster (organizer); Henry Kvinge (organizer); Alexander Cloninger (organizer); Sarah Tymochko (organizer),Organizers,,tagml2022.txt
+2,2023,paper,Infusing invariances in neural representations,Irene Cannistraci; Marco Fumero; Luca Moschella; Valentino Maiorca; Emanuele Rodola,,,tagml2023.txt
+2,2023,paper,Expressive Sign Equivariant Networks for Spectral Geometric Learning,Derek Lim; Joshua Robinson; Stefanie Jegelka; Haggai Maron,,,tagml2023.txt
+2,2023,paper,"Desiderata for Representation Learning from Identifiability, Disentanglement, and Group-Structuredness",Hamza Keurti; Patrik Reizinger; Bernhard Schölkopf; Wieland Brendel,,,tagml2023.txt
+2,2023,paper,Neural Networks Are Graphs! Graph Neural Networks for Equivariant Processing of Neural Networks,David Zhang; Miltiadis Kofinas; Yan Zhang; Yunlu Chen; Gertjan Burghouts; Cees Snoek,,,tagml2023.txt
+2,2023,paper,Hyperbolic VAE via Latent Gaussian Distributions,Seunghyuk Cho; Juyong Lee; Dongwoo Kim,,,tagml2023.txt
+2,2023,paper,Positional Encodings as Group Representations: A Unified Framework,Derek Lim; Hannah Lawrence; Ningyuan Huang; Erik Thiede,,,tagml2023.txt
+2,2023,paper,Fast computation of permutation equivariant layers with the partition algebra,Charles Godfrey; Michael Rawson; Davis Brown; Henry Kvinge,,,tagml2023.txt
+2,2023,paper,Evolving Computation Graphs,Andreea Deac; Jian Tang,,,tagml2023.txt
+2,2023,paper,A Heat Diffusion Perspective on Geodesic Preserving Dimensionality Reduction,Guillaume Huguet; Alexander Tong; Edward De Brouwer; Yanlei Zhang; Guy Wolf; Ian Adelstein; Smita Krishnaswamy,,,tagml2023.txt
+2,2023,paper,UGSL: A Unified Framework for Benchmarking Graph Structure Learning,Bahare Fatemi; Sami Abu-El-Haija; Anton Tsitsulin; Mehran Kazemi; Dustin Zelle; Neslihan Bulut; Jonathan Halcrow; Bryan Perozzi,,,tagml2023.txt
+2,2023,paper,Caveats of neural persistence in deep neural networks,Leander Girrbach; Anders Christensen; A. Koepke; Ole Winther; Zeynep Akata,,,tagml2023.txt
+2,2023,paper,Group Invariant Global Pooling,Kamil Bujel; Yonatan Gideoni; Chaitanya Joshi; Pietro Lió,,,tagml2023.txt
+2,2023,paper,Regression on Latent Spaces for the Analysis of Multi-Condition Single-Cell RNA-Seq Data,Constantin Ahlmann-Eltze; Wolfgang Huber,,,tagml2023.txt
+2,2023,paper,Learning Polynomial Problems with SL(2)-Equivariance,Hannah Lawrence; Mitchell Harris,,,tagml2023.txt
+2,2023,paper,Enriching Disentanglement: Definitions to Metrics,Yivan Zhang; Masashi Sugiyama,,,tagml2023.txt
+2,2023,paper,Geometric Algebra Transformers,Johann Brehmer; Pim de Haan; Sönke Behrends; Taco Cohen,,,tagml2023.txt
+2,2023,paper,Conditional Bisimulation for Generalization in Reinforcement Learning,Anuj Mahajan; Amy Zhang,,,tagml2023.txt
+2,2023,paper,On the Expressive Power of Ollivier-Ricci Curvature on Graphs,Josh Southern; Jeremy Wayland; Michael Bronstein; Bastian Rieck,,,tagml2023.txt
+2,2023,paper,Can Euclidean Symmetry Help in Reinforcement Learning and Planning,Linfeng Zhao; Owen Howell; Jung Yeon Park; Xupeng Zhu; Robin Walters; Lawson Wong,,,tagml2023.txt
+2,2023,paper,Lie Point Symmetry and Physics Informed Networks,Tara Akhound-Sadegh; Laurence Perreault-Levasseur; Johannes Brandstetter; Max Welling; Siamak Ravanbakhsh,,,tagml2023.txt
+2,2023,paper,Equivariant Self-supervised Deep Pose Estimation for Cryo EM,Gabriele Cesa; Kumar Pratik; Arash Behboodi,,,tagml2023.txt
+2,2023,paper,Learning Lie Group Symmetry Transformations with Neural Networks,Riccardo Valperga; Victoria Klein; Alex Gabel; Efstratios Gavves,,,tagml2023.txt
+2,2023,paper,Sumformer: Universal Approximation for Efficient Transformers,Silas Alberti; Niclas Dern; Laura Thesing; Gitta Kutyniok,,,tagml2023.txt
+2,2023,paper,Deep Networks as Paths on the Manifold of Neural Representations,Richard Lange; Devin Kwok; Jordan Matelsky; Xinyue Wang; David Rolnick; Konrad Kording,,,tagml2023.txt
+2,2023,paper,Explaining Graph Neural Networks Using Interpretable Local Surrogates,Farzaneh Heidari; Guillaume Rabusseau; Perouz Taslakian,,,tagml2023.txt
+2,2023,paper,An Exact Kernel Equivalence for Finite Classification Models,Brian Bell; Michael Geyer; David Glickenstein; Amanda Fernandez; Juston Moore,,,tagml2023.txt
+2,2023,paper,Learning to Explain Hypergraph Neural Networks,Sepideh Maleki; Ehsan Hajiramezanali; Gabriele Scalia; Tommaso Biancalani; Kangway Chuang,,,tagml2023.txt
+2,2023,paper,Homological Neural Networks: A Sparse Architecture for Multivariate Complexity,Yuanrong Wang; Antonio Briola; Tomaso Aste,,,tagml2023.txt
+2,2023,paper,Can strong structural encoding reduce the importance of Message Passing?,Floor Eijkelboom; Erik Bekkers; Michael Bronstein; Francesco Di Giovanni,,,tagml2023.txt
+2,2023,paper,Linear Regression on Manifold Structured Data: the Impact of Extrinsic Geometry on Solutions,Liangchen Liu; Juncai He; Yen-Hsi Tsai,,,tagml2023.txt
+2,2023,paper,k-Means Clustering with Distance-Based Privacy,Alessandro Epasto; Vahab Mirrokni; Shyam Narayanan; Peilin Zhong,,,tagml2023.txt
+2,2023,paper,Episodic Memory Theory of Recurrent Neural Networks: Insights into Long-Term Information Storage and Manipulation,Arjun Karuvally; Peter DelMastro; Hava Siegelmann,,,tagml2023.txt
+2,2023,paper,A new perspective on building efficient and expressive 3D equivariant graph neural networks,weitao du; Yuanqi Du; Limei Wang; Dieqiao Feng; Guifeng Wang; Shuiwang Ji; Carla Gomes; Zhiming Ma,,,tagml2023.txt
+2,2023,paper,Geometrically Regularized Wasserstein Dictionary Learning,Marshall Mueller; Shuchin Aeron; James Murphy; Abiy Tasissa,,,tagml2023.txt
+2,2023,paper,The Weisfeiler-Lehman Distance: Reinterpretation and Connection with GNNs,Samantha Chen; Sunhyuk Lim; Facundo Memoli; Zhengchao Wan; Yusu Wang,,,tagml2023.txt
+2,2023,paper,Learning To See Topological Properties In 4D Using Convolutional Neural Networks,Khalil Mathieu Hannouch; Stephan Chalup,,,tagml2023.txt
+2,2023,paper,Learning Large Graph Property Prediction via Graph Segment Training,Kaidi Cao; Phitchaya Phothilimthana; Sami Abu-El-Haija; Dustin Zelle; Yanqi Zhou; Charith Mendis; Jure Leskovec; Bryan Perozzi,,,tagml2023.txt
+2,2023,paper,Fisher-Rao and pullback Hilbert cone distances on the multivariate Gaussian manifold with applications to simplification and quantization of mixtures,Frank Nielsen,,,tagml2023.txt
+2,2023,paper,MASIL: Towards Maximum Separable Class Representation for Few Shot Class Incremental Learning,Anant Khandelwal,,,tagml2023.txt
+2,2023,paper,Topological Deep Learning Challenge,Mathilde Papillon; Nina Miolane; Sophia Sanborn,,,tagml2023.txt
+2,2023,paper,Mixed-Curvature Transformers for Graph Representation Learning,Sungjun Cho; Seunghyuk Cho; Sungwoo Park; Hankook Lee; Honglak Lee; Moontae Lee,,,tagml2023.txt
+2,2023,paper,Sample Complexity Bounds for Estimating the Wasserstein Distance under Invariances,Behrooz Tahmasebi; Stefanie Jegelka,,,tagml2023.txt
+2,2023,paper,Which Features are Learned by Contrastive Learning? On the Role of Simplicity Bias in Class Collapse and Feature Suppression,Yihao Xue; Siddharth Joshi; Eric Gan; Pin-Yu Chen; Baharan Mirzasoleiman,,,tagml2023.txt
+2,2023,paper,Unsupervised Learning of 3-colorings using Simplicial Higher-Order Neural Networks,Lucas Laird; Robin Walters; Wolfgang Gatterbauer,,,tagml2023.txt
+2,2023,paper,Equivariant Representation Learning with Equivariant Convolutional Kernel Networks,Soutrik Roy Chowdhury; Johan Suykens,,,tagml2023.txt
+2,2023,paper,On the Relationship Between Data Manifolds and Adversarial Examples,Michael Geyer; Brian Bell; Amanda Fernandez; Juston Moore,,,tagml2023.txt
+2,2023,paper,Asynchronous Algorithmic Alignment with Cocycles,Andrew Dudzik; Tamara von Glehn; Razvan Pascanu; Petar Veličković,,,tagml2023.txt
+2,2023,paper,DeepEMD: A Transformer-based Fast Estimation of the Earth Mover's Distance,Atul Kumar Sinha; François Fleuret,,,tagml2023.txt
+2,2023,paper,Polyhedral Complex Extraction from ReLU Networks using Edge Subdivision,Arturs Berzins,,,tagml2023.txt
+2,2023,paper,The Exact Sample Complexity Gain from Invariances for Kernel Regression,Behrooz Tahmasebi; Stefanie Jegelka,,,tagml2023.txt
+2,2023,paper,Learning Structured Representations with Equivariant Contrastive Learning,Sharut Gupta; Joshua Robinson; Derek Lim; Soledad Villar; Stefanie Jegelka,,,tagml2023.txt
+2,2023,paper,Non-isotropic Persistent Homology,Vincent Grande; Michael Schaub,,,tagml2023.txt
+2,2023,paper,Gromov-Hausdorff Distances for Comparing Product Manifolds of Model Spaces,Haitz Sáez de Ocáriz Borde; Alvaro Arroyo; Ismael Morales; Ingmar Posner; Xiaowen Dong,,,tagml2023.txt
+2,2023,paper,Latent Space Symmetry Discovery,Jianke Yang; Nima Dehmamy; Robin Walters; Rose Yu,,,tagml2023.txt
+2,2023,paper,Assessing Neural Network Representations During Training Using Data Diffusion Spectra,Danqi Liao; Chen Liu; Alexander Tong; Guillaume Huguet; Guy Wolf; Maximilian Nickel; Ian Adelstein; Smita Krishnaswamy,,,tagml2023.txt
+2,2023,paper,Learned Gridification for Efficient Point Cloud Processing,Putri van der Linden; David Romero; Erik Bekkers,,,tagml2023.txt
+2,2023,paper,FAM: Relative Flatness Aware Minimization,Linara Adilova; Amr Abourayya; Jianning Li; Amin Dada; Henning Petzka; Jan Egger; Jens Kleesiek; Michael Kamp,,,tagml2023.txt
+2,2023,paper,One-Shot Neural Network Pruning via Spectral Graph Sparsification,Steinar Laenen,,,tagml2023.txt
+2,2023,paper,Topologically Attributed Graphs for Shape Discrimination,Justin Curry; Washington Mio; Tom Needham; Osman Okutan; Florian Russold,,,tagml2023.txt
+2,2023,paper,Visualizing and Analyzing the Topology of Neuron Activations in Deep Adversarial Training,Youjia Zhou; Yi Zhou; Jie Ding; Bei Wang,,,tagml2023.txt
+2,2023,paper,Bridging Equational Properties and Patterns on Graphs: an AI-Based Approach,Oguzhan Keskin; Alisia Lupidi; Stefano Fioravanti; Lucie Charlotte Magister; Pietro Barbiero; Pietro Lió; Francesco Giannini,,,tagml2023.txt
+2,2023,paper,Unsupervised Embedding Quality Evaluation,Anton Tsitsulin; Marina Munkhoeva; Bryan Perozzi,,,tagml2023.txt
+2,2023,paper,A margin-based multiclass generalization bound via geometric complexity,Michael Munn; Benoit Dherin; Xavi Gonzalvo,,,tagml2023.txt
+2,2023,paper,On genuine invariance learning without weight-tying,Artem Moskalev; Anna Sepliarskaia; Erik Bekkers; Arnold Smeulders,,,tagml2023.txt
+2,2023,paper,Breaking the Curse of Depth in Graph Convolutional Networks via Refined Initialization Strategy,Senmiao Wang; Yupeng Chen; Yushun Zhang; Tian Ding; Ruoyu Sun,,,tagml2023.txt
+2,2023,paper,Metric Space Magnitude and Generalisation in Neural Networks,Rayna Andreeva; Katharina Limbeck; Bastian Rieck; Rik Sarkar,,,tagml2023.txt
+2,2023,paper,Non-linear Embeddings in Hilbert Simplex Geometry,Frank Nielsen; Ke Sun,,,tagml2023.txt
+2,2023,paper,Product Manifold Learning with Independent Coordinate Selection,Jesse He; Tristan Brugère; Gal Mishne,,,tagml2023.txt
+2,2023,paper,Breaking the Structure of Multilayer Perceptrons with Complex Topologies,Tommaso Boccato; Matteo Ferrante; Andrea Duggento; Nicola Toschi,,,tagml2023.txt
+2,2023,paper,"Data, Geometry and Homology",Jens Agerberg; Wojciech Chacholski; Ryan Ramanujam,,,tagml2023.txt
+2,2023,paper,Differentially Private Clustering in Data Streams,Alessandro Epasto; Tamalika Mukherjee; Peilin Zhong,,,tagml2023.txt
+2,2023,paper,GRIL: A $2$-parameter Persistence Based Vectorization for Machine Learning,Cheng Xin; Soham Mukherjee; Shreyas N. Samaga; Tamal Dey,,,tagml2023.txt
+2,2023,paper,Hyperbolic Sliced-Wasserstein via Geodesic and Horospherical Projections,Clément Bonet; Laetitia Chapel; Lucas Drumetz; Nicolas Courty,,,tagml2023.txt
+2,2023,paper,On the Ability of Graph Neural Networks to Model Interactions Between Vertices,Noam Razin; Tom Verbin; Nadav Cohen,,,tagml2023.txt
+2,2023,paper,A Geometric Insight into Equivariant Message Passing Neural Networks on Riemannian Manifolds,Ilyes Batatia,,,tagml2023.txt
+2,2023,paper,"ReLU Neural Networks, Polyhedral Decompositions, and Persistent Homology",Yajing Liu; Christina Cole; Chris Peterson; Michael Kirby,,,tagml2023.txt
+2,2023,paper,An ML approach to resolution of singularities,Gergely Berczi; Honglu Fan; Mingcong Zeng,,,tagml2023.txt
+2,2023,paper,On Explicit Curvature Regularization in Deep Generative Models,Yonghyeon Lee; Frank Chongwoo Park,,,tagml2023.txt
+2,2023,paper,Topological Feature Selection,Antonio Briola; Tomaso Aste,,,tagml2023.txt
+2,2023,session,Talks and panels,,,,tagml2023.txt
+2,2023,talk,Discrete Curvature and Applications in Graph-Based Learning,Melanie Weber,Talks and panels,,tagml2023.txt
+2,2023,talk,Neural Approaches for Geometric Problems,Yusu Wang,Talks and panels,,tagml2023.txt
+2,2023,talk,Edge Importance Scores for Editing Graph Topology to Preserve Fairness,Sree Harsha Tanneru,Talks and panels,,tagml2023.txt
+2,2023,talk,Graph Rewiring in GNNs,Michael Bronstein,Talks and panels,,tagml2023.txt
+2,2023,talk,Intuition for the Data Types and Interactions of Euclidean Neural Networks,Tess Smidt,Talks and panels,,tagml2023.txt
+2,2023,talk,Implicitly Learned Invariance and Equivariance in Linear Regression,Yonatan Gideoni,Talks and panels,,tagml2023.txt
+2,2023,session,Organizers,,,,tagml2023.txt
+2,2023,talk,Organizing committee,Tegan Emerson (organizer); Henry Kvinge (organizer); Tim Doster (organizer); Bastian Rieck (organizer); Sophia Sanborn (organizer); Nina Miolane (organizer); Mathilde Papillon (organizer),Organizers,,tagml2023.txt

@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Sparse Function-space Representation of Neural Networks,Aidan Scannell; Riccardo Mereu; Paul Chang; Ella Tamir; Joni Pajarinen; Arno Solin,,,duality2023.txt
+1,2023,paper,Memory Maps to Understand Models,Dharmesh Tailor; Paul Chang; Siddharth Swaroop; Eric Nalisnick; Arno Solin; Khan Emtiyaz,,,duality2023.txt
+1,2023,paper,Implicit Interpretation of Importance Weight Aware Updates,Keyi Chen; Francesco Orabona,,,duality2023.txt
+1,2023,paper,Learning with Primal-Dual Spectral Risk Measures: a Fast Incremental Algorithm,Ronak Mehta; Vincent Roulet; Krishna Pillutla; Zaid Harchaoui,,,duality2023.txt
+1,2023,paper,Estimating Joint interventional distributions from marginal interventional data,Sergio Hernan Garrido Mejia; Elke Kirschbaum; Armin Kekić; Atalanti Mastakouri,,,duality2023.txt
+1,2023,paper,RIFLE: Imputation and Robust Inference from Low Order Marginals,Sina Baharlouei; Kelechi Ogudu; Peng Dai; Sze-Chuan Suen; Meisam Razaviyayn,,,duality2023.txt
+1,2023,paper,A Representer Theorem for Vector-Valued Neural Networks: Insights on Weight Decay Training and Widths of Deep Neural Networks,Joseph Shenouda; Rahul Parhi; Kangwook Lee; Robert Nowak,,,duality2023.txt
+1,2023,paper,Kernel Mirror Prox and RKHS Gradient Flow for Mixed Functional Nash Equilibrium,Pavel Dvurechenskii; Jia-Jie Zhu,,,duality2023.txt
+1,2023,paper,Controlling the Inductive Bias of Wide Neural Networks by Modifying the Kernel's Spectrum,Amnon Geifman; Daniel Barzilai; Ronen Basri; Meirav Galun,,,duality2023.txt
+1,2023,paper,Energy-Based Non-Negative Tensor Factorization via Multi-Body Modeling,Kazu Ghalamkari; Mahito Sugiyama,,,duality2023.txt
+1,2023,paper,A Dual Formulation for Probabilistic Principal Component Analysis,Henri De Plaen; Johan Suykens,,,duality2023.txt
+1,2023,paper,Duality in Multi-View Restricted Kernel Machines,Sonny Achten; Arun Pandey; Hannes De Meulemeester; Bart Moor; Johan Suykens,,,duality2023.txt
+1,2023,paper,On the Fisher-Rao Gradient of the Evidence Lower Bound,Jesse van Oostrum; Nihat Ay,,,duality2023.txt
+1,2023,paper,Duality Principle and Biologically Plausible Learning: Connecting the Representer Theorem and Hebbian Learning,Yanis Bahroun; Dmitri Chklovskii; Anirvan Sengupta,,,duality2023.txt
+1,2023,paper,A max-affine spline approximation of neural networks using the Legendre transform of a convex-concave representation,Adam Perrett; Danny Wood; Gavin Brown,,,duality2023.txt
+1,2023,paper,Reward-Based Reinforcement Learning with Risk Constraints,Jane Lee; Konstantinos Nikolakakis; Dionysios Kalogerias; Amin Karbasi,,,duality2023.txt
+1,2023,paper,The Power of Duality Principle in Offline Average-Reward Reinforcement Learning,Asuman Ozdaglar; Sarath Pattathil; Jiawei Zhang; Kaiqing Zhang,,,duality2023.txt
+1,2023,paper,Decision-Aware Actor-Critic with Function Approximation and Theoretical Guarantees,Sharan Vaswani; Amirreza Kazemi; Reza Babanezhad; Nicolas Le Roux,,,duality2023.txt
+1,2023,paper,Time-Reversed Dissipation Induces Duality Between Minimizing Gradient Norm and Function Value,Jaeyeon Kim; Asuman Ozdaglar; Chanwoo Park; Ernest Ryu,,,duality2023.txt
+1,2023,session,Organizers,,,,duality2023.txt
+1,2023,talk,Organizing committee,Thomas Moellenhoff (organizer); Zelda Mariet (organizer); Mathieu Blondel (organizer); Khan Emtiyaz (organizer),Organizers,,duality2023.txt

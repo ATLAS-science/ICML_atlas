@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Yahoo! Learning to Rank Challenge Overview,Olivier Chapelle; Yi Chang,,,ltrc2010.txt
+1,2010,paper,Future directions in learning to rank,Olivier Chapelle; Yi Chang; Tie-Yan Liu,,,ltrc2010.txt
+1,2010,paper,Ranking by calibrated AdaBoost,Róbert Busa-Fekete; Balázs Kégl; Tamás Éltetö; György Szarvas,,,ltrc2010.txt
+1,2010,paper,Learning to rank with extremely randomized trees,Pierre Geurts; Gilles Louppe,,,ltrc2010.txt
+1,2010,paper,Web-Search Ranking with Initialized Gradient Boosted Regression Trees,Ananth Mohan; Zheng Chen; Kilian Q. Weinberger,,,ltrc2010.txt
+1,2010,paper,Learning to Rank Using an Ensemble of Lambda-Gradient Models,Christopher J. C. Burges; Krysta M. Svore; Paul N. Bennett; Andrzej Pastusiak; Qiang Wu,,,ltrc2010.txt
+1,2010,paper,Winning The Transfer Learning Track of Yahoo!'s Learning To Rank Challenge with YetiRank,Andrey Gulin; Igor Kuralenok; Dmitry Pavlov,,,ltrc2010.txt
+1,2010,session,Organizers,,,,ltrc2010.txt
+1,2010,talk,Organizing committee,Olivier Chapelle (organizer); Yi Chang (organizer); Tie-Yan Liu (organizer),Organizers,,ltrc2010.txt

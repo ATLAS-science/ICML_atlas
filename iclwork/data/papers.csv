@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,A Theoretical Understanding of Self-Correction through In-context Alignment,Yifei Wang; Yuyang Wu; Zeming Wei; Stefanie Jegelka; Yisen Wang,,,iclwork2024.txt
+1,2024,paper,Transformers Learn Temporal Difference Methods for In-Context Reinforcement Learning,Jiuqi Wang; Ethan Blaser; Hadi Daneshmand; Shangtong Zhang,,,iclwork2024.txt
+1,2024,paper,LLM Processes: Numerical Predictive Distributions Conditioned on Natural Language,James Requeima; John Bronskill; Dami Choi; Richard E Turner; David Duvenaud,,,iclwork2024.txt
+1,2024,paper,Improve Temporal Awareness of LLMs for Domain-general Sequential Recommendation,Zhendong Chu; Zichao Wang; Ruiyi Zhang; Yangfeng Ji; Hongning Wang; Tong Sun,,,iclwork2024.txt
+1,2024,paper,In-Context Principle Learning from Mistakes,Tianjun Zhang; Aman Madaan; Luyu Gao; Steven Zhang; Swaroop Mishra; Yiming Yang; Niket Tandon; Uri Alon,,,iclwork2024.txt
+1,2024,paper,In-Context Symmetries: Self-Supervised Learning through Contextual World Models,Sharut Gupta; Chenyu Wang; Yifei Wang; Tommi Jaakkola; Stefanie Jegelka,,,iclwork2024.txt
+1,2024,paper,Localized Zeroth-Order Prompt Optimization,Wenyang Hu; Yao Shu; Zongmin Yu; Zhaoxuan Wu; Xiaoqiang Lin; Zhongxiang Dai; See-Kiong Ng; Bryan Kian Hsiang Low,,,iclwork2024.txt
+1,2024,paper,Fast Training Dataset Attribution via In-Context Learning,Milad fotouhi; Mohammad Bahadori; Oluwaseyi Feyisetan; Payman Arabshahi; David Heckerman,,,iclwork2024.txt
+1,2024,paper,In-context learning in presence of spurious correlations,Hrayr Harutyunyan; Rafayel Darbinyan; Samvel Karapetyan; Hrant Khachatrian,,,iclwork2024.txt
+1,2024,paper,DETAIL: Task DEmonsTration Attribution for Interpretable In-context Learning,Zijian Zhou; Xiaoqiang Lin; Xinyi Xu; Alok Prakash; Daniela Rus; Bryan Kian Hsiang Low,,,iclwork2024.txt
+1,2024,paper,TabMDA: Tabular Manifold Data Augmentation for Any Classifier using Transformers with In-context Subsetting,Andrei Margeloiu; Adrian Bazaga; Nikola Simidjievski; Pietro Lió; Mateja Jamnik,,,iclwork2024.txt
+1,2024,paper,Probing the Decision Boundaries of In-context Learning in Large Language Models,Siyan Zhao; Tung Nguyen; Aditya Grover,,,iclwork2024.txt
+1,2024,paper,Many-Shot In-Context Learning in Multimodal Foundation Models,Yixing Jiang; Jeremy Irvin; Ji Wang; Muhammad Ahmed Chaudhry; Jonathan Chen; Andrew Ng,,,iclwork2024.txt
+1,2024,paper,Many-shot In-Context Learning,Rishabh Agarwal; Avi Singh; Lei Zhang; Bernd Bohnet; Luis Rosias; Stephanie Chan; Biao Zhang; Aleksandra Faust; Hugo Larochelle,,,iclwork2024.txt
+1,2024,paper,"How In-Context Learning Emerges from Training on Unstructured Data: The Role of Co-Occurrence, Positional Information, and Noise Structures",Kevin Christian Wibisono; Yixin Wang,,,iclwork2024.txt
+1,2024,paper,Automatic Domain Adaptation by Transformers in In-Context Learning,Ryuichiro Hataya; Kota Matsui; Masaaki Imaizumi,,,iclwork2024.txt
+1,2024,paper,Learning Fast and Slow: Representations for In-Context Weight Modulation,Andrey Zhmoginov; Jihwan Lee; Max Vladymyrov; Mark Sandler,,,iclwork2024.txt
+1,2024,paper,Transformers are Minimax Optimal Nonparametric In-Context Learners,Juno Kim; Tai Nakamaki; Taiji Suzuki,,,iclwork2024.txt
+1,2024,paper,Prompt Optimization with EASE? Efficient Ordering-aware Automated Selection of Exemplars,Zhaoxuan Wu; Xiaoqiang Lin; Zhongxiang Dai; Wenyang Hu; Yao Shu; See-Kiong Ng; Patrick Jaillet; Bryan Kian Hsiang Low,,,iclwork2024.txt
+1,2024,paper,Can Transformers Solve Least Squares to High Precision?,Jerry Liu; Jessica Grogan; Owen Dugan; Simran Arora; Atri Rudra; Christopher Re,,,iclwork2024.txt
+1,2024,paper,Linear Transformers are Versatile In-Context Learners,Max Vladymyrov; Johannes Von Oswald; Mark Sandler; Rong Ge,,,iclwork2024.txt
+1,2024,paper,Transformers Can Perform Distributionally-robust Optimisation through In-context Learning,Taeyoung Kim; Hongseok Yang,,,iclwork2024.txt
+1,2024,paper,In-Context Generalization to New Tasks From Unlabeled Observation Data,Anthony Liang; Pavel Czempin; Yutai Zhou; Stephen Tu; Erdem Biyik,,,iclwork2024.txt
+1,2024,paper,Universal Self-Consistency for Large Language Models,Xinyun Chen; Renat Aksitov; Uri Alon; JIE REN; Kefan Xiao; Pengcheng Yin; Sushant Prakash; Charles Sutton; Xuezhi Wang; Denny Zhou,,,iclwork2024.txt
+1,2024,paper,Retrieval & Fine-Tuning for In-Context Tabular Models,Valentin Thomas; Junwei Ma; Rasa Hosseinzadeh; Keyvan Golestan; Guangwei Yu; Maksims Volkovs; Anthony Caterini,,,iclwork2024.txt
+1,2024,paper,Can Mamba In-Context Learn Task Mixtures?,Yingcong Li; Xupeng Wei; Haonan Zhao; Taigao Ma,,,iclwork2024.txt
+1,2024,paper,Learning Task Representations from In-Context Learning,Baturay Saglam; Zhuoran Yang; Dionysios Kalogerias; Amin Karbasi,,,iclwork2024.txt
+1,2024,paper,An In-Context Learning Theoretic Analysis of Chain-of-Thought,Chenxiao Yang; Zhiyuan Li; David Wipf,,,iclwork2024.txt
+1,2024,paper,Can LLMs predict the convergence of Stochastic Gradient Descent?,Oussama ZEKRI; Abdelhakim Benechehab; Ievgen Redko,,,iclwork2024.txt
+1,2024,paper,Cross-lingual QA: A Key to Unlocking In-context Cross-lingual Performance,Sunkyoung Kim; Dayeon Ki; Yireun Kim; Jinsik Lee,,,iclwork2024.txt
+1,2024,paper,"LLMs learn governing principles of dynamical systems, revealing an in-context neural scaling law",Toni J.B. Liu; Nicolas Boulle; Raphaël Sarfati; Christopher Earls,,,iclwork2024.txt
+1,2024,paper,In-Context Learning of Energy Functions,Rylan Schaeffer; Mikail Khona; Sanmi Koyejo,,,iclwork2024.txt
+1,2024,paper,Polynomial Regression as a Task for Understanding In-context Learning Through Finetuning and Alignment,Max Wilcoxson; Morten Svendgård; Ria Doshi; Dylan Davis; Reya Vir; Anant Sahai,,,iclwork2024.txt
+1,2024,paper,Can large language models explore in-context?,Akshay Krishnamurthy; Keegan Harris; Dylan Foster; Cyril Zhang; Alex Slivkins,,,iclwork2024.txt
+1,2024,paper,In-Context Reinforcement Learning Without Optimal Action Labels,Juncheng Dong; Moyang Guo; Ethan Fang; Zhuoran Yang; Vahid Tarokh,,,iclwork2024.txt
+1,2024,paper,Task Descriptors Help Transformers Learn Linear Models In-Context,Ruomin Huang; Rong Ge,,,iclwork2024.txt
+1,2024,paper,Transformers as Stochastic Optimizers,Ryuichiro Hataya; Masaaki Imaizumi,,,iclwork2024.txt
+1,2024,paper,Verbalized Machine Learning: Revisiting Machine Learning with Language Models,Tim Xiao; Robert Bamler; Bernhard Schölkopf; Weiyang Liu,,,iclwork2024.txt
+1,2024,paper,Fine-grained Analysis of In-context Linear Estimation,Yingcong Li; Ankit Singh Rawat; Samet Oymak,,,iclwork2024.txt
+1,2024,session,Talks and panels,,,,iclwork2024.txt
+1,2024,talk,Towards Understanding the Modern Alchemy,Ekin Akyürek,Talks and panels,,iclwork2024.txt
+1,2024,talk,"What do you need for in-context learning? Data, subcircuits, and dynamics",Stephanie Chan,Talks and panels,,iclwork2024.txt
+1,2024,talk,ICL for Bayesians & TabPFN,Samuel Gabriel Müller,Talks and panels,,iclwork2024.txt
+1,2024,talk,In-Context Deductive Reasoning,Seyed Mehran Kazemi,Talks and panels,,iclwork2024.txt
+1,2024,session,Organizers,,,,iclwork2024.txt
+1,2024,talk,Organizing committee,Beyza Ermis (organizer); Erin Grant (organizer); Frank Hutter (organizer); Julien Siems (organizer); Noah Hollmann (organizer); Jelena Bratulić (organizer),Organizers,,iclwork2024.txt

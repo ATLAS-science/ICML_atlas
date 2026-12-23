@@ -1,0 +1,17 @@
+# I3 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3523 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Talks and panels |
+@invited Talk | Hal Daumé III {Hal Daumé III Dblphhxcifg}
+@invited Talk | Joyce Chai {Joyce Chai Dblpcxjoyceychai}
+@invited Talk | Stefano Ermon {Stefano Ermon Dblpehxibdf}
+@invited Talk | Natasha Jaques {Natasha Jaques Dblpbefxhhdc}
+@invited Talk | Pierre Sermanet {Pierre Sermanet Dblpcixgefh}
+@invited Talk | Kris Kitani {Kris Kitani Dblpecxbgd}
+@talk Talk | Changyou Chen {Changyou Chen Dblpgfxciac}
+@talk Talk | Faraz Torabi {Faraz Torabi Dblpccaxdcci}
+@talk Talk | Seyed Kamyar Seyed Ghasemipour {Seyed Kamyar Seyed Ghasemipour Dblpcdixcfff}
+@talk Talk | Nicholas R Waytowich {Nicholas R Waytowich Dblpchxjicg}
+@talk Talk | Abhishek Das {Abhishek Das Dblpeaxfcgc}
+@session Organizers |
+@talk Organizing committee | Nicholas Rhinehart {Nicholas Rhinehart Dblpbfdxcbjd} [organizer]; Sergey Levine {Sergey Levine Dblpiaxhfje} [organizer]; Chelsea Finn {Chelsea Finn Dblpbdbxbhid} [organizer]; He He {He He Dblpaixigbiyb} [organizer]; Ilya Kostrikov {Ilya Kostrikov Dblpbfbxiide} [organizer]; Justin Fu {Justin Fu Dblpbgixicde} [organizer]; Siddharth Reddy {Siddharth Reddy Dblpbhgxfafd} [organizer]

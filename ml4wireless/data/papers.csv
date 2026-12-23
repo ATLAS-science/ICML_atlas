@@ -1,0 +1,43 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Continual Learning for Wireless Channel Prediction,Muhammad Mohsin; Muhammad Umer; Ahsan Bilal; Muhammad Ali Jamshed; John Cioffi,,,ml4wireless2025.txt
+1,2025,paper,On-Device LLM for Context-Aware Wi-Fi Roaming,Juhyung Lee; Yanqing Lu; Klaus Doppler,,,ml4wireless2025.txt
+1,2025,paper,TCNet: A Unified Framework for CSI Feedback Compression Leveraging Language Model as Lossless Compressor,Zijiu Yang; Qianqian Yang,,,ml4wireless2025.txt
+1,2025,paper,SINF: Semantic Inference in Neural Networks with Semantic Subgraphs,A. Q. M. Sazzad Sayyed; Francesco Restuccia,,,ml4wireless2025.txt
+1,2025,paper,Hierarchical and Collaborative LLM-Based Control for Multi-UAV Motion and Communication in Integrated Terrestrial and Non-Terrestrial Networks,Zijiang Yan; Hao Zhou; Jianhua Pei; Hina Tabassum,,,ml4wireless2025.txt
+1,2025,paper,Semantic Subgraph Extraction Attacks To Convolutional Neural Networks,Gabriele Restuccia; Ilenia Tinnirello; Francesco Restuccia,,,ml4wireless2025.txt
+1,2025,paper,Efficient and Robust Semantic Image Communication via Stable Cascade,Rana Ahmad Bilal Khalid; Pedro Freire; Sergei Turitsyn; Jaroslaw Prilepsky,,,ml4wireless2025.txt
+1,2025,paper,Towards a Foundation Model for Communication Systems,Davide Buffelli; Sowmen Das; Yu-Wei Lin; Sattar Vakili; Chien-Yi Wang; Masoud Attarifar; Pritthijit Nath; Da-shan Shiu,,,ml4wireless2025.txt
+1,2025,paper,Ultra-Efficient and Effective Large Language Models with Multi-Boolean Architectures,Ba-Hien Tran; Van Minh NGUYEN,,,ml4wireless2025.txt
+1,2025,paper,Hierarchical Debate-Based Large Language Model (LLM) for Complex Task Planning of 6G Network Management,Yuyan Lin; Hao Zhou; Chengming Hu; Xue Liu; Hao Chen; Yan Xin; Jianzhong Zhang,,,ml4wireless2025.txt
+1,2025,paper,Residual Diffusion Models for Joint Source Channel Coding of MIMO CSI,Sravan Kumar Ankireddy; Heasung Kim; Hyeji Kim,,,ml4wireless2025.txt
+1,2025,paper,Position Paper: Rethinking AI/ML for Air Interface in Wireless Networks,Georgios Kontes; Diomidis Michalopoulos; Birendra Ghimire; Christopher Mutschler,,,ml4wireless2025.txt
+1,2025,paper,ULTRA: UNet Helps Transformer to Forecast The Network States in 5G Network,Renxiao Zeng; Yukuan Jia; Jintao Yan; Sheng Zhou,,,ml4wireless2025.txt
+1,2025,paper,Personalized Language-Oriented Semantic Communication,Giordano Cicchetti; Eleonora Grassucci; Danilo Comminiello,,,ml4wireless2025.txt
+1,2025,paper,MoE-CE: Enhancing Generalization for Deep Learning based Channel Estimation via a Mixture-of-Experts Framework,Tianyu Li; Yan Xin; Jianzhong Zhang,,,ml4wireless2025.txt
+1,2025,paper,Prompting Wireless Networks: Reinforced In-Context Learning for Power Control,Hao Zhou; Chengming Hu; Dun Yuan; Ye Yuan; di wu; Xue Liu; Jianzhong Zhang,,,ml4wireless2025.txt
+1,2025,paper,AutoBS: Autonomous Base Station Deployment with Reinforcement Learning and Digital Network Twins,Juhyung Lee; Andreas Molisch,,,ml4wireless2025.txt
+1,2025,paper,Physics-Informed Parametric Bandits for Beam Alignment in mmWave Communications,Hao Qin; Thang Duong; Ming Li; Chicheng Zhang,,,ml4wireless2025.txt
+1,2025,paper,Maximizing Channel Capacity in Semantic Communication: A Classifier-Based Mutual Information Estimation Approach,Xu Wang; Di Wang; Zheng Shi; Guanghua Yang,,,ml4wireless2025.txt
+1,2025,paper,Uplink-Aware Federated Learning Based on Model Pruning in Satellite Networks,Chenyu Xu; Yijie Mao; Xiong Wang; Jingjing Zhang; Yuanming Shi,,,ml4wireless2025.txt
+1,2025,paper,Towards Constraint-aware Learning for Resource Allocation in NFV Networks,Tianfu Wang; Long yang; Chao Wang; Chuan Qin; Liwei Deng; Li Shen; Hui Xiong,,,ml4wireless2025.txt
+1,2025,paper,Percentile-Based Deep Reinforcement Learning and Reward Based Personalization For Delay Aware RAN Slicing in O-RAN,Peyman Tehrani; Anas Alsoliman,,,ml4wireless2025.txt
+1,2025,paper,Neural Network-Driven Estimation of Hardware Impairments for Robust Wireless Device Identification,Haytham Albousayri; Bechir Hamdaoui; Weng-Keen Wong,,,ml4wireless2025.txt
+1,2025,paper,Deep-OFDM: Robust Neural Modulation for High Mobility,Sravan Kumar Ankireddy; Ashwin Hebbar; Pramod Viswanath; Hyeji Kim,,,ml4wireless2025.txt
+1,2025,paper,Simplicity is Key: An Unsupervised Pretraining Approach for Sparse Radio Channels,Jonathan Ott; Maximilian Stahlke; Tobias Feigl; Bjoern Eskofier; Christopher Mutschler,,,ml4wireless2025.txt
+1,2025,paper,Uncertainty-Aware Opportunistic Hybrid Language Model in Wireless Robotic Systems,Jeyoung Park; Yeonsub Lim; Seungeun Oh; Jihong Park; Seong-Lyun Kim,,,ml4wireless2025.txt
+1,2025,paper,Neural Augmented Kalman Filters for Road Network assisted GNSS positioning,Hans van Gorp; Davide Belli; Amir Jalalirad; Bence Major,,,ml4wireless2025.txt
+1,2025,paper,DSSD: Efficient Edge-Device Deployment and Collaborative Inference via Distributed Split Speculative Decoding,Jiahong Ning; Ce ZHENG; Tingting Yang,,,ml4wireless2025.txt
+1,2025,paper,Deep Unfolding with Kernel-based Quantization in MIMO Detection,Zeyi Ren; Jingreng Lei; Yichen Jin; Ermo Hua; Qingfeng Lin; Chen Zhang; Bowen Zhou; Yik-Chung WU,,,ml4wireless2025.txt
+1,2025,paper,BiCompFL: Bi-Directional Compression for Stochastic Federated Learning,Maximilian Egger; Rawad Bitar; Antonia Wachter-Zeh; Nir Weinberger; Deniz Gunduz,,,ml4wireless2025.txt
+1,2025,paper,Tackling Spatial-Temporal Data Heterogeneity for Federated Continual Learning in Edge Networks,Junyu Shi; Kun Guo; Xijun Wang; Peng YANG; Howard Yang,,,ml4wireless2025.txt
+1,2025,paper,Specification Generation for Neural Networks in Networking Systems,Isha Chaudhary; Shuyi Lin; Cheng Tan; Gagandeep Singh,,,ml4wireless2025.txt
+1,2025,session,Talks and panels,,,,ml4wireless2025.txt
+1,2025,talk,6G: Future Wireless for the AI Era,ATHUL PRASAD,Talks and panels,,ml4wireless2025.txt
+1,2025,talk,Unlocking and Extending Prebuilt Generative AIs,Youngjung Uh,Talks and panels,,ml4wireless2025.txt
+1,2025,talk,Recent Advances in Diffusion-Based Generative Compression,Yibo Yang,Talks and panels,,ml4wireless2025.txt
+1,2025,talk,Position: The field of small language models needs greater attention and a more systematic approach from the CS research community,Ivan Samoylenko,Talks and panels,,ml4wireless2025.txt
+1,2025,talk,On the Limitations of Generative Diffusion Models,Arash Vahdat,Talks and panels,,ml4wireless2025.txt
+1,2025,talk,Composing Intelligence: Lessons from AI in Networks and Beyond,Christina Chaccour,Talks and panels,,ml4wireless2025.txt
+1,2025,talk,Taming the Radio Maze: Machine Learning for Robust and Precise Wireless Localization,Christopher Mutschler,Talks and panels,,ml4wireless2025.txt
+1,2025,session,Organizers,,,,ml4wireless2025.txt
+1,2025,talk,Organizing committee,Eleonora Grassucci (organizer); Jihong Park (organizer); Zihan Chen (organizer); Danilo Comminiello (organizer); Xinyu Gong (organizer); Yansha Deng (organizer); Xueyan Niu (organizer),Organizers,,ml4wireless2025.txt

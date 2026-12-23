@@ -1,0 +1,61 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Knowledge-Guided Additive Modeling For Supervised Regression,Yann Claes; Van Anh Huynh-Thu; Pierre Geurts,,,synsml2023.txt
+1,2023,paper,A language-based recommendation system for material discovery,Jiaxing Qu; Yuxuan Xie; Elif Ertekin,,,synsml2023.txt
+1,2023,paper,RANS-PINN based Simulation Surrogates for Predicting Turbulent Flows,Shinjan Ghosh; Amit Chakraborty; Georgia Olympia Brikis; Biswadip Dey,,,synsml2023.txt
+1,2023,paper,Multi-Objective PSO-PINN,Caio Davi; Ulisses Braga-Neto,,,synsml2023.txt
+1,2023,paper,How to Select Physics-Informed Neural Networks in the Absence of Ground Truth: A Pareto Front-Based Strategy,Zhao Wei; Jian Cheng Wong; Nicholas Sung; Abhishek Gupta; Chin Chun Ooi; Pao-Hsiung Chiu; My Ha Dao; Yew Soon ONG,,,synsml2023.txt
+1,2023,paper,Estimation of Physical Coefficients for CO$_2$ Sequestration using Deep Generative Priors based Inverse Modeling Framework,Jiawei Shen; Harry Lee; Hongkyu Yoon,,,synsml2023.txt
+1,2023,paper,Reliable coarse-grained turbulent simulations through combined offline learning and neural emulation,Chris Pedersen; Laure Zanna; Joan Bruna; Pavel Perezhogin,,,synsml2023.txt
+1,2023,paper,Learning from Topology: Cosmological Parameter Estimation from the Large-scale Structure,Jacky H. T. Yip; Adam Rouhiainen; Gary Shiu,,,synsml2023.txt
+1,2023,paper,Coupling Self-Attention Generative Adversarial Network and Bayesian Inversion for Carbon Storage System,Jichao Bao; Harry Lee; Hongkyu Yoon,,,synsml2023.txt
+1,2023,paper,NuCLR: Nuclear Co-Learned Representations,Niklas Nolte; Ouail Kitouni; Mike Williams; Sokratis Trifinopoulos; Subhash Kantamneni,,,synsml2023.txt
+1,2023,paper,What if We Enrich day-ahead Solar Irradiance Time Series Forecasting with Spatio-Temporal Context?,Oussama Boussif; Ghait Boukachab; Dan Assouline; Stefano Massaroli; Tianle Yuan; Loubna Benabbou; Yoshua Bengio,,,synsml2023.txt
+1,2023,paper,How important are specialized transforms in Neural Operators?,Ritam Majumdar; Shirish Karande; Lovekesh Vig,,,synsml2023.txt
+1,2023,paper,Accelerating Molecular Graph Neural Networks via Knowledge Distillation,Filip Ekström Kelvinius; Dimitar Georgiev; Artur Toshev; Johannes Gasteiger,,,synsml2023.txt
+1,2023,paper,Hybrid Diffusions for Stable Molecular Structure Generation via Explicit Energy-based Model,Youngwoo Cho; Seunghoon Yi; Sookyung Kim; Hongkee Yoon; Joonseok Lee,,,synsml2023.txt
+1,2023,paper,CAAFE: Combining Large Language Models with Tabular Predictors for Semi-Automated Data Science,Noah Hollmann; Samuel Gabriel Müller; Frank Hutter,,,synsml2023.txt
+1,2023,paper,Titanium 3D Microstructure for Physics-based Generative Models: A Dataset and Primer,Devendra Jangid; Neal Brodnik; McLean Echlin; Samantha Daly; Tresa Pollock; B.S. Manjunath,,,synsml2023.txt
+1,2023,paper,Adaptive Bias Correction for Improved Subseasonal Forecasting,Soukayna Mouatadid; Paulo Orenstein; Genevieve Flaspohler; Judah Cohen; Miruna Oprescu; Ernest Fraenkel; Lester Mackey,,,synsml2023.txt
+1,2023,paper,Understanding Energy-Based Modeling of Proteins via an Empirically Motivated Minimal Ground Truth Model,Peter Fields; Wave Ngampruetikorn; Rama Ranganathan; David Schwab; Stephanie Palmer,,,synsml2023.txt
+1,2023,paper,Diffusion model based data generation for partial differential equations,Rucha Apte; Sheel Nidhan; Rishikesh Ranade; Jay Pathak,,,synsml2023.txt
+1,2023,paper,Neural Modulation Fields for Conditional Cone Beam Neural Tomography,Samuele Papa; David Knigge; Riccardo Valperga; Nikita Moriakov; Miltiadis Kofinas; Jan-jakob Sonke; Efstratios Gavves,,,synsml2023.txt
+1,2023,paper,INFINITY: Neural Field Modeling for Reynolds-Averaged Navier-Stokes Equations,Louis Serrano; Léon Migus; Yuan Yin; Jocelyn Mazari; Jean-Noël Vittaut; patrick gallinari,,,synsml2023.txt
+1,2023,paper,Integrating processed-based models and machine learning for crop yield prediction,Michiel Kallenberg; Bernardo Maestrini; Ron van Bree; Paul Ravensbergen; Christos Pylianidis; Frits van Evert; Ioannis N. Athanasiadis,,,synsml2023.txt
+1,2023,paper,Open Source Infrastructure for Differentiable Density Functional Theory,Advika Vidhyadhiraja; Arun Pa Thiagarajan; Shang Zhu; Venkatasubraman Viswanathan; Bharath Ramsundar,,,synsml2023.txt
+1,2023,paper,Generating observation guided ensembles for data assimilation with denoising diffusion probabilistic model,Yuuichi Asahi; Yuta Hasegawa; Naoyuki Onodera; Takashi Shimokawabe; Hayato Shiba; Yasuhiro Idomura,,,synsml2023.txt
+1,2023,paper,Synergizing Deep Reinforcement Learning and Biological Pursuit Behavioral Rule for Robust and Interpretable Navigation,Kazushi Tsutsui; Kazuya Takeda; Keisuke Fujii,,,synsml2023.txt
+1,2023,paper,ClimaX: A Foundation Model for Weather and Climate,Tung Nguyen; Johannes Brandstetter; Ashish Kapoor; Jayesh K. Gupta; Aditya Grover,,,synsml2023.txt
+1,2023,paper,Learning to Optimize Non-Convex Sum-Rate Maximization Problems,Qingyu Song; Guochen Liu; Hong Xu,,,synsml2023.txt
+1,2023,paper,Task-Linear Deep Representation of Physical Systems,Matthieu Blanke; Marc Lelarge,,,synsml2023.txt
+1,2023,paper,Good Lattice Accelerates Physics-Informed Neural Networks,Takashi Matsubara; Takaharu Yaguchi,,,synsml2023.txt
+1,2023,paper,Predicting Properties of Amorphous Solids with Graph Network Potentials,Muratahan Aykol; Jennifer Wei; Simon Batzner; Amil Merchant; Ekin Dogus Cubuk,,,synsml2023.txt
+1,2023,paper,Exploring the Existence of Atmospheric Blocking’s Precursor Patterns with Physics-Informed Explainable AI,Anh Nhu; Lei Wang,,,synsml2023.txt
+1,2023,paper,Physics-Informed Neural Operator for Coupled Forward-Backward Partial Differential Equations,Xu Chen; Yongjie FU; Shuo Liu; Xuan Di,,,synsml2023.txt
+1,2023,paper,Evaluating the diversity and utility of materials proposed by generative models,Alexander New; Michael Pekala; Elizabeth Pogue; Nam Q. Le; Janna Domenico; Christine Piatko; Christopher Stiles,,,synsml2023.txt
+1,2023,paper,Unbinned Profiled Unfolding,Jay Chan; Benjamin Nachman,,,synsml2023.txt
+1,2023,paper,An $\mathcal{A}$-adaptive Loop Unrolled Architecture for Solving Inverse Problems with Forward Model Mismatch,Peimeng Guan; Naveed Iqbal; Mark Davenport; Mudassir Masood,,,synsml2023.txt
+1,2023,paper,ChatGPT-powered Conversational Drug Editing Using Retrieval and Domain Feedback,Shengchao Liu; Jiongxiao Wang; Yijin Yang; Chengpeng Wang; Ling Liu; Hongyu Guo; Chaowei Xiao,,,synsml2023.txt
+1,2023,paper,Physics-Constrained Random Forests for Turbulence Model Uncertainty Estimation,Marcel Matha; Christian Morsbach,,,synsml2023.txt
+1,2023,paper,Understanding the Efficacy of U-Net & Vision Transformer for Groundwater Numerical Modelling,Maria Luisa Taccari; Oded Ovadia; He Wang; Xiaohui Chen; Adar Kahana; Peter Jimack,,,synsml2023.txt
+1,2023,paper,Infinite-Fidelity Surrogate Learning via High-order Gaussian Processes,Shibo Li; Li Shi; Shandian Zhe,,,synsml2023.txt
+1,2023,paper,Simulation-based Inference with the Generalized Kullback-Leibler Divergence,Benjamin Kurt Miller; Marco Federici; Christoph Weniger; Patrick Forré,,,synsml2023.txt
+1,2023,paper,Combining Thermodynamics-based Model of the Centrifugal Compressors and Active Machine Learning for Enhanced Industrial Design Optimization,Shadi Ghiasi; Guido Pazzi; Concettina Del Grosso; Giovanni De Magistris; Giacomo Veneri,,,synsml2023.txt
+1,2023,paper,Learning Green's Function Efficiently Using Low-Rank Approximations,Kishan Wimalawarne; Taiji Suzuki; Sophie Langer,,,synsml2023.txt
+1,2023,paper,Reinstating Continuous Climate Patterns From Small and Discretized Data,Xihaier Luo; Xiaoning Qian; Nathan Urban; Byung-Jun Yoon,,,synsml2023.txt
+1,2023,paper,Repurposing Density Functional Theory to Suit Deep Learning,Alexander Mathiasen; Hatem Helal; Paul Balanca; Kerstin Klaeser; Josef Dean; Carlo Luschi; Dominique Beaini; Andrew Fitzgibbon; Dominic Masters,,,synsml2023.txt
+1,2023,paper,A Machine Learning Pressure Emulator for Hydrogen Embrittlement,Minh Chau; João Almeida; Elie Alhajjar; Alberto Costa Nogueira Junior,,,synsml2023.txt
+1,2023,paper,Speeding up Fourier Neural Operators via Mixed Precision,Renbo Tu; Colin White; Jean Kossaifi; Kamyar Azizzadenesheli; Gennady Pekhimenko; Anima Anandkumar,,,synsml2023.txt
+1,2023,paper,Physics-based deep learning framework to learn and forecast cardiac electrophysiology dynamics,Victoriya Kashtanova; Maxime Sermesant; patrick gallinari,,,synsml2023.txt
+1,2023,paper,OL-Transformer: A Fast and Universal Surrogate Simulator for Optical Multilayer Thin Film Structures,Taigao Ma; Haozhu Wang; L. Jay Guo,,,synsml2023.txt
+1,2023,paper,Meta-Learning Deep Kernels for Latent Force Inference,Jacob Moss; Felix Opolka; Jeremy England; Pietro Lió,,,synsml2023.txt
+1,2023,paper,Neural Polytopes,Koji Hashimoto; Tomoya Naito; Hisashi Naito,,,synsml2023.txt
+1,2023,paper,Optimization or Architecture: What Matters in Non-Linear Filtering?,Ido Greenberg; Netanel Yannay; Shie Mannor,,,synsml2023.txt
+1,2023,paper,Predictive Modeling of Engine-out Emissions using a Combination of Computational Fluid Dynamics and Machine Learning,Alok Warey; Jian Gao; Ronald Grover,,,synsml2023.txt
+1,2023,session,Talks and panels,,,,synsml2023.txt
+1,2023,talk,ADEPT - Automatic Differentiation Enabled Plasma Transport,Archis Joglekar,Talks and panels,,synsml2023.txt
+1,2023,talk,Using machine learning and 3D geophysical modelling for mineral exploration,Gerrit Olivier,Talks and panels,,synsml2023.txt
+1,2023,talk,Predicting the stabilization quantity with neural networks for Singularly Perturbed Partial Differential Equations,Sangeeta Yadav,Talks and panels,,synsml2023.txt
+1,2023,talk,Convolutional Neural network for local stabilization parameter prediction for Singularly Perturbed PDEs,Sangeeta Yadav,Talks and panels,,synsml2023.txt
+1,2023,talk,Improving the Lipschitz stability in Spectral Transformer through Nearest Neighbour Coupling,Abhishek Sinha,Talks and panels,,synsml2023.txt
+1,2023,session,Organizers,,,,synsml2023.txt
+1,2023,talk,Organizing committee,Antoine Wehenkel (organizer); Jörn Jacobsen (organizer); Emily Fox (organizer); Anuj Karpatne (organizer); Victoriya Kashtanova (organizer); Xuan Di (organizer); Emmanuel de Bézenac (organizer); Naoya Takeishi (organizer); Gilles Louppe (organizer),Organizers,,synsml2023.txt

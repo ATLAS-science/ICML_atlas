@@ -1,0 +1,38 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Single-Shot Compression for Hypothesis Testing,Fabrizio Carpi; Siddharth Garg; Elza Erkip,,,itr32021.txt
+1,2021,paper,When Optimizing f-divergence is Robust with Label Noise,Jiaheng Wei; Yang Liu,,,itr32021.txt
+1,2021,paper,Active privacy-utility trade-off against a hypothesis testing adversary,Ecenaz Erdemir; Pier Luigi Dragotti; Deniz Gunduz,,,itr32021.txt
+1,2021,paper,A unified PAC-Bayesian framework for machine unlearning via information risk minimization,Sharu Jose; Osvaldo Simeone,,,itr32021.txt
+1,2021,paper,Neural Network-based Estimation of the MMSE,Mario Diaz; Peter Kairouz; Lalitha Sankar,,,itr32021.txt
+1,2021,paper,Realizing GANs via a Tunable Loss Function,Gowtham Raghunath Kurri; Tyler Sypherd; Lalitha Sankar,,,itr32021.txt
+1,2021,paper,True Few-Shot Learning with Language Models,Ethan Perez; Douwe Kiela; Kyunghyun Cho,,,itr32021.txt
+1,2021,paper,Learning under Distribution Mismatch and Model Misspecification,Mohammad Saeed Masiha; Mohammad Reza Aref,,,itr32021.txt
+1,2021,paper,Soft BIBD and Product Gradient Codes: Coding Theoretic Constructions to Mitigate Stragglers in Distributed Learning,Animesh Sakorikar; Lele Wang,,,itr32021.txt
+1,2021,paper,Information-Guided Sampling for Low-Rank Matrix Completion,Simon Mak; Shaowu Yuchi; Yao Xie,,,itr32021.txt
+1,2021,paper,Sliced Mutual Information: A Scalable Measure of Statistical Dependence,Ziv Goldfeld; Kristjan Greenewald,,,itr32021.txt
+1,2021,paper,Minimax Bounds for Generalized Pairwise Comparisons,Kuan-Yun Lee; Thomas Courtade,,,itr32021.txt
+1,2021,paper,Characterizing the Generalization Error of Gibbs Algorithm with Symmetrized KL information,Gholamali Aminian; Yuheng Bu; Laura Toni; Miguel Rodrigues; Gregory Wornell,,,itr32021.txt
+1,2021,paper,Prediction-focused Mixture Models,Abhishek Sharma; Sanjana Narayanan; Catherine Zeng; Finale Doshi-Velez,,,itr32021.txt
+1,2021,paper,Tighter Expected Generalization Error Bounds via Wasserstein Distance,Borja Rodríguez Gálvez; German Bassi; Ragnar Thobaben; Mikael Skoglund,,,itr32021.txt
+1,2021,paper,Data-Dependent PAC-Bayesian Bounds in the Random-Subset Setting with Applications to Neural Networks,Fredrik Hellström; Giuseppe Durisi,,,itr32021.txt
+1,2021,paper,Active Sampling for Binary Gaussian Model Testing in High Dimensions,Javad Heydari; Ali Tajer,,,itr32021.txt
+1,2021,paper,Unsupervised Information Obfuscation for Split Inference of Neural Networks,Mohammad Samragh; Hossein Hosseini; Aleksei Triastcyn; Kambiz Azarian; Joseph B Soriaga; Farinaz Koushanfar,,,itr32021.txt
+1,2021,paper,Within-layer Diversity Reduces Generalization Gap,Firas Laakom; Jenni Raitoharju; Alexandros Iosifidis; Moncef Gabbouj,,,itr32021.txt
+1,2021,paper,Entropic Causal Inference: Identifiability for Trees and Complete Graphs,Spencer Compton; Murat Kocaoglu; Kristjan Greenewald; Dmitriy Katz,,,itr32021.txt
+1,2021,paper,Towards a Unified Information-Theoretic Framework for Generalization,Mahdi Haghifam; Gintare Karolina Dziugaite; Shay Moran,,,itr32021.txt
+1,2021,paper,Sub-population Guarantees for Importance Weights and KL-Divergence Estimation,Parikshit Gopalan; Nina Narodytska; Omer Reingold; Vatsal Sharan; Udi Wieder,,,itr32021.txt
+1,2021,paper,Out-of-Distribution Robustness in Deep Learning Compression,Eric Lei; Hamed Hassani,,,itr32021.txt
+1,2021,paper,Coded Privacy-Preserving Computation at Edge Networks,Elahe Vedadi; Yasaman Keshtkarjahromi; Hulya Seferoglu,,,itr32021.txt
+1,2021,paper,a-VAEs : Optimising variational inference by learning data-dependent divergence skew,Jacob Deasy; Tom McIver; Nikola Simidjievski; Pietro Lió,,,itr32021.txt
+1,2021,session,Talks and panels,,,,itr32021.txt
+1,2021,invited,Talk,Maxim Raginsky,Talks and panels,,itr32021.txt
+1,2021,invited,Talk,Alexandros Dimakis,Talks and panels,,itr32021.txt
+1,2021,invited,Talk,Kamalika Chaudhuri,Talks and panels,,itr32021.txt
+1,2021,invited,Talk,Todd Coleman,Talks and panels,,itr32021.txt
+1,2021,invited,Talk,Kush Varshney,Talks and panels,,itr32021.txt
+1,2021,invited,Talk,Thomas Steinke,Talks and panels,,itr32021.txt
+1,2021,invited,Talk,Lalitha Sankar,Talks and panels,,itr32021.txt
+1,2021,invited,Talk,David Tse,Talks and panels,,itr32021.txt
+1,2021,talk,Excess Risk Analysis of Learning Problems via Entropy Continuity,Aolin Xu,Talks and panels,,itr32021.txt
+1,2021,session,Organizers,,,,itr32021.txt
+1,2021,talk,Organizing committee,Ahmad Beirami (organizer); Flavio Calmon (organizer); Berivan Isik (organizer); Haewon Jeong (organizer); Matthew Nokleby (organizer); Cynthia Rush (organizer),Organizers,,itr32021.txt

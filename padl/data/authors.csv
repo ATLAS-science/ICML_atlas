@@ -1,0 +1,20 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:adrian-vladu-dblpeixjafg,Adrian Vladu,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:aleksandar-makelov-dblpcacxceeh,Aleksandar Makelov,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:aleksander-madry-dblpghxcefe,Aleksander Madry,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:brian-mcwilliams-dblpeexjaf,Brian McWilliams,,1,0,0,0,0,0,0,2017,2017,2017,5,0,high,one spelling of the name
+name:david-balduzzi-dblpgdxjghc,David Balduzzi,,1,0,0,0,0,0,0,2017,2017,2017,5,0,high,one spelling of the name
+name:dimitris-tsipras-dblpbgixehfc,Dimitris Tsipras,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:j-p-lewis-dblpidxgdaf,J. P. Lewis,,1,0,0,0,0,0,0,2017,2017,2017,5,0,high,one spelling of the name
+name:kurt-wan-duo-ma-dblpbjfxfihc,Kurt Wan-Duo Ma,,1,0,0,0,0,0,0,2017,2017,2017,5,0,high,one spelling of the name
+name:lennox-leary-dblpbjfxgbhj,Lennox Leary,,1,0,0,0,0,0,0,2017,2017,2017,5,0,high,one spelling of the name
+name:ludwig-schmidt-dblpbebxchca,Ludwig Schmidt,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:marcus-frean-dblpbcexchej,Marcus Frean,,1,0,0,0,0,0,0,2017,2017,2017,5,0,high,one spelling of the name
+name:pedro-domingos-dblpcfjxjjcc,Pedro Domingos,,0,0,0,0,0,2,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:andrzej-pronobis-dblpdjxbeee,Andrzej Pronobis,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:nathan-srebro-dblpfaxdgdd,Nathan Srebro,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:robert-gens-dblpbcgxbgjf,Robert Gens,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:ruslan-salakhutdinov-dblpgcxfiie,Ruslan Salakhutdinov,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:sanjeev-arora-dblpaxsarora,Sanjeev Arora,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:sham-kakade-dblpsxsmkakade,Sham Kakade,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:surya-ganguli-dblpfgxbaefd,Surya Ganguli,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"

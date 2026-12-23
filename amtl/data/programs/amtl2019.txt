@@ -1,0 +1,16 @@
+# AMTL 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3504 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Continual Adaptation for Efficient Machine Communication | Robert X. D. Hawkins {Robert X. D. Hawkins Dblpbgixihbi}; Minae Kwon {Minae Kwon Dblpbhhxigjc}; Dorsa Sadigh {Dorsa Sadigh Dblpbbhxdbhe}; Noah D. Goodman {Noah D. Goodman Dblpjgxbcbg}
+@session Talks and panels |
+@invited Building and Structuring Training Sets for Multi-Task Learning | Alex Ratner {Alex Ratner Dblpbiaxffbd}
+@invited Meta-Learning: Challenges and Frontiers | Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+@invited ARUBA: Efficient and Adaptive Meta-Learning with Provable Guarantees | Ameet Talwalkar {Ameet Talwalkar Dblpfgxffci}
+@invited Efficient Lifelong Learning Algorithms: Regret Bounds and Statistical Guarantees | Massimiliano Pontil {Massimiliano Pontil Dblpghxffh}
+@invited Multi-Task Learning in the Wilderness | Andrej Karpathy {Andrej Karpathy Dblpaexjjcf}
+@invited Recent Trends in Personalization: A Netflix Perspective | Justin Basilico {Justin Basilico Dblpffxdghd}
+@invited Toward Robust AI Systems for Understanding and Reasoning Over Multimodal Data | Hannaneh Hajishirzi {Hannaneh Hajishirzi Dblpfcxbcjg}
+@talk Tricks of the Trade 1 | Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+@talk Tricks of Trade 2 | Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+@session Organizers |
+@talk Organizing committee | Maruan Al-Shedivat {Maruan Al-Shedivat Dblpbejxbchd} [organizer]; Anthony Platanios [organizer]; Otilia Stretcu {Otilia Stretcu Dblpbhjxgbfb} [organizer]; Jacob Andreas {Jacob Andreas Dblpjhxibfe} [organizer]; Ameet Talwalkar {Ameet Talwalkar Dblpfgxffci} [organizer]; Rich Caruana {Rich Caruana Dblpcxrichcaruana} [organizer]; Tom Mitchell {Tom Mitchell Dblpibxbega} [organizer]; Eric Xing {Eric Xing Dblpdgxdiff} [organizer]

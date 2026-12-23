@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Self-measuring Similarity for Multi-task Gaussian Process,Kohei Hayashi; Takashi Takenouchi; Ryota Tomioka; Hisashi Kashima,,,utl2011.txt
+1,2011,paper,"Autoencoders, Unsupervised Learning, and Deep Architectures",Pierre Baldi,,,utl2011.txt
+1,2011,paper,Inductive Transfer for Bayesian Network Structure Learning,Alexandru Niculescu-Mizil; Rich Caruana,,,utl2011.txt
+1,2011,paper,Deep Learning of Representations for Unsupervised and Transfer Learning,Yoshua Bengio,,,utl2011.txt
+1,2011,paper,Multitask Learning in Computational Biology,Christian Widmer; Gunnar Rätsch,,,utl2011.txt
+1,2011,paper,One-Shot Learning with a Hierarchical Nonparametric Bayesian Model,Ruslan Salakhutdinov; Joshua B. Tenenbaum; Antonio Torralba,,,utl2011.txt
+1,2011,paper,ICML2011 Unsupervised and Transfer Learning Workshop,Daniel L. Silver; Isabelle Guyon; Graham W. Taylor; Gideon Dror; Vincent Lemaire,,,utl2011.txt
+1,2011,paper,Divide and Transfer: an Exploration of Segmented Transfer to Detect Wikipedia Vandalism,Si-Chi Chin; W. Nick Street,,,utl2011.txt
+1,2011,paper,Clustering: Science or Art?,Ulrike von Luxburg; Robert C. Williamson; Isabelle Guyon,,,utl2011.txt
+1,2011,paper,Transfer Learning for Auto-gating of Flow Cytometry Data,Gyemin Lee; Lloyd Stoolman; Clayton Scott,,,utl2011.txt
+1,2011,paper,Stochastic Unsupervised Learning on Unlabeled Data,Chuanren Liu; Jianjun Xie; Yong Ge; Hui Xiong,,,utl2011.txt
+1,2011,paper,Transfer Learning in Sequential Decision Problems: A Hierarchical Bayesian Approach,Aaron Wilson; Alan Fern; Prasad Tadepalli,,,utl2011.txt
+1,2011,paper,Transfer Learning with Cluster Ensembles,Ayan Acharya; Eduardo R. Hruschka; Joydeep Ghosh; Sreangsu Acharyya,,,utl2011.txt
+1,2011,paper,Unsupervised and Transfer Learning Challenge: a Deep Learning Approach,Grégoire Mesnil; Yann N. Dauphin; Xavier Glorot; Salah Rifai; Yoshua Bengio; Ian J. Goodfellow; Erick Lavoie; Xavier Muller; Guillaume Desjardins; David Warde-Farley; Pascal Vincent; Aaron C. Courville; James Bergstra,,,utl2011.txt
+1,2011,paper,Transfer Learning by Kernel Meta-Learning,Fabio Aiolli,,,utl2011.txt
+1,2011,paper,Unsupervised dimensionality reduction via gradient-based matrix factorization with two adaptive learning rates,Vladimir Nikulin; Tian-Hsiang Huang,,,utl2011.txt
+1,2011,paper,Information Theoretic Model Selection for Pattern Analysis,Joachim M. Buhmann; Morteza Haghir Chehreghani; Mario Frank; Andreas P. Streich,,,utl2011.txt
+1,2011,session,Organizers,,,,utl2011.txt
+1,2011,talk,Organizing committee,Isabelle Guyon (organizer); Gideon Dror (organizer); Vincent Lemaire (organizer); Graham W. Taylor (organizer); Daniel L. Silver (organizer),Organizers,,utl2011.txt

@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Distributional Generalization: A New Kind of Generalization (Extended Abstract),Preetum Nakkiran; Yamini Bansal,,,overparam2021.txt
+1,2021,paper,Understanding the effect of sparsity on neural networks robustness,Lukas Timpl; Rahim Entezari; Hanie Sedghi; Behnam Neyshabur; Olga Saukh,,,overparam2021.txt
+1,2021,paper,On the Generalization Improvement from Neural Network Pruning,Tian Jin; Gintare Karolina Dziugaite; Michael Carbin,,,overparam2021.txt
+1,2021,paper,Towards understanding how momentum improves generalization in deep learning,Samy Jelassi; Yuanzhi Li,,,overparam2021.txt
+1,2021,paper,Feature Learning in Infinite-Width Neural Networks,Greg Yang; Edward Hu,,,overparam2021.txt
+1,2021,paper,A Universal Law of Robustness via Isoperimetry,Sebastien Bubeck; Mark Sellke,,,overparam2021.txt
+1,2021,paper,Value-Based Deep Reinforcement Learning Requires Explicit Regularization,Aviral Kumar; Rishabh Agarwal; Aaron Courville; Tengyu Ma; George Tucker; Sergey Levine,,,overparam2021.txt
+1,2021,paper,Beyond Implicit Regularization: Avoiding Overfitting via Regularizer Mirror Descent,Navid Azizan; Sahin Lale; Babak Hassibi,,,overparam2021.txt
+1,2021,paper,Generalization Error and Overparameterization While Learning over Networks,Martin Hellkvist; Ayca Ozcelikkale,,,overparam2021.txt
+1,2021,paper,On the interplay between data structure and loss function: an analytical study of generalization for classification,Stéphane d'Ascoli; Marylou Gabrié; Levent Sagun; Giulio Biroli,,,overparam2021.txt
+1,2021,paper,Finite-Sample Analysis of Interpolating Linear Classifiers in the Overparameterized Regime,Niladri Chatterji; Phil Long,,,overparam2021.txt
+1,2021,paper,When does gradient descent with logistic loss interpolate using deep networks with smoothed ReLU activations?,Niladri Chatterji; Phil Long; Peter Bartlett,,,overparam2021.txt
+1,2021,paper,On Alignment in Deep Linear Neural Networks,Adityanarayanan Radhakrishnan; Eshaan Nichani; Daniel Bernstein; Caroline Uhler,,,overparam2021.txt
+1,2021,paper,Increasing Depth Leads to U-Shaped Test Risk in Over-parameterized Convolutional Networks,Eshaan Nichani; Adityanarayanan Radhakrishnan; Caroline Uhler,,,overparam2021.txt
+1,2021,paper,How does Over-Parametrization Lead to Acceleration for Learning a Single Teacher Neuron with Quadratic Activation?,Jun-Kun Wang; Jacob Abernethy,,,overparam2021.txt
+1,2021,paper,Empirical Study on the Effective VC Dimension of Low-rank Neural Networks,Daewon Seo; Hongyi Wang; Dimitris Papailiopoulos; Kangwook Lee,,,overparam2021.txt
+1,2021,paper,Benign Overfitting in Adversarially Robust Linear Classification,Jinghui Chen; Yuan Cao; Quanquan Gu,,,overparam2021.txt
+1,2021,paper,Mitigating deep double descent by concatenating inputs,John Chen; Qihan Wang; Anastasios Kyrillidis,,,overparam2021.txt
+1,2021,paper,Robust Generalization of Quadratic Neural Networks via Function Identification,Kan Xu; Hamsa Bastani; Osbert Bastani,,,overparam2021.txt
+1,2021,paper,Label Noise SGD Provably Prefers Flat Global Minimizers,Alex Damian; Tengyu Ma; Jason Lee,,,overparam2021.txt
+1,2021,paper,On the Origins of the Block Structure Phenomenon in Neural Network Representations,Thao Nguyen; Maithra Raghu; Simon Kornblith,,,overparam2021.txt
+1,2021,paper,Structured Model Pruning of Convolutional Networks on Tensor Processing Units,Kongtao Chen; Ken Franko; Ruoxin Sang,,,overparam2021.txt
+1,2021,paper,Benign Overfitting in Multiclass Classification: All Roads Lead to Interpolation,Ke Wang; Vidya Muthukumar; Christos Thrampoulidis,,,overparam2021.txt
+1,2021,paper,Inductive Bias of Multi-Channel Linear Convolutional Networks with Bounded Weight Norm,Meena Jagadeesan; Ilya Razenshteyn; Suriya Gunasekar,,,overparam2021.txt
+1,2021,paper,Sample Complexity and Overparameterization Bounds for Temporal Difference Learning with Neural Network Approximation,Semih Cayci; Siddhartha Satpathi; Niao He; R Srikant,,,overparam2021.txt
+1,2021,paper,Double Descent in Feature Selection: Revisiting LASSO and Basis Pursuit,David Bosch; Ashkan Panahi; Ayca Ozcelikkale,,,overparam2021.txt
+1,2021,paper,On Low Rank Training of Deep Neural Networks,Siddhartha Kamalakara; Acyr Locatelli; Bharat Venkitesh; Jimmy Ba; Yarin Gal; Aidan Gomez,,,overparam2021.txt
+1,2021,paper,On the Sparsity of Deep Neural Networks in the Overparameterized Regime: An Empirical Study,Rahul Parhi; Jack Wolf; Robert Nowak,,,overparam2021.txt
+1,2021,paper,Implicit Acceleration and Feature Learning in Infinitely Wide Neural Networks with Bottlenecks,Etai Littwin; Omid Saremi; Shuangfei Zhai; Vimal Thilak; Hanlin Goh; Joshua M Susskind; Greg Yang,,,overparam2021.txt
+1,2021,paper,Classification and Adversarial Examples in an Overparameterized Linear Model: A Signal-Processing Perspective,Adhyyan Narang; Vidya Muthukumar; Anant Sahai,,,overparam2021.txt
+1,2021,paper,Gradient Starvation: A Learning Proclivity in Neural Networks,Mohammad Pezeshki; Sékou-Oumar Kaba; Yoshua Bengio; Aaron Courville; Doina Precup; Guillaume Lajoie,,,overparam2021.txt
+1,2021,paper,Studying the Consistency and Composability of Lottery Ticket Pruning Masks,Rajiv Movva; Michael Carbin; Jonathan Frankle,,,overparam2021.txt
+1,2021,paper,Epoch-Wise Double Descent: A Theory of Multi-scale Feature Learning Dynamics,Mohammad Pezeshki; Amartya Mitra; Yoshua Bengio; Guillaume Lajoie,,,overparam2021.txt
+1,2021,paper,Implicit Greedy Rank Learning in Autoencoders via Overparameterized Linear Networks,Shih-Yu Sun; Vimal Thilak; Etai Littwin; Omid Saremi; Joshua M Susskind,,,overparam2021.txt
+1,2021,paper,Assessing Generalization of SGD via Disagreement Rates,YiDing Jiang; Vaishnavh Nagarajan; Zico Kolter,,,overparam2021.txt
+1,2021,paper,Risk Bounds for Over-parameterized Maximum Margin Classification on Sub-Gaussian Mixtures,Yuan Cao; Quanquan Gu; Mikhail Belkin,,,overparam2021.txt
+1,2021,paper,Rethinking compactness in deep neural networks,Kateryna Chumachenko; Firas Laakom; Jenni Raitoharju; Alexandros Iosifidis; Moncef Gabbouj,,,overparam2021.txt
+1,2021,paper,Overfitting of Polynomial Regression with Overparameterization,Hugo Fabregues; Berfin Simsek,,,overparam2021.txt
+1,2021,paper,On the memorization properties of contrastive learning,Ildus Sadrtdinov; Nadezhda Chirkova; Ekaterina Lobacheva,,,overparam2021.txt
+1,2021,paper,Over-Parameterization and Generalization in Audio Classification,Khaled Koutini; Hamid Eghbalzadeh; Florian Henkel; Jan Schlüter; Gerhard Widmer,,,overparam2021.txt
+1,2021,paper,Surprising benefits of ridge regularization for noiseless regression,Konstantin Donhauser; Alexandru Tifrea; Michael Aerni; Reinhard Heckel; Fanny Yang,,,overparam2021.txt
+1,2021,paper,"Binary Classification of Gaussian Mixtures: Abundance of Support Vectors, Benign Overfitting and Regularization",Ke Wang; Christos Thrampoulidis,,,overparam2021.txt
+1,2021,paper,Label-Imbalanced and Group-Sensitive Classification under Overparameterization,Ganesh Ramachandra Kini; Orestis Paraskevas; Samet Oymak; Christos Thrampoulidis,,,overparam2021.txt
+1,2021,paper,Early-stopped neural networks are consistent,Ziwei Ji; Matus Telgarsky,,,overparam2021.txt
+1,2021,session,Talks and panels,,,,overparam2021.txt
+1,2021,talk,Adversarial Examples in Random Deep Networks,Peter Bartlett,Talks and panels,,overparam2021.txt
+1,2021,talk,The Polyak-Lojasiewicz condition as a framework for over-parameterized optimization and its application to deep learning,Mikhail Belkin,Talks and panels,,overparam2021.txt
+1,2021,talk,Overparametrization: Insights from solvable models,Lenka Zdeborova,Talks and panels,,overparam2021.txt
+1,2021,talk,The generalization behavior of random feature and neural tangent models,Andrea Montanari,Talks and panels,,overparam2021.txt
+1,2021,talk,"Universal Prediction Band, Semi-Definite Programming and Variance Interpolation",Tengyuan Liang,Talks and panels,,overparam2021.txt
+1,2021,talk,Function space view of Multi-Channel Linear Convolutional Networks with Bounded Weight Norm,Suriya Gunasekar,Talks and panels,,overparam2021.txt
+1,2021,talk,Some samples are more similar than others! A different look at memorization and generalization in neural networks,Sudhanshu Ranjan,Talks and panels,,overparam2021.txt
+1,2021,session,Organizers,,,,overparam2021.txt
+1,2021,talk,Organizing committee,Yasaman Bahri (organizer); Quanquan Gu (organizer); Amin Karbasi (organizer); Hanie Sedghi (organizer),Organizers,,overparam2021.txt

@@ -1,0 +1,11 @@
+# MLCV 2002, held with ICML 2002
+# source: https://icml.cc/Conferences/2002/workshops/MLCV02ws.html (read 2026-12-23)
+Recent Progress on RAIL: Automating Clustering and Comparison of Different Road Classification Techniques on High Resolution Remotely Sensed Imagery | Annie Chen {Annie Chen Dblpfcxeigf}; Gary Donovan; Arcot Sowmya {Arcot Sowmya Dblpidxddbj}
+Boosted Image Classification: An Empirical Study | Nicholas R. Howe {Nicholas R. Howe Dblpbcxceae}
+Signal Discrimination in Fluorescence In-Situ Hybridization Images | Boaz Lerner {Boaz Lerner Dblpaexdii}
+Combining Wrapper and Filter Approaches for Learning Concepts from Images provided by a Mobile Robot | Nicolas Bredeche {Nicolas Bredeche Dblpggxgigb}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}; Jean-Daniel Zucker {Jean-Daniel Zucker Dblphixcehi}
+Automatic Feature Construction and a Simple Rule Induction Algorithm for Skin Detection | Giovani Gomez {Giovani Gomez Dblpidxdhda}; Eduardo F. Morales {Eduardo F. Morales Dblpbaxdhbf}
+A Statistical Approach to Texture Description of Medical Images: A Preliminary Study | Matjaž Bevk {Matjaž Bevk Dblpigxbghg}; Igor Kononenko {Igor Kononenko Dblpecxdajj}
+Learning to Recognize Objects - Toward Automatic Calibration of Color Vision for Sony Robots | Tatjana Zrimec {Tatjana Zrimec Dblpffxbhji}; Andy Wyatt
+@session Organizers |
+@talk Organizing committee | Arcot Sowmya {Arcot Sowmya Dblpidxddbj} [organizer]; Tatjana Zrimec {Tatjana Zrimec Dblpffxbhji} [organizer]

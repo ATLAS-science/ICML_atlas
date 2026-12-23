@@ -1,0 +1,16 @@
+# LCFM 2025, held with ICML 2025
+# source: https://icml.cc/virtual/2025/workshop/39971 (read 2026-12-23)
+Kinetics: Rethinking Test-Time Scaling Laws | Ranajoy Sadhukhan {Ranajoy Sadhukhan Dblpchhxfjgf}; Zhuoming Chen {Zhuoming Chen Dblpccgxfhcj}; Haizhong Zheng {Haizhong Zheng Dblpbfixeibh}; Yang Zhou {Yang Zhou Dblpahxefia}; Emma Strubell {Emma Strubell Dblpbfdxccfd}; Beidi Chen {Beidi Chen Dblpbjcxbddj}
+@session Talks and panels |
+@invited Talk | Tri Dao {Tri Dao Dblpcagxhabi}
+@invited Talk | Pang We Koh {Pang We Koh Dblpbaxbaefd}
+@invited Talk | Dima Rekesh {Dima Rekesh Dblpdegxfahg}
+@invited Talk | Volodymyr Kuleshov {Volodymyr Kuleshov Dblpibxigbc}
+@invited Talk | Jiajun Wu {Jiajun Wu Dblpbbhxehgi}
+@talk Orals 2: PhantomWiki: On-Demand Datasets for Reasoning and Retrieval Evaluation | Albert Gong {Albert Gong Dblpcbhxcdja}
+@talk Orals 3: IceFormer: Accelerated Inference with Long-Sequence Transformers on CPUs | Yuzhen Mao {Yuzhen Mao Dblpddgxccej}
+@talk Orals 4: e3: Learning to Explore Enables Extrapolation of Test-Time Compute for LLMs | Aviral Kumar {Aviral Kumar Dblpcacxhjgb}
+@talk Orals 5: OracleKV: Oracle Guidance for Question-Independent KV Cache Compression | Yuanbing Zhu {Yuanbing Zhu Dblpdgfxbbgc}
+@panel Panel Discussion: How to evaluate long-context foundation models? | Yuandong Tian {Yuandong Tian Dblptxyuandongtian}; Mohit Iyyer {Mohit Iyyer Dblpbeixjbhi}; Beidi Chen {Beidi Chen Dblpbjcxbddj}; Dima Rekesh {Dima Rekesh Dblpdegxfahg}
+@session Organizers |
+@talk Organizing committee | Zexue He {Zexue He Dblpcbfxegii} [organizer]; Tianyu Gao {Tianyu Gao Dblpcahxiijdyb} [organizer]; Amanda Bertsch {Amanda Bertsch Dblpdafxhgbf} [organizer]; Howard Yen {Howard Yen Dblpdeixfjii} [organizer]

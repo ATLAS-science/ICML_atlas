@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Consistent Feature Attribution for Tree Ensembles,Scott M. Lundberg; Su-In Lee,,,whi2017.txt
+1,2017,paper,A Formal Framework to Characterize Interpretability of Procedures,Amit Dhurandhar; Vijay S. Iyengar; Ronny Luss; Karthikeyan Shanmugam,,,whi2017.txt
+1,2017,paper,Interpreting Classifiers through Attribute Interactions in Datasets,Andreas Henelius; Kai Puolamäki; Antti Ukkonen,,,whi2017.txt
+1,2017,paper,Program Induction to Interpret Transition Systems,Svetlin Penkov; Subramanian Ramamoorthy,,,whi2017.txt
+1,2017,paper,Interpretable Active Learning,Richard L. Phillips; Kyu Hyun Chang; Sorelle A. Friedler,,,whi2017.txt
+1,2017,paper,e-QRAQ: A Multi-turn Reasoning Dataset and Simulator with Explanations,Clemens Rosenbaum; Tian Gao; Tim Klinger,,,whi2017.txt
+1,2017,paper,Interpretable Low-Dimensional Regression via Data-Adaptive Smoothing,Wesley Tansey; Jesse Thomason; James G. Scott,,,whi2017.txt
+1,2017,paper,General Latent Feature Modeling for Data Exploration Tasks,Isabel Valera; Melanie F. Pradier; Zoubin Ghahramani,,,whi2017.txt
+1,2017,paper,Challenges for Transparency,Adrian Weller,,,whi2017.txt
+1,2017,session,Talks and panels,,,,whi2017.txt
+1,2017,invited,Talk,David A. Sontag,Talks and panels,,whi2017.txt
+1,2017,invited,Interpretability Through Causality,Tony Jebara,Talks and panels,,whi2017.txt
+1,2017,invited,Talk,Pang Wei Koh,Talks and panels,,whi2017.txt
+1,2017,session,Organizers,,,,whi2017.txt
+1,2017,talk,Organizing committee,Kush Varshney (organizer); Adrian Weller (organizer); Been Kim (organizer); Dmitry Malioutov (organizer),Organizers,,whi2017.txt
+2,2020,session,Organizers,,,,whi2020.txt
+2,2020,talk,Organizing committee,Adrian Weller (organizer); Alice Xiang (organizer); Amit Dhurandhar (organizer); Been Kim (organizer); Dennis Wei (organizer); Kush Varshney (organizer); Umang Bhatt (organizer),Organizers,,whi2020.txt

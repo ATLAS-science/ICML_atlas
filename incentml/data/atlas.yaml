@@ -1,0 +1,23 @@
+# Settings of the Incentives in ML atlas. It has no repository of its own: it lives in
+# the folder incentml/ of this conference atlas, and its page is docs/incentml/
+# (build: ATLAS_SUB=incentml). Made by tools/import_workshops.py.
+id: incentml
+short: "Incentives in ML"
+name: "Workshop on Incentives in Machine Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/incentml/
+intro: >-
+  Every circle is a person who took part in Incentives in ML (Workshop on Incentives in Machine Learning).
+  It is about how to make it worth while to share data and to be honest.
+  It was held together with ICML, the International Conference on Machine Learning (2020), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

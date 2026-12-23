@@ -1,0 +1,94 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,GaMPEN: An ML Framework for Estimating Galaxy Morphological Parameters and Quantifying Uncertainty,Aritra Ghosh; C. Megan Urry; Amrit Rau; Laurence Perreault-Levasseur,,,ml4astro2022.txt
+1,2022,paper,Unsupervised Learning for Stellar Spectra with Deep Normalizing Flows,Ioana Ciuca; Yuan-Sen Ting,,,ml4astro2022.txt
+1,2022,paper,Strong Lensing Source Reconstruction Using Continuous Neural Fields,Siddharth Mishra-Sharma; Ge Yang,,,ml4astro2022.txt
+1,2022,paper,Reconstructing the Universe with Variational self-Boosted Sampling,Chirag Modi; Yin Li; David Blei,,,ml4astro2022.txt
+1,2022,paper,TNT: Vision Transformer for Turbulence Simulations,Yuchen Dang; Zheyuan Hu; Miles Cranmer; Michael Eickenberg; Shirley Ho,,,ml4astro2022.txt
+1,2022,paper,Galaxy Merger Reconstruction with Equivariant Graph Normalizing Flows,Kwok Sun Tang; Yuan-Sen Ting,,,ml4astro2022.txt
+1,2022,paper,Hybrid Physical-Neural ODEs for Fast N-body Simulations,Denise Lanzieri; Francois Lanusse; Jean-Luc Starck,,,ml4astro2022.txt
+1,2022,paper,Uncovering dark matter density profiles in dwarf galaxies with graph neural networks,Tri Nguyen; Siddharth Mishra-Sharma; Lina Necib,,,ml4astro2022.txt
+1,2022,paper,Machine Learning for Scientific Discovery,Josh Bloom; Daniela Huppenkothen; Laurence Perreault-Levasseur; George Stein; Francisco Villaescusa-Navarro,,,ml4astro2022.txt
+1,2022,paper,Parameter Estimation in Realistic Binary Microlensing Light Curves with Neural Controlled Differential Equation,Haimeng Zhao; Wei Zhu,,,ml4astro2022.txt
+1,2022,paper,Full-Sky Gravitational Lensing Simulations Using Generative Adversarial Networks,Pier Fiedorowicz; Eduardo Rozo; Supranta Boruah; William Coulton; Shirley Ho; Giulio Fabbian,,,ml4astro2022.txt
+1,2022,paper,An Unsupervised Learning Approach for Quasar Continuum Prediction,Zechang Sun; Yuan-Sen Ting; Zheng Cai,,,ml4astro2022.txt
+1,2022,paper,Astroconformer: Inferring Surface Gravity of Stars from Stellar Light Curves with Transformer,Jiashu Pan; Yuan-Sen Ting; Jie Yu,,,ml4astro2022.txt
+1,2022,paper,Don't Pay Attention to the Noise: Learning Self-supervised Representations of Light Curves with a Denoising Time Series Transformer,Mario Morvan; Nikolaos Nikolaou; Kai Yip; Ingo Waldmann,,,ml4astro2022.txt
+1,2022,paper,Fast Estimation of Physical Galaxy Properties using Simulation-Based Inference,Maxime Robeyns; Mike Walmsley; Sotiria Fotopoulou; Laurence Aitchison,,,ml4astro2022.txt
+1,2022,paper,Reduced Order Model for Chemical Kinetics: A case study with Primordial Chemical Network,Kwok Sun Tang; Matthew Turk,,,ml4astro2022.txt
+1,2022,paper,Robust Simulation-Based Inference with Bayesian Neural Networks,Pablo Lemos; Miles Cranmer; Muntazir Abidi; Chang Hoon Hahn; Michael Eickenberg; Elena Massara; David Yallup; Shirley Ho,,,ml4astro2022.txt
+1,2022,paper,Galaxies on graph neural networks: towards robust synthetic galaxy catalogs with deep generative models,Yesukhei Jagvaral; Rachel Mandelbaum; Francois Lanusse; Siamak Ravanbakhsh; Sukhdeep Singh; Duncan Campbell,,,ml4astro2022.txt
+1,2022,paper,Estimating Cosmological Constraints from Galaxy Cluster Abundance using Simulation-Based Inference,Moonzarin Reza; Yuanyuan Zhang,,,ml4astro2022.txt
+1,2022,paper,Bayesian Neural Networks for classification tasks in the Rubin big data era,Anais Möller; Thibault Main de Boissiere,,,ml4astro2022.txt
+1,2022,paper,Inferring Structural Parameters of Low-Surface-Brightness-Galaxies with Uncertainty Quantification using Bayesian Neural Networks,Dimitrios Tanoglidis; Alex Drlica-Wanger; Aleksandra Ciprijanovic,,,ml4astro2022.txt
+1,2022,paper,SIMBIG: Likelihood-Free Inference of Galaxy Clustering,ChangHoon Hahn; Muntazir Abidi; Michael Eickenberg; Shirley Ho; Pablo Lemos; Elena Massara; Azadeh Moradinezhad Dizgah; Bruno Régaldo-Saint Blancard,,,ml4astro2022.txt
+1,2022,paper,Automated discovery of interpretable gravitational-wave population models,Kaze Wong; Miles Cranmer,,,ml4astro2022.txt
+1,2022,paper,Accelerated Galaxy SED Modeling using Amortized Neural Posterior Estimation,ChangHoon Hahn; Peter Melchior,,,ml4astro2022.txt
+1,2022,paper,Scalable Bayesian Inference for Detection and Deblending in Astronomical Images,Ismael Mendoza; Derek Hansen; Runjing Liu; Ziteng Pang; Zhe Zhao; Camille Avestruz; Jeffrey Regier,,,ml4astro2022.txt
+1,2022,paper,Toward Galaxy Foundation Models with Hybrid Contrastive Learning,Mike Walmsley; Inigo Slijepcevic; Micah Bowles; Anna Scaife,,,ml4astro2022.txt
+1,2022,paper,DeepBench: A library for simulating benchmark datasets for scientific analysis,Maggie Voetberg; Ashia Lewis; Brian Nord,,,ml4astro2022.txt
+1,2022,paper,Calibrated Predictive Distributions for Photometric Redshifts,Biprateep Dey; David Zhao; Brett Andrews; Jeff Newman; Rafael Izbicki; Ann Lee,,,ml4astro2022.txt
+1,2022,paper,Learning Galaxy Properties from Merger Trees,Miles Cranmer; Christian Jespersen; Peter Melchior; Shirley Ho; Rachel Somerville; Austen Gabrielpillai,,,ml4astro2022.txt
+1,2022,paper,LINNA: Likelihood Inference Neural Network Accelerator,Chun-Hao To; Eduardo Rozo,,,ml4astro2022.txt
+1,2022,paper,Autoencoding Galaxy Spectra,Peter Melchior; ChangHoon Hahn; Yan Liang,,,ml4astro2022.txt
+1,2022,paper,Neural Posterior Estimation with Differentiable Simulator,Justine Zeghal; Francois Lanusse; Alexandre Boucaud; Benjamin Remy; Eric Aubourg,,,ml4astro2022.txt
+1,2022,paper,Probabilistic Dalek - Emulator framework with probabilistic prediction for supernova tomography,Wolfgang Kerzendorf; Nutan Chen; Patrick van der Smagt,,,ml4astro2022.txt
+1,2022,session,Talks and panels,,,,ml4astro2022.txt
+1,2022,talk,Simulation-based inference and the places it takes us,Jakob Macke,Talks and panels,,ml4astro2022.txt
+1,2022,talk,Capturing the First Portrait of Our Milky Way's Black Hole & Beyond,Katherine Bouman,Talks and panels,,ml4astro2022.txt
+1,2022,talk,Uncertainty Quantification in Deep Learning,Dustin Tran,Talks and panels,,ml4astro2022.txt
+1,2022,talk,"Equivariant machine learning, structured like classical physics",Soledad Villar,Talks and panels,,ml4astro2022.txt
+1,2022,talk,Learnable wavelet neural networks for cosmological inference,Chris Pedersen,Talks and panels,,ml4astro2022.txt
+1,2022,talk,Population-Level Inference of Strong Gravitational Lenses with Neural Network-Based Selection Correction,Ronan Legin,Talks and panels,,ml4astro2022.txt
+1,2022,talk,Pixelated Reconstruction of Gravitational Lenses using Recurrent Inference Machines,Alexandre Adam,Talks and panels,,ml4astro2022.txt
+1,2022,talk,A Convolutional Neural Network for Supernova Time-Series Classification,Helen Qu,Talks and panels,,ml4astro2022.txt
+1,2022,talk,Learning useful representations for radio astronomy “in the wild” with contrastive learning,Inigo Val Slijepcevic,Talks and panels,,ml4astro2022.txt
+1,2022,talk,On Estimating ROC Arc Length and Lower Bounding Maximal AUC for Imbalanced Classification,Song Liu,Talks and panels,,ml4astro2022.txt
+1,2022,session,Organizers,,,,ml4astro2022.txt
+1,2022,talk,Organizing committee,Francois Lanusse (organizer); Marc Huertas-Company (organizer); Vanessa Boehm (organizer); Brice Menard (organizer); Xavier Prochaska (organizer); Uros Seljak (organizer); Francisco Villaescusa-Navarro (organizer); Ashley Villar (organizer),Organizers,,ml4astro2022.txt
+2,2023,paper,Shared Stochastic Gaussian process Decoders: A Probabilistic Generative model for Quasar Spectra,Vidhi Lalchand; Anna-Christina Eilers,,,ml4astro2023.txt
+2,2023,paper,Disentangling gamma-ray observations of the Galactic Center using differentiable probabilistic programming,Yitian Sun; Siddharth Mishra-Sharma; Tracy Slatyer; Yuqing Wu,,,ml4astro2023.txt
+2,2023,paper,Positional Encodings for Light Curve Transformers: Playing with Positions and Attention,Guillermo Cabrera-Vives; Daniel Moreno-Cartagena; Pavlos Protopapas; Cristobal Donoso; Manuel Perez-Carrasco; Martina Cádiz-Leyton,,,ml4astro2023.txt
+2,2023,paper,Detecting Tidal Features using Self-Supervised Learning,Alice Desmons; Sarah Brough; Francois Lanusse,,,ml4astro2023.txt
+2,2023,paper,Flow Matching for Scalable Simulation-Based Inference,Jonas Wildberger; Maximilian Dax; Simon Buchholz; Stephen R. Green; Jakob Macke; Bernhard Schölkopf,,,ml4astro2023.txt
+2,2023,paper,Time Delay Cosmography with a Neural Ratio Estimator,Ève Campeau-Poirier; Laurence Perreault-Levasseur; Adam Coogan; Yashar Hezaveh,,,ml4astro2023.txt
+2,2023,paper,Diffusion generative modeling for galaxy surveys: emulating clustering for inference at the field level,Carolina Cuesta; Siddharth Mishra-Sharma,,,ml4astro2023.txt
+2,2023,paper,Field-Level Inference with Microcanonical Langevin Monte Carlo,Adrian Bayer; Uros Seljak; Chirag Modi,,,ml4astro2023.txt
+2,2023,paper,Spotting Hallucinations in Inverse Problems with Data-Driven Priors,Matt Sampson; Peter Melchior,,,ml4astro2023.txt
+2,2023,paper,Learning the galaxy-environment connection with graph neural networks,John F. Wu; Christian Jespersen,,,ml4astro2023.txt
+2,2023,paper,Multi-fidelity Emulator for Cosmological Large Scale 21 cm Lightcone Images: a Few-shot Transfer Learning Approach with GAN,Kangning Diao; Yi Mao,,,ml4astro2023.txt
+2,2023,paper,PPDONet: Deep Operator Networks for Fast Prediction of Steady-State Solutions in Disk-Planet Systems,Shunyuan Mao; Ruobing Dong; Lu Lu; Kwang Moo Yi; Sifan Wang; Paris Perdikaris,,,ml4astro2023.txt
+2,2023,paper,Cosmology with Galaxy Photometry Alone,ChangHoon Hahn; Peter Melchior; Francisco Villaescusa-Navarro; Romain Teyssier,,,ml4astro2023.txt
+2,2023,paper,Cosmological Data Compression and Inference with Self-Supervised Machine Learning,Aizhan Akhmetzhanova; Siddharth Mishra-Sharma; Cora Dvorkin,,,ml4astro2023.txt
+2,2023,paper,Assessing Summary Statistics with Mutual Information for Cosmological Inference,Ce Sui; Xiaosheng Zhao; Tao Jing; Yi Mao,,,ml4astro2023.txt
+2,2023,paper,Multi-Class Deep SVDD: Anomaly Detection Approach in Astronomy with Distinct Inlier Categories,Manuel Perez-Carrasco; Guillermo Cabrera-Vives; Lorena Hernandez-García; Paula Sanchez-Saez; Amelia Bayo; Alejandra Muñoz-Arancibia; Nicolás Astorga,,,ml4astro2023.txt
+2,2023,paper,Bayesian Uncertainty Quantification in High-dimensional Stellar Magnetic Field Models,Jennifer Andersson; Oleg Kochukhov; Zheng Zhao; Jens Sjölund,,,ml4astro2023.txt
+2,2023,paper,A Comparative Study on Generative Models for High Resolution Solar Observation Imaging,Mehdi Cherti; Alexander Czernik; Stefan Kesselheim; Frederic Effenberger; Jenia Jitsev,,,ml4astro2023.txt
+2,2023,paper,3D ScatterNet: Inference from 21~cm Light-cones,Xiaosheng Zhao; Yi Mao,,,ml4astro2023.txt
+2,2023,paper,Weisfeiler-Lehman Graph Kernel Method: A New Approach to Weak Chemical Tagging,Yuan-Sen Ting; Bhavesh Sharma,,,ml4astro2023.txt
+2,2023,paper,Population-Level Inference for Galaxy Properties from Broadband Photometry,Jiaxuan Li; Peter Melchior; ChangHoon Hahn; Song Huang,,,ml4astro2023.txt
+2,2023,paper,A cross-modal adversarial learning method for estimating photometric redshift of quasars,Chen Zhang; Yanxia Zhang; Bin Jiang; Meixia Qu; Wenyu Wang,,,ml4astro2023.txt
+2,2023,paper,Harnessing the Power of Adversarial Prompting and Large Language Models for Robust Hypothesis Generation in Astronomy,Ioana Ciuca; Yuan-Sen Ting; Sandor Kruk; Kartheik Iyer,,,ml4astro2023.txt
+2,2023,paper,Diffusion Models for Probabilistic Deconvolution of Galaxy Images,Zhiwei Xue; Yuhang Li; Yash Patel; Jeffrey Regier,,,ml4astro2023.txt
+2,2023,paper,Graph Representation of the Magnetic Field Topology in High-Fidelity Plasma Simulations for Machine Learning Applications,Ioanna Bouri; Fanni Franssila; Markku J. Alho; Giulia Cozzani; Ivan Zaitsev; Minna Palmroth; Teemu Roos,,,ml4astro2023.txt
+2,2023,paper,SimBIG: Field-level Simulation-based Inference of Large-scale Structure,Pablo Lemos; Liam Parker; ChangHoon Hahn; Bruno Régaldo-Saint Blancard; Elena Massara; Shirley Ho; David Spergel; Chirag Modi; Azadeh Moradinezhad Dizgah; Michael Eickenberg; Jiamin Hou,,,ml4astro2023.txt
+2,2023,paper,Domain Adaptation via Minimax Entropy for Real/Bogus Classification of Astronomical Alerts,Guillermo Cabrera-Vives; César Bolívar; Francisco Förster; Alejandra Muñoz-Arancibia; Manuel Perez-Carrasco; esteban reyes; Larry Denneau,,,ml4astro2023.txt
+2,2023,paper,SimBIG: Galaxy Clustering beyond the Power Spectrum,ChangHoon Hahn; Pablo Lemos; Bruno Régaldo-Saint Blancard; Liam Parker; Michael Eickenberg; Shirley Ho; Jiamin Hou; Elena Massara; Chirag Modi; Azadeh Moradinezhad Dizgah; David Spergel,,,ml4astro2023.txt
+2,2023,paper,FLORAH: A generative model for halo assembly histories,Tri Nguyen; Chirag Modi; Rachel Somerville; L. Y. Aaron Yung,,,ml4astro2023.txt
+2,2023,paper,A Multi-input Convolutional Neural Network to Automate and Expedite Bright Transient Identification for the Zwicky Transient Facility,Nabeel Rehemtulla; Adam Miller; Michael Coughlin; Theophile Jegou Du Laz,,,ml4astro2023.txt
+2,2023,paper,A Novel Application of Conditional Normalizing Flows: Stellar Age Inference with Gyrochronology,Phil Van-Lane; Joshua Speagle,,,ml4astro2023.txt
+2,2023,paper,A Hierarchy of Normalizing Flows for Modelling the Galaxy-Halo Relationship,Chris Lovell; Sultan Hassan; Francisco Villaescusa-Navarro; Shy Genel; Chang Hoon Hahn; Daniel Angles-Alcazar; James Kwon; Natalí Soler Matubaro de Santi; Kartheik Iyer; Giulio Fabbian; Greg Bryan,,,ml4astro2023.txt
+2,2023,paper,Toward a Spectral Foundation Model: An Attention-Based Approach with Domain-Inspired Fine-Tuning and Wavelength Parameterization,Tomasz Różański; Yuan-Sen Ting; Maja Jablonska,,,ml4astro2023.txt
+2,2023,paper,Using Multiple Vector Channels Improves $E(n)$-Equivariant Graph Neural Networks,Daniel Levy; Sékou-Oumar Kaba; Carmelo Gonzales; Santiago Miret; Siamak Ravanbakhsh,,,ml4astro2023.txt
+2,2023,paper,Multiscale Flow for Robust and Optimal Cosmological Analysis,Biwei Dai; Uros Seljak,,,ml4astro2023.txt
+2,2023,paper,Towards Unbiased Gravitational-Wave Parameter Estimation using Score-Based Likelihood Characterization,Ronan Legin; Kaze Wong; Maximiliano Isi; Alexandre Adam; Laurence Perreault-Levasseur; Yashar Hezaveh,,,ml4astro2023.txt
+2,2023,paper,nbi: the Astronomer's Package for Neural Posterior Estimation,Keming Zhang; Josh Bloom,,,ml4astro2023.txt
+2,2023,paper,Real-Time Stellar Spectra Fitting with Amortized Neural Posterior Estimation,Keming Zhang; Tharindu Jayasinghe; Josh Bloom,,,ml4astro2023.txt
+2,2023,session,Talks and panels,,,,ml4astro2023.txt
+2,2023,invited,Keynote I: Detecting and Adapting to Distribution Shift,Chelsea Finn,Talks and panels,,ml4astro2023.txt
+2,2023,invited,Keynote II: Foundation Models for Radio Astronomy,Anna Scaife,Talks and panels,,ml4astro2023.txt
+2,2023,invited,Keynote III: Astrophysics Meets MLOps,Dmitry Duev,Talks and panels,,ml4astro2023.txt
+2,2023,invited,Keynote IV: Teaching LLMs to Reason,Ross Taylor,Talks and panels,,ml4astro2023.txt
+2,2023,talk,Neural Astrophysical Wind Models,Dustin Nguyen,Talks and panels,,ml4astro2023.txt
+2,2023,panel,How will new technologies such as foundation models/generative models/LLMs change the way we do scientific discoveries?,Peter Melchior; Yashar Hezaveh; Megan Ansdell; Yuan-Sen Ting; David W. Hogg; Irina Rish,Talks and panels,,ml4astro2023.txt
+2,2023,session,Organizers,,,,ml4astro2023.txt
+2,2023,talk,Organizing committee,Francois Lanusse (organizer); Marc Huertas-Company (organizer); Brice Menard (organizer); Laurence Perreault-Levasseur (organizer); J. Xavier Prochaska (organizer); Uros Seljak (organizer); Francisco Villaescusa-Navarro (organizer); Ashley Villar (organizer),Organizers,,ml4astro2023.txt

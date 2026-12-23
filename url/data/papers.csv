@@ -1,0 +1,51 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Discovering and Achieving Goals with World Models,Russell Mendonca; Oleh Rybkin; Kostas Daniilidis; Danijar Hafner; Deepak Pathak,,,url2021.txt
+1,2021,paper,Planning from Pixels in Environments with Combinatorially Hard Search Spaces,Marco Bagatella; Miroslav Olšák; Michal Rolinek; Georg Martius,,,url2021.txt
+1,2021,paper,Learning Task Agnostic Skills with Data-driven Guidance,Even Klemsdal; Sverre Herland; Abdulmajid Murad,,,url2021.txt
+1,2021,paper,Reward-Free Policy Space Compression for Reinforcement Learning,Mirco Mutti; Stefano Del Col; Marcello Restelli,,,url2021.txt
+1,2021,paper,Learning to Explore Multiple Environments without Rewards,Mirco Mutti; Mattia Mancassola; Marcello Restelli,,,url2021.txt
+1,2021,paper,The Importance of Non-Markovianity in Maximum State Entropy Exploration,Mirco Mutti; Riccardo De Santi; Marcello Restelli,,,url2021.txt
+1,2021,paper,Direct then Diffuse: Incremental Unsupervised Skill Discovery for State Covering and Goal Reaching,Pierre-Alexandre Kamienny; Jean Tarbouriech; Alessandro Lazaric; Ludovic Denoyer,,,url2021.txt
+1,2021,paper,Control-Oriented Model-Based Reinforcement Learning with Implicit Differentiation,Evgenii Nikishin; Romina Abachi; Rishabh Agarwal; Pierre-Luc Bacon,,,url2021.txt
+1,2021,paper,Beyond Fine-Tuning: Transferring Behavior in Reinforcement Learning,Víctor Campos; Pablo Sprechmann; Steven Hansen; Andre Barreto; Steven Kapturowski; Alex Vitvitskyi; Adrià Puigdomenech Badia; Charles Blundell,,,url2021.txt
+1,2021,paper,Pretrained Encoders are All You Need,Mina Khan; Advait Rane; Srivatsa P; Shriram Chenniappa; Rishabh Anand; Sherjil Ozair; Patricia Maes,,,url2021.txt
+1,2021,paper,Density-Based Bonuses on Learned Representations for Reward-Free Exploration in Deep Reinforcement Learning,Omar Darwiche Domingues; Corentin Tallec; Remi Munos; Michal Valko,,,url2021.txt
+1,2021,paper,Stabilizing Deep Q-Learning with ConvNets and Vision Transformers under Data Augmentation,Nicklas Hansen; Hao Su; Xiaolong Wang,,,url2021.txt
+1,2021,paper,Disentangled Predictive Representation for Meta-Reinforcement Learning,Sephora Madjiheurem; Laura Toni,,,url2021.txt
+1,2021,paper,Decoupling Exploration and Exploitation in Reinforcement Learning,Lukas Schäfer; Filippos Christianos; Josiah Hanna; Stefano V. Albrecht,,,url2021.txt
+1,2021,paper,Tangent Space Least Adaptive Clustering,James Buenfil; Samson Koelle; Marina Meila,,,url2021.txt
+1,2021,paper,Representation Learning for Out-of-distribution Generalization in Downstream Tasks,Frederik Träuble; Andrea Dittadi; Manuel Wuthrich; Felix Widmaier; Peter V Gehler; Ole Winther; Francesco Locatello; Olivier Bachem; Bernhard Schölkopf; Stefan Bauer,,,url2021.txt
+1,2021,paper,SparseDice: Imitation Learning for Temporally Sparse Data via Regularization,Alberto Camacho; Izzeddin Gur; Marcin Moczulski; Ofir Nachum; Aleksandra Faust,,,url2021.txt
+1,2021,paper,CoBERL: Contrastive BERT for Reinforcement Learning,Andrea Banino; Adrià Puigdomenech Badia; Jacob C Walker; Tim Scholtes; Jovana Mitrovic; Charles Blundell,,,url2021.txt
+1,2021,paper,Visual Adversarial Imitation Learning using Variational Models,Rafael Rafailov; Tianhe Yu; Aravind Rajeswaran; Chelsea Finn,,,url2021.txt
+1,2021,paper,Decision Transformer: Reinforcement Learning via Sequence Modeling,Lili Chen; Kevin Lu; Aravind Rajeswaran; Kimin Lee; Aditya Grover; Michael Laskin; Pieter Abbeel; Aravind Srinivas; Igor Mordatch,,,url2021.txt
+1,2021,paper,Episodic Memory for Subjective-Timescale Models,Alexey Zakharov; Matthew Crosby; Zafeirios Fountas,,,url2021.txt
+1,2021,paper,Reinforcement Learning as One Big Sequence Modeling Problem,Michael Janner; Qiyang Li; Sergey Levine,,,url2021.txt
+1,2021,paper,Exploration-Driven Representation Learning in Reinforcement Learning,Akram Erraqabi; Mingde Zhao; Marlos C. Machado; Yoshua Bengio; Sainbayar Sukhbaatar; Ludovic Denoyer; Alessandro Lazaric,,,url2021.txt
+1,2021,paper,Learning to Represent State with Perceptual Schemata,Wilka T Carvalho; Murray Shanahan,,,url2021.txt
+1,2021,paper,Data-Efficient Exploration with Self Play for Atari,Michael Laskin; Catherine Cang; Ryan Rudes; Pieter Abbeel,,,url2021.txt
+1,2021,paper,Intrinsic Control of Variational Beliefs in Dynamic Partially-Observed Visual Environments,Nicholas Rhinehart; Jenny Wang; Glen Berseth; John Co-Reyes; Danijar Hafner; Chelsea Finn; Sergey Levine,,,url2021.txt
+1,2021,paper,Discovering Diverse Nearly Optimal Policies with Successor Features,Tom Zahavy; Brendan O'Donoghue; Andre Barreto; Sebastian Flennerhag; Vlad Mnih; Satinder Singh,,,url2021.txt
+1,2021,paper,Reward is enough for convex MDPs,Tom Zahavy; Brendan O'Donoghue; Guillaume Desjardins; Satinder Singh,,,url2021.txt
+1,2021,paper,Unsupervised Skill-Discovery and Skill-Learning in Minecraft,Juan José Nieto; Roger Creus Castanyer; Xavier Giro-i-Nieto,,,url2021.txt
+1,2021,paper,Learning Task-Relevant Representations with Selective Contrast for Reinforcement Learning in a Real-World Application,Flemming Brieger; Daniel A Braun; Sascha Lange,,,url2021.txt
+1,2021,paper,"Exploration via Empowerment Gain: Combining Novelty, Surprise and Learning Progress",Philip Becker-Ehmck; Maximilian Karl; Jan Peters; Patrick van der Smagt,,,url2021.txt
+1,2021,paper,MASAI: Multi-agent Summative Assessment Improvement for Unsupervised Environment Design,Yiping Wang; Brandon Haworth,,,url2021.txt
+1,2021,paper,Explore and Control with Adversarial Surprise,Arnaud Fickinger; Natasha Jaques; Samyak Parajuli; Michael Chang; Nicholas Rhinehart; Glen Berseth; Stuart Russell; Sergey Levine,,,url2021.txt
+1,2021,paper,When Does Overconservatism Hurt Offline Learning?,Karush Suri; Florian Shkurti,,,url2021.txt
+1,2021,paper,Hierarchical Few-Shot Imitation with Skill Transition Models,kourosh hakhamaneshi; Ruihan Zhao; Albert Zhan; Pieter Abbeel; Michael Laskin,,,url2021.txt
+1,2021,paper,Exploration and preference satisfaction trade-off in reward-free learning,Noor Sajid; Panagiotis Tigas; Alexey Zakharov; Zafeirios Fountas; Karl Friston,,,url2021.txt
+1,2021,paper,Visualizing MuZero Models,joery de Vries; Ken Voskuil; Thomas M Moerland; Aske Plaat,,,url2021.txt
+1,2021,paper,Did I do that? Blame as a means to identify controlled effects in reinforcement learning,Oriol Corcoll; Raul Vicente,,,url2021.txt
+1,2021,session,Talks and panels,,,,url2021.txt
+1,2021,invited,Talk,David Ha,Talks and panels,,url2021.txt
+1,2021,invited,Talk,Alessandro Lazaric,Talks and panels,,url2021.txt
+1,2021,invited,Talk,Kelsey Allen,Talks and panels,,url2021.txt
+1,2021,invited,Talk,Danijar Hafner,Talks and panels,,url2021.txt
+1,2021,invited,Talk,Rosemary Nan Ke,Talks and panels,,url2021.txt
+1,2021,invited,Talk,Kiante Brantley,Talks and panels,,url2021.txt
+1,2021,invited,Talk,Chelsea Finn,Talks and panels,,url2021.txt
+1,2021,invited,Talk,Pieter Abbeel,Talks and panels,,url2021.txt
+1,2021,panel,Panel discussion,Rosemary Nan Ke; Danijar Hafner; Pieter Abbeel; Chelsea Finn,Talks and panels,,url2021.txt
+1,2021,session,Organizers,,,,url2021.txt
+1,2021,talk,Organizing committee,Feryal Behbahani (organizer); Joelle Pineau (organizer); Lerrel Pinto (organizer); Roberta Raileanu (organizer); Aravind Srinivas (organizer); Denis Yarats (organizer); Amy Zhang (organizer),Organizers,,url2021.txt

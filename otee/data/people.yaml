@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anna-choromanska-dblpffxbbdfc, dblp: "55/11352"}
+  - {id: name:chris-lovell-dblpdgxihdb, dblp: "36/8731"}
+  - {id: name:christophe-salperwyck-dblpaexbgei, dblp: "04/1648"}
+  - {id: name:claire-monteleoni-dblpbcxbagh, dblp: "12/1067"}
+  - {id: name:dorota-glowacka-dblpicxjdib, dblp: "82/9381"}
+  - {id: name:francois-laviolette-dblpcjxhbi, dblp: "29/718"}
+  - {id: name:gareth-l-jones-dblpigxbaadbyb, dblp: "86/10031-1"}
+  - {id: name:jeremie-mary-dblpbhxdbia, dblp: "17/3180"}
+  - {id: name:john-langford-dblphhxeeii, dblp: "77/4488"}
+  - {id: name:john-shawe-taylor-dblpfjxeb, dblp: "59/41"}
+  - {id: name:klaus-peter-zauner-dblpjhxbgbg, dblp: "97/1616"}
+  - {id: name:lihong-li-dblplxlihongli, dblp: "l/LihongLi"}
+  - {id: name:louis-dorard-dblpaixifhh, dblp: "08/8577"}
+  - {id: name:nicolo-cesa-bianchi-dblpcxnicolocesabianchi, dblp: "c/NicoloCesaBianchi"}
+  - {id: name:olivier-nicol-dblpgixjacd, dblp: "68/9023"}
+  - {id: name:peter-auer-dblpecxcdjc, dblp: "42/2392"}
+  - {id: name:philippe-preux-dblpbgxeidf, dblp: "16/4835"}
+  - {id: name:steve-r-gunn-dblpfixcijf, dblp: "58/2895"}
+  - {id: name:taesup-moon-dblpafxeaie, dblp: "05/4084"}
+  - {id: name:tanguy-urvoy-dblpbhxfiib, dblp: "17/5881"}
+  - {id: name:wei-chu-dblpffxfffj, dblp: "55/5559"}
+  - {id: name:xuanhui-wang-dblpghxcggb, dblp: "67/2661"}
+  - {id: name:yevgeny-seldin-dblpdexdj, dblp: "34/39"}

@@ -1,0 +1,20 @@
+# GNN Bridge 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5744 (read 2026-12-23)
+Generating Programmatic Referring Expressions via Program Synthesis | Jiani Huang {Jiani Huang Dblpcddxibcj}; Calvin Smith {Calvin Smith Dblpbhcxhaij}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Rishabh Singh {Rishabh Singh Dblpcfxhafgyb}; Aws Albarghouthi {Aws Albarghouthi Dblpjaxicjf}; Mayur Naik {Mayur Naik Dblpjcxghje}
+Closed Loop Neural-Symbolic Learning via Integrating Neural Perception, Grammar Parsing, and Symbolic Reasoning | Qing Li {Qing Li Dblpbibxcgijyd}; Siyuan Huang {Siyuan Huang Dblpgcxiifyb}; Yining Hong {Yining Hong Dblpcefxdgff}; Yixin Chen {Yixin Chen Dblpfjxjidyd}; Ying Nian Wu {Ying Nian Wu Dblpbixfgi}; Song-Chun Zhu {Song-Chun Zhu Dblpbaxbadbd}
+Beta Embeddings for Multi-Hop Logical Reasoning in Knowledge Graphs | Hongyu Ren {Hongyu Ren Dblpdaxbaiif}; Jure Leskovec {Jure Leskovec Dblplxjureleskovec}
+Barking up the right tree: an approach to search over molecule synthesis DAGs | John Bradshaw {John Bradshaw Dblpfixbdad}; Brooks Paige {Brooks Paige Dblpbedxhdee}; Matt J. Kusner {Matt J. Kusner Dblpbcaxhhaa}; Marwin H. S. Segler {Marwin H. S. Segler Dblpbifxajjd}; José Miguel Hernández-Lobato {José Miguel Hernández-Lobato Dblpeaxgafi}
+SpatialSim: Recognizing Spatial Configurations of Objects with Graph Neural Networks | Laetitia Teodorescu {Laetitia Teodorescu Dblpcgbxdddd}; Katja Hofmann {Katja Hofmann Dblpjhxdfaa}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+Enhancing Neural Mathematical Reasoning by Abductive Combination with Symbolic Library | Yangyang Hu {Yangyang Hu Dblpbcbxjieh}; Yang Yu {Yang Yu Dblpegxcbib}
+@session Talks and panels |
+@invited Talk | Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+@invited Talk | Peter Battaglia {Peter Battaglia Dblpebxdeaa}
+@invited Talk | Zico Kolter {Zico Kolter Dblpghxcfcg}
+@invited Talk | Tommi Jaakkola {Tommi Jaakkola Dblpjxtommijaakkola}
+@invited Talk | Luc De Raedt {Luc De Raedt Dblprxlucderaedt}
+@invited Talk | Ferran Alet {Ferran Alet Dblpcahxhgcg}
+@invited Talk | Kristian Kersting {Kristian Kersting Dblpeaxdhjd}
+@talk Modeling the semantics of data sources with graph neural networks | Giuseppe Futia {Giuseppe Futia Dblpbgaxibjj}
+@talk Learning Retrosynthetic Planning with Chemical Reasoning | Binghong Chen {Binghong Chen Dblpbjcxcacc}
+@session Organizers |
+@talk Organizing committee | Jian Tang {Jian Tang Dblpbibxcgghyf} [organizer]; Le Song {Le Song Dblpjexdeib} [organizer]; Jure Leskovec {Jure Leskovec Dblplxjureleskovec} [organizer]; Renjie Liao {Renjie Liao Dblpaixibiayb} [organizer]; Yujia Li [organizer]; Sanja Fidler {Sanja Fidler Dblpaixggah} [organizer]; Richard Zemel {Richard Zemel Dblpbgxgdgg} [organizer]; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie} [organizer]

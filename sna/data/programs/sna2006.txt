@@ -1,0 +1,21 @@
+# SNA 2006, held with ICML 2006
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Age and Geographic Inferences of the LiveJournal Social Network | Ian MacKinnon {Ian MacKinnon Dblpjexfcce}; Robert H. Warren {Robert H. Warren Dblpfaxficc}
+Exploratory Study of a New Model for Evolving Networks | Anna Goldenberg {Anna Goldenberg Dblpagxdfed}; Alice X. Zheng {Alice X. Zheng Dblphjxdcah}
+A Brief Survey of Machine Learning Methods for Classification in Networked Data and an Application to Suspicion Scoring | Sofus Attila Macskassy {Sofus Attila Macskassy Dblpbfxgagb}; Foster J. Provost {Foster J. Provost Dblppxfosterjprovost}
+Structural Inference of Hierarchies in Networks | Aaron Clauset {Aaron Clauset Dblpjhxechf}; Cristopher Moore {Cristopher Moore Dblpmxcristophermoore}; Mark E. J. Newman {Mark E. J. Newman Dblpnxmejnewman}
+Discovering Functional Communities in Dynamical Networks | Cosma Rohilla Shalizi {Cosma Rohilla Shalizi Dblpfjxfacj}; Marcelo F. Camperi {Marcelo F. Camperi Dblpfexejig}; Kristina Lisa Klinkner {Kristina Lisa Klinkner Dblpfgxhaf}
+Panel Discussion | David M. Blei {David M. Blei Dblpigxbjba}
+A Latent Space Model for Rank Data | Isobel Claire Gormley {Isobel Claire Gormley Dblpdaxihai}; Thomas Brendan Murphy {Thomas Brendan Murphy Dblpdaxggec}
+Statistical Models for Networks: A Brief Review of Some Recent Research | Stanley Wasserman {Stanley Wasserman Dblpdfxhbca}; Garry Robins {Garry Robins Dblpfgxgbhj}; Douglas L. Steinley {Douglas L. Steinley Dblpdjxhdee}
+Discrete Temporal Models of Social Networks | Steve Hanneke {Steve Hanneke Dblpeaxbfe}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}
+Inferring Organizational Titles in Online Communication | Galileo Mark S. Namata Jr. {Galileo Mark S. Namata Jr. Dblpnxgalileonamata}; Lise Getoor {Lise Getoor Dblpgxlisegetoor}; Christopher P. Diehl {Christopher P. Diehl Dblpiexdcei}
+A Simple Model for Complex Networks with Arbitrary Degree Distribution and Clustering | Mark S. Handcock {Mark S. Handcock Dblpgexiabb}; Martina Morris {Martina Morris Dblphaxiabb}
+Approximate Kalman Filters for Embedding Author-Word Co-occurrence Data over Time | Purnamrita Sarkar {Purnamrita Sarkar Dblpcfxgjcj}; Sajid M. Siddiqi {Sajid M. Siddiqi Dblpejxbdfd}; Geoffrey J. Gordon {Geoffrey J. Gordon Dblpebxeih}
+Combining Stochastic Block Models and Mixed Membership for Statistical Network Analysis | Edoardo M. Airoldi {Edoardo M. Airoldi Dblpaxedoardoairoldi}; David M. Blei {David M. Blei Dblpigxbjba}; Stephen E. Fienberg {Stephen E. Fienberg Dblpfxstephenefienberg}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}
+Heider vs Simmel: Emergent Features in Dynamic Structures | David Krackhardt {David Krackhardt Dblpegxfjig}; Mark S. Handcock {Mark S. Handcock Dblpgexiabb}
+Joint Group and Topic Discovery from Relations and Text | Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}; Xuerui Wang {Xuerui Wang Dblpdhxcigc}; Natasha Mohanty {Natasha Mohanty Dblpbdxdhff}
+Empirical Analysis of a Dynamic Social Network Built from PGP Keyrings | Robert H. Warren {Robert H. Warren Dblpfaxficc}; Dana F. Wilkinson {Dana F. Wilkinson Dblpbaxdcjd}; Mike Warnecke {Mike Warnecke Dblpbigxeeig}
+Learning Approximate MRFs from Large Transactional Data | Chao Wang {Chao Wang Dblpbiixhhfjyfa}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}
+@session Organizers |
+@talk Organizing committee | Edoardo M. Airoldi {Edoardo M. Airoldi Dblpaxedoardoairoldi} [organizer]; David M. Blei {David M. Blei Dblpigxbjba} [organizer]; Stephen E. Fienberg {Stephen E. Fienberg Dblpfxstephenefienberg} [organizer]; Anna Goldenberg {Anna Goldenberg Dblpagxdfed} [organizer]; Eric P. Xing {Eric P. Xing Dblpdgxdiff} [organizer]; Alice X. Zheng {Alice X. Zheng Dblphjxdcah} [organizer]

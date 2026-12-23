@@ -1,0 +1,35 @@
+# AutoML 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8371 (read 2026-12-23)
+A resource-efficient method for repeated HPO and NAS problems | Giovanni Zappella {Giovanni Zappella Dblpicxiebb}; David Salinas {David Salinas Dblpjjxhaid}; Cédric Archambeau {Cédric Archambeau Dblpfjxbihi}
+Latency-Aware Neural Architecture Search with Multi-Objective Bayesian Optimization | David Eriksson {David Eriksson Dblpcjxcibg}; Pierce I-Jen Chuang {Pierce I-Jen Chuang Dblphhxiaac}; Samuel Daulton {Samuel Daulton Dblpcacxbhej}; Peng Xia {Peng Xia Dblpeexgjbe}; Akshat Shrivastava {Akshat Shrivastava Dblpcfjxgedi}; Arun Babu {Arun Babu Dblpbjbxighg}; Shicong Zhao {Shicong Zhao Dblpabxghdb}; Ahmed Aly {Ahmed Aly Dblpbchxgchj}; Ganesh Venkatesh {Ganesh Venkatesh Dblpfixddjd}; Maximilian Balandat {Maximilian Balandat Dblpebxjbif}
+Bandit Limited Discrepancy Search and Application to Machine Learning Pipeline Optimization | Akihiro Kishimoto {Akihiro Kishimoto Dblpehxdbei}; Djallel Bouneffouf {Djallel Bouneffouf Dblpefxbbceayb}; Radu Marinescu {Radu Marinescu Dblpmxradumarinescuc}; Parikshit Ram {Parikshit Ram Dblpjjxidbe}; Ambrish Rawat {Ambrish Rawat Dblpcadxjahf}; Martin Wistuba {Martin Wistuba Dblpbccxibdb}; Paulito P. Palmes {Paulito P. Palmes Dblphexdeaf}; Adi Botea {Adi Botea Dblphdxdeda}
+Bag of Baselines for Multi-objective Joint Neural Architecture Search and Hyperparameter Optimization | Thomas Elsken {Thomas Elsken Dblpidxccfd}; Difan Deng {Difan Deng Dblpcibxgiia}
+Towards Explaining Hyperparameter Optimization via Partial Dependence Plots | Julia Moosbauer {Julia Moosbauer Dblpcffxhege}; Julia Herbinger {Julia Herbinger Dblpchaxdbch}
+Mutation is all you need | Lennart Schneider {Lennart Schneider Dblpcjhxegaa}; Florian Pfisterer {Florian Pfisterer Dblpbigxieci}; Martin Binder {Martin Binder Dblpcffxhced}; Bernd Bischl {Bernd Bischl Dblpeixfdcg}
+Automated Discovery of Adaptive Attacks on Adversarial Defenses | Chengyuan Yao {Chengyuan Yao Dblpcgfxfhig}; Pavol Bielik {Pavol Bielik Dblpdcxbbbaf}; Petar Tsankov {Petar Tsankov Dblpeaxjgbc}; Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}
+LRTuner: A Learning Rate Tuner for Deep Neural Networks | Nikhil Iyer {Nikhil Iyer Dblphcxcfaf}; V. Thejas {V. Thejas Dblpceaxhgig}; Nipun Kwatra {Nipun Kwatra Dblpfdxgggg}; Ramachandran Ramjee {Ramachandran Ramjee Dblpjhxbbh}; Muthian Sivathanu {Muthian Sivathanu Dblpsxmuthiansivathanu}
+PonderNet: Learning to Ponder | Andrea Banino {Andrea Banino Dblpbjaxhfdg}; Jan Balaguer {Jan Balaguer Dblpcejxheaf}; Charles Blundell {Charles Blundell Dblpdfxidjg}
+Neural Fixed-Point Acceleration for Convex Optimization | Shobha Venkataraman {Shobha Venkataraman Dblpadxcgac}; Brandon Amos {Brandon Amos Dblpbddxeiab}
+Tabular Data: Deep Learning is Not All You Need | Ravid Shwartz-Ziv {Ravid Shwartz-Ziv Dblpbjixagjg}; Amitai Armon {Amitai Armon Dblpaixfda}
+Automated Learning Rate Scheduler for Large-batch Training | Chiheon Kim {Chiheon Kim Dblpcaaxiaeg}; Saehoon Kim {Saehoon Kim Dblpedxbaibd}; Jongmin Kim {Jongmin Kim Dblpdixbhddyg}; Donghoon Lee {Donghoon Lee Dblpjjxgihc}; Sungwoong Kim {Sungwoong Kim Dblphexiagd}
+@session Talks and panels |
+@invited Towards hands-free AutoML | Matthias Feurer {Matthias Feurer Dblpcfxegcjyb}
+@invited Automated Parameter Optimization for Integer Programming | Ellen Vitercik {Ellen Vitercik Dblpbgaxijaa}
+@invited Bias, Controlling Bias, and AutoML | Kim Montgomery {Kim Montgomery Dblpbgxfffd}
+@invited Encoding is an Important Design Decision in Neural Architecture Search | Mi Zhang
+@talk GPy-ABCD: A Configurable Automatic Bayesian Covariance Discovery Implementation | Thomas Fletcher {Thomas Fletcher Dblpfexiiai}
+@talk Towards Model Selection using Learning Curve Cross-Validation | Jan N. van Rijn {Jan N. van Rijn Dblpbddxhhgb}
+@talk Dynamic Pruning of a Neural Network via Gradient Signal-to-Noise Ratio | Julien Siems {Julien Siems Dblpcfhxdahf}
+@talk AutoML Adoption in ML Software | Koen van der Blom {Koen van der Blom Dblpbiexjbjh}
+@talk Leveraging Theoretical Tradeoffs in Hyperparameter Selection for Improved Empirical Performance | Parikshit Ram {Parikshit Ram Dblpjjxidbe}
+@talk Meta Learning the Step Size in Policy Gradient Methods | Luca Sabbioni {Luca Sabbioni Dblpcffxfehi}
+@talk Discovering Weight Initializers with Meta Learning | Dmitry Baranchuk {Dmitry Baranchuk Dblpcbfxdhbc}
+@talk Multimodal AutoML on Structured Tables with Text Fields | Jonas Mueller {Jonas Mueller Dblpbhixdcfa}
+@talk Sequential Automated Machine Learning: Bandits-driven Exploration using a Collaborative Filtering Representation | Maxime Heuillet {Maxime Heuillet Dblpdacxdffd}
+@talk Replacing the Ex-Def Baseline in AutoML by Naive AutoML | Felix Mohr {Felix Mohr Dblpbeaxcbhc}
+@talk Ranking Architectures by their Feature Extraction Capabilities | Debadeepta Dey {Debadeepta Dey Dblphgxbaaja}
+@talk Incorporating domain knowledge into neural-guided search via in situ priors and constraints | Mikel Landajuela Larma {Mikel Landajuela Larma Dblpcjaxbdhj}
+@talk Adaptation-Agnostic Meta-Training | Jiaxin Chen
+@talk On-the-fly learning of adaptive strategies with bandit algorithms | Rashid Bakirov {Rashid Bakirov Dblpcgxjife}
+@session Organizers |
+@talk Organizing committee | Gresa Shala {Gresa Shala Dblpcbfxfheh} [organizer]; Frank Hutter {Frank Hutter Dblpijxfdid} [organizer]; Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef} [organizer]; Marius Lindauer {Marius Lindauer Dblpcixjbec} [organizer]; Katharina Eggensperger {Katharina Eggensperger Dblpbfcxgbfa} [organizer]; Colin White {Colin White Dblpbdgxjbgc} [organizer]; Erin LeDell {Erin LeDell Dblpbiaxbahd} [organizer]

@@ -1,0 +1,18 @@
+# RL Theory 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5729 (read 2026-12-23)
+A Unifying View of Optimism in Episodic Reinforcement Learning | Gergely Neu {Gergely Neu Dblpidxhgag}; Ciara Pike-Burke {Ciara Pike-Burke Dblpcacxbcgd}
+Crush Optimism with Pessimism: Structured Bandits Beyond Asymptotic Optimality | Kwang-Sung Jun {Kwang-Sung Jun Dblpiixiebb}; Chicheng Zhang {Chicheng Zhang Dblpbejxceac}
+Adaptive Discretization for Model-Based Reinforcement Learning | Sean R. Sinclair {Sean R. Sinclair Dblpcfbxdchd}; Tianyu Wang {Tianyu Wang Dblpdfxidjh}; Gauri Jain {Gauri Jain Dblpcbhxafaa}; Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}; Christina Lee Yu {Christina Lee Yu Dblpcegxehge}
+A Kernel-Based Approach to Non-Stationary Reinforcement Learning in Metric Spaces | Omar Darwiche Domingues {Omar Darwiche Domingues Dblpcffxhaba}; Pierre Ménard {Pierre Ménard Dblpbhgxfadj}; Matteo Pirotta {Matteo Pirotta Dblpbdhxdcej}; Emilie Kaufmann {Emilie Kaufmann Dblpghxbbdfa}; Michal Valko {Michal Valko Dblpadxfeff}
+Near-Optimal Reinforcement Learning with Self-Play | Yu Bai {Yu Bai Dblpadxgdcfybh}; Chi Jin {Chi Jin Dblpbcgxbiacyb}; Tiancheng Yu {Tiancheng Yu Dblpcbfxejba}
+Preference learning along multiple criteria: A game-theoretic perspective | Kush Bhatia {Kush Bhatia Dblpbgexfiah}; Ashwin Pananjady {Ashwin Pananjady Dblpbdcxjadh}; Peter L. Bartlett {Peter Bartlett Dblpgixeaca}; Anca D. Dragan {Anca D. Dragan Dblpdbxjjgj}; Martin J. Wainwright {Martin Wainwright Dblpeixgdjg}
+Efficient Planning in Large MDPs with Weak Linear Function Approximation | Roshan Shariff {Roshan Shariff Dblpbgcxccce}; Csaba Szepesvári {Csaba Szepesvari Dblpgcxfgh}
+@session Talks and panels |
+@talk Exploration, Policy Gradient Methods, and the Deadly Triad | Sham Kakade {Sham Kakade Dblpsxsmkakade}
+@talk An Off-policy Policy Gradient Theorem: A Tale About Weightings | Martha White {Martha White Dblpgaxhafh}
+@talk Adaptive Regret for Online Control | Edgar Minasyan {Edgar Minasyan Dblpcdixcffg}
+@talk Representation learning and exploration in reinforcement learning | Akshay Krishnamurthy {Akshay Krishnamurthy Dblpifxiace}
+@talk Learning to price under the Bass model for dynamic demand | Shipra Agrawal {Shipra Agrawal Dblpaxshipraagrawal}
+@panel Panel discussion | Csaba Szepesvari {Csaba Szepesvari Dblpgcxfgh}; Martha White {Martha White Dblpgaxhafh}; Sham Kakade {Sham Kakade Dblpsxsmkakade}; Gergely Neu {Gergely Neu Dblpidxhgag}; Shipra Agrawal {Shipra Agrawal Dblpaxshipraagrawal}; Akshay Krishnamurthy {Akshay Krishnamurthy Dblpifxiace}
+@session Organizers |
+@talk Organizing committee | Emma Brunskill {Emma Brunskill Dblpchxbchh} [organizer]; Thodoris Lykouris {Thodoris Lykouris Dblpbfaxhcfa} [organizer]; Max Simchowitz {Max Simchowitz Dblpbhgxfbgf} [organizer]; Wen Sun {Wen Sun Dblpgjxbabayc} [organizer]; Mengdi Wang {Mengdi Wang Dblpgexbaehbyb} [organizer]

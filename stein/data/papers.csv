@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Overview of the day,Jeanna Neefe Matthews,,,stein2019.txt
+1,2019,session,Talks and panels,,,,stein2019.txt
+1,2019,invited,Stein’s method for understanding optimization in neural networks,Anima Anandkumar,Talks and panels,,stein2019.txt
+1,2019,invited,Relative goodness-of-fit tests for models with latent variables,Arthur Gretton,Talks and panels,,stein2019.txt
+1,2019,invited,Talk,Andrew Duncan,Talks and panels,,stein2019.txt
+1,2019,invited,Gradient estimation for implicit models with Stein's method,Yingzhen Li,Talks and panels,,stein2019.txt
+1,2019,invited,On Wasserstein Gradient Flows and Particle-Based Variational Inference,Ruiyi Zhang,Talks and panels,,stein2019.txt
+1,2019,invited,How the Ornstein-Uhlenbeck process drives generalization for deep learning,Paul Valiant,Talks and panels,,stein2019.txt
+1,2019,invited,"Palm theory, random measures and Stein couplings",Louis Chen,Talks and panels,,stein2019.txt
+1,2019,talk,The Many Faces of a Simple Identity,Larry Goldstein,Talks and panels,,stein2019.txt
+1,2019,session,Organizers,,,,stein2019.txt
+1,2019,talk,Organizing committee,Francois-Xavier Briol (organizer); Lester Mackey (organizer); Chris Oates (organizer); Qiang Liu (organizer); Larry Goldstein (organizer),Organizers,,stein2019.txt

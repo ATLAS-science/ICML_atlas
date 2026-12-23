@@ -1,0 +1,65 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Blindfolded Experts Generalize Better: Insights from Robotic Manipulation and Videogames,Ev Zisselman Vanshtein; Mirco Mutti; Shelly Francis-Meretzki; Elisei Shafer; Aviv Tamar,,,exait2025.txt
+1,2025,paper,SOAPIA: Siamese-Guided Generation of Off Target-Avoiding Protein Interactions with High Target Affinity,Sophia Vincoff; Oscar Davis; Yinuo Zhang; Ismail Ceylan; Alexander Tong; Joey Bose; Pranam Chatterjee,,,exait2025.txt
+1,2025,paper,Flow Density Control: Generative Optimization Beyond Entropy-Regularized Fine-Tuning,Riccardo De Santi; Marin Vlastelica; Ya-Ping Hsieh; Zebang Shen; Niao He; Andreas Krause,,,exait2025.txt
+1,2025,paper,Branched Schrödinger Bridge Matching,Sophia Tang; Yinuo Zhang; Alexander Tong; Pranam Chatterjee,,,exait2025.txt
+1,2025,paper,Fleet of Agents: Coordinated Problem Solving with Large Language Models,Lars Klein; Nearchos Potamitis; Roland Aydin; Robert West; Caglar Gulcehre; Akhil Arora,,,exait2025.txt
+1,2025,paper,Rethinking Exploration In Asynchronous Bayesian Optimization: Standard Acquisition Is All You Need,Ben Riegler; James Odgers; Vincent Fortuin,,,exait2025.txt
+1,2025,paper,Stabilizing protein fitness predictors via the PCS framework,Omer Ronen; Alex Zhao; Ron Boger; Chengzhong Ye; Bin Yu,,,exait2025.txt
+1,2025,paper,G1: Teaching LLMs to Reason on Graphs with Reinforcement Learning,Xiaojun Guo; Ang Li; Yifei Wang; Stefanie Jegelka; Yisen Wang,,,exait2025.txt
+1,2025,paper,Intent Factored Generation: Unleashing the Diversity in Your Language Model,Eltayeb Ahmed; Uljad Berdica; Martha Elliott; Danijela Horak; Jakob Foerster,,,exait2025.txt
+1,2025,paper,The Effective Horizon Challenge,Cassidy Laidlaw; Daniel Khalil; Michelle Li; Laker Newhouse; Stuart Russell; Anca Dragan,,,exait2025.txt
+1,2025,paper,No-Regret Safety: Balancing Tests and Misclassification in Logistic Bandits,Tavor Baharav; Spyros Dragazis; Aldo Pacchiano,,,exait2025.txt
+1,2025,paper,Retrospective and Structurally Informed Exploration via Cross-task Successor Feature Similarity,Arya Ebrahimi; Jun Jin,,,exait2025.txt
+1,2025,paper,Exploration by Exploitation: Curriculum Learning for Reinforcement Learning Agents through Competence-Based Curriculum Policy Search,Tabitha Edith Lee; Rosemary Nan Ke; Sarvesh Patil; Annya Dahmani; Eunice Yiu; Esra'a Saleh; Alison Gopnik; Oliver Kroemer; Glen Berseth,,,exait2025.txt
+1,2025,paper,Talk,Belen Martin Urcelay; Andreas Krause; Giorgia Ramponi,,,exait2025.txt
+1,2025,paper,Think or Not? Selective Reasoning via Reinforcement Learning for Vision-Language Models,Jiaqi WANG; Kevin Qinghong Lin; James Cheng; Mike Zheng Shou,,,exait2025.txt
+1,2025,paper,Improving the Data-efficiency of Reinforcement Learning by Warm-starting with LLM,Thang Duong; Minglai Yang; Chicheng Zhang,,,exait2025.txt
+1,2025,paper,Llama-Nemotron: Efficient Reasoning Models,Soumye Singhal; Jiaqi Zeng; Alexander Bukharin; Yian Zhang; Gerald Shen; Ameya Mahabaleshwarkar; Bilal Kartal; Yoshi Suhara; Akhiad Bercovich; Itay Levy; Izik Golan; Mohammed Dabbah; Ran El-Yaniv; Somshubra Majumdar; Igor Gitman; Evelina Bakhturina; Jimmy Zhang; Bor-Yiing Su; Guyue Huang; Izzy Putterman; Mostofa Patwary; Oluwatobi Olabiyi; Olivier Delalleau; Bryan Catanzaro; Boris Ginsburg; Oleksii Kuchaiev; Tugrul Konuk,,,exait2025.txt
+1,2025,paper,Provably Learning from Language Feedback,Wanqiao Xu; Allen Nie; Ruijie Zheng; Aditya Modi; Adith Swaminathan; Ching-An Cheng,,,exait2025.txt
+1,2025,paper,Greed is Good: A Unifying Perspective on Guided Generation,Zander W. Blasingame; Chen Liu,,,exait2025.txt
+1,2025,paper,StemCell-GPT: A Specialized AI Agent For Human Stem Cell Engineering,Jingwen Hui; Freja Ekman; Hana Ghanim; Sridhar Selvaraj; Yuanhao Qu; Matthew Porteus; Le Cong,,,exait2025.txt
+1,2025,paper,e3: Learning to Explore Enables Extrapolation of Test-Time Compute for LLMs,Amrith Setlur; Matthew Yang; Charlie Snell; Jeremiah Greer; Ian Wu; Virginia Smith; Max Simchowitz; Aviral Kumar,,,exait2025.txt
+1,2025,paper,Intrinsic Benefits of Categorical Distributional Loss: Uncertainty-aware Exploration in Reinforcement Learning towards Higher Moment Regularisations,Ke Sun; Yingnan Zhao; Enze Shi; Yafei Wang; Xiaodong Yan; Bei Jiang; Linglong Kong,,,exait2025.txt
+1,2025,paper,LLMs are Greedy Agents: Effects of RL Fine-tuning on Decision-Making Abilities,Thomas Schmied; Jorg Bornschein; Jordi Grau-Moya; Markus Wulfmeier; Razvan Pascanu,,,exait2025.txt
+1,2025,paper,A Diffusion Model to Shrink Proteins While Maintaining their Function,Ethan Baron; Alan Amin; Ruben Weitzman; Debora Marks; Andrew Wilson,,,exait2025.txt
+1,2025,paper,Active Advantage-Aligned Online Reinforcement Learning with Offline Data,Xuefeng Liu; Hung Le; Siyu Chen; Rick Stevens; Zhuoran Yang; Matthew Walter; Yuxin Chen,,,exait2025.txt
+1,2025,paper,Diffusion-Based Maximum Entropy Reinforcement Learning,Onur Celik; Zechu Li; Denis Blessing; Ge Li; Daniel Palenicek; Jan Peters; Georgia Chalvatzaki; Gerhard Neumann,,,exait2025.txt
+1,2025,paper,Direct Regret Optimization in Bayesian Optimization,Fengxue Zhang; Yuxin Chen,,,exait2025.txt
+1,2025,paper,Sparse Optimistic Information Directed Sampling,Ludovic Schwartz; Hamish Flynn; Gergely Neu,,,exait2025.txt
+1,2025,paper,In-Context Learning for Pure Exploration,Alessio Russo; Ryan Welch; Aldo Pacchiano,,,exait2025.txt
+1,2025,paper,Strategic Vantage Selection for Learning Viewpoint-Agnostic Manipulation Policies,Sreevishakh Vasudevan; Som Sagar; Ransalu Senanayake,,,exait2025.txt
+1,2025,paper,Bayesian Hypothesis Testing Policy Regularization,Sarah Rathnam; Susan Murphy; Finale Doshi-Velez,,,exait2025.txt
+1,2025,paper,Distances for Markov chains from sample streams,Sergio Calo; Anders Jonsson; Gergely Neu; Ludovic Schwartz; Javier Segovia-Aguas,,,exait2025.txt
+1,2025,paper,Gathering Context that Supports Decisions via Entropy Search with Language Models,Sang Truong; Sicong Huang; Pranava Singhal; Tai Dang; Yukang Wen; Duc Nguyen; Violet Xiang; Sanmi Koyejo; Nick Haber,,,exait2025.txt
+1,2025,paper,Oracle-Efficient Adversarial Reinforcement Learning via Max-Following,Sikata Sengupta; Zakaria Mhammedi; Teodor Vanislavov Marinov,,,exait2025.txt
+1,2025,paper,See it to Place it: Evolving Macro Placements with Vision Language Models,Ikechukwu Uchendu; Vincent Zhuang; Wenjie Jiang; Kuang-Huei Lee; Ebrahim M. Songhori; Swati Goel; Karly Hou; Vijay Janapa Reddi,,,exait2025.txt
+1,2025,paper,Kevin: Multi-Turn RL for Generating CUDA Kernels,Carlo Baronio; Pietro Marsella; Ben Pan; Simon Guo; Silas Alberti,,,exait2025.txt
+1,2025,paper,Automated Data Selection for Efficient Cost Model Training to Optimize Sparse Matrix Kernels on Emerging Hardware Accelerators,Chamika Sudusinghe; Gerasimos Gerogiannis; Damitha Lenadora; Charles Block; Josep Torrellas; Charith Mendis,,,exait2025.txt
+1,2025,paper,Prompts Generalize with Low Data: Non-vacuous Generalization Bounds for Optimizing Prompts with More Informative Priors,Richard Zhang; David Madras; Joshua Safyan,,,exait2025.txt
+1,2025,paper,Scalable and Efficient Exploration via Intrinsic Rewards in Continuous-time Dynamical Systems,Klemens Iten; Andreas Krause,,,exait2025.txt
+1,2025,paper,Improved Exploration in GFlownets via Enhanced Epistemic Neural Networks,Sajan Muhammad; Salem Lahlou,,,exait2025.txt
+1,2025,paper,Towards Unsupervised Multi-Agent Reinforcement Learning via Task-Agnostic Exploration,Riccardo Zamboni; Mirco Mutti; Marcello Restelli,,,exait2025.txt
+1,2025,paper,Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization,Michael S Yao; James Gee; Osbert Bastani,,,exait2025.txt
+1,2025,paper,Sample-Efficient Reinforcement Learning with Action Chunking,Qiyang Li; Zhiyuan Zhou; Sergey Levine,,,exait2025.txt
+1,2025,paper,Toward Efficient Exploration by Large Language Model Agents,Dilip Arumugam; Thomas Griffiths,,,exait2025.txt
+1,2025,paper,Reimagining Parameter Space Exploration with Diffusion Models,Lijun Zhang; Xiao Liu; Hui Guan,,,exait2025.txt
+1,2025,paper,Testing LLM Understanding of Scientific Literature through Expert-Driven Question Answering: Insights from High-Temperature Superconductivity,Haoyu Guo; Maria Tikhanovskaya; Paul Raccuglia; Alexey Vlaskin; Christopher Co; Daniel Liebling; Scott Ellsworth; Matthew Abraham; Elizabeth Dorfman; N.P. Armitage; John Tranquada; Senthil Todadri; Antoine Georges; Subir Sachdev; Steven Kivelson; B. Ramshaw; Chunhan Feng; Olivier Gingras; Vadim Oganesyan; Michael Brenner; Subhashini Venugopalan; Eun-Ah Kim,,,exait2025.txt
+1,2025,paper,EVOLvE: Evaluating and Optimizing LLMs ForIn-Context Exploration,Allen Nie; Yi Su; Bo Chang; Jonathan Lee; Ed Chi; Quoc Le; Minmin Chen,,,exait2025.txt
+1,2025,paper,Central Path Proximal Policy Optimization,Nikola Milosevic; Johannes Müller; Nico Scherf,,,exait2025.txt
+1,2025,paper,The Road Not Taken: Hindsight Exploration for LLMs in Multi-Turn RL,Yuki Wang; Sanjiban Choudhury,,,exait2025.txt
+1,2025,paper,Instance-Dependent Fixed-Budget Pure Exploration in Reinforcement Learning,Yeongjong Kim; Yeoneung Kim; Kwang-Sung Jun,,,exait2025.txt
+1,2025,paper,DISCOVER: Automated Curricula for Sparse-Reward Reinforcement Learning,Leander Diaz-Bone; Marco Bagatella; Jonas Hübotter; Andreas Krause,,,exait2025.txt
+1,2025,paper,Align While Search: Belief-Guided Exploratory Inference for Test-Time World Alignment,Seohui Bae; Jeonghye Kim; Youngchul Sung; Woohyung Lim,,,exait2025.txt
+1,2025,paper,Reinforcement Learning with Thompson Sampling: No-Regret Performance over Finite Horizons,Jasmine Bayrooti; Sattar Vakili; Amanda Prorok; Carl Henrik Ek,,,exait2025.txt
+1,2025,session,Talks and panels,,,,exait2025.txt
+1,2025,invited,Talk,Alison Gopnik,Talks and panels,,exait2025.txt
+1,2025,invited,Exploration with prior knowledge,Sergey Levine,Talks and panels,,exait2025.txt
+1,2025,invited,Open-Ended and AI-Generating Algorithms in the Era of Foundation Models,Jeff Clune,Talks and panels,,exait2025.txt
+1,2025,invited,Exploration in Human-AI Cooperation,Natasha Jaques,Talks and panels,,exait2025.txt
+1,2025,invited,Theoretical Foundations for Exploration with Language Models,Dylan Foster,Talks and panels,,exait2025.txt
+1,2025,invited,Gemini Robotics and Gemini-ER,Wenhao Yu,Talks and panels,,exait2025.txt
+1,2025,invited,Reward-Guided Generation in Diffusion Models: Toward Programmable Protein Design,Masatoshi Uehara,Talks and panels,,exait2025.txt
+1,2025,invited,Targeting the Multivariate Tails in AI-driven Molecular Optimization,Ji Won Park,Talks and panels,,exait2025.txt
+1,2025,session,Organizers,,,,exait2025.txt
+1,2025,talk,Organizing committee,Parnian Kassraie (organizer); Andrew Wagenmaker (organizer); Bhavya (organizer); Carmelo Sferrazza (organizer); Lenart Treven (organizer); Amy X. Lu (organizer),Organizers,,exait2025.txt

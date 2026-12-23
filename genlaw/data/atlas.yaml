@@ -1,0 +1,24 @@
+# Settings of the GenLaw atlas. It has no repository of its own: it lives in
+# the folder genlaw/ of this conference atlas, and its page is docs/genlaw/
+# (build: ATLAS_SUB=genlaw). Made by tools/import_workshops.py.
+id: genlaw
+short: "GenLaw"
+name: "Workshop on Generative AI and Law"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/genlaw/
+intro: >-
+  Every circle is a person who took part in GenLaw (Workshop on Generative AI and Law).
+  It is about copyright and other laws for models that write and draw.
+  It was held together with ICML, the International Conference on Machine Learning (2023-2024), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2023 (the page of the workshop does not name them or their authors).
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

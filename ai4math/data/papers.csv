@@ -1,0 +1,375 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,PutnamBench: A Multilingual Competition-Mathematics Benchmark for Formal Theorem-Proving,George Tsoukalas; Jasper Lee; John Jennings; Jimmy Xin; Michelle Ding; Michael Jennings; Amitayush Thakur; Swarat Chaudhuri,,,ai4math2024.txt
+1,2024,paper,Progress or Regress? Self-Improvement Reversal in Post-training,Ting Wu; Xuefeng Li; Pengfei Liu,,,ai4math2024.txt
+1,2024,paper,Learning to Reason by Failing: Offline RL on Sub-optimal Rollouts Scales Synthetic Data by 8x,Amrith Setlur; Saurabh Garg; Xinyang Geng; Naman Garg; Virginia Smith; Aviral Kumar,,,ai4math2024.txt
+1,2024,paper,Lean4trace: Data augmentation for neural theorem proving in Lean,Vasilii Nesterov; Yermek Kapushev; Mikhail Burtsev,,,ai4math2024.txt
+1,2024,paper,Efficient Linear System Solver with Transformers,Max Vladymyrov; Johannes Von Oswald; Nolan Miller; Mark Sandler,,,ai4math2024.txt
+1,2024,paper,Large Language Models Can Self-Correct with Minimal Effort,Zhenyu Wu; Qingkai Zeng; Zhihan Zhang; Zhaoxuan Tan; Chao Shen; Meng Jiang,,,ai4math2024.txt
+1,2024,paper,Teaching Large Language Models to Reason with Reinforcement Learning,Alexander Havrilla; Yuqing Du; Sharath Chandra Raparthy; Christoforos Nalmpantis; Jane Dwivedi-Yu; Eric Hambro; Sainbayar Sukhbaatar; Roberta Raileanu,,,ai4math2024.txt
+1,2024,paper,AI-Assisted Generation of Difficult Math Questions,Vedant Shah; Anirudh Goyal; Dingli Yu; Kaifeng Lyu; Simon Park; Rosemary Nan Ke; James McClelland; Yoshua Bengio; Sanjeev Arora; Michael Mozer,,,ai4math2024.txt
+1,2024,paper,AI for an inverse problem: Physical model solving quantum gravity,Koji Hashimoto; Koshiro Matsuo; Masaki Murata; Gakuto Ogiwara; Daichi Takeda,,,ai4math2024.txt
+1,2024,paper,Specify What? A Case-Study using GPT-4 and Formal Methods For Specification Synthesis,George Granberry; Wolfgang Ahrendt; Moa Johansson,,,ai4math2024.txt
+1,2024,paper,DACO: Towards Application-Driven and Comprehensive Data Analysis via Code Generation,Xueqing Wu; Rui Zheng; Jingzhen Sha; Te-Lin Wu; Hanyu Zhou; Mohan Tang; Kai-Wei Chang; Nanyun Peng; Haoran Huang,,,ai4math2024.txt
+1,2024,paper,Distilling LLMs’ Decomposition Abilities into Compact Language Models,Denis Tarasov; Kumar Shridhar,,,ai4math2024.txt
+1,2024,paper,Progressive-Hint Prompting Improves Reasoning in Large Language Models,Chuanyang Zheng; Zhengying Liu; Enze Xie; Zhenguo Li; Yu Li,,,ai4math2024.txt
+1,2024,paper,VerityMath: Advancing Mathematical Reasoning by Self-Verification Through Unit Consistency,Vernon Yan Han Toh; Ratish Puduppully; Nancy Chen,,,ai4math2024.txt
+1,2024,paper,Smart Vision-Language Reasoners,Denisa Roberts; Lucas Roberts,,,ai4math2024.txt
+1,2024,paper,Pre-Calc: Learning to Use the Calculator Improves Numeracy in Language Models,Vishruth Veerendranath; Vishwa Shah; Kshitish Ghate,,,ai4math2024.txt
+1,2024,paper,Learning Efficient Recursive Numeral Systems via Reinforcement Learning,Jonathan Thomas; Andrea Silvi; Devdatt Dubhashi; Emil Carlsson; Moa Johansson,,,ai4math2024.txt
+1,2024,paper,"More Details, Please: Improving Autoformalization with More Detailed Proofs",Guillem Tarrach; Albert Jiang; Daniel Raggi; Wenda Li; Mateja Jamnik,,,ai4math2024.txt
+1,2024,paper,Technical Report for ICML 2024 Automated Math Reasoning Challenge: Solving Optimization Problems with Open Source Large Language Model,Duc M. Nguyen; Sungahn Ko,,,ai4math2024.txt
+1,2024,paper,Advancing LLM Reasoning Generalists with Preference Trees,Lifan Yuan; Ganqu Cui; Hanbin Wang; Ning Ding; Xingyao Wang; Jia Deng; Boji Shan; Huimin Chen; Ruobing Xie; Yankai Lin; Zhenghao Liu; Bowen Zhou; Hao Peng; Zhiyuan Liu; Maosong Sun,,,ai4math2024.txt
+1,2024,paper,GeomVerse: A Systematic Evaluation of Large Models for Geometric Reasoning,Mehran Kazemi; Hamidreza Alvari; Ankit Anand; Jialin Wu; Xi Chen; Radu Soricut,,,ai4math2024.txt
+1,2024,paper,Metacognitive Capabilities of LLMs: An Exploration in Mathematical Problem Solving,Aniket Didolkar; Anirudh Goyal; Rosemary Nan Ke; Siyuan Guo; Michal Valko; Timothy Lillicrap; Danilo J. Rezende; Yoshua Bengio; Michael Mozer; Sanjeev Arora,,,ai4math2024.txt
+1,2024,session,Talks and panels,,,,ai4math2024.txt
+1,2024,talk,Challenge Track 1-1,Zhiyuan Ma,Talks and panels,,ai4math2024.txt
+1,2024,talk,Challenge Track 1-2,Zhiyuan Ma,Talks and panels,,ai4math2024.txt
+1,2024,session,Organizers,,,,ai4math2024.txt
+1,2024,talk,Organizing committee,Yinya Huang (organizer); Xiaodan Liang (organizer); Zhengying Liu (organizer); Pan Lu (organizer); Sean Welleck (organizer); Isabelle Guyon (organizer); Amaury Hayat (organizer); Bin Dong (organizer); Mateja Jamnik (organizer); Guangrun Wang (organizer); Zhenguo Li (organizer); Linqi Song (organizer); Wei Shi (organizer); Xiongwei Han (organizer),Organizers,,ai4math2024.txt
+2,2025,paper,IntegralBench: Benchmarking LLMs with Definite Integral Problems,Bintao Tang; Xin Yang; Yuhao Wang; Zixuan Qiu; Zimo Ji; Wenyuan Jiang,,,ai4math2025.txt
+2,2025,paper,Inequality Ranking and Inference System ($\texttt{\textbf{IRIS}}$): Giving Mathematical Conjectures Numerical Value,Jillian Eddy; Randy Davila; Jesus De Loera; Junwei Lu; Ethan Fang; Zini Yang,,,ai4math2025.txt
+2,2025,paper,Not All Votes Count! Translated Program for Verification Improves Self-Consistency of Language Models for Math Reasoning,Vernon Yan Han Toh; Deepanway Ghosal; Soujanya Poria,,,ai4math2025.txt
+2,2025,paper,Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?,Yang Yue; Zhiqi Chen; Rui Lu; Andrew Zhao; Zhaokai Wang; Shiji Song; Gao Huang,,,ai4math2025.txt
+2,2025,paper,Putting the Value Back in RL: Better Test-Time Scaling by Unifying LLM Reasoners With Verifiers,Kusha Sareen; Morgane Moss; Alessandro Sordoni; Rishabh Agarwal; Seyedarian Hosseini,,,ai4math2025.txt
+2,2025,paper,Beyond Single-Task: Robust Multi-Task Length Generalization for LLMs,Yi Hu; Shijia Kang; Haotong Yang; xu; Muhan Zhang,,,ai4math2025.txt
+2,2025,paper,NeSyGeo: A Neuro-Symbolic Framework for Multimodal Geometric Reasoning Data Generation,Weiming Wu; Zi-Kang Wang; Jin Ye; Zhi Zhou; Yu-Feng Li; Lan-Zhe Guo,,,ai4math2025.txt
+2,2025,paper,Lean Meets Theoretical Computer Science: Scalable Synthesis of Theorem Proving Challenges in Formal-Informal Pairs,Terry Jingchen Zhang; Wenyuan Jiang; Rongchuan Liu; Yisong Wang; Ning Wang; Junran Yang; Yinya Huang; Mrinmaya Sachan,,,ai4math2025.txt
+2,2025,paper,TinyV: Reducing False Negatives in Verification Improves RL for LLM Reasoning,Zhangchen Xu; Yuetai Li; Fengqing Jiang; Bhaskar Ramasubramanian; Luyao Niu; Yuchen Lin; Radha Poovendran,,,ai4math2025.txt
+2,2025,paper,Prover Agent: An Agent-based Framework for Formal Mathematical Proofs,Kaito Baba; Chaoran Liu; Shuhei Kurita; Akiyoshi Sannai,,,ai4math2025.txt
+2,2025,paper,Putnam-AXIOM: A Functional and Static Benchmark,Aryan Gulati; Brando Miranda; Eric Chen; Emily Xia; Kai Fronsdal; Bruno de Moraes Dumont; Sanmi Koyejo,,,ai4math2025.txt
+2,2025,paper,SoS1: O1 and R1-Like Reasoning LLMs are Sum-of-Square Solvers,Kechen Li; Wenqi Zhu; Coralia Cartis; Tianbo Ji; Shiwei Liu,,,ai4math2025.txt
+2,2025,paper,VeriBench: End-to-End Formal Verification Benchmark for AI Code Generation in Lean 4,Brando Miranda; Zhanke Zhou; Allen Nie; Elyas Obbad; Leni Aniva; Kai Fronsdal; Weston Kirk; Dilara Soylu; Andrea Yu; Ying Li; Sanmi Koyejo,,,ai4math2025.txt
+2,2025,paper,Learning to Discover Abstractions for LLM Reasoning,Yuxiao Qu; Anikait Singh; Yoonho Lee; Amrith Setlur; Russ Salakhutdinov; Chelsea Finn; Aviral Kumar,,,ai4math2025.txt
+2,2025,paper,e3: Learning to Explore Enables Extrapolation of Test-Time Compute for LLMs,Amrith Setlur; Matthew Yang; Charlie Snell; Jeremiah Greer; Ian Wu; Virginia Smith; Max Simchowitz; Aviral Kumar,,,ai4math2025.txt
+2,2025,paper,InternLM2.5-StepProver: Advancing Automated Theorem Proving via Critic-Guided Search,Zijian Wu; Suozhi Huang; Zhejian Zhou; Huaiyuan Ying; Zheng Yuan; Wenwei Zhang; Dahua Lin; Kai Chen,,,ai4math2025.txt
+2,2025,paper,"When To Solve, When To Verify: Compute-Optimal Problem Solving and Generative Verification for LLM Reasoning",Nishad Singhi; Hritik Bansal; Seyedarian Hosseini; Aditya Grover; Kai-Wei Chang; Marcus Rohrbach; Anna Rohrbach,,,ai4math2025.txt
+2,2025,paper,VerifierQ: Enhancing LLM Test Time Compute with Q-Learning-based Verifiers,Jianing Qi; Hao Tang; Zhigang Zhu,,,ai4math2025.txt
+2,2025,paper,Entropy-Based Adaptive Weighting for Self-Training,Xiaoxuan Wang; Yihe Deng; Mingyu Ma; Wei Wang,,,ai4math2025.txt
+2,2025,paper,CLEVER: A Curated Benchmark for Formally Verified Code Generation,Amitayush Thakur; Jasper Lee; George Tsoukalas; Meghana Sistla; Matthew Zhao; Stefan Zetzsche; Greg Durrett; Yisong Yue; Swarat Chaudhuri,,,ai4math2025.txt
+2,2025,paper,LeanTree: Accelerating White-Box Proof Search with Factorized States in Lean 4,Matěj Kripner; Michal Sustr; Milan Straka,,,ai4math2025.txt
+2,2025,paper,Scalable Best-of-N Selection for Large Language Models via Self-Certainty,Zhewei Kang; Xuandong Zhao; Dawn Song,,,ai4math2025.txt
+2,2025,paper,Ada-R1: Hybrid CoT via Bi-Level Adaptive Reasoning Optimization,Haotian Luo; Haiying He; Yibo Wang; Jinluan Yang; Rui Liu; Naiqiang Tan; Xiaochun Cao; Dacheng Tao; Li Shen,,,ai4math2025.txt
+2,2025,paper,$Q\sharp$: Provably Optimal Distributional RL for LLM Post-Training,Jin Zhou; Kaiwen Wang; Jonathan Chang; Zhaolin Gao; Nathan Kallus; Kilian Weinberger; Kianté Brantley; Wen Sun,,,ai4math2025.txt
+2,2025,paper,Reward Inside the Model: A Lightweight Hidden‑State Reward Model for LLM's Best-of-N sampling,Jizhou Guo; Zhaomin Wu; Philip Yu,,,ai4math2025.txt
+2,2025,paper,Optimizing Anytime Reasoning via Budget Relative Policy Optimization,Penghui Qi; Zichen Liu; Tianyu Pang; Chao Du; Wee Sun Lee; Min Lin,,,ai4math2025.txt
+2,2025,paper,Direct Induction Proof Challenge: Evaluating Large Language Models on Deeply Nested Mathematical Induction,Risako Ando; Koji Mineshima; Mitsuhiro Okada,,,ai4math2025.txt
+2,2025,paper,RealMath: A Continuous Benchmark for Evaluating Language Models on Research-Level Mathematics,Jie Zhang; Cezara Petrui; Kristina Nikolić; Florian Tramer,,,ai4math2025.txt
+2,2025,paper,Understanding R1-Zero-Like Training: A Critical Perspective,Zichen Liu; Changyu Chen; Wenjun Li; Penghui Qi; Tianyu Pang; Chao Du; Wee Sun Lee; Min Lin,,,ai4math2025.txt
+2,2025,paper,O1-Pruner: Length-Harmonizing Fine-Tuning for O1-Like Reasoning Pruning,Haotian Luo; Li Shen; Haiying He; Yibo Wang; Shiwei Liu; Wei Li; Naiqiang Tan; Xiaochun Cao; Dacheng Tao,,,ai4math2025.txt
+2,2025,paper,DSR-Bench: Evaluating the Structural Reasoning Abilities of LLMs via Data Structures,Yu He; Yingxi Li; Colin White; Ellen Vitercik,,,ai4math2025.txt
+2,2025,paper,A Survey on Large Language Model Reasoning Failures,Peiyang Song; Pengrui Han; Noah Goodman,,,ai4math2025.txt
+2,2025,paper,ProofWala: Multilingual Proof Data Synthesis and Theorem-Proving,Amitayush Thakur; George Tsoukalas; Greg Durrett; Swarat Chaudhuri,,,ai4math2025.txt
+2,2025,paper,Reinforcement Learning Teachers of Test Time Scaling,Edoardo Cetin; Tianyu Zhao; Yujin Tang,,,ai4math2025.txt
+2,2025,paper,Is Human-Written Data Enough? The Challenge of Teaching Reasoning to LLMs Without RL or Distillation,Wei Du; Branislav Kisacanin; George Armstrong; Shubham Toshniwal; Ivan Moshkov; Alexan Ayrapetyan; Sadegh Mahdavi; Dan Zhao; Shizhe Diao; Dragan Mašulović; Advaith Avadhanam; Max Wang; Shitij Govil; Sri Yanamandra; Mihir Tandon; Sriram Ananthakrishnan; Vedant Rathi; David Zhang; Joonseok Kang; Leon Luo; Titu Andreescu; Ashmit Dutta; Boris Ginsburg; Igor Gitman,,,ai4math2025.txt
+2,2025,paper,Token Hidden Reward: Steering Exploration-Exploitation in GRPO Training,wenlong deng; YI REN; Danica J Sutherland; Christos Thrampoulidis; Xiaoxiao Li,,,ai4math2025.txt
+2,2025,paper,Boosting LLM Reasoning via Spontaneous Self-Correction,Xutong Zhao; Tengyu Xu; Xuewei Wang; Zhengxing Chen; Di Jin; Liang Tan; Yen-Ting Lin; Zishun Yu; Zhuokai Zhao; Yun He; Sinong Wang; Han Fang; Sarath Chandar; Chen Zhu,,,ai4math2025.txt
+2,2025,paper,COAST: Intelligent Time-Adaptive Neural Operators,Zhikai Wu; Shiyang Zhang; Sizhuang He; Sifan Wang; Min Zhu; Anran Jiao; Lu Lu; David van Dijk,,,ai4math2025.txt
+2,2025,paper,OctoThinker: Mid-Training Incentivizes Reinforcement Learning Scaling,Zengzhi Wang; Fan Zhou; Xuefeng Li; Pengfei Liu,,,ai4math2025.txt
+2,2025,paper,The Surprising Effectiveness of Negative Reinforcement in LLM Reasoning,Xinyu Zhu; Mengzhou Xia; Zhepei Wei; Wei-Lin Chen; Danqi Chen; Yu Meng,,,ai4math2025.txt
+2,2025,paper,Solving Inequality Proofs with Large Language Models,Jiayi Sheng; Luna Lyu; Jikai Jin; Tony Xia; Alex Gu; James Zou; Pan Lu,,,ai4math2025.txt
+2,2025,paper,"Simple, Scalable Reasoning via Iterated Summarization",Vivek Vajipey; Aditya Tadimeti; Justin Shen; Ben Prystawski; Michael Li; Noah Goodman,,,ai4math2025.txt
+2,2025,paper,Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models,Zhanke Zhou; Zhaocheng Zhu; Xuan Li; Mikhail Galkin; Xiao Feng; Sanmi Koyejo; Jian Tang; Bo Han,,,ai4math2025.txt
+2,2025,paper,On the Effect of Negative Gradient in Group Relative Deep Reinforcement Optimization,wenlong deng; YI REN; Muchen Li; Danica J Sutherland; Xiaoxiao Li; Christos Thrampoulidis,,,ai4math2025.txt
+2,2025,paper,Instilling Parallel Reasoning into Language Models,Matthew Macfarlane; Minseon Kim; Nebojsa Jojic; Weijia Xu; Lucas Caccia; Xingdi Yuan; Wanru Zhao; Zhengyan Shi; Alessandro Sordoni,,,ai4math2025.txt
+2,2025,paper,Majority of the Bests: Improving Best-of-N via Bootstrapping,Amin Rakhsha; Tianyu Zhang; Kanika Madan; Amir-massoud Farahmand; Amir Khasahmadi,,,ai4math2025.txt
+2,2025,paper,Target-Based Automated Conjecturing for Neural Theorem Proving,Marco Dos Santos; Albert Jiang; Wenda Li; Mateja Jamnik,,,ai4math2025.txt
+2,2025,paper,Inferring Loop Invariants for Program Verification: an Abductive Learning Perspective,Luan Dai-Yang; Ming Li,,,ai4math2025.txt
+2,2025,paper,Scaling Natural-Language Graph-Based Test Time Compute for Automated Theorem Proving,Tim Knappe; Vincent Li; Yule Fu; Kevin Han; Kevin Zhu,,,ai4math2025.txt
+2,2025,paper,SPEED-RL: Faster Training of Reasoning Models via Online Curriculum Learning,Ruiqi Zhang; Daman Arora; Song Mei; Andrea Zanette,,,ai4math2025.txt
+2,2025,paper,Training Language Models to Reason Efficiently,Daman Arora; Andrea Zanette,,,ai4math2025.txt
+2,2025,paper,The Open Proof Corpus: A Large-Scale Study of LLM-Generated Mathematical Proofs,Jasper Dekoninck; Ivo Petrov; Kristian Minchev; Miroslav Marinov; Maria Drencheva; Lyuba Konova; Milen Shumanov; Kaloyan Tsvetkov; Nikolay Drenchev; Lazar Todorov; Kalina Nikolova; Nikolay Georgiev; Vanesa Kalinkova; Margulan Ismoldayev; Mislav Balunovic; Martin Vechev,,,ai4math2025.txt
+2,2025,paper,KELPS: A Framework for Verified Multi-Language Autoformalization via Semantic-Syntactic Alignment,Jiyao Zhang; Chengli Zhong; Hui Xu; Qige Li; Jiajia Tian; Yi Zhou,,,ai4math2025.txt
+2,2025,paper,Let’s Try Again: Eliciting Multi-Turn Reasoning in Language Models via Simplistic Feedback,Licheng Liu; Zihan Wang; Linjie Li; Chenwei Xu; Yiping Lu; Han Liu; Avirup Sil; Manling Li,,,ai4math2025.txt
+2,2025,paper,EquivaMap: Leveraging LLMs for Automatic Equivalence Checking of Optimization Formulations,Haotian Zhai; Connor Lawless; Ellen Vitercik; Liu Leqi,,,ai4math2025.txt
+2,2025,paper,Plane Geometry Diagram Formalization via Vision-Language Models,Xiaoteng Cui; Yi Liu,,,ai4math2025.txt
+2,2025,paper,MM-Agent: LLM as Agents for Real-world Mathematical Modeling Problem,Fan Liu; Zhe-Rui Yang; Cancheng Liu; Tianrui Song; Xiaofeng Gao; Hao Liu,,,ai4math2025.txt
+2,2025,paper,Lemmanaid: Neuro-Symbolic Lemma Conjecturing,Yousef Alhessi; Sólrún Einarsdóttir; George Granberry; Emily First; Moa Johansson; Sorin Lerner; Nicholas Smallbone,,,ai4math2025.txt
+2,2025,paper,Learning-Guided Local Search for Asymmetric Traveling Salesman Problem,Lejun Zhou; Yi Ju; Scott Moura,,,ai4math2025.txt
+2,2025,paper,"Forget Less, Solve More: Sequential Fine-Tuning with Adapter Shrinking for Math Word Problems",Gauri Toshniwal; S Balasundaram,,,ai4math2025.txt
+2,2025,paper,Learning an Effective Premise Retrieval Model for Efficient Mathematical Formalization,Yicheng Tao; Haotian Liu; Shanwen Wang; Hongteng Xu,,,ai4math2025.txt
+2,2025,paper,"Scaling Mathematical Reasoning through Data, Tools, and Generative Selection",Ivan Moshkov; Darragh Hanley; Ivan Sorokin; Shubham Toshniwal; Christof Henkel; Benedikt Schifferer; Wei Du; Igor Gitman,,,ai4math2025.txt
+2,2025,paper,CoDaPO: Confidence and Difficulty-Adaptive Policy Optimization for Post-Training Language Models,Zhanke Zhou; Xiangyu Lu; Chentao Cao; Brando Miranda; Tongliang Liu; Bo Han; Sanmi Koyejo,,,ai4math2025.txt
+2,2025,paper,Vision Language Models are Biased: Counting legs of an animal is surprisingly hard,An Vo; Khai-Nguyen Nguyen; Mohammad Reza Taesiri; Vy Dang; Anh Nguyen; Daeyoung Kim,,,ai4math2025.txt
+2,2025,paper,Discovering Hidden Algebraic Structures via Transformers with Rank-Aware Beam GRPO,Jaeha Lee; Gio Huh; Ning Su; Tony YU,,,ai4math2025.txt
+2,2025,paper,LeanTutor: A Lean-Verified Tutor for Mathematical Proofs,Manooshree Patel; Rayna Bhattacharyya; Thomas Lu; Arnav Mehta; Niels Voss; Narges Norouzi; Gireeja Ranade,,,ai4math2025.txt
+2,2025,paper,Which Data Attributes Stimulate Math and Code Reasoning? An Investigation via Influence Functions,Siqi Kou; Qingyuan Tian; Hanwen Xu; Zihao Zeng; Zhijie Deng,,,ai4math2025.txt
+2,2025,paper,ProofCompass: Enhancing Specialized Provers with LLM Guidance,Nicolas Wischermann; Claudio Mayrink Verdun; Gabriel Poesia; Francesco Noseda,,,ai4math2025.txt
+2,2025,paper,Done Is Better than Perfect: Unlocking Efficient Reasoning by Structured Multi-Turn Decomposition,Zihao Zeng; Xuyao Huang; Boxiu Li; Hao Zhang; Zhijie Deng,,,ai4math2025.txt
+2,2025,paper,Machine Learning and LLM-Boost Symbolic Regression for Predicting $\mathbb{Q}$-Gonality of Modular Curves,Xu Zhuang; Yuxiang Yao; Po-Chu Hsu; Xiaokang Wang; Peikai Qi,,,ai4math2025.txt
+2,2025,paper,Graph Neural Networks for Tensor Product Decompositions of Lie Algebra Representations,Max Vargas; Helen Jenne; Davis Brown; Henry Kvinge,,,ai4math2025.txt
+2,2025,paper,A Markov Categorical Framework for Language Modeling,Yifan Zhang,,,ai4math2025.txt
+2,2025,paper,"On the Limits of RLVR: Support, Entropy, and the Illusion of Reasoning",Fang Wu; Yejin Choi,,,ai4math2025.txt
+2,2025,paper,Learning to Solve Complex Problems via Dataset Decomposition,Wanru Zhao; Lucas Caccia; Zhengyan Shi; Minseon Kim; Xingdi Yuan; Weijia Xu; Marc-Alexandre Côté; Alessandro Sordoni,,,ai4math2025.txt
+2,2025,paper,DeduCE: Deductive Consistency as a Framework to Evaluate LLM Reasoning,Atharva Pandey; Kshitij Dubey; Rahul Sharma; Amit Sharma,,,ai4math2025.txt
+2,2025,paper,Boolformer: Symbolic Regression of Logic Functions with Transformers,Stéphane d'Ascoli; Arthur Renard; Emmanuel Abbe; Vassilis Papadopoulos; Samy Bengio; Joshua M Susskind,,,ai4math2025.txt
+2,2025,paper,Spectral Policy Optimization: Coloring your Incorrect Reasoning in GRPO,Chen; Xiaopeng Li; Ziniu Li; Xi Chen; Tianyi Lin,,,ai4math2025.txt
+2,2025,paper,Reward Under Attack: Evaluating the Sensitivity of Process Reward Models,Udbhav Bamba; Rishabh Tiwari; Heng Yang; Kurt Keutzer; Amir Gholaminejad,,,ai4math2025.txt
+2,2025,paper,NoisyRollout: Reinforcing Visual Reasoning with Data Augmentation,Xiangyan Liu; Jinjie Ni; Zijian Wu; Chao Du; Longxu Dou; Haonan Wang; Tianyu Pang; Michael Shieh,,,ai4math2025.txt
+2,2025,paper,Enhancing Graph Neural Network for Boolean Satisfiability Solving via Data Augmentation,Yi Fu; Anthony Tompkins; Yang Song; Maurice Pagnucco,,,ai4math2025.txt
+2,2025,paper,Learning to Reason without External Rewards,Xuandong Zhao; Zhewei Kang; Aosong Feng; Sergey Levine; Dawn Song,,,ai4math2025.txt
+2,2025,paper,Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs,Zhihe Yang; Xufang Luo; Zilong Wang; Dongqi Han; Zhiyuan He; Dongsheng Li; Yunjian Xu,,,ai4math2025.txt
+2,2025,paper,Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks,Taishi Nakamura; Satoki Ishikawa; Masaki Kawamura; Takumi Okamoto; Daisuke Nohara; Jun Suzuki; Rio Yokota,,,ai4math2025.txt
+2,2025,paper,Beyond Accuracy: A Policy Gradient Reweighting Approach for Pass@K Maximization in LLMs,Sadegh Mahdavi; Muchen Li; Kaiwen Liu; Renjie Liao; Christos Thrampoulidis,,,ai4math2025.txt
+2,2025,paper,Discrete Feynman-Kac Correctors,Mohsin Hasan; Marta Skreta; Alan Aspuru-Guzik; Yoshua Bengio; Kirill Neklyudov,,,ai4math2025.txt
+2,2025,paper,A Comprehensive Evaluation of Contemporary Machine-Learning-Based Solvers for CO,Shengyu Feng; Weiwei Sun; Shanda Li; Ameet Talwalkar; Yiming Yang,,,ai4math2025.txt
+2,2025,paper,How Is LLM Reasoning Distracted by Irrelevant Context? An Analysis Using a Controlled Benchmark,Minglai Yang; Ethan Huang; Liang Zhang; Mihai Surdeanu; William Wang; Liangming Pan,,,ai4math2025.txt
+2,2025,paper,Towards Geometry Problem Solving in the Large Model Era: A Survey,Yurui Zhao; Xiang Wang; Jiahong Liu; Irwin King; Zhitao Huang,,,ai4math2025.txt
+2,2025,paper,A Practical Two-Stage Recipe for Mathematical LLMs: Maximizing Accuracy with SFT and Efficiency with Reinforcement Learning,Hiroshi Yoshihara; Taiki Yamaguchi; Yuichi Inoue,,,ai4math2025.txt
+2,2025,paper,Omni-Think: Scaling Multi-Task Learning in LLMs via Reinforcement Learning,Derek Li; Jiaming Zhou; Amirreza Kazemi; Qianyi Sun; Abbas Ghaddar; Liheng Ma; Yu Luo; Dong Li; Jianye Hao; Yingxue Zhang,,,ai4math2025.txt
+2,2025,paper,GenSelect: A Generative Approach to Best-of-N,Shubham Toshniwal; Ivan Sorokin; Aleksander Ficek; Ivan Moshkov; Igor Gitman,,,ai4math2025.txt
+2,2025,paper,Generalized Tree Edit Distance (GTED): A Faithful Evaluation Metric for Statement Autoformalization,Yuntian Liu; Tao Zhu; Xiaoyang LIU; Yu Chen; Liu ZhaoXuan; Guo qingfeng; Jiashuo Zhang; Kangjie Bao; Tao Luo,,,ai4math2025.txt
+2,2025,paper,FMC: Formalization of Natural Language Mathematical Competition Problems,Jiaxuan Xie; Chengwu Liu; Ye Yuan; Siqi Li; Zhiping Xiao; Ming Zhang,,,ai4math2025.txt
+2,2025,paper,A Compute-Matched Re-Evaluation of TroVE on MATH,Tobias Sesterhenn; Ian Berlot-Attwell; Janis Zenkner; Christian Bartelt,,,ai4math2025.txt
+2,2025,paper,Lean Finder: Semantic Search for Mathlib That Understands User Intents,Jialin Lu; Kye Emond; Weiran Sun; Wuyang Chen,,,ai4math2025.txt
+2,2025,paper,RL‑QESA: Reinforcement‑Learning Quasi‑Equilibrium Simulated Annealing,Ruichen Xu; Kai Li; Haochun Wang; Georgios Kementzidis; Wei Zhu; Yuefan Deng,,,ai4math2025.txt
+2,2025,paper,Verina: Benchmarking Verifiable Code Generation,Zhe Ye; Zhengxu Yan; Jingxuan He; Timothe Kasriel; Kaiyu Yang; Dawn Song,,,ai4math2025.txt
+2,2025,paper,Proof or Bluff? Evaluating LLMs on 2025 USA Math Olympiad,Ivo Petrov; Jasper Dekoninck; Lyuben Baltadzhiev; Maria Drencheva; Kristian Minchev; Mislav Balunovic; Nikola Jovanović; Martin Vechev,,,ai4math2025.txt
+2,2025,paper,Physics-Constrained Symbolic Regression from Imagery,Zhenyu Yu; MOHD IDRIS; Pei Wang,,,ai4math2025.txt
+2,2025,paper,Small Models Struggle to Learn from Strong Reasoners,Yuetai Li; Xiang Yue; Zhangchen Xu; Fengqing Jiang; Luyao Niu; Yuchen Lin; Bhaskar Ramasubramanian; Radha Poovendran,,,ai4math2025.txt
+2,2025,paper,Value-Guided Search for Efficient Chain-of-Thought Reasoning,Kaiwen Wang; Jin Zhou; Jonathan Chang; Zhaolin Gao; Nathan Kallus; Kianté Brantley; Wen Sun,,,ai4math2025.txt
+2,2025,paper,Chain of Thought in Order: Discovering Learning-Friendly Orders for Arithmetic,Yuta Sato; Kazuhiko Kawamoto; Hiroshi Kera,,,ai4math2025.txt
+2,2025,paper,Governing Equation Discovery from Data Based on Differential Invariants,Lexiang Hu; Yikang Li; Zhouchen Lin,,,ai4math2025.txt
+2,2025,paper,Temporal Sampling for Forgotten Reasoning in LLMs,Yuetai Li; Zhangchen Xu; Fengqing Jiang; Bhaskar Ramasubramanian; Luyao Niu; Yuchen Lin; Xiang Yue; Radha Poovendran,,,ai4math2025.txt
+2,2025,paper,MIRB: Mathematical Information Retrieval Benchmark,Haocheng Ju; Bin Dong,,,ai4math2025.txt
+2,2025,paper,README: Rapid Equation Discovery with Multimodal Encoders,Gregory Kang Ruey Lau; Yue Kang; Zi-Yu Khoo; Apivich Hemachandra; Ruth Wan Theng Chew; Bryan Kian Hsiang Low,,,ai4math2025.txt
+2,2025,paper,Learning Moderately Input-Sensitive Functions: A Case Study in QR Code Decoding,Kazuki Yoda; Kazuhiko Kawamoto; Hiroshi Kera,,,ai4math2025.txt
+2,2025,session,Talks and panels,,,,ai4math2025.txt
+2,2025,invited,Is Mathematics Obsolete?,Jeremy Avigad,Talks and panels,,ai4math2025.txt
+2,2025,invited,"Formalizing the Future: Lean’s Impact on Mathematics, Programming, and AI",Leonardo de Moura,Talks and panels,,ai4math2025.txt
+2,2025,invited,Learning Efficient Recursive Numeral Systems via Reinforcement Learning,Moa Johansson,Talks and panels,,ai4math2025.txt
+2,2025,invited,Large Language Models for Math (Education): From Problem-Solving to Teaching Problem-Solving,Mrinmaya Sachan,Talks and panels,,ai4math2025.txt
+2,2025,invited,AI and the Verified Software Grand Challenge,Swarat Chaudhuri,Talks and panels,,ai4math2025.txt
+2,2025,invited,Open Training Recipes for Mathematical Reasoning in Language Models,Valentina Pyatkin,Talks and panels,,ai4math2025.txt
+2,2025,invited,How can Machine Learning Help Mathematicians?,Amaury Hayat,Talks and panels,,ai4math2025.txt
+2,2025,invited,Beyond Theorem Proving: Towards Proof Engineering at Scale,Huajian Xin,Talks and panels,,ai4math2025.txt
+2,2025,talk,Challenge Track 2 Winner,Ruitao Wu,Talks and panels,,ai4math2025.txt
+2,2025,talk,Best Paper Award I - Token Hidden Reward: Steering Exploration-Exploitation in GRPO Training,wenlong deng,Talks and panels,,ai4math2025.txt
+2,2025,talk,Best Paper Award II - Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?,Yang Yue,Talks and panels,,ai4math2025.txt
+2,2025,talk,Goedel-Prover-V2 The Strongest Open-Source Theorem Prover to Date,Chi Jin,Talks and panels,,ai4math2025.txt
+2,2025,talk,"AIMO Remarks - AI4Math in 2025: Closing Gaps, Exposing Fault Lines",Simon Frieder,Talks and panels,,ai4math2025.txt
+2,2025,talk,Widening the Mathematical Search Space with Abstraction‑Encouraging Prompts,Shervin Ardeshir,Talks and panels,,ai4math2025.txt
+2,2025,talk,PADRE: Pseudo-Likelihood based Alignment of Diffusion Language Models,Shiv Shankar,Talks and panels,,ai4math2025.txt
+2,2025,talk,Chain-of-Thought Reasoning for Math: Theoretical Foundation and Applications,Jessica Liang,Talks and panels,,ai4math2025.txt
+2,2025,talk,Talk,Dmitry Zubarev,Talks and panels,,ai4math2025.txt
+2,2025,talk,POD-KAN-NO: a physically interpretable neural operator,Yanyu Ke,Talks and panels,,ai4math2025.txt
+2,2025,panel,Panel discussion,Jeremy Avigad; Leonardo de Moura; Moa Johansson; Amaury Hayat; Sergei Gukov; Shubho Sengupta,Talks and panels,,ai4math2025.txt
+2,2025,session,Organizers,,,,ai4math2025.txt
+2,2025,talk,Organizing committee,Yinya Huang (organizer); Zhicheng Yang (organizer); Xiaodan Liang (organizer); Zhengying Liu (organizer); Zhijiang Guo (organizer); Swaroop Mishra (organizer); Mateja Jamnik (organizer); Kun Zhang (organizer); Isabelle Guyon (organizer); Yilun Zhou (organizer); Marina Vinyes (organizer); Mert Unsal (organizer); Jing Tang (organizer); Haiming Wang (organizer); Wenda Li (organizer); Bin Dong (organizer); Alex Gu (organizer); Baran Hashemi (organizer); Zhizhen Qin (organizer); Soonho Kong (organizer); Leni Aniva (organizer); Xiaohan Lin (organizer); Kun Xiang (organizer),Organizers,,ai4math2025.txt
+3,2026,paper,LeanCat: A Lean Dataset for Evaluating Library-Grounded Category-Theoretic Reasoning,Rongge Xu; Hui Dai; Yiming Fu; Jiedong Jiang; Tianjiao Nie; Junkai Wang; Holiverse Yang; Zhi-Hao Zhang,,,ai4math2026.txt
+3,2026,paper,Optimizing the Cost-Quality Tradeoff of Agentic Theorem Provers in Lean,Kári Rögnvaldsson; Chenhao Sun; Jasper Dekoninck; Martin Vechev,,,ai4math2026.txt
+3,2026,paper,Talk,Tung Sum Thomas Kwok; Zeyong Zhang; Xinyu Wang; Chunhe Wang; Xiaofeng Lin; Hanwei Wu; Lei Ding; Guang Cheng; Zhijiang Guo,,,ai4math2026.txt
+3,2026,paper,MathlibPR: Pull Request Merge-Readiness Benchmark for Formal Mathematical Libraries,Zixuan Xie; Xinyu Liu; Shangtong Zhang,,,ai4math2026.txt
+3,2026,paper,Counterexample-Carrying FormalRx: Lean-Checkable Witnesses for Autoformalization Misalignment,Joy Z. Yang; Socrates Osorio,,,ai4math2026.txt
+3,2026,paper,Evaluating SageMath-Augmented LLM Agents for Computational and Experimental Mathematics,Pavel Snopov; German Magai,,,ai4math2026.txt
+3,2026,paper,Agentic Separation Logic Specification Synthesis,Tarun Suresh; David korczynski; Julien Vanegue,,,ai4math2026.txt
+3,2026,paper,SABER-Math: Automated Benchmark for Information Retrieval Evaluation in Mathematics,Nikolay Georgiev; Maria Drencheva; Kseniia Ibragimova; Ivo Petrov; Dimitar I. Dimitrov; Martin Vechev,,,ai4math2026.txt
+3,2026,paper,Evolutionary Multi-Task Optimization for LLM-Guided Discovery,Halil Alperen Gozeten; Xuechen Zhang; Muhammed Emrullah Ildiz; Ege Onur Taga; Tara Javidi; Samet Oymak,,,ai4math2026.txt
+3,2026,paper,Foundry: Host-Owned Trust and Memory for Long-Horizon Agent Swarms,Monishwaran Maheswaran; Leon Lakhani; Shu Liu; Yuqing Jian; Tianyi Zhang; Kurt Keutzer; James Zou; Aditya Akella; Ben Athiwaratkun; Chenfeng Xu,,,ai4math2026.txt
+3,2026,paper,Mixture of Graders: Adaptive Strategy Routing for LLM-Based Mathematical Evaluation,Eric Chen; Aryan Gulati; Brando Miranda; Zeyu Tang; Sanmi Koyejo,,,ai4math2026.txt
+3,2026,paper,Goedel-Architect: Streamlining Formal Theorem Proving with Blueprint Generation and Refinement,Jui-Hui Chung; Jack Cai; Zihao Li; Qishuo Yin; Rohit Agarwal; Simon Park; Rodrigo Porto; Narutatsu Ri; Ziran Yang; Shange Tang; Xingyu Dang; Hongzhou Lin; Mengdi Wang; Danqi Chen; Chi Jin; Liam Fowl; Sanjeev Arora,,,ai4math2026.txt
+3,2026,paper,LeanFlow: A Case Study in Workflow-Driven Lean Autoformalization,Lazar Milikic; Simon Guilloud; Khánh Nguyễn; Viktor Kunčak,,,ai4math2026.txt
+3,2026,paper,Formalization of QFT: Osterwalder–Schrader Axioms for the Free Field in Lean 4,Anna Mei; Michael R Douglas,,,ai4math2026.txt
+3,2026,paper,EMA Policy Gradient: Taming Reinforcement Learning for LLMs with EMA Anchor and Top-k KL,Lunjun Zhang; Jimmy Ba,,,ai4math2026.txt
+3,2026,paper,Peano Player: Interactive Theorem Proving as a Constrained MDP,Matthew Retchin; Kianté Brantley; Nada Amin,,,ai4math2026.txt
+3,2026,paper,Adaptive Generate-Rank-Verify: Inference-Time Search with Costly Verification,Shaddin Dughmi; Mahdi Haghifam; Yusuf Kalayci,,,ai4math2026.txt
+3,2026,paper,The Role of Feedback Alignment in Self-Distillation,Semih Kara; Oguzhan Ersoy,,,ai4math2026.txt
+3,2026,paper,VERITAS: Verifier-Guided Proof Search for Zero-Shot Formal Theorem Proving,Manish Acharya; Zhenyu Liao; Yueke Zhang; Kevin Leach; Yu Huang; Yifan Zhang,,,ai4math2026.txt
+3,2026,paper,Dense Supervision but Sparse Guidance: A Token-Level Analysis of On-Policy Self-Distillation,Taeckyung Lee; Jeonghye Kim; Hyungjun Yoon; Sung-Ju Lee,,,ai4math2026.txt
+3,2026,paper,Proof Verification Is Obligation Coverage: Pessimistic Checking of Open-Ended Mathematical Proofs,Wentao Cao; Po-Hsun Chang; Haotian Lu; Xuanming Liu,,,ai4math2026.txt
+3,2026,paper,"Formalizing Scarf, Brouwer, and Nash in Lean",Lyu Yuwei; Li Kai,,,ai4math2026.txt
+3,2026,paper,SEVerA: Verified Self-Evolving Agents with Specification Guidance,Debangshu Banerjee; Changming Xu; Eugene Ie; Ming Zhang; Daiyi Peng; Chu-Cheng Lin; Gagandeep Singh,,,ai4math2026.txt
+3,2026,paper,Before Lean Checks: Candidate Exposure in Proof-Action Ranking,Shivangi Kamat; Yangshuai Wang,,,ai4math2026.txt
+3,2026,paper,TimeSpot: Benchmarking Geo-Temporal Understanding in Vision–Language Models in Real-World Settings,Azmine Toushik Wasi; Shahriyar Zaman Ridoy; Koushik Ahamed Tonmoy; Kinga Tshering; S M Muhtasimul Hasan; Wahid Faisal; Tasnim Mohiuddin; Md Rizwan Parvez,,,ai4math2026.txt
+3,2026,paper,Evaluating the Robustness of Proof Autoformalization in Lean 4,Zhengtao Gui; Sheng Yang; Zhouxing Shi,,,ai4math2026.txt
+3,2026,paper,P1-VL: Bridging Visual Perception and Scientific Reasoning in Physics Olympiads,Yun Luo; Futing Wang; Qianjia Cheng; Fangchen Yu; Haodi Lei; Jianhao Yan; Chenxi Li; Jiacheng Chen; Yufeng Zhao; Haiyuan Wan; Yuchen Zhang; Shenghe Zheng; Junchi Yao; Qingyang Zhang; Haonan He; Wenxuan Zeng; li sheng; Chengxing Xie; Yuxin Zuo; Yizhuo Li; Yulun Wu; Rui Huang; Dongzhan Zhou; Kai Chen; Yu Qiao; LEI BAI; Yu Cheng; Ning Ding; Bowen Zhou; Peng Ye; Ganqu Cui,,,ai4math2026.txt
+3,2026,paper,Learn Hard Problems During RL with Reference Guided Fine-tuning,Yangzhen Wu; Shanda Li; Zixin Wen; Xin Zhou; Ameet Talwalkar; Yiming Yang; Wenhao Huang; Tianle Cai,,,ai4math2026.txt
+3,2026,paper,Technical Report for AI4Math-2026 Track 1: Automated Semantic Alignment Verification and Error Categorization of Lean 4 Formalizations via Decomposition-Guided Auditing,Huan Vu; Cuong Nguyen; Thien Luong,,,ai4math2026.txt
+3,2026,paper,Proof-Refactor: Refactoring Generated Formal Proofs into Modular Artifacts,Yiming Fu; Peixuan Liu; Zichen Wang; Kun Yuan,,,ai4math2026.txt
+3,2026,paper,Divide and Abstract: Autoformalization via Decomposition and Abstraction Learning,Marcus Min; Yeqi Gao; Wilson Sy; Zhaoyu Li; Xujie Si; Osbert Bastani,,,ai4math2026.txt
+3,2026,paper,Nemotron-Math: Efficient Long-Context Distillation of Mathematical Reasoning from Multi-Mode Supervision,Wei Du; Shubham Toshniwal; Branislav Kisacanin; Sadegh Mahdavi; Ivan Moshkov; George Armstrong; Stephen Ge; Edgar Minasyan; Feng Chen; Igor Gitman,,,ai4math2026.txt
+3,2026,paper,Diverse Construction of Sidon Sets with Generative Flow Networks,Massimiliano Esposito; Dmitry Zubarev; Besart Shyti; Alberto Alfarano,,,ai4math2026.txt
+3,2026,paper,"JURY-RL: Votes Propose, Proofs Dispose for Label-Free RLVR",Xinjie Chen; Biao Fu; Wu Jing; Guoxin Chen; Xinggao Liu; Dayiheng Liu; Minpeng Liao,,,ai4math2026.txt
+3,2026,paper,Xolver: Generalist Reasoning and Problem Solving through Federated Multi-Agent Dynamics and Holistic Experience Learning,Tanzib Hosain; Salman Rahman; Md Kishor Morol; Md Rizwan Parvez,,,ai4math2026.txt
+3,2026,paper,TorchLean: Formalizing Neural Networks in Lean,Robert Joseph George; Jennifer Cruden; Will Adkisson; Xiangru Zhong; Huan Zhang; Anima Anandkumar,,,ai4math2026.txt
+3,2026,paper,AgentPSO: Evolving Agent Reasoning Skill via Multi-agent Particle Swarm Optimization,Hyunmin Hwang; Jaemin Kim; Choonghan Kim; Hangeol Chang; Jong Chul YE,,,ai4math2026.txt
+3,2026,paper,QED: An Open-Source Multi-Agent System for Generating Mathematical Proofs on Open Problems,Chenyang An; Qihao Ye; Minghao Pan; Jiayun Zhang,,,ai4math2026.txt
+3,2026,paper,GRAIL: Gradient-Reweighted Advantages for Reinforcement Learning with Verifiable Rewards,Tej Deep Pala; Vernon Yan Han Toh; Soujanya Poria,,,ai4math2026.txt
+3,2026,paper,FrontierSpatial: Holistic Evaluation of Spatial Reasoning in Multimodal Large Language Models,Wahid Faisal; Azmine Toushik Wasi; Mohammed Eunus Ali; Md Rizwan Parvez,,,ai4math2026.txt
+3,2026,paper,Beyond Benchmarks: MathArena as an Evaluation Platform for Mathematics with LLMs,Jasper Dekoninck; Nikola Jovanović; Tim Gehrunger; Kári Rögnvaldsson; Ivo Petrov; Chenhao Sun; Martin Vechev,,,ai4math2026.txt
+3,2026,paper,Hard or Just Unreached? Diagnosing the Sampling Blind Spot in Math-Reasoning Difficulty Estimation,Luca Zhou; Sajel Shah; Emanuele Rodolà; Roberto Dessi,,,ai4math2026.txt
+3,2026,paper,PhysMent: An Interactive Approach For LLM Reasoning In Physics Problems,Joseph Chan; Utkarsh Jha; Xiyin Yang; Abhinav Jarajapu; Anik Sahai; Eddie Hu; Robin J Deepak; Stefano Saravalle; Aditya Shah,,,ai4math2026.txt
+3,2026,paper,Reinforcement Learning from Rich Feedback with Distributional DAgger,Rishabh Agrawal; Jacob Fein-Ashley; Paria Rashidinejad,,,ai4math2026.txt
+3,2026,paper,Aligning AI-driven Discovery with Human Intuition,Kevin Zhang; Judah A Goldfeder; Hod Lipson,,,ai4math2026.txt
+3,2026,paper,Formalizing Numerical Analysis: An Agent Pipeline and Quality Audit Beyond Kernel Acceptance,Theodore Meek; Siyuan Ge; Di Qiu Xiang; Simon Chess; Vasily Ilin,,,ai4math2026.txt
+3,2026,paper,Decodable but Not Faithful: Coupling Natural-Language Rationales to Programmatic Verifiers,Vatsal Ananthula; Adarsh Kumarappan,,,ai4math2026.txt
+3,2026,paper,Automating Potential Discovery for the $k$-Server Conjecture,Kirill Brilliantov; Etienne Bamas; Emmanuel Abbe,,,ai4math2026.txt
+3,2026,paper,Step-Level Elaboration Improves Natural Language Verification of Research-Level Mathematical Proofs,Yifeng Sun; Kun Yuan,,,ai4math2026.txt
+3,2026,paper,Escaping the Cognitive Well: Efficient Competition Math with Off-the-Shelf Models,Xingyu Dang; Rohit Agarwal; Rodrigo Porto; Anirudh Goyal; Liam Fowl; Sanjeev Arora,,,ai4math2026.txt
+3,2026,paper,SorryDB: Can AI Provers Complete Real-World Lean Theorems?,Austin Letson; Leopoldo Sarra; Auguste Poiroux; Oliver Dressler; Paul Lezeau; Dhyan Aranha; Frederick Pu; Aaron Hill; Miguel Hidalgo; Julian Berman; George Tsoukalas; Lenny Taelman,,,ai4math2026.txt
+3,2026,paper,Technical Report for AI4Math-2026 Track 2: Mechanically Orchestrated LLM Sub-Agents for Theorem Proving in Lean 4,Byung-Hak Hwang; Joonhyun La; Chul-hee Lee; Hyojae Lim,,,ai4math2026.txt
+3,2026,paper,Neural Algorithmic Reasoning Must Explain When Neuralization Adds Value,Yu He; Robert R. Nerem; Timo Stoll; Semih Cantürk; Dobrik Georgiev; Solveig Wittig; Chendi Qian; Floris Geerts; Stefanie Jegelka; Ellen Vitercik; Yusu Wang; Nikolaos Karalias; Christopher Morris,,,ai4math2026.txt
+3,2026,paper,V1: Unifying Generation and Self-Verification for Parallel Reasoners,Harman Singh; Xiuyu Li; Kusha Sareen; Monishwaran Maheswaran; Sijun Tan; Xiaoxia Wu; Junxiong Wang; Alpay Ariyak; Qingyang Wu; Samir Khaki; Rishabh Tiwari; Long Lian; Yucheng Lu; Boyi Li; Alane Suhr; Ben Athiwaratkun; Kurt Keutzer,,,ai4math2026.txt
+3,2026,paper,When RL Suppresses Its Own Vocabulary: Recovering Reasoning Diversity in Puzzle-to-Math Transfer,Mayug Maniparambil; Arjun Karuvally; Terrence Sejnowski; Fergal Reid,,,ai4math2026.txt
+3,2026,paper,Know Your Limits : On the Faithfulness of LLMs as Solvers and Autoformalizers in Legal Reasoning,Olivia Peiyu Wang; Sanna Wong-Toropainen; Daneshvar Amrollahi; Arush Garg; Tashvi Bansal; Ryan Bai; Leilani Gilpin,,,ai4math2026.txt
+3,2026,paper,DAPS: Dependency-Aware Premise Selection for LLM Theorem Proving,Yinya Huang; Zixuan Chen; Wenyuan Jiang; Junling Wang; Mrinmaya Sachan,,,ai4math2026.txt
+3,2026,paper,Draw2Think: Harnessing Geometry Reasoning through Constraint Engine Interaction,Juncheng Hu; Jiawei Du; Xin Zhang; Joey Tianyi Zhou,,,ai4math2026.txt
+3,2026,paper,Learning from Saturated Data: Signals Beyond Correctness for LLM Training,Hanno Hiss; Jasper Dekoninck; Martin Vechev,,,ai4math2026.txt
+3,2026,paper,How does RL Post-training Induce Skill Composition? A Case Study on Countdown,Simon Park; Simran Kaur; Sanjeev Arora,,,ai4math2026.txt
+3,2026,paper,Learning from One Another: Toward Complementary Knowledge Transfer via Localized Preference Deltas,Chi-Ping Su; JINGHONG HU; Ching-Hsun Tseng; Shin-Jye Lee,,,ai4math2026.txt
+3,2026,paper,Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification,Erik Wang; Sumeet Motwani; James V Roggeveen; Eliot Hodges; Dulhan Jayalath; Charles London; Kalyan Ramakrishnan; Cheng Zhang; Flaviu Cipcigan; Phil Torr; Alessandro Abate,,,ai4math2026.txt
+3,2026,paper,Recursive Epistemic Engines for Verifiable Open-Ended Scientific Agents,David Scott Lewis; Enrique Zueco; Haley Yi,,,ai4math2026.txt
+3,2026,paper,Semi-Autonomous Formalization of the Vlasov–Maxwell–Landau Equilibrium,Vasily Ilin,,,ai4math2026.txt
+3,2026,paper,Can Large Language Models Design Effective Neural Operators for Solving Partial Differential Equations?,Zeyuan Song; Xiaocong Zhen; Zheyu Jiang,,,ai4math2026.txt
+3,2026,paper,LeanRefiner: Agentic Global-to-Local Optimization of Lean Proofs,Tian Cui; Bin Zhang; Changwei Wang; Zhiwei XU; Zeyang Liu,,,ai4math2026.txt
+3,2026,paper,Re$^2$Math: Benchmarking Theorem Retrieval in Research-Level Mathematics,Zicheng Lyu; Wenjie Yang; Shengzhong Zhang; Zengfeng Huang,,,ai4math2026.txt
+3,2026,paper,SCOPE: Symbolic Constraint-Guided Active Perception,Wentao Cao; Po-Hsun Chang; Xuanming Liu; Haotian Lu,,,ai4math2026.txt
+3,2026,paper,Precision-Aware Automated Discovery of Numerical Function Approximations via Landscape-Adaptive Search and LLM Agents,Toghrul Abbasov; Limeng ZHANG; Zhihang Lin; Zhenyang Xiao; Xiaoxiao Tu; Zirong Zeng; Wentao Lin; Zheng Lingchao; Li Jun; Yuwei Fan; Tian Ding; Congliang Chen; Ruoyu Sun,,,ai4math2026.txt
+3,2026,paper,Lean Disprove: Certified Counterexample Search for AI-Assisted Formal Mathematics,Jan Ondras; Cameron Freer,,,ai4math2026.txt
+3,2026,paper,Ground False: Dissecting Errors in Formal Mathematics Benchmarks,One An; Marcus Min; Xujie Si; Osbert Bastani,,,ai4math2026.txt
+3,2026,paper,ISM: Self-Improving Strategy Memory for Continual Mathematical Reasoning,Prakhar Dixit; Tim Oates,,,ai4math2026.txt
+3,2026,paper,"Position: Assumption Search, Not Proof Search: AI Assistance for Theory-Oriented Social Science",Heikichi Hayashi; Ruoran Lai; Shawn Yu; Huanxi Zhang; Jiazhuo Li,,,ai4math2026.txt
+3,2026,paper,VeriScale: Adversarial Test-Suite Scaling for Verifiable Code Generation,Yifan Bai; Xiaoyang LIU; Zihao Mou; Guihong Wang; Jian Yu; Shuhan Xie; Yantao Li; Yangyu Zhang; Jingwei Liang; Tao Luo,,,ai4math2026.txt
+3,2026,paper,Reasoning Is More Than the Model: Harness-Aware Evaluation of Agents on Verifiable Reasoning Tasks,Zhanke Zhou; Zongze Li; Weikai Huang; Xuan Li; Chentao Cao; Xiao Feng; Xiangyu Lu; Jinbo Hu; Menghan Lu; Yi Xie; Nico Pelleriti; Shiyang Liu; Max Zimmer; Brando Miranda; Jiangchao Yao; Bo Liu; Sanmi Koyejo; Sebastian Pokutta; Bo Han,,,ai4math2026.txt
+3,2026,paper,ITPEval: Benchmarking Formal Translation Across Interactive Theorem Provers,Jiayi Wu; Robert Joseph George; Anima Anandkumar,,,ai4math2026.txt
+3,2026,paper,FIPO-Prover: Formalization-Oriented Informal Proof Optimization for Efficient Formal Theorem Proving,Jingkun Ma; Yuchao Wang; Yujia Huo; Derek F. Wong,,,ai4math2026.txt
+3,2026,paper,Learned Interventions Inside Lean 4's grind,Evan Wang; Simon Chess; Sophie Szeto; Theodore Meek,,,ai4math2026.txt
+3,2026,paper,FactorLibrary: From Polynomials to Circuits via Recursive Subgoals,Rohan Pandey; Michael R Zeng; Weikun Zhang; Kaijie Jin; Naomi Morato; Archit Ganapule; Bhaumik Mehta; Jarod Alper,,,ai4math2026.txt
+3,2026,paper,Squeeze Evolve: Unified Multi-Model Orchestration for Verifier-Free Evolution,Monishwaran Maheswaran; Leon Lakhani; Zhongzhu Zhou; Shijia Yang; Junxiong Wang; Coleman Hooper; Yuezhou Hu; Rishabh Tiwari; Jue Wang; Harman Singh; Qingyang Wu; Yuqing Jian; Ce Zhang; Kurt Keutzer; Tri Dao; Xiaoxia Wu; Ben Athiwaratkun; James Zou; Chenfeng Xu,,,ai4math2026.txt
+3,2026,paper,Achieving Gold-Medal-Level Olympiad Reasoning via Simple and Unified Scaling,Yafu Li; Runzhe Zhan; Haoran Zhang; Shunkai Zhang; Yizhuo Li; Zhilin Wang; Jiacheng Chen; Futing Wang; Xuyang Hu; Yuchen Fan; Bangjie Xu; Yucheng Su; Xinmiao Han; Chenxi Li; Haodi Lei; Yufeng Zhao; Zejin Lin; Qianjia Cheng; Tong Zhu; Xiaoye Qu; Ganqu Cui; Peng Ye; Yun Luo; Zhouchen Lin; Yu Qiao; Bowen Zhou; Ning Ding; Yu Cheng,,,ai4math2026.txt
+3,2026,paper,Are Non-BPE Tokenizers Ready to Improve LLM Numeracy?,Yizhan Huang; HUANG Nianchen; Yunxiang Li; Siu P Wong; Michael Lyu,,,ai4math2026.txt
+3,2026,paper,Self-Supervised Theorem Discovery in a Formal Axiomatic System,Kazuki Ota; Takayuki Osa; Tatsuya Harada,,,ai4math2026.txt
+3,2026,paper,Nonlinear Functions of Gaussian Random Vectors Are Subgaussian: An AI-Assisted Note,Guangyi Zou; Roman Vershynin,,,ai4math2026.txt
+3,2026,paper,Geometry of Reason: Spectral Signatures of Valid Mathematical Reasoning,Valentin Noël,,,ai4math2026.txt
+3,2026,paper,SkillX: Automatically Constructing Skill Knowledge Bases for Agents,Chenxi Wang; Zhuoyun Yu; Xin Xie; Wuguannan YAO; Runnan Fang; Shuofei Qiao; Kexin Cao; Guozhou Zheng; Xiang Qi; peng zhang; Shumin Deng,,,ai4math2026.txt
+3,2026,paper,CertJudge: Evaluating Lean Formal-Code With Falsifiable Properties,Ethan S Hersch; Brando Miranda; Elyas Obbad; Srivatsava Daruru; Zhanke Zhou; Kirill Acharya; Sanmi Koyejo,,,ai4math2026.txt
+3,2026,paper,Lean Refactor: Multi-Objective Controllable Proof Optimization via Agentic Strategy Search,Jialin Lu; Soonho Kong; Rodrigo Stehling; Kaiyu Yang; Zhangyang “Atlas” Wang; Weiran Sun; Wuyang Chen,,,ai4math2026.txt
+3,2026,paper,AXLE: A Cloud Infrastructure for Lean 4 Theorem Proving Utilities,Jimmy Xin; Alexander M Schneidman; Chris Cummins; Karun Ram; Srihari Ganesh; Jannis Limperg,,,ai4math2026.txt
+3,2026,paper,Reasoning or Recall? Blind Evaluation of LLMs on Numerical Function Tasks,Ahmad A. Rushdi; Kiana J Meimandi; Mykel Kochenderfer,,,ai4math2026.txt
+3,2026,paper,Diffusion-State Policy Optimization for Masked Diffusion Language Models,Daisuke Oba; Hiroki Furuta; Naoaki Okazaki,,,ai4math2026.txt
+3,2026,paper,BRIDGE: Building Representations in Domain-Guided Verified Program Synthesis,Robert Joseph George; Carson Eisenach; Udaya Ghai; Dominique Perrault-Joncas; Anima Anandkumar; Dean Foster,,,ai4math2026.txt
+3,2026,paper,SEAD: Competence-Aware On-Policy Distillation via Entropy-Guided Supervision,Michael Lee; Zelei Cheng; Yu Wang; Renkun Ni; Sambit Sahu; Austin Zhang; William Campbell,,,ai4math2026.txt
+3,2026,paper,Market Incentivization for Theorem Proving with LLM Agents,Gregory Constantine; Leyan Pan; Vijay Ganesh,,,ai4math2026.txt
+3,2026,paper,"ProofGate: A Reproducible Audit of Faithfulness, Alignment, and Vacuity in State-of-the-Art Lean Theorem Provers",Edison Yang; Rithik D Satarla; Neel Marripalapu,,,ai4math2026.txt
+3,2026,paper,Certifying Failed Lean Proof-Agent Searches with Exact Replay,Ryan Farell; chandrajit bajaj,,,ai4math2026.txt
+3,2026,paper,"Scaffolding, Not Stronger Reasoning: Diagnosing Skill-Card Retrieval for Mathematical Problem Solving",He Ma; Xinrui Chang; Yuhang Xiao; Ying Wang,,,ai4math2026.txt
+3,2026,paper,PWW-Bench: Probing Visual Mathematical Reasoning with Proofs Without Words,Sabrina Reguyal; Rahul Saha; Alan Li; Atharva Sehgal,,,ai4math2026.txt
+3,2026,paper,Lean2Isabelle: Factorized Cross-Assistant Proof Translation,Guanyu Liu; Jingkun Ma; Derek F. Wong,,,ai4math2026.txt
+3,2026,paper,Does My Embedding Reflect That \(A = B\)? Evaluating Mathematical Equivalence in Embedding Models,Jiaying Ye; Samarth Rao; Leo Carlin; Kedar Chintalapati; Saharsh Bhargava; Rachit Jaiswal; Michael Zhou; Jared Darlington; Vasily Ilin; Jarod Alper; Henry Kvinge,,,ai4math2026.txt
+3,2026,paper,"Four Methods, One Problem: The No-Three-In-Line Problem",Pranav Ramanathan; Thomas Prellberg; Prathamesh Dinesh Joshi; Raj Dandekar; Rajat Dandekar; Sreedath Panat,,,ai4math2026.txt
+3,2026,paper,Dual-Agent Convex Relaxation: Sharper Bounds for Two Autocorrelation Inequalities,Sungyoon Kim; Mert Pilanci,,,ai4math2026.txt
+3,2026,paper,Agentic Proving for Program Verification,Alessandro Sosso; Akhil Arora; Bas Spitters,,,ai4math2026.txt
+3,2026,paper,Risk-Controlled Lean-as-Judge for Natural-Language Mathematical Reasoning,Pauline Bourigault; Xiaotong Ji; Matthieu Zimmer; Rasul Tutunov; Haitham Bou Ammar,,,ai4math2026.txt
+3,2026,paper,CombiBench: Benchmarking LLM Capability for Combinatorial Mathematics,Junqi Liu; Xiaohan Lin; Bolton Bailey; Jonas Bayer; Yaël Dillies; Weijie Jiang; Xiaodan Liang; Roman Soletskyi; Haiming Wang; Yunzhou Xie; Beibei Xiong; Zhengfeng Yang; Jujian Zhang; Lihong Zhi; Zekai Zhu; Jia LI; Zhengying Liu,,,ai4math2026.txt
+3,2026,paper,BenchEvolver: Frontier Task Synthesis Via Solution-Centric Evolution,Yangzhen Wu; Aaron J Li; Wenjie Ma; Ziheng Zhou; Li Cao; Mert Cemri; Shu Liu; Yuran Xiu; Chenxiao Yan; Haikun Zhao; Bin Yu; Ion Stoica; Dawn Song,,,ai4math2026.txt
+3,2026,paper,Learning to Evolve: Open-ended Molecular Optimization with Progress-shaped RL,Xuan Li; Zhanke Zhou; Zongze Li; Jiangchao Yao; Tongliang Liu; Bo Han,,,ai4math2026.txt
+3,2026,paper,Evolutionary System Prompt Learning for Reinforcement Learning in LLMs,Lunjun Zhang; Ryan Chen; Bradly Stadie,,,ai4math2026.txt
+3,2026,paper,Graffiti3Loop: Generating and Resolving Formal Machine-Generated Graph Conjectures in a Loop,William Hu; Michael R Douglas; Randy Davila; Philip Vonderlind; Simon Frieder,,,ai4math2026.txt
+3,2026,paper,Weak Critics Make Strong Learners: On-Policy Critique Distillation for Scalable Oversight,Can Jin; Jiakang Li; Rui Wu; Eddy Z. Zhang; Dimitris Metaxas,,,ai4math2026.txt
+3,2026,paper,Geometric Measurements of the Axiom of Choice in Neural Proof Embeddings,Rodrigo Mendoza-Smith,,,ai4math2026.txt
+3,2026,paper,Holm-Bonferroni Verification of Math Solvers: A Hessian-Mismatch Diagnostic for Benchmark-Level Failure Modes,Jinze Yu; Yanping Deng,,,ai4math2026.txt
+3,2026,paper,Sorries Are Not the Hard Part: An Expert-Review Case Study of a Semi-Autonomous Formalization,Brian Nugent; Vasily Ilin,,,ai4math2026.txt
+3,2026,paper,ImprovEvolve: Basin-Hopping Meets LLM-Guided Evolutionary Search,Alexey Kravatskiy; Valentin Khrulkov; Ivan Oseledets,,,ai4math2026.txt
+3,2026,paper,Technical Report for AI4Math-2026 Track 3: VeraPhys: Verified Ensemble Repair for Multimodal Physics Reasoning,Duc M. Nguyen; Sungahn Ko,,,ai4math2026.txt
+3,2026,paper,VeriBench: An End-to-End Formal Verification Benchmark for AI Coding Agents in Lean 4,Brando Miranda; Srivatsava Daruru; Ethan S Hersch; Zhanke Zhou; Allen Nie; Daneshvar Amrollahi; Leni Aniva; Iddah Mlauzi; Kirill Acharya; Elyas Obbad; Dilara Soylu; Weston Kirk; Zixiao Jolene Wang; Kai Fronsdal; Ying Li; Donald Poindexter; Rakshit Kaushik; Shurui Liu; Yegor Denisov-Blanch; Steven Dillmann; Simon Obstbaum; Santiago Cuellar; John Sarracino; Rylan Schaeffer; Mo Tiwari; Donghyun Lee; Bo Han; Sanmi Koyejo,,,ai4math2026.txt
+3,2026,paper,Learn to Explore In-Context via Reinforcement Learning,Futing Wang; Jianhao Yan; Yun Luo; Ganqu Cui; Zhi Wang; Xiaoye Qu; Yue Zhang; Yu Cheng; Tao LIN,,,ai4math2026.txt
+3,2026,paper,VeRA: Math Benchmarks as Executable Specifications,Zerui Cheng; Jiashuo Liu; Chunjie Wu; Jiayang Sun; Jianzhu Yao; Pramod Viswanath; Ge Zhang; Wenhao Huang,,,ai4math2026.txt
+3,2026,paper,Learning Large-Scale Modular Addition with an Auxiliary Modulus,Hanato Kikuchi; Ryosuke Masuya; Kazuhiko Kawamoto; Hiroshi Kera,,,ai4math2026.txt
+3,2026,paper,Reasoning Models Lose their Way with Long Deduction,Hadeel Alnegheimish; Jasna Ilieva; Yoon Kim,,,ai4math2026.txt
+3,2026,paper,TEMPO: Scaling Test-time Training for Large Reasoning Models,Qingyang Zhang; Xinke Kong; Haitao Wu; Qinghua Hu; Minghao Wu; Baosong Yang; Yu Cheng; Yun Luo; Ganqu Cui; Changqing Zhang,,,ai4math2026.txt
+3,2026,paper,Solving Is Not Drawing: A Benchmark for Diagrammatic Reasoning in Olympiad Geometry,Hsien Xin Peng; Anthony Kim; Wentai Li; Calvin Supasanya; Shivank Garg; Kevin Zhu,,,ai4math2026.txt
+3,2026,paper,Awakening the Sleeping Agent: Lean-Specific Agentic Data Reactivates General Tool Use in Goedel Prover,Jui-Hui Chung; Hongzhou Lin; Lai Jiang; Shange Tang; Chi Jin,,,ai4math2026.txt
+3,2026,paper,Learning to Explore with Parameter-Space Noise: A Deep Dive into Parameter-Space Noise for Reinforcement Learning with Verifiable Rewards,Bizhe Bai; Xinyue Wang; Peng Ye; Tao Chen,,,ai4math2026.txt
+3,2026,paper,TabularMath: Evaluating Computational Extrapolation in Tabular Learning via Program-Verified Synthesis,Zerui Cheng; Jiashuo Liu; Jianzhu Yao; Pramod Viswanath; Ge Zhang; Wenhao Huang,,,ai4math2026.txt
+3,2026,paper,Reformalization of the Jordan Curve Theorem,Sankalp Gambhir; Simon Guilloud; Samuel Chassot,,,ai4math2026.txt
+3,2026,paper,Probabilistic Chain-of-Thought: Sequential Bayesian Inference over Latent Reasoning Correctness,Suriya Dev Saravanakumar; Ezra Wesenie; Kishore Nuthalapati; Laksh Patel,,,ai4math2026.txt
+3,2026,paper,How do Small Transformer Models Learn Hard Math Tasks?,Eshika Saxena; Kristin Lauter,,,ai4math2026.txt
+3,2026,paper,What are the Right Symmetries for Formal Theorem Proving?,Krzysztof Olejniczak; Radoslav Dimitrov; Xingyue Huang; Bernardo C Grau; Jinwoo Kim; Ismail Ceylan,,,ai4math2026.txt
+3,2026,paper,optimize anything: A Unified Framework for LLM-Based Mathematical and Scientific Optimization,Lakshya A Agrawal; Donghyun Lee; Shangyin Tan; Wenjie Ma; Karim Elmaaroufi; Rohit Sandadi; Sanjit Seshia; Koushik Sen; Dan Klein; Ion Stoica; Joseph E Gonzalez; Omar Khattab; Alex Dimakis; Matei Zaharia,,,ai4math2026.txt
+3,2026,paper,Intent-aligned Formal Specification Synthesis via Traceable Refinement,Zhe Ye; Aidan Yang; Huangyuan Su; Zhenyu Liao; Sam Tenka; Zhizhen Qin; Udaya Ghai; Dawn Song; Soonho Kong,,,ai4math2026.txt
+3,2026,paper,Self-Improving Language Models with Bidirectional Evolutionary Search,Guowei Xu; Zhenting Qi; Huangyuan Su; Weirui Ye; Himabindu Lakkaraju; Sham Kakade; Yilun Du,,,ai4math2026.txt
+3,2026,paper,KL for a KL: On-Policy Distillation with Control Variate Baseline,Minjae Oh; Sangjun Song; Gyubin Choi; Yunho Choi; Yohan Jo,,,ai4math2026.txt
+3,2026,paper,DafnyProver: Agentic Verified Code Generation in Dafny,Benjamin Breen; Austin Letson; Borja Requena; Leopoldo Sarra,,,ai4math2026.txt
+3,2026,paper,"When Wrong Answers Look Right: AEGIS-D, a Multi-Agent Debate System for High-Precision Verification of Hard Competition Mathematics",Jiayang Sun; Jiawei Xu; Maxm Pan; Zerui Cheng; Pramod Viswanath,,,ai4math2026.txt
+3,2026,paper,FrontierOR: Benchmarking LLMs’ Capacity for Efficient Algorithm Design in Large-Scale Optimization,Minwei Kong; Chonghe Jiang; Ao Qu; Wenbin Ouyang; Zhaoming Zeng; Xiaotong Guo; Zhekai Li; Junyi Li; Yi Fan; Xinshou Zheng; Xi Jing; Yikai Zhang; Zhiwei Liang; Seonghoo Kim; Runqing Yang; Zijian Zhou; Sirui Li; Han Zheng; Wangyang Ying; Ou Zheng; Chonghuan Wang; Jinglong Zhao; Hanzhang Qin; Cathy Wu; Paul Pu Liang; Jinhua Zhao; Hai Wang,,,ai4math2026.txt
+3,2026,paper,M2F: Automated Formalization of Mathematical Literature at Scale,Zichen Wang; Wanli Ma; Zhenyu Ming; Gong Zhang; Kun Yuan; Zaiwen Wen,,,ai4math2026.txt
+3,2026,paper,Boosting Reinforcement Learning with Verifiable Rewards via Randomly Selected Few-Shot Guidance,Kai Yan; Alex Schwing; Yu-Xiong Wang,,,ai4math2026.txt
+3,2026,paper,Not All Proofs Are Equal: Evaluating LLM Proof Quality Beyond Correctness,Ivo Petrov; Jasper Dekoninck; Dimitar I. Dimitrov; Martin Vechev,,,ai4math2026.txt
+3,2026,paper,Tacit Verification Apprenticeship for Self-Evolving Scientific Agents,David Scott Lewis; Zhaoxiang Feng; Karl Wang; Saien Deng; Junhan Wang,,,ai4math2026.txt
+3,2026,paper,Measuring Representation Robustness in Large Language Models for Geometry,Vedant Jawandhia; Yash Sinha; Ankan Pal; Murari Mandal; Dhruv Kumar,,,ai4math2026.txt
+3,2026,paper,Counterexample to Majority Optimality in NICD with Erasures,Paata Ivanisvili; Xinyuan Xie,,,ai4math2026.txt
+3,2026,paper,The Signal-Coverage Matrix: Stratifying Type and Semantic Errors in Statement Autoformalization,Chengxiao Dai; Zhaokun Yan; Zhanhui Lin,,,ai4math2026.txt
+3,2026,paper,Faithful Autoformalization via Roundtrip Verification and Repair,Daneshvar Amrollahi; Jerry Lopez; Clark Barrett,,,ai4math2026.txt
+3,2026,paper,BARSA: An Adaptive Test-Time Scaling Strategy for Mathematical Reasoning under Global Compute Budgets,Yufan Zhao; Yinsicheng Jiang; Cheng Deng; Yeqi Huang; Tairan Xu; Zhan Lu; Luo Mai; Wenda Li,,,ai4math2026.txt
+3,2026,paper,MechMath: Sorrifier-Driven Formal Decomposition Workflow for Automated Theorem Proving,Ruichen Qiu; Yichuan Cao; Junqi Liu; Dakai Guo; Xiao-Shan Gao; Lihong Zhi; Ruyong Feng,,,ai4math2026.txt
+3,2026,paper,A Minimal Agent for Automated Theorem Proving,Borja Requena; Austin Letson; Krystian Nowakowski; Izan Beltran Ferreiro; Leopoldo Sarra,,,ai4math2026.txt
+3,2026,paper,InvariantBench: Can Large Language Models Exhibit Inherent Reasoning Across Equivalent Transformations?,Azmine Toushik Wasi; Mahir A Khan; Abdur Rahman; Wahid Faisal; Sukanta Saha; Saimon Bhuiyan; Mahdiya R Sukanya; Rahatun N Priti; Iqramul Hoque; Munem Shahriar; Raima Islam; Sanatan Sushil; Shahriyar Zaman Ridoy; Kazi R Sultan; MD Shafikul Islam; Manjurul Ahsan; Md Rizwan Parvez,,,ai4math2026.txt
+3,2026,paper,Joint Consistency: A Unified Test-Time Aggregation Framework via Energy Minimization,Yunzhen Yao; Hongye Wang; Yahong Wang; Michael Gastpar; Bo Jiang; Lie He,,,ai4math2026.txt
+3,2026,paper,Beyond the Frontier: Stochastic Backtracking for Efficient Test-Time Scaling,Dao Tran; Duc A Le; Tien N Luu; Ngoc Quan Pham; Tung Pham; Hung Bui,,,ai4math2026.txt
+3,2026,paper,Formally Verified AI Co-Reasoning: An Education Case Study,Arnav Mehta; Thomas Lu; Chenjun Guo; Niels Voss; Manooshree Patel; Rayna Bhattacharyya; Peter Donovan; Gireeja Ranade,,,ai4math2026.txt
+3,2026,paper,FormInv: A Measurement Protocol for Semantic Invariance in Mathematical Reasoning Benchmarks,Nishal Thomas; Noel Thomas,,,ai4math2026.txt
+3,2026,paper,Most of a Formal Proof is Forced,pohung yeh; Luke Ong,,,ai4math2026.txt
+3,2026,paper,LCIA Self-Play: The London Court of International Arbitration as a Benchmark for Verifiable Self-Evolving Scientific Agents,David Scott Lewis; Haley Yi,,,ai4math2026.txt
+3,2026,paper,"LemmaBench: A Live, Research-Level Benchmark to Evaluate LLM Capabilities in Mathematics",Antoine Peyronnet; Fabian Gloeckle; Amaury Hayat,,,ai4math2026.txt
+3,2026,paper,Proving Your Way to Cooperation: Formalizing Proof-Based Open Source Game Theory in Lean,Colomban Duclaux; Riccardo Formenti; Pepijn Cobben; Bernhard Schölkopf; Zhijing Jin,,,ai4math2026.txt
+3,2026,paper,BioDimBench: Verifying Unit-Consistent Biomedical Mathematical Reasoning,Mrinal Yalageri; Aarav Sinha,,,ai4math2026.txt
+3,2026,paper,The Agentic Researcher: A Practical Guide to AI-Assisted Research in Mathematics and Machine Learning,Max Zimmer; Nico Pelleriti; Christophe Roux; Sebastian Pokutta,,,ai4math2026.txt
+3,2026,paper,No LLM Aced Yu Tsumura's 554th Problem,Simon Frieder; William Hart; Leonhard Hasler,,,ai4math2026.txt
+3,2026,paper,AI-Assisted Discovery of a Polynomial Lyapunov Potential for the Antiferromagnetic Potts Model,Chendong Song; Zijie Zhou; Chenlin Gu,,,ai4math2026.txt
+3,2026,paper,ASyMOB: Algebraic Symbolic Mathematical Operations Benchmark,Michael Shalyt; Rotem Elimelech; Ido Kaminer,,,ai4math2026.txt
+3,2026,paper,Towards Automated Causal Effect Estimation with Self-Evolving AI,Can Wang; Hongyu Zhao; Yiqun Chen,,,ai4math2026.txt
+3,2026,paper,SHAPE of Chain-of-Thought in Math Reasoning,Jonghyun Song; Sangjun Song; Minjae Oh; Haesung Pyun; SungSik Lee; Yohan Jo,,,ai4math2026.txt
+3,2026,paper,VOUCH for Mathematical Reasoning: Counterfactual Contracts Cure the Self-Verification Pathology,Abhay Bhandarkar; Vedanth Nanesha,,,ai4math2026.txt
+3,2026,paper,"AI Coding Benchmarks Need Proofs, Not Just Tests",Daneshvar Amrollahi; Mahyar Karimi; Brando Miranda; Leni Aniva; Chuyue Sun; Clark Barrett; Sanmi Koyejo,,,ai4math2026.txt
+3,2026,paper,Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision,Yinghui He; Simran Kaur; Adithya Bhaskar; Yongjin Yang; Jiarui Liu; Narutatsu Ri; Liam Fowl; Abhishek Panigrahi; Danqi Chen; Sanjeev Arora,,,ai4math2026.txt
+3,2026,paper,Are We Measuring Strategy or Phrasing? The Gap Between Surface- and Approach-Level Diversity in LLM Math Reasoning,Lee Sangmook; Minbeom Kim; Jeonghye Kim; Dohyung Kim; Sojeong Rhee; Kyomin Jung,,,ai4math2026.txt
+3,2026,paper,Skill-Synthesizer: Query-Aware Skill Synthesis for Scientific Reasoning,Jacob McCarran; Rajsuryan Singh; Carlos Arribalzaga Jové; Khaled Ahmed; Marco Del Tredici,,,ai4math2026.txt
+3,2026,paper,MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI,Bohan Lyu; Yucheng Yang; Siqiao Huang; Jiaru Zhang; Qixin Xu; Xinghan Li; Xinyang Han; Huaqing ZHANG; Yicheng Zhang; Runhan Huang; Kaicheng Yang; Zitao Chen; Wentao Guo; Junlin Yang; Xinyue Ai; Wenhao Chai; Yadi Cao; Ziran Yang; Kun Wang; Dapeng Jiang; Huan-ang Gao; Shange Tang; Chengshuai Shi; Simon Du; Max Simchowitz; Jiantao Jiao; Dawn Song; Chi Jin,,,ai4math2026.txt
+3,2026,paper,Prime Fourier Embeddings: A Principled Basis for Modular Arithmetic,Hyunsang Hwang; SuHyun Bae; Donghun Lee,,,ai4math2026.txt
+3,2026,paper,ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied Mathematics via a Knowledge-Based Multi-Agent System,Yutong He; Daibo Li; Guohong Li; Jiahe Geng; Zhengyang Huang; Can Ren; Kun Yuan; Zaiwen Wen,,,ai4math2026.txt
+3,2026,paper,"$\text{P}^4$Bench: Contamination-Proof, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",Enhan Zhao; Yuanrui Zhang; Zhang Zhang; Wei Wu; Di He,,,ai4math2026.txt
+3,2026,paper,Can A Base LLM Verify Its Own Math? A Pre-Registered Discriminator-Generator Asymmetry Test On AIME And Four Corrective Probes,Ethan Y Wang; Aayan Alwani,,,ai4math2026.txt
+3,2026,paper,Online Learnability of Chain-of-Thought Verifiers: Soundness and Completeness Trade-offs,Nina Balcan; Avrim Blum; Kiriaki Fragkia; Zhiyuan Li; Dravyansh Sharma,,,ai4math2026.txt
+3,2026,paper,Mapping Uncharted Symmetries: Machine Discovery in Combinatorics,Eugenio Cainelli; Lorenzo Luccioli; Alessandro Iraci; Michele D'Adderio; Giovanni Paolini,,,ai4math2026.txt
+3,2026,paper,QEDBENCH: Quantifying the Alignment Gap in Automated Evaluation of University-Level Mathematical Proofs,Santiago Gonzalez; Alireza Amiribavandpour; Peter Ye; Edward Zhang; Ruslans Aleksejevs; Todor Antić; Polina Baron; Sujeet Bhalerao; Shubhrajit Bhattacharya; Zachary Burton; John Byrne; Hyungjun Choi; Nujhat Ahmed Disha; Koppány I Encz; Yuchen Fang; Robert Joseph George; Ebrahim Ghorbani; Alan Goldfarb; Jing Guo; Meghal Gupta; Stefano Huber; Annika Kanckos; Minjung Kang; Hyun Jong Kim; Dino Lorenzini; Levi Lorenzo; Tianyi Mao; Giovanni Marzenta; Ariane Masuda; Lukas Mauth; Ana Mickovic; Andrés Miniguano-Trujillo; Antoine Moulin; Wenqi Ni; Tomos Parry; Kevin Ren; Hossein Roodbarani; Mathieu Rundström; Manjil Saikia; Detchat Samart; Rebecca Steiner; Connor Stewart; Dhara Thakkar; Jeffrey Tse; Vasiliki Velona; Yunhai Xiang; Sibel Yalçın; Jun Yan; Ji Zeng; Arman Cohan; Quanquan Liu,,,ai4math2026.txt
+3,2026,paper,Quokka: Accelerating Program Verification with LLMs via Invariant Synthesis,Anjiang Wei; Tianran Sun; Tarun Suresh; Haoze Wu; Ke Wang; Alex Aiken,,,ai4math2026.txt
+3,2026,paper,Beyond Direct Gains: Matched Controls for Evaluating Concept Scaffolds,Jiangshan He; Song Dai; Xiaolong Qiao; Jungang Li; Yibo Yan; Xuming Hu,,,ai4math2026.txt
+3,2026,paper,Mitigating Perceptual Judgment Bias in Multimodal LLM-as-a-Judge for Mathematical and Scientific Reasoning Evaluation,Seojeong Park; Jiho Choi; Junyong Kang; Seonho Lee; Jaeyo Shin; Hyunjung Shim,,,ai4math2026.txt
+3,2026,paper,Escher-Loop: Mutual Evolution by Closed-Loop Self-Referential Optimization,Ziyang Liu; Xinyan Guo; Xuchen Wei; Han Hao; Liu Yang,,,ai4math2026.txt
+3,2026,session,Talks and panels,,,,ai4math2026.txt
+3,2026,talk,Numina-Lean-Agent: From Single Model to Agent,Junqi Liu,Talks and panels,,ai4math2026.txt
+3,2026,talk,Machine-Checked Mathematics in the Age of AI,Leonardo de Moura,Talks and panels,,ai4math2026.txt
+3,2026,talk,Physics of Learning: The Least Action Principle of Modern Machine Learning,Siyuan Guo,Talks and panels,,ai4math2026.txt
+3,2026,talk,PRISM: Structured Decomposition for Multimodal Physics and Mathematical Reasoning,Purna Chandra Sekhar Vakudavathu,Talks and panels,,ai4math2026.txt
+3,2026,talk,Confidence and Correctness Are Indistinguishable to a Prompted Model on Multimodal Geometry,Vipra Bindal,Talks and panels,,ai4math2026.txt
+3,2026,talk,Agentic Numeric Optimization for Nutrition Planning,Kritik Soman,Talks and panels,,ai4math2026.txt
+3,2026,talk,"When LLMs Solve ODEs: Failure Modes, Conservation Blind Spots, and Ground-Truth-Free Auditing",Ahmad A. Rushdi,Talks and panels,,ai4math2026.txt
+3,2026,talk,Inference-Time Diversity in RL-Trained Lean Theorem Provers: A Diagnostic Study,Zachary Burton,Talks and panels,,ai4math2026.txt
+3,2026,talk,On Compositional Learning Behaviours in Formal Mathematics,Kevin Y. Denamganaï,Talks and panels,,ai4math2026.txt
+3,2026,talk,Which Regular Languages Admit Provably Correct RNN Implementations? A Lattice-Theoretic Characterisation via Forward-Invariant Sets,Zacharie Bugaud,Talks and panels,,ai4math2026.txt
+3,2026,talk,Typed Inference Dynamics: Auditable State Transitions for Mathematical Reasoning,Behnood Mashayekhi,Talks and panels,,ai4math2026.txt
+3,2026,talk,Learning Verifiable Mathematical Laws for Scientific Agents via Graph-Hamiltonian World Models,Hrishi Sunder,Talks and panels,,ai4math2026.txt
+3,2026,talk,"Counts Converge, Spacings Do Not: A Two-Level Decomposition of Hardy-Littlewood Deviations in Twin Prime Residue Classes",Wenhao Lu,Talks and panels,,ai4math2026.txt
+3,2026,talk,Talk,Robert Sneiderman,Talks and panels,,ai4math2026.txt
+3,2026,talk,Topological Control of Optimization Dynamics on Evolving Manifolds,Xingrui Gu,Talks and panels,,ai4math2026.txt
+3,2026,talk,Differentiable Algebra Discovery Accelerates Grokking via a Non-Fourier Mechanism,Bryan Cheng,Talks and panels,,ai4math2026.txt
+3,2026,talk,Sheaf-Guarded Updates: Streaming Structural Verification for Evolving Agent State,Jason Volk,Talks and panels,,ai4math2026.txt
+3,2026,talk,Toward Unified Evaluation of Mathematical AI: A Survey and Framework,Nishitha A,Talks and panels,,ai4math2026.txt
+3,2026,talk,Recurrence: An Evolving Research-State Copilot for Mathematics,Jun Li,Talks and panels,,ai4math2026.txt
+3,2026,talk,"Scientific CI/CD for Self-Modifying Discovery Agents: Statistical Gödel Gates, Capacity Budgets, and Domain Verifiers",David Scott Lewis,Talks and panels,,ai4math2026.txt
+3,2026,talk,Efficient Ranking of Mathematical Reasoning Chains via Calibrated Interpolation Sort,Rohan K Dalal,Talks and panels,,ai4math2026.txt
+3,2026,talk,Reasoning as a Dynamical System: Online Monitoring of LLMs with Particle Filters,Mohammed Abbas,Talks and panels,,ai4math2026.txt
+3,2026,talk,CSLib: Towards a Lean Computer Science Library,Sorrachai Yingchareonthawornchai,Talks and panels,,ai4math2026.txt
+3,2026,talk,Toward Bridging the Informal-Formal Gap,Yinya Huang,Talks and panels,,ai4math2026.txt
+3,2026,talk,"Model Diversity for Theorem Proving, Lemma Conjecturing, and Algorithmic Reasoning",Emily First,Talks and panels,,ai4math2026.txt
+3,2026,talk,Seed Prover: Scaling Reinforcement Learning for Formal Math Reasoning,Zheng Yuan,Talks and panels,,ai4math2026.txt
+3,2026,talk,Token-Level Verification under Controlled Evaluation: Protocol Sensitivity Shapes Apparent Performance,Yuhan Chi,Talks and panels,,ai4math2026.txt
+3,2026,talk,Formal-AVS: a Lean benchmark for anytime-valid confidence-sequence theorem proving,Aidan Yang,Talks and panels,,ai4math2026.txt
+3,2026,talk,Machine-checked refutation of a convergence theorem in dopamine-dependent credit assignment with Kairos,Aidan Yang,Talks and panels,,ai4math2026.txt
+3,2026,talk,Axiom-Audited Trustworthy Formalization of Game-Theoretic Commitment in Lean,Jan Ondras,Talks and panels,,ai4math2026.txt
+3,2026,talk,Machine-Checked Finite Differential Privacy in Lean,Bright Liu,Talks and panels,,ai4math2026.txt
+3,2026,talk,A Complete Lean Formalization of a TCS Proving Benchmark,José L Delgado,Talks and panels,,ai4math2026.txt
+3,2026,talk,Learning-Guided Flip-Graph Search for Low-Rank Polynomial Multiplication,Dharunish Yugeswardeenoo,Talks and panels,,ai4math2026.txt
+3,2026,talk,What Helps Agentic Lean Provers? A Trace-Level Attribution Study,Pawan Sasanka Ammanamanchi,Talks and panels,,ai4math2026.txt
+3,2026,talk,"The Self-Verification Cliff: Generation Outpaces Self-Selection in Frontier LLMs, and It Widens With Capability",Arihant Jain,Talks and panels,,ai4math2026.txt
+3,2026,session,Organizers,,,,ai4math2026.txt
+3,2026,talk,Organizing committee,Haocheng Wang (organizer); Kun Xiang (organizer); Zhizhen Qin (organizer); Zhijiang Guo (organizer),Organizers,,ai4math2026.txt

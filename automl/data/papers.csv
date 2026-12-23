@@ -1,0 +1,99 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Adapting Multicomponent Predictive Systems using Hybrid Adaptation Strategies with Auto-WEKA in Process Industry,Manuel Martin Salvador; Marcin Budka; Bogdan Gabrys,,,automl2016.txt
+1,2016,paper,Towards Automatically-Tuned Neural Networks,Hector Mendoza; Aaron Klein; Matthias Feurer; Jost Tobias Springenberg; Frank Hutter,,,automl2016.txt
+1,2016,paper,Effect of Incomplete Meta-dataset on Average Ranking Method,Salisu Mamman Abdulrahman; Pavel Brazdil,,,automl2016.txt
+1,2016,paper,Bayesian optimization for automated model selection,Gustavo Malkomes; Chip Schaff; Roman Garnett,,,automl2016.txt
+1,2016,paper,Scalable Structure Discovery in Regression using Gaussian Processes,Hyunjik Kim; Yee Whye Teh,,,automl2016.txt
+1,2016,paper,Parameter-Free Convex Learning through Coin Betting,Francesco Orabona; Dávid Pál,,,automl2016.txt
+1,2016,paper,TPOT: A Tree-based Pipeline Optimization Tool for Automating Machine Learning,Randal S. Olson; Jason H. Moore,,,automl2016.txt
+1,2016,paper,A Strategy for Ranking Optimization Methods using Multiple Criteria,Ian Dewancker; Michael McCourt; Scott Clark; Patrick Hayes; Alexandra Johnson; George Ke,,,automl2016.txt
+1,2016,paper,A brief Review of the ChaLearn AutoML Challenge: Any-time Any-dataset Learning without Human Intervention,Isabelle Guyon; Imad Chaabane; Hugo Jair Escalante; Sergio Escalera; Damir Jajetic; James Robert Lloyd; Núria Macià; Bisakha Ray; Lukasz Romaszko; Michèle Sebag; Alexander R. Statnikov; Sébastien Treguer; Evelyne Viegas,,,automl2016.txt
+1,2016,session,Organizers,,,,automl2016.txt
+1,2016,talk,Organizing committee,Frank Hutter (organizer); Lars Kotthoff (organizer); Joaquin Vanschoren (organizer),Organizers,,automl2016.txt
+2,2017,session,Organizers,,,,automl2017.txt
+2,2017,talk,Organizing committee,Joaquin Vanschoren (organizer); Roman Garnett (organizer),Organizers,,automl2017.txt
+3,2019,paper,Transfer NAS: Knowledge Transfer between Search Spaces with Transformer Agents,Zalán Borsos; Andrey Khorlin; Andrea Gesmundo,,,automl2019.txt
+3,2019,paper,Random Search and Reproducibility for Neural Architecture Search,Liam Li; Ameet Talwalkar,,,automl2019.txt
+3,2019,session,Talks and panels,,,,automl2019.txt
+3,2019,invited,"Lessons Learned from Helping 200,000 non-ML experts use ML",Rachel Thomas,Talks and panels,,automl2019.txt
+3,2019,invited,An Overview of Google's Work on AutoML and Future Directions,Jeff Dean,Talks and panels,,automl2019.txt
+3,2019,invited,Towards Semi-Automated Machine Learning,Charles Sutton,Talks and panels,,automl2019.txt
+3,2019,session,Organizers,,,,automl2019.txt
+3,2019,talk,Organizing committee,Frank Hutter (organizer); Joaquin Vanschoren (organizer); Katharina Eggensperger (organizer); Matthias Feurer (organizer),Organizers,,automl2019.txt
+4,2020,paper,Provably Efficient Online Hyperparameter Optimization with Population-Based Bandits,Jack Parker-Holder; Vu Nguyen; Stephen Roberts,,,automl2020.txt
+4,2020,paper,1.5 Regression Networks for Meta-Learning Few-Shot Classification,Arnout Devos; Matthias Grossglauser,,,automl2020.txt
+4,2020,paper,1.6 Mining Documentation to Extract Hyperparameter Schemas,Guillaume Baudart; Peter D. Kirchner; Martin Hirzel; Kiran Kate,,,automl2020.txt
+4,2020,paper,Stabilizing Bi-Level Hyperparameter Optimization using Moreau-Yosida Regularization,Sauptik Dhar; Unmesh Kurup; Mohak Shah,,,automl2020.txt
+4,2020,paper,Solving Constrained CASH Problems with ADMM,Parikshit Ram; Sijia Liu,,,automl2020.txt
+4,2020,paper,A Study on Encodings for Neural Architecture Search,Colin White; Willie Neiswanger; Sam Nolen; Yash Savani,,,automl2020.txt
+4,2020,paper,Multi-fidelity zero-shot HPO,Fela Winkelmolen; Nikita Ivkin; Hüseyin Furkan Bozkurt; Zohar Karnin,,,automl2020.txt
+4,2020,paper,Toward Synergism in Macro Action Ensembles,Kuan-Yu Chang; Zhang-Wei Hong; Chun-Yi Lee,,,automl2020.txt
+4,2020,paper,Self-Supervised Prototypical Transfer Learning for Few-Shot Classification,Carlos Medina; Arnout Devos; Matthias Grossglauser,,,automl2020.txt
+4,2020,paper,Learning to Prune Deep Neural Networks via Reinforcement Learning,Manas Gupta; Siddharth Aravindan; Aleksandra Kalisz; Vijay Chandrasekhar; Jie Lin,,,automl2020.txt
+4,2020,paper,2.8 Meta-SAC: Auto-tune the Entropy Temperature of Soft Actor-Critic via Metagradient,Yufei Wang; Tianwei Ni,,,automl2020.txt
+4,2020,paper,Uncertainty aware Search framework for Multi-Objective Bayesian Optimization with Constraints,Syrine Belakaria; Aryan Deshwal; Janardhan Rao Doppa,,,automl2020.txt
+4,2020,paper,Task-Agnostic Amortized Inference of Gaussian Process Hyperparameters,Sulin Liu; Xingyuan Sun; Peter J. Ramadge; Ryan P. Adams,,,automl2020.txt
+4,2020,paper,On Evaluation of AutoML Systems,Sujen Shah; Mitar Milutinovic,,,automl2020.txt
+4,2020,paper,RicciNets: Curvature-guided Pruning of High-performance Neural Networks Using Ricci Flow,Samuel Glass; Simeon E. Spasov; Pietro Liò,,,automl2020.txt
+4,2020,session,Talks and panels,,,,automl2020.txt
+4,2020,talk,Open Challenges for Automated Machine Learning: Solving Intellectual Debt with Auto AI,Neil Lawrence,Talks and panels,,automl2020.txt
+4,2020,talk,1.1 MTL2L: A Context Aware Neural Optimiser,Nicholas Kuo,Talks and panels,,automl2020.txt
+4,2020,talk,1.2 AutoGluon-Tabular: Robust and Accurate AutoML for Structured Data,Jonas Mueller,Talks and panels,,automl2020.txt
+4,2020,talk,1.3 Cost-Aware Bayesian Optimization,Eric Lee,Talks and panels,,automl2020.txt
+4,2020,talk,1.4 Multi-Source Unsupervised Hyperparameter Optimization,Masahiro Nomura,Talks and panels,,automl2020.txt
+4,2020,talk,1.7 Tiny Video Networks: Architecture Search for Efficient Video Models,AJ Piergiovanni,Talks and panels,,automl2020.txt
+4,2020,talk,1.8 Solving Heterogeneous AutoML Problems with AutoGOAL,Suilan Estévez Velarde,Talks and panels,,automl2020.txt
+4,2020,talk,1.9 Bayesian optimization for Iterative Learning,Vu Nguyen,Talks and panels,,automl2020.txt
+4,2020,talk,Weighted Meta-Learning,Diana Cai,Talks and panels,,automl2020.txt
+4,2020,talk,Analysis of Imbalance Strategies Recommendation using a Meta-Learning Approach,Afonso José Costa,Talks and panels,,automl2020.txt
+4,2020,talk,W-EDGE: Weight Updating in Directed Graph Ensembles to improve Classification,Xavier Fontes,Talks and panels,,automl2020.txt
+4,2020,talk,Bayesian Optimization with Fairness Constraints,Valerio Perrone,Talks and panels,,automl2020.txt
+4,2020,talk,Automated ML and its transformative impact on medicine and healthcare,Mihaela van der Schaar,Talks and panels,,automl2020.txt
+4,2020,talk,How far are we from true AutoML: reflection from winning solutions and results of AutoDL challenge,Zhengying Liu,Talks and panels,,automl2020.txt
+4,2020,talk,2.1 Federated Meta-Learning: Democratizing Algorithm Selection Across Disciplines and Software Libraries,Joeran Beel,Talks and panels,,automl2020.txt
+4,2020,talk,2.2 Towards Algorithm-Agnostic Uncertainty Estimation: Predicting Classification Error in an Automated Machine Learning Setting,Matthias König,Talks and panels,,automl2020.txt
+4,2020,talk,2.4 Local Search is State of the Art for Neural Architecture Search Benchmarks,Colin White,Talks and panels,,automl2020.txt
+4,2020,talk,2.5 Geometric Dataset Distances via Optimal Transport,David Alvarez-Melis,Talks and panels,,automl2020.txt
+4,2020,talk,2.3 Collecting Empirical Data About Hyperparameters for Data Driven AutoML,Martin Binder,Talks and panels,,automl2020.txt
+4,2020,talk,2.6 Meta-Learning for Recalibration of EMG-Based Upper Limb Prostheses,Krsto Proroković,Talks and panels,,automl2020.txt
+4,2020,talk,2.7 A Simple Setting for Understanding Neural Architecture Search with Weight-Sharing,Mikhail Khodak,Talks and panels,,automl2020.txt
+4,2020,talk,2.9 ‘Algorithm-Performance Personas’ for Siamese Meta-Learning and Automated Algorithm Selection,Joeran Beel,Talks and panels,,automl2020.txt
+4,2020,talk,"Bayesian Optimization for real-time, automatic design of face stimuli in human-centred research",Pedro F da Costa,Talks and panels,,automl2020.txt
+4,2020,talk,H2O AutoML: Scalable Automatic Machine Learning,Erin LeDell,Talks and panels,,automl2020.txt
+4,2020,talk,AutoGluon and Distillation,Alex Smola,Talks and panels,,automl2020.txt
+4,2020,panel,Panel discussion,Neil Lawrence; Mihaela van der Schaar; Alex Smola; Valerio Perrone; Jack Parker-Holder; Zhengying Liu,Talks and panels,,automl2020.txt
+4,2020,session,Organizers,,,,automl2020.txt
+4,2020,talk,Organizing committee,Frank Hutter (organizer); Joaquin Vanschoren (organizer); Marius Lindauer (organizer); Charles Weill (organizer); Katharina Eggensperger (organizer); Matthias Feurer (organizer),Organizers,,automl2020.txt
+5,2021,paper,A resource-efficient method for repeated HPO and NAS problems,Giovanni Zappella; David Salinas; Cédric Archambeau,,,automl2021.txt
+5,2021,paper,Latency-Aware Neural Architecture Search with Multi-Objective Bayesian Optimization,David Eriksson; Pierce I-Jen Chuang; Samuel Daulton; Peng Xia; Akshat Shrivastava; Arun Babu; Shicong Zhao; Ahmed Aly; Ganesh Venkatesh; Maximilian Balandat,,,automl2021.txt
+5,2021,paper,Bandit Limited Discrepancy Search and Application to Machine Learning Pipeline Optimization,Akihiro Kishimoto; Djallel Bouneffouf; Radu Marinescu; Parikshit Ram; Ambrish Rawat; Martin Wistuba; Paulito P. Palmes; Adi Botea,,,automl2021.txt
+5,2021,paper,Bag of Baselines for Multi-objective Joint Neural Architecture Search and Hyperparameter Optimization,Thomas Elsken; Difan Deng,,,automl2021.txt
+5,2021,paper,Towards Explaining Hyperparameter Optimization via Partial Dependence Plots,Julia Moosbauer; Julia Herbinger,,,automl2021.txt
+5,2021,paper,Mutation is all you need,Lennart Schneider; Florian Pfisterer; Martin Binder; Bernd Bischl,,,automl2021.txt
+5,2021,paper,Automated Discovery of Adaptive Attacks on Adversarial Defenses,Chengyuan Yao; Pavol Bielik; Petar Tsankov; Martin T. Vechev,,,automl2021.txt
+5,2021,paper,LRTuner: A Learning Rate Tuner for Deep Neural Networks,Nikhil Iyer; V. Thejas; Nipun Kwatra; Ramachandran Ramjee; Muthian Sivathanu,,,automl2021.txt
+5,2021,paper,PonderNet: Learning to Ponder,Andrea Banino; Jan Balaguer; Charles Blundell,,,automl2021.txt
+5,2021,paper,Neural Fixed-Point Acceleration for Convex Optimization,Shobha Venkataraman; Brandon Amos,,,automl2021.txt
+5,2021,paper,Tabular Data: Deep Learning is Not All You Need,Ravid Shwartz-Ziv; Amitai Armon,,,automl2021.txt
+5,2021,paper,Automated Learning Rate Scheduler for Large-batch Training,Chiheon Kim; Saehoon Kim; Jongmin Kim; Donghoon Lee; Sungwoong Kim,,,automl2021.txt
+5,2021,session,Talks and panels,,,,automl2021.txt
+5,2021,invited,Towards hands-free AutoML,Matthias Feurer,Talks and panels,,automl2021.txt
+5,2021,invited,Automated Parameter Optimization for Integer Programming,Ellen Vitercik,Talks and panels,,automl2021.txt
+5,2021,invited,"Bias, Controlling Bias, and AutoML",Kim Montgomery,Talks and panels,,automl2021.txt
+5,2021,invited,Encoding is an Important Design Decision in Neural Architecture Search,Mi Zhang,Talks and panels,,automl2021.txt
+5,2021,talk,GPy-ABCD: A Configurable Automatic Bayesian Covariance Discovery Implementation,Thomas Fletcher,Talks and panels,,automl2021.txt
+5,2021,talk,Towards Model Selection using Learning Curve Cross-Validation,Jan N. van Rijn,Talks and panels,,automl2021.txt
+5,2021,talk,Dynamic Pruning of a Neural Network via Gradient Signal-to-Noise Ratio,Julien Siems,Talks and panels,,automl2021.txt
+5,2021,talk,AutoML Adoption in ML Software,Koen van der Blom,Talks and panels,,automl2021.txt
+5,2021,talk,Leveraging Theoretical Tradeoffs in Hyperparameter Selection for Improved Empirical Performance,Parikshit Ram,Talks and panels,,automl2021.txt
+5,2021,talk,Meta Learning the Step Size in Policy Gradient Methods,Luca Sabbioni,Talks and panels,,automl2021.txt
+5,2021,talk,Discovering Weight Initializers with Meta Learning,Dmitry Baranchuk,Talks and panels,,automl2021.txt
+5,2021,talk,Multimodal AutoML on Structured Tables with Text Fields,Jonas Mueller,Talks and panels,,automl2021.txt
+5,2021,talk,Sequential Automated Machine Learning: Bandits-driven Exploration using a Collaborative Filtering Representation,Maxime Heuillet,Talks and panels,,automl2021.txt
+5,2021,talk,Replacing the Ex-Def Baseline in AutoML by Naive AutoML,Felix Mohr,Talks and panels,,automl2021.txt
+5,2021,talk,Ranking Architectures by their Feature Extraction Capabilities,Debadeepta Dey,Talks and panels,,automl2021.txt
+5,2021,talk,Incorporating domain knowledge into neural-guided search via in situ priors and constraints,Mikel Landajuela Larma,Talks and panels,,automl2021.txt
+5,2021,talk,Adaptation-Agnostic Meta-Training,Jiaxin Chen,Talks and panels,,automl2021.txt
+5,2021,talk,On-the-fly learning of adaptive strategies with bandit algorithms,Rashid Bakirov,Talks and panels,,automl2021.txt
+5,2021,session,Organizers,,,,automl2021.txt
+5,2021,talk,Organizing committee,Gresa Shala (organizer); Frank Hutter (organizer); Joaquin Vanschoren (organizer); Marius Lindauer (organizer); Katharina Eggensperger (organizer); Colin White (organizer); Erin LeDell (organizer),Organizers,,automl2021.txt

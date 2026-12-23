@@ -1,0 +1,15 @@
+# ML4GH 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5728 (read 2026-12-23)
+Prediction of neonatal mortality in Sub-Saharan African countries using data-level linkage of multiple surveys | Girmaw Abebe Tadesse {Girmaw Abebe Tadesse Dblpbicxigfg}; Celia Cintas {Celia Cintas Dblpbjjxdjgb}; Skyler Speakman {Skyler Speakman Dblpbeaxjejc}; Komminist Weldemariam {Komminist Weldemariam Dblpgbxfcea}
+Automatic semantic segmentation for prediction of tuberculosis using lens-free microscopy images | Dennis Núñez Fernández {Dennis Núñez Fernández Dblpcbexcdjh}; Lamberto Ballan {Lamberto Ballan Dblpcexbcjh}; Gabriel Jiménez-Avalos {Gabriel Jiménez-Avalos Dblpchaxcich}; Jorge Coronel {Jorge Coronel Dblpchaxdbfa}; Mirko Zimic {Mirko Zimic Dblpdexjgja}
+@session Talks and panels |
+@talk Intended Use: A human-centered approach to developing ML applications for clinical practice | Stephanie Kuku
+@talk AI-augmented genomic pathogen surveillance - promises and pitfalls | Nicole Wheeler {Nicole Wheeler Dblpdjixdjjb}
+@talk An Unsupervised Learning Approach to Mitigate the Risk of Polio Recurrence in India | Tushar Goswamy {Tushar Goswamy Dblpcgjxeihh}
+@talk Anonymous Survey System and Methodology to Enable COVID-19 Surveillance | Natalie Davidson
+@talk Machine Learning and Epidemiology | Elaine Nsoesie {Elaine Nsoesie Dblpbeexgcdi}
+@talk The Million Death Study and Systems for the Early Detection and Prevention of Infant Mortality in India | Prabhat Jha {Prabhat Jha Dblpbffxddbi}
+@talk Using Machine Learning to Analyze and Provide Real-Time Access to all Published Clinical Trial Reports | Iain Marshall
+@talk Kernel-based antimicrobial resistance prediction from MALDI-TOF mass spectra | Caroline Weis {Caroline Weis Dblpchhxbahh}
+@session Organizers |
+@talk Organizing committee | Danielle Belgrave {Danielle Belgrave Dblpcbdxbgih} [organizer]; Stephanie Hyland {Stephanie Hyland Dblpbhaxaacc} [organizer]; Charles Onu [organizer]; Nicholas Furnham {Nicholas Furnham Dblpgixjedi} [organizer]; Ernest Mwebaze {Ernest Mwebaze Dblpcdxicjh} [organizer]; Neil Lawrence {Neil Lawrence Dblplxneildlawrence} [organizer]

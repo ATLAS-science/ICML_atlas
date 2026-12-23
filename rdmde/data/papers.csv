@@ -1,0 +1,48 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Combining Counterfactuals With Shapley Values To Explain Image Models,Aditya Lahiri; Kamran Alipour; Ehsan Adeli; Babak Salimi,,,rdmde2022.txt
+1,2022,paper,Perspectives on Incorporating Expert Feedback into Model Updates,Valerie Chen; Umang Bhatt; Hoda Heidari; Adrian Weller; Ameet Talwalkar,,,rdmde2022.txt
+1,2022,paper,Individually Fair Learning with One-Sided Feedback,Yahav Bechavod; Aaron Roth,,,rdmde2022.txt
+1,2022,paper,Robust Reinforcement Learning with Distributional Risk-averse formulation,Pierre Clavier; Stephanie Allassonniere; Erwann LE PENNEC,,,rdmde2022.txt
+1,2022,paper,Optimal Dynamic Regret in LQR Control,Dheeraj Baby; Yu-Xiang Wang,,,rdmde2022.txt
+1,2022,paper,Optimal Rates of (Locally) Differentially Private Heavy-tailed Multi-Armed Bandits,Yulian Wu; Youming Tao; Peng Zhao; Di Wang,,,rdmde2022.txt
+1,2022,paper,RISE: Robust Individualized Decision Learning with Sensitive Variables,Xiaoqing Tan; Zhengling Qi; Christopher Seymour; Lu Tang,,,rdmde2022.txt
+1,2022,paper,Adversarial Cheap Talk,Christopher Lu; Timon Willi; Alistair Letcher; Jakob Foerster,,,rdmde2022.txt
+1,2022,paper,Acting Optimistically in Choosing Safe Actions,Tianrui Chen; Aditya Gangrade; Venkatesh Saligrama,,,rdmde2022.txt
+1,2022,paper,Dynamic Positive Reinforcement For Long-Term Fairness,Bhagyashree Puranik; Upamanyu Madhow; Ramtin Pedarsani,,,rdmde2022.txt
+1,2022,paper,An Investigation into the Open World Survival Game Crafter,Aleksandar Stanic; Yujin Tang; David Ha; Jürgen Schmidhuber,,,rdmde2022.txt
+1,2022,paper,Equity and Equality in Fair Federated Learning,Hamid Mozaffari; Amir Houmansadr,,,rdmde2022.txt
+1,2022,paper,Certifiably Robust Multi-Agent Reinforcement Learning against Adversarial Communication,Yanchao Sun; Ruijie Zheng; Parisa Hassanzadeh; Yongyuan Liang; Soheil Feizi; Sumitra Ganesh; Furong Huang,,,rdmde2022.txt
+1,2022,paper,Prisoners of Their Own Devices: How Models Induce Data Bias in Performative Prediction,José Maria Pombal; Pedro Saleiro; Mario Figueiredo; Pedro Bizarro,,,rdmde2022.txt
+1,2022,paper,A Decision Metric for the Use of a Deep Reinforcement Learning Policy,Christina Selby; Edward Staley,,,rdmde2022.txt
+1,2022,paper,Safe and Robust Experience Sharing for Deterministic Policy Gradient Algorithms,Baturay Sağlam; Dogan Can Cicek; Furkan Burak Mutlu; Suleyman Kozat,,,rdmde2022.txt
+1,2022,paper,Planning to Fairly Allocate: Probabilistic Fairness in the Restless Bandit Setting,Christine Herlihy; Aviva Prins; Aravind Srinivasan; John P Dickerson,,,rdmde2022.txt
+1,2022,paper,Exposing Algorithmic Bias through Inverse Design,Carmen Mazijn; Carina Prunkl; Andres Algaba; Jan Danckaert; Vincent Ginis,,,rdmde2022.txt
+1,2022,paper,Reward Reports for Reinforcement Learning,Thomas Krendl Gilbert; Sarah Dean; Nathan Lambert; Tom Zick; Aaron Snoswell,,,rdmde2022.txt
+1,2022,paper,Rashomon Capacity: Measuring Predictive Multiplicity in Probabilistic Classification,Hsiang Hsu; Flavio Calmon,,,rdmde2022.txt
+1,2022,paper,Counterfactual Metrics for Auditing Black-Box Recommender Systems for Ethical Concerns,Nil-Jana Akpinar; Liu Leqi; Dylan Hadfield-Menell; Zachary Lipton,,,rdmde2022.txt
+1,2022,paper,Adaptive Data Debiasing Through Bounded Exploration,Yifan Yang; Yang Liu; Parinaz Naghizadeh,,,rdmde2022.txt
+1,2022,paper,Fairness Over Utilities Via Multi-Objective Rewards,Jack Blandin; Ian Kash,,,rdmde2022.txt
+1,2022,paper,Defining and Characterizing Reward Gaming,Joar Skalse; Nikolaus Howe; Dmitrii Krasheninnikov; David Krueger,,,rdmde2022.txt
+1,2022,paper,End-to-end Auditing of Decision Pipelines,Benjamin Laufer; Emma Pierson; Nikhil Garg,,,rdmde2022.txt
+1,2022,paper,Efficient Adversarial Training without Attacking: Worst-Case-Aware Robust Reinforcement Learning,Yongyuan Liang; Yanchao Sun; Ruijie Zheng; Furong Huang,,,rdmde2022.txt
+1,2022,paper,Engineering a Safer Recommender System,Liu Leqi; Sarah Dean,,,rdmde2022.txt
+1,2022,paper,RiskyZoo: A Library for Risk-Sensitive Supervised Learning,William Wong; Audrey Huang; Liu Leqi; Kamyar Azizzadenesheli; Zachary Lipton,,,rdmde2022.txt
+1,2022,paper,Open Problems in (Un)fairness of the Retail Food Safety Inspection Process,Tanya Berger-Wolf; Allison Howell; Chris Kanich; Ian Kash; Barbara Kowalcyk; Gina Nicholson Kramer; Andrew Perrault; Shubham Singh,,,rdmde2022.txt
+1,2022,paper,Talk,Xin Zeng; Jiayu Yao; Finale Doshi-Velez; Weiwei Pan,,,rdmde2022.txt
+1,2022,paper,Success of Uncertainty-Aware Deep Models Depends on Data Manifold Geometry,Mark Penrod; Harrison Termotto; Varshini Reddy; Jiayu Yao; Finale Doshi-Velez; Weiwei Pan,,,rdmde2022.txt
+1,2022,paper,Long Term Fairness for Minority Groups via Performative Distributionally Robust Optimization,Liam Peet-Pare; Alona Fyshe; Nidhi Hegde,,,rdmde2022.txt
+1,2022,paper,A Game-Theoretic Perspective on Trust in Recommendation,Sarah Cen; Andrew Ilyas; Aleksander Madry,,,rdmde2022.txt
+1,2022,paper,Optimizing Personalized Assortment Decisions in the Presence of Platform Disengagement,Mika Sumida; Angela Zhou,,,rdmde2022.txt
+1,2022,paper,Machine Learning Explainability & Fairness: Insights from Consumer Lending,Sormeh Yazdi; Laura Blattner; Duncan McElfresh; P-R Stark; Jann Spiess; Georgy Kalashnov,,,rdmde2022.txt
+1,2022,paper,Policy Fairness in Sequential Allocations under Bias Dynamics,Meirav Segal; Anne-Marie George; Christos Dimitrakakis,,,rdmde2022.txt
+1,2022,paper,"A law of adversarial risk, interpolation, and label noise",Daniel Paleka; Amartya Sanyal,,,rdmde2022.txt
+1,2022,paper,The Backfire Effects of Fairness Constraints,Yi Sun; Alfredo Cuesta Infante; Kalyan Veeramachaneni,,,rdmde2022.txt
+1,2022,paper,Beyond Adult and COMPAS: Fairness in Multi-Class Prediction,Wael Alghamdi; Hsiang Hsu; Haewon Jeong; Hao Wang; Peter Winston Michalak; Shahab Asoodeh; Flavio Calmon,,,rdmde2022.txt
+1,2022,session,Talks and panels,,,,rdmde2022.txt
+1,2022,talk,Responsible Decision-Making in Batch RL Settings,Finale Doshi-Velez,Talks and panels,,rdmde2022.txt
+1,2022,talk,Robust Multivalid Uncertainty Quantification,Aaron Roth,Talks and panels,,rdmde2022.txt
+1,2022,talk,Dimension Reduction Tools and Their Use in Responsible Data Understanding in Dynamic Environments,Cynthia Rudin,Talks and panels,,rdmde2022.txt
+1,2022,talk,Modeling Recommender Ecosystems - Some Considerations,Craig Boutilier,Talks and panels,,rdmde2022.txt
+1,2022,talk,LPI: Learned Positional Invariances for Transfer of Task Structure and Zero-shot Planning,Tamas Madarasz,Talks and panels,,rdmde2022.txt
+1,2022,session,Organizers,,,,rdmde2022.txt
+1,2022,talk,Organizing committee,Virginie Do (organizer); Thorsten Joachims (organizer); Alessandro Lazaric (organizer); Joelle Pineau (organizer); Matteo Pirotta (organizer); Harsh Satija (organizer); Nicolas Usunier (organizer),Organizers,,rdmde2022.txt

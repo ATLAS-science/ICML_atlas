@@ -1,0 +1,17 @@
+# Generalization in DL 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3502 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+A Meta-Analysis of Overfitting in Machine Learning | Rebecca Roelofs {Rebecca Roelofs Dblpbefxccce}; Vaishaal Shankar {Vaishaal Shankar Dblpbfjxdgci}; Benjamin Recht {Benjamin Recht Dblprxbenrecht}; Sara Fridovich-Keil {Sara Fridovich-Keil Dblpcdgxhacd}; Moritz Hardt {Moritz Hardt Dblpcgxegid}; John Miller {John Miller Dblphaxegagyb}; Ludwig Schmidt {Ludwig Schmidt Dblpbebxchca}
+Uniform convergence may be unable to explain generalization in deep learning | Vaishnavh Nagarajan {Vaishnavh Nagarajan Dblpbgbxaahj}; J. Zico Kolter {J. Zico Kolter Dblpghxcfcg}
+Towards Task and Architecture-Independent Generalization Gap Predictors | Scott Yak {Scott Yak Dblpcebxfehc}; Javier Gonzalvo {Javier Gonzalvo Dblpcdixacdg}; Hanna Mazzawi {Hanna Mazzawi Dblpiexfeib}
+Data-Dependent Sample Complexity of Deep Neural Networks via Lipschitz Augmentation | Colin Wei {Colin Wei Dblpbifxhjac}; Tengyu Ma {Tengyu Ma Dblpfexjagb}
+@session Talks and panels |
+@invited Progress on Nonvacuous Generalization Bounds | Dan Roy {Dan Roy Dblpcdcxjcjf}
+@invited Training for Generalization | Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+@invited Prediction, Learning, and Memory | Sham Kakade {Sham Kakade Dblpsxsmkakade}
+@invited A Hard Look at Generalization and its Theories | Mikhail Belkin {Mikhail Belkin Dblpebxcddh}
+@invited Are All Features Created Equal? | Aleksander Mądry {Aleksander Mądry Dblpghxcefe}
+@invited On the Foundations of Deep Learning: SGD, Overparametrization, and Generalization | Jason Lee
+@panel Panel discussion | Nati Srebro {Nati Srebro Dblpfaxdgdd}; Dan Roy {Dan Roy Dblpcdcxjcjf}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Mikhail Belkin {Mikhail Belkin Dblpebxcddh}; Aleksander Mądry {Aleksander Mądry Dblpghxcefe}; Jason Lee
+@session Organizers |
+@talk Organizing committee | Dilip Krishnan {Dilip Krishnan Dblpaixcdbg} [organizer]; Hossein Mobahi {Hossein Mobahi Dblpjexbeja} [organizer]; Behnam Neyshabur {Behnam Neyshabur Dblpbdbxjiji} [organizer]; Peter Bartlett {Peter Bartlett Dblpgixeaca} [organizer]; Dawn Song {Dawn Song Dblpsxdxsong} [organizer]; Nati Srebro {Nati Srebro Dblpfaxdgdd} [organizer]

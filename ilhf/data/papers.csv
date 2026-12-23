@@ -1,0 +1,41 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Legible Robot Motion from Conditional Generative Models,Matthew Bronars; Danfei Xu,,,ilhf2023.txt
+1,2023,paper,Asymptotically Optimal Fixed-Budget Best Arm Identification with Variance-Dependent Bounds,Masahiro Kato; Masaaki Imaizumi; Takuya Ishihara; Toru Kitagawa,,,ilhf2023.txt
+1,2023,paper,RLHF-Blender: A Configurable Interactive Interface for Learning from Diverse Human Feedback,Yannick Metz; David Lindner; Raphaël Baur; Daniel Keim; Mennatallah El-Assady,,,ilhf2023.txt
+1,2023,paper,Bandits Meet Mechanism Design to Combat Clickbait in Online Recommendation,Thomas Kleine Buening; Aadirupa Saha; Christos Dimitrakakis; Haifeng Xu,,,ilhf2023.txt
+1,2023,paper,A Generative Model for Text Control in Minecraft,Shalev Lifshitz; Keiran Paster; Harris Chan; Jimmy Ba; Sheila McIlraith,,,ilhf2023.txt
+1,2023,paper,Follow-ups Also Matter: Improving Contextual Bandits via Post-serving Contexts,Chaoqi Wang; Ziyu Ye; Zhe Feng; Ashwinkumar Badanidiyuru; Haifeng Xu,,,ilhf2023.txt
+1,2023,paper,Bayesian Inverse Transition Learning for Offline Settings,Leo Benac; Sonali Parbhoo; Finale Doshi-Velez,,,ilhf2023.txt
+1,2023,paper,Imitation Learning with Human Eye Gaze via Multi-Objective Prediction,Ravi Thakur; MD Sunbeam; Vinicius G. Goecks; Ellen Novoseller; Ritwik Bera; Vernon Lawhern; Greg Gremillion; John Valasek; Nicholas Waytowich,,,ilhf2023.txt
+1,2023,paper,Learning from a Learning User for Optimal Recommendations,Fan Yao; Chuanhao Li; Denis Nekipelov; Hongning Wang; Haifeng Xu,,,ilhf2023.txt
+1,2023,paper,Principal-Driven Reward Design and Agent Policy Alignment via Bilevel-RL,Souradip Chakraborty; Amrit Bedi; Alec Koppel; Furong Huang; Mengdi Wang,,,ilhf2023.txt
+1,2023,paper,Temporally-Extended Prompts Optimization for SAM in Interactive Medical Image Segmentation,Chuyun Shen; Wenhao Li; Ya Zhang; Xiangfeng Wang,,,ilhf2023.txt
+1,2023,paper,Survival Instinct in Offline Reinforcement Learning and Implicit Human Bias in Data,Anqi Li; Dipendra Misra; Andrey Kolobov; Ching-An Cheng,,,ilhf2023.txt
+1,2023,paper,Relative Behavioral Attributes: Filling the Gap between Symbolic Goal Specification and Reward Learning from Human Preferences,Lin Guan; Karthik Valmeekam; Subbarao Kambhampati,,,ilhf2023.txt
+1,2023,paper,Complementing a Policy with a Different Observation Space,Gokul Swamy; Sanjiban Choudhury; J. Bagnell; Steven Wu,,,ilhf2023.txt
+1,2023,paper,Cognitive Models as Simulators: Using Cognitive Models to Tap into Implicit Human Feedback,Ardavan S. Nobandegani; Thomas Shultz; Irina Rish,,,ilhf2023.txt
+1,2023,paper,Unraveling the ARC Puzzle: Mimicking Human Solutions with Object-Centric Decision Transformer,JAEHYUN PARK; Jaegyun Im; Sanha Hwang; Mintaek Lim; Sabina Ualibekova; Sejin Kim; Sundong Kim,,,ilhf2023.txt
+1,2023,paper,Selective Sampling and Imitation Learning via Online Regression,Ayush Sekhari; Karthik Sridharan; Wen Sun; Runzhe Wu,,,ilhf2023.txt
+1,2023,paper,Learning Shared Safety Constraints from Multi-task Demonstrations,Konwoo Kim; Gokul Swamy; Zuxin Liu; Ding Zhao; Sanjiban Choudhury; Steven Wu,,,ilhf2023.txt
+1,2023,paper,Strategic Apple Tasting,Keegan Harris; Chara Podimata; Steven Wu,,,ilhf2023.txt
+1,2023,paper,Discovering User Types: Characterization of User Traits by Task-Specific Behaviors in Reinforcement Learning,Lars L. Ankile; Brian Ham; Kevin Mao; Eura Nofshin; Siddharth Swaroop; Finale Doshi-Velez; Weiwei Pan,,,ilhf2023.txt
+1,2023,paper,Provable Offline Reinforcement Learning with Human Feedback,Wenhao Zhan; Masatoshi Uehara; Nathan Kallus; Jason Lee; Wen Sun,,,ilhf2023.txt
+1,2023,paper,SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks,Yuchen Lin; Yicheng Fu; Karina Yang; Prithviraj Ammanabrolu; Faeze Brahman; Shiyu Huang; Chandra Bhagavatula; Yejin Choi; Xiang Ren,,,ilhf2023.txt
+1,2023,paper,How to Query Human Feedback Efficiently in RL?,Wenhao Zhan; Masatoshi Uehara; Wen Sun; Jason Lee,,,ilhf2023.txt
+1,2023,paper,Contextual Bandits and Imitation Learning with Preference-Based Active Queries,Ayush Sekhari; Karthik Sridharan; Wen Sun; Runzhe Wu,,,ilhf2023.txt
+1,2023,paper,Bayesian Active Meta-Learning under Prior Misspecification,Sabina Sloman; Ayush Bharti; Samuel Kaski,,,ilhf2023.txt
+1,2023,paper,UCB Provably Learns From Inconsistent Human Feedback,Shuo Yang; Tongzheng Ren; Inderjit Dhillon; Sujay Sanghavi,,,ilhf2023.txt
+1,2023,paper,Contextual Set Selection Under Human Feedback With Model Misspecification,Shuo Yang; Rajat Sen; Sujay Sanghavi,,,ilhf2023.txt
+1,2023,paper,Building Community Driven Libraries of Natural Programs,Leonardo Hernandez Cano; Yewen Pu; Robert Hawkins; Josh Tenenbaum; Armando Solar-Lezama,,,ilhf2023.txt
+1,2023,paper,Modeled Cognitive Feedback to Calibrate Uncertainty for Interactive Learning,Jaelle Scheuerman; Zachary Bishof; Chris Michael,,,ilhf2023.txt
+1,2023,paper,Improving Bionic Limb Control through Reinforcement Learning in an Interactive Game Environment,Kilian Freitag; Rita Laezza; Jan Zbinden; Max Ortiz-Catalan,,,ilhf2023.txt
+1,2023,paper,Rewarded soups: towards Pareto-optimal alignment by interpolating weights fine-tuned on diverse rewards,Alexandre Rame; Guillaume Couairon; Corentin Dancette; Mustafa Shukor; Jean-Baptiste Gaya; Laure Soulier; Matthieu Cord,,,ilhf2023.txt
+1,2023,paper,Inverse Preference Learning: Preference-based RL without a Reward Function,Joey Hejna; Dorsa Sadigh,,,ilhf2023.txt
+1,2023,paper,Interactive-Chain-Prompting: Ambiguity Resolution for Crosslingual Conditional Generation with Interaction,Jonathan Pilault; Xavier Garcia; Arthur Brazinskas; Orhan Firat,,,ilhf2023.txt
+1,2023,paper,Reinforcement learning with Human Feedback: Learning Dynamic Choices via Pessimism,Zihao Li; Zhuoran Yang; Mengdi Wang,,,ilhf2023.txt
+1,2023,paper,Accelerating exploration and representation learning with offline pre-training,Bogdan Mazoure; Jake Bruce; Doina Precup; Rob Fergus; Ankit Anand,,,ilhf2023.txt
+1,2023,paper,Active Learning with Crowd Sourcing Improves Information Retrieval,Zhuotong Chen; Yifei Ma; Branislav Kveton; Anoop Deoras,,,ilhf2023.txt
+1,2023,paper,Visual-based Policy Learning with Latent Language Encoding,Jielin Qiu; Mengdi Xu; William Han; Bo Li; Ding Zhao,,,ilhf2023.txt
+1,2023,paper,Guided Policy Search for Parameterized Skills using Adverbs,Benjamin Spiegel; George Konidaris,,,ilhf2023.txt
+1,2023,session,Organizers,,,,ilhf2023.txt
+1,2023,talk,Organizing committee,Andi Peng (organizer); Akanksha Saran (organizer); Andreea Bobu (organizer); Tengyang Xie (organizer); Pierre-Yves Oudeyer (organizer); Anca Dragan (organizer); John Langford (organizer),Organizers,,ilhf2023.txt

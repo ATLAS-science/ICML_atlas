@@ -1,0 +1,17 @@
+# LLRL 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5735 (read 2026-12-23)
+Challenges & Opportunities in Lifelong Reinforcement Learning by Katja Hoffman | Katja Hofmann {Katja Hofmann Dblpjhxdfaa}; Rika Antonova {Rika Antonova Dblpbhjxffad}; Luisa Zintgraf {Luisa Zintgraf Dblpbhhxjdga}
+Continual Deep Learning by Functional Regularisation of Memorable Past | Pingbo Pan {Pingbo Pan Dblpbhcxajdg}; Siddharth Swaroop {Siddharth Swaroop Dblpcdaxiddd}; Alexander Immer {Alexander Immer Dblpbigxajha}; Runa Eschenhagen {Runa Eschenhagen Dblpcecxjcdf}; Richard E. Turner {Richard E. Turner Dblpeaxfdfc}; Mohammad Emtiyaz Khan {Mohammad Emtiyaz Khan Dblpfixbaedc}
+Wandering Within a World: Online Contextualized Few-Shot Learning | Mengye Ren {Mengye Ren Dblpbgdxbjfc}; Michael Louis Iuzzolino {Michael Louis Iuzzolino Dblpcddxadaj}; Michael Curtis Mozer {Michael Curtis Mozer Dblpmxmichaelcmozer}; Richard S. Zemel {Richard S. Zemel Dblpbgxgdgg}
+Deep Reinforcement Learning amidst Lifelong Non-Stationarity | Annie Xie {Annie Xie Dblpcbfxdgai}; James Harrison {James Harrison Dblpgaxddej}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Gradient Based Memory Editing for Task-Free Continual Learning | Xisen Jin {Xisen Jin Dblpcccxjdce}; Junyi Du {Junyi Du Dblpbgjxcaae}; Xiang Ren {Xiang Ren Dblpdgxdgayb}
+@session Talks and panels |
+@invited Lifelong Learning: Towards Broad and Robust AI | Irina Rish {Irina Rish Dblprxirinarish}
+@talk Never-ending Learning by Partha Pratim Talukdar | Partha Talukdar {Partha Talukdar Dblpcicxabgj}
+@talk Credit assignment and meta-learning in a single lifelong trial | Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+@talk Combining Variational Continual Learning with FiLM Layers | Noel Loo {Noel Loo Dblpchjxgcii}
+@talk Lifelong Learning of Factored Policies via Policy Gradients | Jorge Mendez Mendez {Jorge Mendez Mendez Dblpdfgxccfi}
+@talk The FOAK Cycle for Model-based Life-long Learning by Rich Sutton | Richard Sutton {Richard Sutton Dblpeixgaha}
+@panel Panel discussion | Eric Eaton {Eric Eaton Dblpccxcddg}; Martha White {Martha White Dblpgaxhafh}; Doina Precup {Doina Precup Dblppxdoinaprecup}; Irina Rish {Irina Rish Dblprxirinarish}; Harm van Seijen {Harm van Seijen Dblpddxhhha}
+@session Organizers |
+@talk Organizing committee | Shagun Sodhani {Shagun Sodhani Dblpbhdxfbbb} [organizer]; Sarath Chandar {Sarath Chandar Dblpefxifec} [organizer]; Balaraman Ravindran {Balaraman Ravindran Dblpgjxccib} [organizer]; Doina Precup {Doina Precup Dblppxdoinaprecup} [organizer]

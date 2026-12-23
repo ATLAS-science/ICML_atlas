@@ -1,0 +1,25 @@
+# SSAS 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5732 (read 2026-12-23)
+Adversarial representation learning for private speech generation | David Ericsson {David Ericsson Dblpcghxfdeb}; Adam Östberg {Adam Östberg Dblpcghxfdjj}; Edvin Listo Zec {Edvin Listo Zec Dblpcdbxfhbe}; John Martinsson {John Martinsson Dblpccexcgeh}; Olof Mogren {Olof Mogren Dblpedxched}
+Investigating Self-supervised Pre-training for End-to-end Speech Translation | Ha Nguyen {Ha Nguyen Dblpebxciaa}; Fethi Bougares {Fethi Bougares Dblphfxjcdc}; Natalia A. Tomashenko {Natalia A. Tomashenko Dblpbddxfgia}; Yannick Estève {Yannick Estève Dblpggxhbfj}; Laurent Besacier {Laurent Besacier Dblpghxdiib}
+Analysis of Predictive Coding Models for Phonemic Representation Learning in Small Datasets | María Andrea Cruz Blandón {María Andrea Cruz Blandón Dblpcefxjecj}; Okko Räsänen {Okko Räsänen Dblpdfxjcda}
+COALA: Co-Aligned Autoencoders for Learning Semantically Enriched Audio Representations | Xavier Favory {Xavier Favory Dblpbggxggja}; Konstantinos Drossos {Konstantinos Drossos Dblpjdxbaibc}; Tuomas Virtanen {Tuomas Virtanen Dblpihxgihj}; Xavier Serra {Xavier Serra Dblpabxcgia}
+Understanding Self-Attention of Self-Supervised Audio Transformers | Shu-Wen Yang {Shu-Wen Yang Dblpcegxahhe}; Andy T. Liu {Andy T. Liu Dblpcebxjhij}; Hung-yi Lee {Hung-yi Lee Dblpibxiafg}
+Learning Speech Representations from Raw Audio by Joint Audiovisual Self-Supervision | Abhinav Shukla {Abhinav Shukla Dblpbcexcghg}; Stavros Petridis {Stavros Petridis Dblpfhxcehe}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+OtoWorld: Towards Learning to Separate by Learning to Move | Omkar Ranadive {Omkar Ranadive Dblpchaxccaf}; Grant Gasser {Grant Gasser Dblpchaxbiac}; David Terpay {David Terpay Dblpchaxbiba}; Prem Seetharaman {Prem Seetharaman Dblpbfdxccih}
+End-to-End ASR: from Supervised to Semi-Supervised Learning with Modern Architectures | Gabriel Synnaeve {Gabriel Synnaeve Dblpgfxihhe}; Qiantong Xu {Qiantong Xu Dblpcafxcifj}; Jacob Kahn {Jacob Kahn Dblpcdcxcdeb}; Edouard Grave {Edouard Grave Dblpfaxbacgb}; Tatiana Likhomanenko {Tatiana Likhomanenko Dblpcacxcaje}; Vineel Pratap {Vineel Pratap Dblpcdcxcadh}; Anuroop Sriram {Anuroop Sriram Dblpcaaxhjfb}; Vitaliy Liptchinsky {Vitaliy Liptchinsky Dblpifxbbfaf}; Ronan Collobert {Ronan Collobert Dblpadxeadc}
+@session Talks and panels |
+@invited Representation learning on sequential data with latent priors | Jan Chorowski {Jan Chorowski Dblpacxjhdh}
+@invited Contrastive Predictive Coding for audio representation learning | Aäron van den Oord {Aäron van den Oord Dblpbbixdcaf}
+@invited Denoising and real-vs-corrupted classification as two fundamental paradigms in self-supervised learning | Aapo Hyvarinen {Aapo Hyvarinen Dblpfgxdgcd}
+@invited Unsupervised pre-training of bidirectional speech encoders via masked reconstruction | Karen Livescu {Karen Livescu Dblpfbxcege}
+@invited Self-Supervised Video Models from Sound and Speech | Lorenzo Torresani {Lorenzo Torresani Dblphfxcife}
+@invited Sights and sounds in 3D spaces | Kristen Grauman {Kristen Grauman Dblpfhxeffd}
+@invited Self-supervised learning of speech representations with wav2vec | Alexei Baevski {Alexei Baevski Dblpcchxddhe}
+@talk Language Agnostic Speech Embeddings for Emotion Classification | Apoorv Nandan
+@talk Using Self-Supervised Learning of Birdsong for Downstream Industrial Audio Classification | Patty Ryan
+@talk Self-supervised Pitch Detection by Inverse Audio Synthesis | Jesse Engel {Jesse Engel Dblpbhdxfcji}
+@talk Unsupervised Speech Separation Using Mixtures of Mixtures | Scott Wisdom {Scott Wisdom Dblpbejxabbj}
+@talk Bootstrapping Unsupervised Deep Music Separation from Primitive Auditory Grouping Principles | Prem Seetharaman {Prem Seetharaman Dblpbfdxccih}
+@session Organizers |
+@talk Organizing committee | Mirco Ravanelli {Mirco Ravanelli Dblpbdixacie} [organizer]; Dmitriy Serdyuk {Dmitriy Serdyuk Dblpbgexfihi} [organizer]; R Devon Hjelm {R Devon Hjelm Dblpbjfxfjci} [organizer]; Bhuvana Ramabhadran {Bhuvana Ramabhadran Dblpdjxbiej} [organizer]; Titouan Parcollet {Titouan Parcollet Dblpbjfxacfh} [organizer]

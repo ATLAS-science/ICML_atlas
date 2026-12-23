@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,The Infinite Factorial Hidden Markov Model,Jurgen Van Gael,,,npbayes2008.txt
+1,2008,paper,Dynamic Non-Parametric Mixture Models and The Recurrent Chinese Restaurant Process,Amr Ahmed,,,npbayes2008.txt
+1,2008,paper,Nonparametric Bayesian Density Modeling with Gaussian Processes,Ryan P. Adams,,,npbayes2008.txt
+1,2008,paper,Nonparametric Learning of Switching Autoregressive Processes,Emily B. Fox,,,npbayes2008.txt
+1,2008,paper,On a Sub-optimality Conjecture,Catia Scricciolo,,,npbayes2008.txt
+1,2008,paper,The Mondrian Process,Daniel M. Roy,,,npbayes2008.txt
+1,2008,session,Talks and panels,,,,npbayes2008.txt
+1,2008,invited,Talk,Jim E. Griffin,Talks and panels,,npbayes2008.txt
+1,2008,invited,Nonparametric Functional Data Analysis,Sonia Petrone,Talks and panels,,npbayes2008.txt
+1,2008,invited,Covariate Dependent Random Partitions,Peter Müller,Talks and panels,,npbayes2008.txt

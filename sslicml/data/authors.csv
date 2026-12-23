@@ -1,0 +1,33 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:aaron-van-den-oord-dblpbbixdcaf,Aaron van den Oord,Aäron van den Oord,1,0,0,0,0,1,0,2019,2019,2019,6,0,high,one spelling of the name
+name:carl-doersch-dblpbcxigfe,Carl Doersch,,1,0,0,0,0,1,0,2019,2019,2019,6,0,high,one spelling of the name
+name:pierre-sermanet-dblpcixgefh,Pierre Sermanet,,1,0,0,0,0,1,0,2019,2019,2019,6,1,high,one spelling of the name
+name:alexander-kolesnikov-dblpbdhxgjgdyd,Alexander Kolesnikov,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:ali-razavi-dblpbcxeeb,Ali Razavi,,1,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:aravind-srinivas-dblpcbixfbfh,Aravind Srinivas,,1,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:corey-lynch-dblpbffxdbeb,Corey Lynch,,1,0,0,0,0,0,0,2019,2019,2019,6,1,high,one spelling of the name
+name:dan-hendrycks-dblpbicxcfae,Dan Hendrycks,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
+name:dawn-song-dblpsxdxsong,Dawn Song,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
+name:jeffrey-de-fauw-dblpbhgxfded,Jeffrey De Fauw,,1,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:jonathan-tompson-dblpbdjxahgj,Jonathan Tompson,,1,0,0,0,0,0,0,2019,2019,2019,6,1,high,one spelling of the name
+name:lucas-beyer-dblpbcgxehca,Lucas Beyer,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:mantas-mazeika-dblpcbfxeeeh,Mantas Mazeika,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
+name:mohi-khansari-dblpcafxcfcd,Mohi Khansari,,1,0,0,0,0,0,0,2019,2019,2019,6,1,high,one spelling of the name
+name:olivier-j-henaff-dblpbfgxaadf,Olivier J. Hénaff,,1,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:s-m-ali-eslami-dblpbbhxeieh,S. M. Ali Eslami,,1,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:saurav-kadavath-dblpcedxhagh,Saurav Kadavath,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
+name:sergey-levine-dblpiaxhfje,Sergey Levine,,1,0,0,0,0,0,0,2019,2019,2019,6,1,high,one spelling of the name
+name:ted-xiao-dblpbjixafji,Ted Xiao,,1,0,0,0,0,0,0,2019,2019,2019,6,1,high,one spelling of the name
+name:vikash-kumar-dblpicxhehf,Vikash Kumar,,1,0,0,0,0,0,0,2019,2019,2019,6,1,high,one spelling of the name
+name:xiaohua-zhai-dblpggxgdg,Xiaohua Zhai,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:abhinav-gupta-dblpdgxhaceyb,Abhinav Gupta,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:alec-radford-dblpbhcxbbfe,Alec Radford,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:alison-gopnik-dblpejxcaii,Alison Gopnik,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:amir-zamir-dblphgxigba,Amir Zamir,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:andrew-zisserman-dblpzxandrewzisserman,Andrew Zisserman,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:carl-vondrick-dblpcgxigba,Carl Vondrick,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:chelsea-finn-dblpbdbxbhid,Chelsea Finn,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:jacob-devlin-dblpbbgxafhf,Jacob Devlin,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:pieter-abbeel-dblpaxpieterabbeel,Pieter Abbeel,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:yann-lecun-dblplxyannlecun,Yann Lecun,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:yusuf-aytar-dblpebxffhh,Yusuf Aytar,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

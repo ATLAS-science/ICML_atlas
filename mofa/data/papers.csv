@@ -1,0 +1,141 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,AI Alignment with Changing and Influenceable Reward Functions,Micah Carroll; Davis Foote; Anand Siththaranjan; Stuart Russell; Anca Dragan,,,mofa2024.txt
+1,2024,paper,RLHF and IIA: Perverse Incentives,Wanqiao Xu; Shi Dong; Xiuyuan Lu; Grace Lam; Zheng Wen; Benjamin Van Roy,,,mofa2024.txt
+1,2024,paper,MaxMin-RLHF: Towards Equitable Alignment of Large Language Models with Diverse Human Preferences,Souradip Chakraborty; Jiahao Qiu; Hui Yuan; Alec Koppel; Furong Huang; Dinesh Manocha; Amrit Singh Bedi; Mengdi Wang,,,mofa2024.txt
+1,2024,paper,Modeling the Plurality of Human Preferences via Ideal Points,Daiwei Chen; Yi Chen; Aniket Rege; Ramya Vinayak,,,mofa2024.txt
+1,2024,paper,Prompt Optimization with Human Feedback,Xiaoqiang Lin; Zhongxiang Dai; Arun Verma; See-Kiong Ng; Patrick Jaillet; Bryan Kian Hsiang Low,,,mofa2024.txt
+1,2024,paper,Preference Learning Algorithms Do Not Learn Preference Rankings,Angelica Chen; Sadhika Malladi; Lily Zhang; Xinyi Chen; Richard Zhang; Rajesh Ranganath; Kyunghyun Cho,,,mofa2024.txt
+1,2024,paper,Scalable Oversight by Accounting for Unreliable Feedback,Shivam Singhal; Cassidy Laidlaw; Anca Dragan,,,mofa2024.txt
+1,2024,paper,Learning the eye of the beholder: Statistical modeling and estimation for personalized color perception,Xuanzhou Chen; Austin Xu; Jingyan Wang; Ashwin Pananjady,,,mofa2024.txt
+1,2024,paper,Scalably Solving Assistance Games,Cassidy Laidlaw; Eli Bronstein; Timothy Guo; Dylan Feng; Lukas Berglund; Justin Svegliato; Stuart Russell; Anca Dragan,,,mofa2024.txt
+1,2024,paper,Off-Policy Evaluation from Logged Human Feedback,Aniruddha Bhargava; Lalit Jain; Branislav Kveton; Ge Liu; Subhojyoti Mukherjee,,,mofa2024.txt
+1,2024,paper,Preference Elicitation for Offline Reinforcement Learning,Alizée Pace; Bernhard Schölkopf; Gunnar Ratsch; Giorgia Ramponi,,,mofa2024.txt
+1,2024,paper,Beyond Thumbs Up/Down: Untangling Challenges of Fine-Grained Feedback for Text-to-Image Generation,Katie Collins; Najoung Kim; Yonatan Bitton; Verena Rieser; Shayegan Omidshafiei; Yushi Hu; Sherol Chen; Senjuti Dutta; Minsuk Chang; Kimin Lee; Youwei Liang; Georgina Evans; Sahil Singla; Gang Li; Adrian Weller; Junfeng He; Deepak Ramachandran; Krishnamurthy Dvijotham,,,mofa2024.txt
+1,2024,paper,Concept-Based Interpretable Reinforcement Learning with Limited to No Human Labels,Zhuorui Ye; Stephanie Milani; Fei Fang; Geoff Gordon,,,mofa2024.txt
+1,2024,paper,Learning to Assist Humans without Inferring Rewards,Vivek Myers; Evan Ellis; Benjamin Eysenbach; Sergey Levine; Anca Dragan,,,mofa2024.txt
+1,2024,paper,Uncertainty-aware Preference Alignment in Reinforcement Learning from Human Feedback,Sheng Xu; Bo Yue; Hongyuan Zha; Guiliang Liu,,,mofa2024.txt
+1,2024,paper,Reinforcement Learning from Human Text Feedback: Learning a Reward Model from Human Text Input,Belen Martin Urcelay; Andreas Krause; Giorgia Ramponi,,,mofa2024.txt
+1,2024,paper,Language Alignment via Nash-learning and Adaptive feedback,Ari Azarafrooz; Farshid Faal,,,mofa2024.txt
+1,2024,paper,Step-On-Feet Tuning: Scaling Self-Alignment of LLMs via Bootstrapping,Haoyu Wang; Guozheng Ma; Ziqiao Meng; Zeyu Qin; Li Shen; Zhong Zhang; Bingzhe Wu; Liu Liu; Yatao Bian; Tingyang Xu; Xueqian Wang; Peilin Zhao,,,mofa2024.txt
+1,2024,paper,"Multi-Agent Imitation Learning: Value is Easy, Regret is Hard",Jingwu Tang; Gokul Swamy; Fei Fang; Steven Wu,,,mofa2024.txt
+1,2024,paper,Efficient Inverse Reinforcement Learning without Compounding Errors,Nicolas Espinosa Dice; Gokul Swamy; Sanjiban Choudhury; Wen Sun,,,mofa2024.txt
+1,2024,paper,Revisiting Successor Features for Inverse Reinforcement Learning,Arnav Kumar Jain; Harley Wiltzer; Jesse Farebrother; Irina Rish; Glen Berseth; Sanjiban Choudhury,,,mofa2024.txt
+1,2024,paper,DPO Meets PPO: Reinforced Token Optimization for RLHF,Han Zhong; Guhao Feng; Wei Xiong; Xinle Cheng; Li Zhao; Di He; Jiang Bian; Liwei Wang,,,mofa2024.txt
+1,2024,paper,Models That Prove Their Own Correctness,Noga Amit; Shafi Goldwasser; Orr Paradise; Guy Rothblum,,,mofa2024.txt
+1,2024,paper,Regularized Best-of-N Sampling to Mitigate Reward Hacking for Language Model Alignment,Yuu Jinnai; Tetsuro Morimura; Kaito Ariu; Kenshi Abe,,,mofa2024.txt
+1,2024,paper,PIPER: Primitive-Informed Preference-based Hierarchical Reinforcement Learning via Hindsight Relabeling,Utsav Singh; Wesley A. Suttle; Brian Sadler; Vinay Namboodiri; Amrit Singh Bedi,,,mofa2024.txt
+1,2024,paper,AMBER: An Entropy Maximizing Environment Design Algorithm for Inverse Reinforcement Learning,Paul Nitschke; Lars L. Ankile; Eura Nofshin; Siddharth Swaroop; Finale Doshi-Velez; Weiwei Pan,,,mofa2024.txt
+1,2024,paper,Stochastic Concept Bottleneck Models,Moritz Vandenhirtz; Sonia Laguna; Ričards Marcinkevičs; Julia Vogt,,,mofa2024.txt
+1,2024,paper,Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms,Rafael Rafailov; Yaswanth Chittepu; Ryan Park; Harshit Sikchi; Joey Hejna; William Knox; Chelsea Finn; Scott Niekum,,,mofa2024.txt
+1,2024,paper,Informed Meta-Learning,Katarzyna Kobalczyk; Mihaela van der Schaar,,,mofa2024.txt
+1,2024,paper,DPM: Dual Preferences-based Multi-Agent Reinforcement Learning,Sehyeok Kang; Yongsik Lee; Se-Young Yun,,,mofa2024.txt
+1,2024,paper,Hummer: Towards Limited Competitive Preference Dataset,Li Jiang; Yusen Wu; Junwu Xiong; Jingqing Ruan; Yichuan Ding; Qingpei Guo; zujie wen; JUN ZHOU; Xiaotie Deng,,,mofa2024.txt
+1,2024,paper,Comparing Few to Rank Many: Optimal Design for Learning Preferences,Kiran Thekumparampil; Gaurush Hiranandani; Kousha Kalantari; Shoham Sabach; Branislav Kveton,,,mofa2024.txt
+1,2024,paper,MultiScale Policy Learning for Alignment with Long Term Objectives,Richa Rastogi; Yuta Saito; Thorsten Joachims,,,mofa2024.txt
+1,2024,paper,Is poisoning a real threat to LLM alignment? Maybe more so than you think,Pankayaraj Pathmanathan; Souradip Chakraborty; Xiangyu Liu; Yongyuan Liang; Furong Huang,,,mofa2024.txt
+1,2024,paper,Towards Aligning Language Models with Textual Feedback,Saüc Abadal; Shehzaad Dhuliawala; Keerthiram Murugesan; Mrinmaya Sachan,,,mofa2024.txt
+1,2024,paper,Bootstrapping Language Models with DPO Implicit Rewards,Changyu Chen; Zichen Liu; Chao Du; Tianyu Pang; Qian Liu; Arunesh Sinha; Pradeep Varakantham; Min Lin,,,mofa2024.txt
+1,2024,paper,Distributional Preference Alignment of LLMs via Optimal Transport,Igor Melnyk; Youssef Mroueh; Brian Belgodere; Mattia Rigotti; Apoorva Nitsure; Mikhail Yurochkin; Kristjan Greenewald; Jiri Navratil; Jarret Ross,,,mofa2024.txt
+1,2024,paper,Enhancing Intent Understanding for Ambiguous prompt: A Human-Machine Co-Adaption Strategy,Yangfan He; Yuxuan Bai; TIANYU SHI,,,mofa2024.txt
+1,2024,paper,Relatively Rational: Learning Utilities and Rationalities Jointly from Pairwise Preferences,Taku Yamagata; Tobias Oberkofler; Timo Kaufmann; Viktor Bengs; Eyke Hüllermeier; Raul Santos-Rodriguez,,,mofa2024.txt
+1,2024,paper,Filtered Direct Preference Optimization,Tetsuro Morimura; Mitsuki Sakamoto; Yuu Jinnai; Kenshi Abe; Kaito Ariu,,,mofa2024.txt
+1,2024,paper,Reuse Your Rewards: Reward Model Transfer for Zero-Shot Cross-Lingual Alignment,Zhaofeng Wu; Ananth Balashankar; Yoon Kim; Jacob Eisenstein; Ahmad Beirami,,,mofa2024.txt
+1,2024,paper,Optimal Design for Human Feedback,Subhojyoti Mukherjee; Anusha Lalitha; Kousha Kalantari; Aniket Anand Deshmukh; Ge Liu; Yifei Ma; Branislav Kveton,,,mofa2024.txt
+1,2024,paper,Aligning Crowd Feedback via Distributional Preference Reward Modeling,Dexun Li; Cong Zhang; Kuicai Dong; Derrick Goh Xin Deik; Ruiming Tang; Yong Liu,,,mofa2024.txt
+1,2024,paper,New Desiderata for Direct Preference Optimization,Xiangkun Hu; Tong He; David Wipf,,,mofa2024.txt
+1,2024,paper,Accelerating Best-of-N via Speculative Rejection,Ruiqi Zhang; Momin Haider; Ming Yin; Jiahao Qiu; Mengdi Wang; Peter Bartlett; Andrea Zanette,,,mofa2024.txt
+1,2024,paper,A Theoretical Framework for Partially Observed Reward-States in RLHF,Chinmaya Kausik; Mirco Mutti; Aldo Pacchiano; Ambuj Tewari,,,mofa2024.txt
+1,2024,paper,Weak-to-Strong Extrapolation Expedites Alignment,Chujie Zheng; Ziqi Wang; Heng Ji; Minlie Huang; Nanyun Peng,,,mofa2024.txt
+1,2024,paper,Inverse Reinforcement Learning from Demonstrations for LLM Alignment,Hao Sun; Mihaela van der Schaar,,,mofa2024.txt
+1,2024,paper,Order-Optimal Instance-Dependent Bounds for Offline Reinforcement Learning with Preference Feedback,Zhirui Chen; Vincent Tan,,,mofa2024.txt
+1,2024,paper,Comparing Bad Apples to Good Oranges: Aligning Large Language Models via Joint Preference Optimization,Hritik Bansal; Ashima Suvarna; Gantavya Bhatt; Nanyun Peng; Kai-Wei Chang; Aditya Grover,,,mofa2024.txt
+1,2024,paper,Aligning Large Language Models with Representation Editing: A Control Perspective,Lingkai Kong; Haorui Wang; Wenhao Mu; Yuanqi Du; Yuchen Zhuang; Yifei Zhou; Yue Song; Rongzhi Zhang; Kai Wang; Chao Zhang,,,mofa2024.txt
+1,2024,paper,Cross-Domain Knowledge Transfer for RL via Preference Consistency,Ting-Hsuan Huang; Ping-Chun Hsieh,,,mofa2024.txt
+1,2024,paper,"Is a Good Description Worth a Thousand Pictures? Reducing Multimodal Alignment to Text-Based, Unimodal Alignment",Amin Memarian; Touraj Laleh; Irina Rish; Ardavan S. Nobandegani,,,mofa2024.txt
+1,2024,paper,Generalizing Offline Alignment Theoretical Paradigm with Diverse Divergence Constraints,Haoyuan Sun; Yuxin Zheng; Yifei Zhao; Yongzhe Chang; Xueqian Wang,,,mofa2024.txt
+1,2024,paper,Comparing Comparisons: Informative and Easy Human Feedback with Distinguishability Queries,Xuening Feng; Zhaohui Jiang; Timo Kaufmann; Eyke Hüllermeier; Paul Weng; Yifei Zhu,,,mofa2024.txt
+1,2024,paper,REBEL: Reinforcement Learning via Regressing Relative Rewards,Zhaolin Gao; Jonathan Chang; Wenhao Zhan; Owen Oertell; Gokul Swamy; Kianté Brantley; Thorsten Joachims; Drew Bagnell; Jason Lee; Wen Sun,,,mofa2024.txt
+1,2024,paper,Free-Energy Equilibria: Toward a Theory of Interactions Between Boundedly-Rational Agents,David Hyland; Tomáš Gavenčiak; Lancelot Da Costa; Conor Heins; Vojtech Kovarik; Julian Gutierrez; Michael Wooldridge; Jan Kulveit,,,mofa2024.txt
+1,2024,paper,Towards Safe Large Language Models for Medicine,Tessa Han; Aounon Kumar; Chirag Agarwal; Himabindu Lakkaraju,,,mofa2024.txt
+1,2024,paper,Query Design for Crowdsourced Clustering: Effect of Cognitive Overload and Contextual Bias,Yi Chen; Ramya Vinayak,,,mofa2024.txt
+1,2024,paper,You just can’t go around killing people'' Explaining Agent Behavior to a Human Terminator,Uri Menkes; Ofra Amir; Assaf Hallak,,,mofa2024.txt
+1,2024,session,Talks and panels,,,,mofa2024.txt
+1,2024,talk,Adversarial Multi-dueling Bandits,Pratik Gajane,Talks and panels,,mofa2024.txt
+1,2024,session,Organizers,,,,mofa2024.txt
+1,2024,talk,Organizing committee,Thomas Kleine Buening (organizer); Harshit Sikchi (organizer); Christos Dimitrakakis (organizer); Scott Niekum (organizer); Constantin Rothkopf (organizer); Aadirupa Saha (organizer); Lirong Xia (organizer),Organizers,,mofa2024.txt
+2,2025,paper,Aligned Textual Scoring Rule,Yuxuan Lu; Yifan Wu; Jason Hartline; Michael Curry,,,mofa2025.txt
+2,2025,paper,Copilot Arena: A Platform for Code LLM Evaluation in the Wild,Wayne Chi; Valerie Chen; Anastasios Angelopoulos; Wei-Lin Chiang; Aditya Mittal; Naman Jain; Tianjun Zhang; Ion Stoica; Chris Donahue; Ameet Talwalkar,,,mofa2025.txt
+2,2025,paper,Few-shot Steerable Alignment: Adapting Rewards and LLM Policies with Neural Processes,Katarzyna Kobalczyk; Claudio Fanconi; Hao Sun; Mihaela van der Schaar,,,mofa2025.txt
+2,2025,paper,Cultivating Pluralism In Algorithmic Monoculture: The Community Alignment Dataset,Lily Zhang; Smitha Milli; Karen Jusko; Jonathan Smith; Brandon Amos; Wassim Bouaziz; Jack Kussman; Manon Revel; Lisa Titus; Bhaktipriya Radharapu; Jane Dwivedi-Yu; Vidya Sarma; Kristopher Rose; Maximilian Nickel,,,mofa2025.txt
+2,2025,paper,Deep Context-Dependent Choice Model,Shuhan Zhang; Zhi Wang; Rui Gao; Shuang Li,,,mofa2025.txt
+2,2025,paper,Doctor Approved: Generating Medically Accurate Skin Disease Images through AI–Expert Feedback,Janet Wang; Yunbei Zhang; Zhengming Ding; Jihun Hamm,,,mofa2025.txt
+2,2025,paper,Dropping Just a Handful of Preferences Can Change Top Large Language Model Rankings,Jenny Huang; Yunyi Shen; Dennis Wei; Tamara Broderick,,,mofa2025.txt
+2,2025,paper,Learning interpretable descriptions of human preferences,Rajiv Movva; Emma Pierson,,,mofa2025.txt
+2,2025,paper,Improvement-Guided Iterative DPO for Diffusion Models,Ying Fan; Fei Deng; Yang Zhao; Sahil Singla; Rahul Jain; Tingbo Hou; Kangwook Lee; Feng Yang; Deepak Ramachandran; Qifei Wang,,,mofa2025.txt
+2,2025,paper,"Empirical Studies on the Limitations of Direct Preference Optimization, and a Possible Quick Fix",Jiarui Yao; Yong LIN; Tong Zhang,,,mofa2025.txt
+2,2025,paper,Inference-Time Reward Hacking in Large Language Models,Hadi Khalaf; Claudio Mayrink Verdun; Alex Oesterling; Himabindu Lakkaraju; Flavio Calmon,,,mofa2025.txt
+2,2025,paper,FSPO: Few-Shot Preference Optimization of Synthetic Preference Data Elicits LLM Personalization to Real Users,Anikait Singh; Sheryl Hsu; Kyle Hsu; Eric Mitchell; Stefano Ermon; Tatsunori Hashimoto; Archit Sharma; Chelsea Finn,,,mofa2025.txt
+2,2025,paper,Implicit User Feedback in Human-LLM Dialogues: Informative to Understand Users yet Noisy as a Learning Signal,Yuhan Liu; Michael Zhang; Eunsol Choi,,,mofa2025.txt
+2,2025,paper,Configurable Preference Tuning with Rubric-Guided Synthetic Data,Víctor Gallego,,,mofa2025.txt
+2,2025,paper,Enhancing Personalized Multi-Turn Dialogue with Curiosity Reward,Yanming Wan; Jiaxing Wu; Marwa Abdulhai; Lior Shani; Natasha Jaques,,,mofa2025.txt
+2,2025,paper,"Tracing Human-like Traits in LLMs: Origins, Real-World Manifestation, and Controllability",Pengrui Han; Rafal Kocielnik; Peiyang Song; Ramit Debnath; Dean Mobbs; Anima Anandkumar; R. Michael Alvarez,,,mofa2025.txt
+2,2025,paper,ReDit: Reward Dithering for Improved LLM Policy Optimization,Chenxing Wei; Jiarui Yu; Ying He; Hande Dong; Yao Shu; Fei Yu,,,mofa2025.txt
+2,2025,paper,Mitigating Fine-tuning Risks in LLMs via Safety-Aware Probing Optimization,Chengcan Wu; Zhixin Zhang; Zeming Wei; Yihao Zhang; Meng Sun,,,mofa2025.txt
+2,2025,paper,Fine-Tuning Next-Scale Visual Autoregressive Models with Group Relative Policy Optimization,Matteo Gallici; Haitz Sáez de Ocáriz Borde,,,mofa2025.txt
+2,2025,paper,Playing the Data: Video Games as a Tool to Annotate and Train Models on Large Datasets,Parham Ghasemloo Gheidari; Kai-Hsiang Chang; Roman Sarrazin-Gendron; Renata Mutalova; Alexander Butyaev; Attila Szantner; Jérôme Waldispühl,,,mofa2025.txt
+2,2025,paper,In-Context Personalized Alignment with Feedback History under Counterfactual Evaluation,Xisen Jin; Zheng Li; Zhenwei DAI; Hui Liu; Xianfeng Tang; Chen Luo; Rahul Goutam; Xiang Ren; Qi He,,,mofa2025.txt
+2,2025,paper,Towards a Sharp Analysis of Offline Policy Learning for $f$-Divergence-Regularized Contextual Bandits,Qingyue Zhao; Kaixuan Ji; Heyang Zhao; Tong Zhang; Quanquan Gu,,,mofa2025.txt
+2,2025,paper,Multi-Task Reward Learning from Human Ratings,Mingkang Wu; Devin White; Evelyn Rose; Vernon Lawhern; Nicholas Waytowich; Yongcan Cao,,,mofa2025.txt
+2,2025,paper,Doubly Robust Alignment for Large Language Models,Erhan Xu; Kai Ye; Hongyi Zhou; Luhan Zhu; Francesco Quinzan; Chengchun Shi,,,mofa2025.txt
+2,2025,paper,KL-Regularised Q-Learning: A Token-level Action-Value perspective on Online RLHF,Lennie Wells; Edward J. Young; Jason Brown; Sergio Bacallado,,,mofa2025.txt
+2,2025,paper,CUDA: Capturing Uncertainty and Diversity in Preference Feedback Augmentation,Sehyeok Kang; Jaewook Jeong; Se-Young Yun,,,mofa2025.txt
+2,2025,paper,Entropy Controllable Direct Preference Optimization,Motoki Omura; Yasuhiro Fujita; Toshiki Kataoka,,,mofa2025.txt
+2,2025,paper,"The Strong, weak and benign Goodhart’s law. An independence-free and paradigm-agnostic formalisation",Adrien Majka; El-Mahdi El-Mhamdi,,,mofa2025.txt
+2,2025,paper,Unanchoring the Mind: DAE-Guided Counterfactual Reasoning for Rare Disease Diagnosis,Yuting Yan; Yinghao Fu; Wendi Ren; Shuang Li,,,mofa2025.txt
+2,2025,paper,Understanding Likelihood Over-optimisation in Direct Alignment Algorithms,Zhengyan Shi; Sander Land; Acyr Locatelli; Matthieu Geist; Max Bartolo,,,mofa2025.txt
+2,2025,paper,Advancing LLM Safe Alignment with Safety Representation Ranking,Tianqi Du; Zeming Wei; Quan Chen; Chenheng Zhang; Yisen Wang,,,mofa2025.txt
+2,2025,paper,LoRe: Personalizing LLMs via Low-Rank Reward Modeling,Avinandan Bose; Zhihan Xiong; Yuejie Chi; Simon Du; Lin Xiao; Maryam Fazel,,,mofa2025.txt
+2,2025,paper,Online Learning and Equilibrium Computation with Ranking Feedback,Mingyang Liu; Yongshan Chen; Zhiyuan Fan; Gabriele Farina; Asuman Ozdaglar; Kaiqing Zhang,,,mofa2025.txt
+2,2025,paper,Efficient Generative Models Personalization via Optimal Experimental Design,Guy Schacht; Mojmir Mutny; Riccardo De Santi; Ziyad Sheebaelhamd; Andreas Krause,,,mofa2025.txt
+2,2025,paper,Aligning Neural Style Representations for Style-based Clustering,Abhishek Dangeti; Pavan Gajula; Vikram Jamwal; Vivek Srivastava,,,mofa2025.txt
+2,2025,paper,Aggregated Individual Reporting for Post-Deployment Evaluation,Jessica Dai; Inioluwa Raji; Benjamin Recht; Irene Y. Chen,,,mofa2025.txt
+2,2025,paper,Full-Stack Alignment: Co-Aligning AI and Institutions with Thicker Models of Value,Ryan Lowe; Joe Edelman; Tan Zhi-Xuan; Oliver Klingefjord; Ellie Hain; Vincent Wang-Maścianica; Atrisha Sarkar; Michiel Bakker; Fazl Barez; Matija Franklin; Andreas Haupt; Jobstq Heitzig; Wesley H. Holliday; Julian Jara-Ettinger; Atoosa Kasirzadeh; Ryan Kearns; James Kirkpatrick; Andrew Koh; Joel Lehman; Sydney Levine; Manon Revel; Ivan Vendrov,,,mofa2025.txt
+2,2025,paper,Self-Concordant Preference Learning from Noisy Labels,Shiv Shankar; Madalina Fiterau,,,mofa2025.txt
+2,2025,paper,Selective Preference Aggregation,Shreyas Kadekodi; Hayden McTavish; Berk Ustun,,,mofa2025.txt
+2,2025,paper,Auto-Guideline Alignment: Probing and Simulating Human Ideological Preferences in LLMs via Prompt Engineering,Chien-Hua Chen; Chang Chih Meng; Li-Ni Fu; Hen-Hsen Huang; I-Chen Wu,,,mofa2025.txt
+2,2025,paper,Scalable Defense against In-the-wild Jailbreaking Attacks with Safety Context Retrieval,Taiye Chen; Zeming Wei; Ang Li; Yisen Wang,,,mofa2025.txt
+2,2025,paper,EconEvals: Benchmarks and Litmus Tests for LLM Agents in Unknown Environments,Sara Fish; Julia Shephard; Minkai Li; Ran Shorrer; Yannai A. Gonczarowski,,,mofa2025.txt
+2,2025,paper,Human Feedback Guided Reinforcement Learning for Unknown Temporal Tasks via Weighted Finite Automata,Nathaniel Smith; Yu Wang,,,mofa2025.txt
+2,2025,paper,Alignment as Distribution Learning: Your Preference Model is Explicitly a Language Model,Jihun Yun; Juno Kim; Jongho Park; Junhyuck Kim; Jongha Ryu; Jaewoong Cho; Kwang-Sung Jun,,,mofa2025.txt
+2,2025,paper,Rewrite-to-Rank: Optimizing Ad Visibility via Retrieval-Aware Text Rewriting,Chloe Ho; Ishneet Singh; Diya Sharma; Tanvi Anumandla; Michael Lu; Vasu Sharma; Kevin Zhu,,,mofa2025.txt
+2,2025,paper,Mimicking Human Intuition: Cognitive Belief-Driven Reinforcement Learning,Xingrui Gu; Guanren Qiao; Chuyi Jiang,,,mofa2025.txt
+2,2025,paper,Robust Multi-Objective Controlled Decoding of Large Language Models,Seongho Son; William Bankes; Sangwoong Yoon; Shyam Sundhar Ramesh; Xiaohang Tang; Ilija Bogunovic,,,mofa2025.txt
+2,2025,paper,CulturalFrames: Assessing Cultural Expectation Alignment in Text-to-Image Models and Evaluation Metrics,Perampalli Shravan Nayak; Mehar Bhatia; Xiaofeng Zhang; Verena Rieser; Lisa Hendricks; Sjoerd van Steenkiste; Yash Goyal; Karolina Stanczak; Aishwarya Agrawal,,,mofa2025.txt
+2,2025,paper,In-Context Alignment at Scale: When More is Less,Neelabh Madan; Lakshmi Subramanian,,,mofa2025.txt
+2,2025,paper,Dynamic Guardian Models: Realtime Content Moderation With User-Defined Policies,Monte Hoover; Vatsal Baherwani; Neel Jain; Khalid Saifullah; Joseph Vincent; Chirag Jain; Melissa Rad; C. Bayan Bruss; Ashwinee Panda; Tom Goldstein,,,mofa2025.txt
+2,2025,paper,On the strength of goodhart's law,Adrien Majka; Wassim Bouaziz; El-Mahdi El-Mhamdi,,,mofa2025.txt
+2,2025,paper,Reasoning Isn't Enough: Examining Truth-Bias and Sycophancy in LLMs,Emilio Barkett; Olivia Long; Madhavendra Thakur,,,mofa2025.txt
+2,2025,paper,Angular Steering: Behavior Control via Rotation in Activation Space,Hieu M. Vu; Tan Nguyen,,,mofa2025.txt
+2,2025,paper,A Unified Perspective on Reward Distillation Through Ratio Matching,Kenan Hasanaliyev; Schwinn Saereesitthipitak; Rohan Sanda,,,mofa2025.txt
+2,2025,paper,Geometry-Aware Preference Learning for 3D Texture Generation,AmirHossein Zamani; Tianhao Xie; Amir Aghdam; Tiberiu Popa; Eugene Belilovsky,,,mofa2025.txt
+2,2025,paper,What Matters when Modeling Human Behavior using Imitation Learning?,Aneri Muni; Esther Derman; Vincent Taboga; Pierre-Luc Bacon; Erick Delage,,,mofa2025.txt
+2,2025,paper,"Expected Reward Prediction, with Applications to Model Routing",Kenan Hasanaliyev; Silas Alberti; Jenny Hamer; Dheeraj Rajagopal; Kevin Robinson; Jasper Snoek; Victor Veitch; Alexander D'Amour,,,mofa2025.txt
+2,2025,paper,Language Model Personalization via Reward Factorization,Idan Shenfeld; Felix Faltings; Pulkit Agrawal; Aldo Pacchiano,,,mofa2025.txt
+2,2025,paper,Robust Reinforcement Learning from Human Feedback for Large Language Models Fine-Tuning,Kai Ye; Hongyi Zhou; Jin Zhu; Francesco Quinzan; Chengchun Shi,,,mofa2025.txt
+2,2025,paper,Theoretical Analysis of KL-regularized RLHF with Multiple Reference Models,Gholamali Aminian; Amir R. Asadi; Idan Shenfeld; Youssef Mroueh,,,mofa2025.txt
+2,2025,paper,Alignment of Large Language Models with Constrained Learning,Botong Zhang; Shuo Li; Ignacio Hounie; Osbert Bastani; Dongsheng Ding; Alejandro Ribeiro,,,mofa2025.txt
+2,2025,paper,Robust Reward Modeling via Causal Rubrics,Pragya Srivastava; Harman Singh; Rahul Madhavan; Gandharv Patil; Sravanti Addepalli; Arun Sai Suggala; Rengarajan Aravamudhan; Soumya Sharma; Anirban Laha; Aravindan Raghuveer; Karthikeyan Shanmugam; Doina Precup,,,mofa2025.txt
+2,2025,paper,ActiveDPO: Active Direct Preference Optimization for Sample-Efficient Alignment,Xiaoqiang Lin; Arun Verma; Zhongxiang Dai; Daniela Rus; See-Kiong Ng; Bryan Kian Hsiang Low,,,mofa2025.txt
+2,2025,paper,Mechanism Design for Alignment via Human Feedback,Julian Manyika; Michael Wooldridge; Jiarui Gan,,,mofa2025.txt
+2,2025,paper,Composition and Alignment of Diffusion Models using Constrained Learning,Shervin Khalafi; Ignacio Hounie; Dongsheng Ding; Alejandro Ribeiro,,,mofa2025.txt
+2,2025,session,Talks and panels,,,,mofa2025.txt
+2,2025,talk,Explainable Decision Support and Justification for Model Alignment in Human-Robot Teams,Matthew Luebbers,Talks and panels,,mofa2025.txt
+2,2025,talk,Alignment is social: lessons from human alignment for AI,Gillian Hadfield,Talks and panels,,mofa2025.txt
+2,2025,talk,The Limits of Preferences: Navigating Human-AI Feedback Tradeoffs in Alignment,Valentina Pyatkin,Talks and panels,,mofa2025.txt
+2,2025,talk,Personalization and pluralistic alignment of LLMs via reinforcement learning fine-tuning,Natasha Jaques,Talks and panels,,mofa2025.txt
+2,2025,talk,Vertical Moral Growth: A Novel Developmental Framework for Human Feedback Quality in AI Alignment,Taichiro Endo,Talks and panels,,mofa2025.txt
+2,2025,talk,BiasLab: Toward Explainable Political Bias Detection with Dual-Axis Human Annotations and Rationale Indicators,KMA SOLAIMAN,Talks and panels,,mofa2025.txt
+2,2025,talk,Do Language Models Understand Discrimination? Testing Alignment with Human Legal Reasoning under the ECHR,Tatiana Botskina,Talks and panels,,mofa2025.txt
+2,2025,panel,Panel discussion,Stephen Casper; Yilun Zhou; Goran Radanovic; Natasha Jaques,Talks and panels,,mofa2025.txt
+2,2025,session,Organizers,,,,mofa2025.txt
+2,2025,talk,Organizing committee,Belen Martin Urcelay (organizer); Micah Carroll (organizer); Maria Teresa Parreira (organizer); Thomas Kleine Buening (organizer); Andreas Krause (organizer); Anca Dragan (organizer),Organizers,,mofa2025.txt

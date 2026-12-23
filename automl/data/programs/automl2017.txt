@@ -1,0 +1,5 @@
+# AutoML 2017, held with ICML 2017
+# source: https://icml.cc/Conferences/2017/Schedule?showEvent=1 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Organizers |
+@talk Organizing committee | Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef} [organizer]; Roman Garnett {Roman Garnett Dblpcjxhafi} [organizer]

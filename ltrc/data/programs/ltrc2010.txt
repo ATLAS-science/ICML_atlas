@@ -1,0 +1,12 @@
+# LTR Challenge 2010, held with ICML 2010
+# source: http://proceedings.mlr.press/v14/ (read 2026-12-23)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Yahoo! Learning to Rank Challenge Overview | Olivier Chapelle {Olivier Chapelle Dblpafxgcja}; Yi Chang {Yi Chang Dblpacxfedi}
+Future directions in learning to rank | Olivier Chapelle {Olivier Chapelle Dblpafxgcja}; Yi Chang {Yi Chang Dblpacxfedi}; Tie-Yan Liu {Tie-Yan Liu Dblplxtieyanliu}
+Ranking by calibrated AdaBoost | Róbert Busa-Fekete {Róbert Busa-Fekete Dblpgjxeihg}; Balázs Kégl {Balázs Kégl Dblpkxbalazskegl}; Tamás Éltetö {Tamás Éltetö Dblpbixccdj}; György Szarvas {György Szarvas Dblpdjxgicc}
+Learning to rank with extremely randomized trees | Pierre Geurts {Pierre Geurts Dblpgjxebec}; Gilles Louppe {Gilles Louppe Dblpafxjdic}
+Web-Search Ranking with Initialized Gradient Boosted Regression Trees | Ananth Mohan {Ananth Mohan Dblpjexjdib}; Zheng Chen {Zheng Chen Dblpddxcfjc}; Kilian Q. Weinberger {Kilian Q. Weinberger Dblpiixeiab}
+Learning to Rank Using an Ensemble of Lambda-Gradient Models | Christopher J. C. Burges {Christopher J. C. Burges Dblpbxchristopherjcburges}; Krysta M. Svore {Krysta M. Svore Dblpsxkmsvore}; Paul N. Bennett {Paul N. Bennett Dblpddxgbii}; Andrzej Pastusiak {Andrzej Pastusiak Dblpadxjdic}; Qiang Wu {Qiang Wu Dblpihxcfdd}
+Winning The Transfer Learning Track of Yahoo!'s Learning To Rank Challenge with YetiRank | Andrey Gulin {Andrey Gulin Dblpiixjdib}; Igor Kuralenok {Igor Kuralenok Dblphcxbide}; Dmitry Pavlov {Dmitry Pavlov Dblpfdxdh}
+@session Organizers |
+@talk Organizing committee | Olivier Chapelle {Olivier Chapelle Dblpafxgcja} [organizer]; Yi Chang {Yi Chang Dblpacxfedi} [organizer]; Tie-Yan Liu {Tie-Yan Liu Dblplxtieyanliu} [organizer]

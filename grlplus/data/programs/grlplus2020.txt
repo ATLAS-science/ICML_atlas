@@ -1,0 +1,85 @@
+# GRL+ 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5715 (read 2026-12-23)
+(#74 / Sess. 2) Relation-Dependent Sampling for Multi-Relational Link Prediction | Veronika Thost {Veronika Thost Dblpbdcxdihe}; Arthur Feeney {Arthur Feeney Dblpcfexfdgg}; Rishabh Gupta {Rishabh Gupta Dblpidxgfff}
+(#70 / Sess. 2) Molecule Edit Graph Attention Network: Modeling Chemical Reactions as Sequences of Graph Edits | Mikołaj Sacha {Mikołaj Sacha Dblpcgixffcd}; Mikołaj Błaż {Mikołaj Błaż Dblpcgixffje}
+@session Talks and panels |
+@invited Talk | Xavier Bresson {Xavier Bresson Dblpjfxdhi}
+@invited Talk | Thomas Kipf {Thomas Kipf Dblpbigxicag}
+@invited Talk | Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc}
+@invited Talk | Danai Koutra {Danai Koutra Dblpjbxjjih}
+@invited Talk | Tina Eliassi-Rad {Tina Eliassi-Rad Dblpextinaeliassirad}
+@invited Talk | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@talk Novel Applications: Wiki-CS: A Wikipedia-Based Benchmark for Graph Neural Networks | Péter Mernyei {Péter Mernyei Dblpchaxaabe}
+@talk Novel Applications: Graph Neural Networks for Massive MIMO Detection | Andrea Scotti {Andrea Scotti Dblpchaxciie}
+@talk Novel Applications: Embedding a random graph via GNN: Extended mean-field inference theory and RL applications to NP-Hard multi-robot/machine scheduling | Hyunwook Kang {Hyunwook Kang Dblpcebxjgaj}
+@talk Update: PyTorch Geometric | Matthias Fey {Matthias Fey Dblpbiaxjbhe}
+@talk Update: Deep Graph Library | George Karypis {George Karypis Dblpkxgeorgekarypis}
+@talk Update: Open Graph Benchmark | Jure Leskovec {Jure Leskovec Dblplxjureleskovec}
+@talk Original Research: Get Rid of Suspended Animation: Deep Diffusive Neural Network for Graph Representation Learning | Jiawei Zhang
+@talk Original Research: Learning Graph Models for Template-Free Retrosynthesis | Vignesh Ram Somnath {Vignesh Ram Somnath Dblpcfbxdbcg}
+@talk Original Research: Frequent Subgraph Mining by Walking in Order Embedding Space | Rex Ying {Rex Ying Dblpbhdxfcic}
+@talk COVID-19 Applications: Navigating the Dynamics of Financial Embeddings over Time | Antonia Gogoglou {Antonia Gogoglou Dblpbgixdedg}
+@talk COVID-19 Applications: Integrating Logical Rules Into Neural Multi-Hop Reasoning for Drug Repurposing | Yushan Liu
+@talk COVID-19 Applications: Gaining insight into SARS-CoV-2 infection and COVID-19 severity using self-supervised edge features and Graph Neural Networks | Arijit Sehanobish {Arijit Sehanobish Dblpcejxfdcc}
+@talk (#2 / Sess. 1) When Spectral Domain Meets Spatial Domain in Graph Neural Networks | Muhammet Balcilar {Muhammet Balcilar Dblpbdaxaibi}
+@talk (#3 / Sess. 2) Spectral-designed Depthwise Separable Graph Neural Networks | Muhammet Balcilar {Muhammet Balcilar Dblpbdaxaibi}
+@talk (#8 / Sess. 2) Practical Adversarial Attacks on Graph Neural Networks | Shuangrui Ding {Shuangrui Ding Dblpcghxbhia}
+@talk (#9 / Sess. 1) Graph Neural Networks in TensorFlow and Keras with Spektral | Daniele Grattarola {Daniele Grattarola Dblpccaxfhba}
+@talk (#10 / Sess. 2) Multi-Graph Neural Operator for Parametric Partial Differential Equations | Zongyi Li {Zongyi Li Dblpcajxjjig}
+@talk (#12 / Sess. 1) Deep Graph Contrastive Representation Learning | Yanqiao Zhu {Yanqiao Zhu Dblpghxididyb}
+@talk (#15 / Sess. 2) Learning Distributed Representations of Graphs with Geo2DR | Paul Scherer {Paul Scherer Dblpcfbxddee}
+@talk (#18 / Sess. 1) Hierarchical Protein Function Prediction with Tail-GNNs | Stefan Spalević {Stefan Spalević Dblpchaxjjci}
+@talk (#19 / Sess. 1) Neural Bipartite Matching | Dobrik Georgiev {Dobrik Georgiev Dblpcggxbege}
+@talk (#20 / Sess. 1) Principal Neighbourhood Aggregation for Graph Nets | Gabriele Corso {Gabriele Corso Dblpcgcxgejj}
+@talk (#21 / Sess. 2) Graph Neural Networks for the Prediction of Substrate-Specific Organic Reaction Conditions | Michael Maser {Michael Maser Dblpdeaxecjj}
+@talk (#23 / Sess. 2) A Note on Over-Smoothing for Graph Neural Networks | Chen Cai {Chen Cai Dblpicxdabg}
+@talk (#24 / Sess. 2) Degree-Quant: Quantization-Aware Training for Graph Neural Networks | Shyam Tailor
+@talk (#26 / Sess. 2) Message Passing Query Embedding | Daniel Daza {Daniel Daza Dblpcfixaheg}
+@talk (#27 / Sess. 2) Learning Graph Structure with A Finite-State Automaton Layer | Daniel D Johnson {Daniel D Johnson Dblpbcaxjigiyb}
+@talk (#28 / Sess. 1) Contrastive Graph Neural Network Explanation | Lukas Faber {Lukas Faber Dblpcaixhcceyb}
+@talk (#29 / Sess. 2) Few-shot link prediction via graph neural networks for Covid-19 drug-repurposing | Da Zheng {Da Zheng Dblpbbgxhfhhye}
+@talk (#31 / Sess. 2) Generalized Multi-Relational Graph Convolution Network | Donghan Yu {Donghan Yu Dblpcaexabag}
+@talk (#101 / Sess. 1) Graph neural induction of value iteration | Andreea-Ioana Deac {Andreea Deac Dblpcccxdccb}
+@talk (#34 / Sess. 1) Set2Graph: Learning Graphs From Sets | Hadar Serviansky {Hadar Serviansky Dblpcdgxficc}
+@talk (#36 / Sess. 1) A Graph VAE and Graph Transformer Approach to Generating Molecular Graphs | Joshua Mitton {Joshua Mitton Dblpcijxhfha}
+@talk (#99 / Sess. 2) GraphNets with Spectral Message Passing | Kimberly Stachenfeld {Kimberly Stachenfeld Dblpbffxbiii}
+@talk (#37 / Sess. 1) Geometric Matrix Completion: A Functional View | Abhishek Sharma {Abhishek Sharma Dblpfcxejbhyb}
+@talk (#97 / Sess. 1) Clustered Dynamic Graph CNN for Biometric 3D Hand Shape Recognition | Jan Svoboda {Jan Svoboda Dblpbcbxhdgh}
+@talk (#39 / Sess. 1) Hierarchically Attentive Graph Pooling with Subgraph Attention | Sambaran Bandyopadhyay {Sambaran Bandyopadhyay Dblpidxbadba}
+@talk (#96 / Sess. 1) Active Learning on Graphs via Meta Learning | Kaushalya Madhawa {Kaushalya Madhawa Dblpcbixghfe}
+@talk (#40 / Sess. 2) HNHN: Hypergraph Networks with Hyperedge Neurons | Yihe Dong {Yihe Dong Dblpccdxbche}
+@talk (#95 / Sess. 2) Graphein - a Python Library for Geometric Deep Learning and Network Analysis on Protein Structures | Arian Jamasb {Arian Jamasb Dblpcjgxcacb}
+@talk (#43 / Sess. 2) Uncovering the Folding Landscape of RNA Secondary Structure with Deep Graph Embeddings | Egbert Castro {Egbert Castro Dblpcghxfgjh}
+@talk (#94 / Sess. 2) Are Hyperbolic Representations in Graphs Created Equal? | Maxim Kochurov {Maxim Kochurov Dblpdfhxiadc}
+@talk (#45 / Sess. 1) Hierarchical Inter-Message Passing for Learning on Molecular Graphs | Matthias Fey {Matthias Fey Dblpbiaxjbhe}
+@talk (#93 / Sess. 1) Geoopt: Riemannian Optimization in PyTorch | Maxim Kochurov {Maxim Kochurov Dblpdfhxiadc}
+@talk (#46 / Sess. 2) Discrete Planning with End-to-end Trained Neuro-algorithmic Policies | Marin Vlastelica {Marin Vlastelica Dblpccgxjhch}
+@talk (#92 / Sess. 1) From Graph Low-Rank Global Attention to 2-FWL Approximation | Omri Puny {Omri Puny Dblpcghxfegf}
+@talk (#90 / Sess. 1) Pointer Graph Networks | Petar Veličković {Petar Veličković Dblpbiexehig}
+@talk (#50 / Sess. 1) Graph Convolutional Gaussian Processes for Link Prediction | Felix Opolka
+@talk (#89 / Sess. 1) Graphs, Entities, and Step Mixture | Kyuyong Shin {Kyuyong Shin Dblpaaxhedg}
+@talk (#51 / Sess. 1) Deep Lagrangian Propagation in Graph Neural Networks | Matteo Tiezzi {Matteo Tiezzi Dblpccfxghdj}
+@talk (#87 / Sess. 2) Bi-Level Attention Neural Architectures for Relational Data | Roshni Iyer {Roshni Iyer Dblpecdxhaeg}
+@talk (#53 / Sess. 1) Scene Graph Reasoning for Visual Question Answering | Rajat Koner {Rajat Koner Dblpbjjxfhfb}
+@talk (#86 / Sess. 2) Graph Generation with Energy-Based Models | Jenny Liu {Jenny Liu Dblpbjxdgje}
+@talk (#54 / Sess. 2) SE(3)-Transformers: 3D Roto-Translation Equivariant Attention Networks | Fabian Fuchs {Fabian Fuchs Dblpbccxabhf}
+@talk (#84 / Sess. 2) UniKER: A Unified Framework for Combining Embedding and Horn Rules for Knowledge Graph Inference | Kewei Cheng {Kewei Cheng Dblpbhfxbceh}
+@talk (#83 / Sess. 2) Connecting Graph Convolutional Networks and Graph-Regularized PCA | Lingxiao Zhao {Lingxiao Zhao Dblpehxfgij}
+@talk (#55 / Sess. 1) Uncertainty in Neural Relational Inference Trajectory Reconstruction | Vasileios Karavias {Vasileios Karavias Dblpcgixfdda}
+@talk (#82 / Sess. 2) Scattering GCN: Overcoming Oversmoothness in Graph Convolutional Networks | Frederik Wenkel {Frederik Wenkel Dblpcgbxdhbf}
+@talk (#58 / Sess. 1) Temporal Graph Networks for Deep Learning on Dynamic Graphs | Emanuele Rossi {Emanuele Rossi Dblpddxihbhyb}
+@talk (#80 / Sess. 2) Weisfeiler and Leman go sparse: Towards scalable higher-order graph embeddings | Christopher Morris {Christopher Morris Dblpbfgxhdad}
+@talk (#62 / Sess. 2) Relate and Predict: Structure-Aware Prediction with Jointly Optimized Neural Dependency Graph | Arshdeep Sekhon {Arshdeep Sekhon Dblpbjjxcdid}
+@talk (#79 / Sess. 1) TUDataset: A collection of benchmark datasets for learning with graphs | Nils Kriege {Nils Kriege Dblpjhxibhi}
+@talk (#63 / Sess. 2) Stay Positive: Knowledge Graph Embedding Without Negative Sampling | Ainaz Hajimoradlou {Ainaz Hajimoradlou Dblpcfexbccd}
+@talk (#77 / Sess. 1) SIGN: Scalable Inception Graph Neural Networks | Fabrizio Frasca {Fabrizio Frasca Dblpccixbiea}
+@talk (#76 / Sess. 1) Graph Clustering with Graph Neural Networks | Anton Tsitsulin {Anton Tsitsulin Dblpcbhxbggi}
+@talk (#64 / Sess. 1) Differentiable Graph Module (DGM) for Graph Convolutional Networks | Anees Kazi {Anees Kazi Dblpbihxeecg}
+@talk (#75 / Sess. 1) Improving Graph Neural Network Expressivity via Subgraph Isomorphism Counting | Georgios Bouritsas
+@talk (#65 / Sess. 2) Software Engineering Event Modeling using Relative Time in Temporal Knowledge Graphs | Kian Ahrabian {Kian Ahrabian Dblpcbbxghhe}
+@talk (#66 / Sess. 2) Bi-Level Graph Neural Networks for Drug-Drug Interaction Prediction | Ken Gu {Ken Gu Dblpcdjxedhj}
+@talk (#67 / Sess. 2) Continuous Graph Flow | Zhiwei Deng {Zhiwei Deng Dblpbgaxdfhi}
+@talk (#73 / Sess. 2) Evaluating Logical Generalization in Graph Neural Networks | Koustuv Sinha {Koustuv Sinha Dblpcbaxaija}
+@talk (#71 / Sess. 1) Population Graph GNNs for Brain Age Prediction | Kamile Stankeviciute {Kamile Stankeviciute Dblpdbjxeigi}
+@session Organizers |
+@talk Organizing committee | Petar Veličković {Petar Veličković Dblpbiexehig} [organizer]; Michael M. Bronstein {Michael M. Bronstein Dblpahxcggi} [organizer]; Andreea Deac {Andreea Deac Dblpcccxdccb} [organizer]; Will Hamilton [organizer]; Jessica Hamrick {Jessica Hamrick Dblpbffxbiif} [organizer]; Milad Hashemi {Milad Hashemi Dblpbchxjaeg} [organizer]; Stefanie Jegelka {Stefanie Jegelka Dblpdixhaad} [organizer]; Jure Leskovec {Jure Leskovec Dblplxjureleskovec} [organizer]; Renjie Liao {Renjie Liao Dblpaixibiayb} [organizer]; Federico Monti {Federico Monti Dblpbhaxaaac} [organizer]; Yizhou Sun {Yizhou Sun Dblpdhxdigi} [organizer]; Kevin Swersky {Kevin Swersky Dblpdfxjdib} [organizer]; Rex Ying {Rex Ying Dblpbhdxfcic} [organizer]; Marinka Zitnik {Marinka Zitnik Dblpfdxbbchh} [organizer]

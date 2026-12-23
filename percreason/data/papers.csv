@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Generating Programmatic Referring Expressions via Program Synthesis,Jiani Huang; Calvin Smith; Osbert Bastani; Rishabh Singh; Aws Albarghouthi; Mayur Naik,,,percreason2020.txt
+1,2020,paper,"Closed Loop Neural-Symbolic Learning via Integrating Neural Perception, Grammar Parsing, and Symbolic Reasoning",Qing Li; Siyuan Huang; Yining Hong; Yixin Chen; Ying Nian Wu; Song-Chun Zhu,,,percreason2020.txt
+1,2020,paper,Beta Embeddings for Multi-Hop Logical Reasoning in Knowledge Graphs,Hongyu Ren; Jure Leskovec,,,percreason2020.txt
+1,2020,paper,Barking up the right tree: an approach to search over molecule synthesis DAGs,John Bradshaw; Brooks Paige; Matt J. Kusner; Marwin H. S. Segler; José Miguel Hernández-Lobato,,,percreason2020.txt
+1,2020,paper,SpatialSim: Recognizing Spatial Configurations of Objects with Graph Neural Networks,Laetitia Teodorescu; Katja Hofmann; Pierre-Yves Oudeyer,,,percreason2020.txt
+1,2020,paper,Enhancing Neural Mathematical Reasoning by Abductive Combination with Symbolic Library,Yangyang Hu; Yang Yu,,,percreason2020.txt
+1,2020,session,Talks and panels,,,,percreason2020.txt
+1,2020,invited,Talk,Yoshua Bengio,Talks and panels,,percreason2020.txt
+1,2020,invited,Talk,Peter Battaglia,Talks and panels,,percreason2020.txt
+1,2020,invited,Talk,Zico Kolter,Talks and panels,,percreason2020.txt
+1,2020,invited,Talk,Tommi Jaakkola,Talks and panels,,percreason2020.txt
+1,2020,invited,Talk,Luc De Raedt,Talks and panels,,percreason2020.txt
+1,2020,invited,Talk,Ferran Alet,Talks and panels,,percreason2020.txt
+1,2020,invited,Talk,Kristian Kersting,Talks and panels,,percreason2020.txt
+1,2020,talk,Modeling the semantics of data sources with graph neural networks,Giuseppe Futia,Talks and panels,,percreason2020.txt
+1,2020,talk,Learning Retrosynthetic Planning with Chemical Reasoning,Binghong Chen,Talks and panels,,percreason2020.txt
+1,2020,session,Organizers,,,,percreason2020.txt
+1,2020,talk,Organizing committee,Jian Tang (organizer); Le Song (organizer); Jure Leskovec (organizer); Renjie Liao (organizer); Yujia Li (organizer); Sanja Fidler (organizer); Richard Zemel (organizer); Ruslan Salakhutdinov (organizer),Organizers,,percreason2020.txt

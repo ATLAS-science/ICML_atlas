@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Measuring Belief Updates in Curious Agents,Joschka Strüber; Ilze Amanda Auzina; Shashwat Goel; Susanne Keller; Jonas Geiping; Ameya Pandurang Prabhu; Matthias Bethge,,,awm2025.txt
+1,2025,paper,Eliminating Discriminative Shortcuts in Multiple Choice Evaluations with Answer Matching,Nikhil Chandak; Shashwat Goel; Ameya Pandurang Prabhu; Moritz Hardt; Jonas Geiping,,,awm2025.txt
+1,2025,paper,Open World Scene Graph Generation using Vision Language Models,Amartya Dutta; Kazi Sajeed Mehrab; Medha Sawhney; Abhilash Neog; Mridul Khurana; Sepideh Fatemi; Aanish Pradhan; M. Maruf; Ismini Lourentzou; Arka Daw; Anuj Karpatne,,,awm2025.txt
+1,2025,paper,Let’s Simulate Frame-by-Frame: In-Context Physical Simulations with Vision-Language Models,YingQiao Wang; Eric Bigelow; Tomer Ullman,,,awm2025.txt
+1,2025,paper,What if Othello-Playing Language Models Could See?,Xinyi Chen; Yifei Yuan; Jiaang Li; Serge Belongie; Maarten de Rijke; Anders Søgaard,,,awm2025.txt
+1,2025,paper,Unbounded Memory and Consistent Imagination via Unified Diffusion–SSM World Models,Jia-Hua Lee; Bor Jiun Lin; Wei-Fang Sun; Chun-Yi Lee,,,awm2025.txt
+1,2025,paper,FRED: Financial Retrieval-Enhanced Detection and Editing of Hallucinations in Language Models,Likun Tan; Kuan-Wei Huang; Kevin Wu,,,awm2025.txt
+1,2025,paper,Tracking World States with Language Models: State-Based Evaluation Using Chess,Romain Harang; Jason Naradowsky; Yaswitha Gujju; Yusuke Miyao,,,awm2025.txt
+1,2025,paper,HueManity: Probing Fine-Grained Visual Perception in MLLMs,Rynaa Grover; Jayant Sravan Tamarapalli; Sahiti Yerramilli; Nilay Pande,,,awm2025.txt
+1,2025,paper,"On the Emergence of ""Useless"" Features in Next Token Predictors",Mark Rofin; Jalal Naghiyev; Michael Hahn,,,awm2025.txt
+1,2025,paper,"Do Vision Language Models infer human intention without visual perspective-taking? Towards a scalable ""One-Image-Probe-All"" dataset",Bingyang Wang; Yijiang Li; Qingyang Zhou; Hui Yi Leong; Tianwei Zhao; Letian Ye; Hokin Deng; Dezhi Luo; Nuno Vasconcelos,,,awm2025.txt
+1,2025,paper,Leveraging the Sequential Nature of Language for Interpretability,Usha Bhalla; Alex Oesterling; Claudio Mayrink Verdun; Flavio Calmon; Himabindu Lakkaraju,,,awm2025.txt
+1,2025,paper,Evaluating Self-Orienting in Language and Reasoning Models,Eric Bigelow; Zergham Ahmed; Tomer Ullman,,,awm2025.txt
+1,2025,paper,Probing the Limits of Mathematical World Models in LLMs,Henry Kvinge; Elizabeth Coda; Eric Yeats; Davis Brown; John Buckheit; Sarah Scullen; Brendan Kennedy; Loc Truong; William Kay; Cliff Joslyn; Tegan Emerson; Michael Henry; John Emanuello,,,awm2025.txt
+1,2025,paper,ReviseQA: A Benchmark for Belief Revision in Multi-Turn Logical Reasoning,Chadi Helwe; Sultan AlRashed; Francesco Orabona,,,awm2025.txt
+1,2025,paper,Virtue Semantics: Probing the Consistency of Moral Values of Large Language Models,Em Smullen; Srihari Thirumaligai; Anna Leshinskaya,,,awm2025.txt
+1,2025,paper,"I Have No Mouth, and I Must Rhyme: Uncovering Internal Phonetic Representations in LLaMA 3.2",Oliver McLaughlin; Jack Merullo; Arjun Khurana,,,awm2025.txt
+1,2025,paper,World Models and Consistent Mistakes in LLMs,Christopher Wolfram; Aaron Schein,,,awm2025.txt
+1,2025,paper,GeoChain: Multimodal Chain-of-Thought for Geographic Reasoning,Sahiti Yerramilli; Nilay Pande; Jayant Sravan Tamarapalli; Rynaa Grover,,,awm2025.txt
+1,2025,paper,RMA: Reward Model Alignment with Human preference,Ashish Gupta; Manjunatha Naik,,,awm2025.txt
+1,2025,paper,Uncertainty Quantification for LLM-Based Survey Simulations,Chengpiao Huang; Yuhang Wu; Kaizheng Wang,,,awm2025.txt
+1,2025,paper,Aquilon: Towards Building Multimodal Weather LLMs,Sumanth Varambally; Veeramakali Vignesh Manivannan; Yasaman Jafari; Luyu Han; Zachary Novack; Zhirui Xia; Salva Ruhling Cachay; Srikar Eranky; Brooks Niu; Taylor Berg-Kirkpatrick; Duncan Watson-Parris; Yian Ma; Rose Yu,,,awm2025.txt
+1,2025,paper,Measuring Rule-Following in Language Models,Benjamin Laufer; Jon Kleinberg,,,awm2025.txt
+1,2025,paper,Are LLM Belief Updates Consistent with Bayes’ Theorem?,Sohaib Imran; Ihor Kendiukhov; Matthew Broerman; Aditya Thomas; Riccardo Campanella; Rob Lamb; Peter Atkinson,,,awm2025.txt
+1,2025,paper,Newfluence: Boosting Model Interpretability and Understanding in High Dimensions,Haolin Zou; Arnab Auddy; Yongchan Kwon; Kamiar Rad; Arian Maleki,,,awm2025.txt
+1,2025,paper,Adapting Vision-Language Models for Evaluating World Models,Mariya Hendriksen; Tabish Rashid; David Bignell; Raluca Georgescu; Abdelhak Lemkhenter; Katja Hofmann; Sam Devlin; Sarah Parisot,,,awm2025.txt
+1,2025,paper,Deep Koopman operator framework for causal discovery in nonlinear dynamical systems,Juan Nathaniel; Carla Roesch; Jatan Buch; Derek DeSantis; Adam Rupe; Kara Lamb; Pierre Gentine,,,awm2025.txt
+1,2025,paper,Evaluating Forecasting is More Difficult than Other LLM Evaluations,Daniel Paleka; Shashwat Goel; Jonas Geiping; Florian Tramer,,,awm2025.txt
+1,2025,paper,MET-Bench: Multimodal Entity Tracking for Evaluating the Limitations of Vision-Language and Reasoning Models,Vanya Cohen; Ray Mooney,,,awm2025.txt
+1,2025,paper,WorldPrediction: A Benchmark for High-level World Modeling and Long-horizon Procedural Planning,Delong Chen; Willy Chung; Yejin Bang; Ziwei Ji; Pascale FUNG,,,awm2025.txt
+1,2025,paper,Understanding Large Language Models' Ability on Interdisciplinary Research,Yuanhao Shen; Daniel de Sousa; Ricardo de Andrade Nascimento; Ali Asad; Hongyu Guo; Xiaodan Zhu,,,awm2025.txt
+1,2025,paper,Cards Against Contamination: TCG-Bench for Difficulty-Scalable Multilingual LLM Reasoning,Sultan AlRashed; Jianghui Wang; Francesco Orabona,,,awm2025.txt
+1,2025,paper,Testing LLM Understanding of Scientific Literature through Expert-Driven Question Answering: Insights from High-Temperature Superconductivity,Haoyu Guo; Maria Tikhanovskaya; Paul Raccuglia; Alexey Vlaskin; Christopher Co; Daniel Liebling; Scott Ellsworth; Matthew Abraham; Elizabeth Dorfman; N.P. Armitage; John Tranquada; Senthil Todadri; Antoine Georges; Subir Sachdev; Steven Kivelson; B. Ramshaw; Dominik Kiese; Chunhan Feng; Olivier Gingras; Vadim Oganesyan; Michael Brenner; Subhashini Venugopalan; Eun-Ah Kim,,,awm2025.txt
+1,2025,paper,APOD: Adaptive PDE-Observation Diffusion for Physics-Constrained Sampling,Ruichen Xu; Haochun Wang; Georgios Kementzidis; Chenhao Si; Yuefan Deng,,,awm2025.txt
+1,2025,paper,Contextual Effects in LLM and Human Causal Reasoning,Zach Studdiford; Gary Lupyan,,,awm2025.txt
+1,2025,session,Talks and panels,,,,awm2025.txt
+1,2025,talk,Beyond Behavioural Evaluations for Assessing World Models,Kola Ayonrinde,Talks and panels,,awm2025.txt
+1,2025,session,Organizers,,,,awm2025.txt
+1,2025,talk,Organizing committee,Keyon Vafa (organizer); Belinda Li (organizer); Kenneth Li (organizer); Michael Lepori (organizer); Hao Tang (organizer); Lionel Wong (organizer); Peter Chang (organizer),Organizers,,awm2025.txt

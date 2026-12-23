@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Learning Latent Plans from Play,Corey Lynch; Mohi Khansari; Ted Xiao; Vikash Kumar; Jonathan Tompson; Sergey Levine; Pierre Sermanet,,,sslicml2019.txt
+1,2019,paper,Using Self-Supervised Learning Can Improve Model Robustness and Uncertainty,Dan Hendrycks; Mantas Mazeika; Saurav Kadavath; Dawn Song,,,sslicml2019.txt
+1,2019,paper,Revisiting Self-Supervised Visual Representation Learning,Alexander Kolesnikov; Xiaohua Zhai; Lucas Beyer,,,sslicml2019.txt
+1,2019,paper,Data-Efficient Image Recognition with Contrastive Predictive Coding,Olivier J. Hénaff; Aravind Srinivas; Jeffrey De Fauw; Ali Razavi; Carl Doersch; S. M. Ali Eslami; Aaron van den Oord,,,sslicml2019.txt
+1,2019,session,Talks and panels,,,,sslicml2019.txt
+1,2019,talk,Talk,Jacob Devlin,Talks and panels,,sslicml2019.txt
+1,2019,talk,Talk,Alison Gopnik,Talks and panels,,sslicml2019.txt
+1,2019,talk,Talk,Chelsea Finn,Talks and panels,,sslicml2019.txt
+1,2019,talk,Talk,Yann Lecun,Talks and panels,,sslicml2019.txt
+1,2019,talk,Talk,Andrew Zisserman,Talks and panels,,sslicml2019.txt
+1,2019,talk,Talk,Abhinav Gupta,Talks and panels,,sslicml2019.txt
+1,2019,session,Organizers,,,,sslicml2019.txt
+1,2019,talk,Organizing committee,Aaron van den Oord (organizer); Yusuf Aytar (organizer); Carl Doersch (organizer); Carl Vondrick (organizer); Alec Radford (organizer); Pierre Sermanet (organizer); Amir Zamir (organizer); Pieter Abbeel (organizer),Organizers,,sslicml2019.txt

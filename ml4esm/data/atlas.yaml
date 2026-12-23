@@ -1,0 +1,23 @@
+# Settings of the ML4ESM atlas. It has no repository of its own: it lives in
+# the folder ml4esm/ of this conference atlas, and its page is docs/ml4esm/
+# (build: ATLAS_SUB=ml4esm). Made by tools/import_workshops.py.
+id: ml4esm
+short: "ML4ESM"
+name: "Machine Learning for Earth System Modeling"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/ml4esm/
+intro: >-
+  Every circle is a person who took part in ML4ESM (Machine Learning for Earth System Modeling).
+  It is about models of climate and weather that learn.
+  It was held together with ICML, the International Conference on Machine Learning (2024), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

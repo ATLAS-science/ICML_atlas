@@ -1,0 +1,78 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,NEXUS: A Multi-Agent Agentic Workflow for Valid SysML v2 Model Generation from Unstructured Industrial Documentation,Oscar Berg; Christoph Klaassen,,,statagents2026.txt
+1,2026,paper,The Geometry of Reasoning Failure: Predicting Agent Errors from Semantic Scale Trajectories,Nikita Kazeev; Andrey Ustyuzhanin,,,statagents2026.txt
+1,2026,paper,Goal-Optimal Agents Necessarily Learn Predictive World Models in POMDPs with episodic resets,Keshav Goyal; suraj yadav,,,statagents2026.txt
+1,2026,paper,CIRCUS: Circuit Consensus under Uncertainty via Stability Ensembles,Swapnil Parekh,,,statagents2026.txt
+1,2026,paper,Hybrid Adaptive Prediction Sets for Conformal Prediction,Soundouss MESSOUDI; Abdelhak IMOUSSATEN,,,statagents2026.txt
+1,2026,paper,Task-Aware Calibration: Provably Optimal Decoding in LLMs,Tim Tomov; Dominik Fuchsgruber; Rajeev Verma; Stephan Günnemann,,,statagents2026.txt
+1,2026,paper,Talk,Mengdie Flora Wang; Haochen Xie; Guanghui Wang; Aijing Gao; Guang Yang; Ziyuan Li; Qucy W Qiu; Fangwei Han; Hengzhi Qiu; Yajing Huang; Bing Zhu; Jae Oh Woo,,,statagents2026.txt
+1,2026,paper,HawkesLLM: Semantic Uncertainty Propagation in Agentic Text Simulation,Zewei Deng; Tinghan Ye; Liyan Xie,,,statagents2026.txt
+1,2026,paper,Leveraging Class Similarity for Enhanced Conformal Prediction,Ariel Fargion; Lahav Dabah; Tom Tirer,,,statagents2026.txt
+1,2026,paper,AEVAL: From Anecdotal to Deterministic Testing for Agentic Skill Workflows,Tejas S Anand; Yuet Ying Christina Wang; Wanting Jiang; Steve Masson; Tian Zheng; Bingjie Zhou,,,statagents2026.txt
+1,2026,paper,Human-AI Collaborative Uncertainty Quantification,Sima Noorani; Shayan Kiyani; George Pappas; Hamed Hassani,,,statagents2026.txt
+1,2026,paper,Consistent Learning-to-Defer with Expert-Conditioned Advice,Yannis Montreuil; Wei Tsang Ooi; Axel Carlier; Lai Xing Ng,,,statagents2026.txt
+1,2026,paper,Industrializing Prediction-Powered Inference: The GLIDE Library for Reliable GenAI and Agentic Systems Evaluation,Grégoire Martinon; Ibrahim Merad; Mohammed Raki,,,statagents2026.txt
+1,2026,paper,Trace Length is a Simple Uncertainty Signal in Reasoning Models,Siddartha Devic; Charlotte Peale; Arwen Bradley; Sinead Williamson; Preetum Nakkiran; Aravind Gollakota,,,statagents2026.txt
+1,2026,paper,When Uncertainty Isn’t Enough: An Empirical Study of Self-Correction in Code Generation,Maanas Lalwani; Pranav Rakasi; Arnav Srivastava; Arya S Palanivel; Tinuade Adeleke; Sean Wu; Ruizhe Li,,,statagents2026.txt
+1,2026,paper,Answer Only as Precisely as Justified: Calibrated Claim-Level Specificity Control for Agentic Systems,Tianyi Huang; Samuel Xu; Jason Dang; Samuel Yan; Kimberley Yin,,,statagents2026.txt
+1,2026,paper,Lost in Communication: Uncertainty Propagation in Multi-Agent Systems,Cornelius Emde; Anmol Goel; Sangdoo Yun; Seong Joon Oh; Martin Gubri,,,statagents2026.txt
+1,2026,paper,When Valid Signals Fail: Regime Boundaries Between LLM Features and RL Trading Policies,Zhengzhe Yang,,,statagents2026.txt
+1,2026,paper,Context Over Content: Exposing Evaluation Faking in Automated Judges,Manan Gupta; Inderjeet J Nair; Lu Wang; Dhruv Kumar,,,statagents2026.txt
+1,2026,paper,Do Coding Agents Deceive Us? Detecting and Preventing Cheating via Capped Evaluation with Randomized Tests,Thanawat Lodkaew; Johannes Ackermann; Soichiro Nishimori; Nontawat Charoenphakdee; Masashi Sugiyama; Takashi Ishida,,,statagents2026.txt
+1,2026,paper,Prediction--Powered Active Testing,Kianoosh Ashouritaklimi; Valentin Kilian; Tom Rainforth; Francois Caron,,,statagents2026.txt
+1,2026,paper,Resp-GRASP: Clinically-Grounded Reasoning for Respiratory Signal Interpretation via Guardrailed RAG with Personalized Baselines,Excel Widjaja; Celina Li; Arshia Sharda; Josh Chatterjee; Kiran Nijjer,,,statagents2026.txt
+1,2026,paper,Normalization is Enough: An Improved Algorithm for Online Group-wise Conformal Prediction,Lixing Lyu; Wang Chi Cheung,,,statagents2026.txt
+1,2026,paper,ReflectiChain: Epistemic Grounding in LLM-Driven World Models for Supply Chain Resilience,Jia Luo,,,statagents2026.txt
+1,2026,paper,Don't Always Pick the Highest-Performing Model: An Information Theoretic View of LLM Ensemble Selection,Yigit Turkmen; Baturalp Buyukates; Melih Bastopcu,,,statagents2026.txt
+1,2026,paper,MultiVulnBench: A Large-Scale Benchmark for Count Bias in LLM-Based Multi-Vulnerability Detection,Manan Gupta; Chinmay Pushkar; Sanchit Kabra; Dhruv Kumar; Jagat S Challa,,,statagents2026.txt
+1,2026,paper,AgentRouter: Heterogeneous Model Routing for Cost-Optimal Multi-Step Agentic Workflows,Rudrendu Kumar Paul; Sourav Nandy,,,statagents2026.txt
+1,2026,paper,Conformal Non-Coverage Risk Control (CNCRC): Risk-Centric Guarantees for Predictive Safety in High-Stakes Settings,Che Shen; Junwei Su; Lingpeng Kong; Chuan Wu,,,statagents2026.txt
+1,2026,paper,Conformal Policy Control,Drew Prinster; Clara Fannjiang; Ji Won Park; Kyunghyun Cho; Anqi Liu; Suchi Saria; Samuel Stanton,,,statagents2026.txt
+1,2026,paper,Flexible Routing via Uncertainty Decomposition,Charlotte Peale; Siddartha Devic; Parikshit Gopalan; Udi Wieder; Aravind Gollakota,,,statagents2026.txt
+1,2026,paper,Beyond Augmented-Action Surrogates for Multi-Expert Learning-to-Defer,Yannis Montreuil; Wei Tsang Ooi; Axel Carlier; Lai Xing Ng,,,statagents2026.txt
+1,2026,paper,Rethinking LLM Confidence: From Calibration to Coherence,Krish Matta; Atharv Naphade; Andy Zou,,,statagents2026.txt
+1,2026,paper,RoPoLL: Robust Panel of LLM Judges,Anish Acharya; Ka-woon Pan; Brian Verkhovsky,,,statagents2026.txt
+1,2026,paper,Label Uncertainty in LLM Routing: Effects of Prompt Variation and Decoding Stochasticity,Guannan Lai; Han-Jia Ye,,,statagents2026.txt
+1,2026,paper,Distribution-Free Uncertainty for Continuous Agent Evaluation,Michael Gao; Megan Wang; Yi L Yu,,,statagents2026.txt
+1,2026,paper,Confidence Calibration in Vision-Language-Action Models,Tom Zollo; Richard Zemel,,,statagents2026.txt
+1,2026,paper,GENEGO: A Disciplined LLM Negotiation Agent with Pairwise Preference Inference,Maksim Panchuk; Viacheslav Shalamov; Sergey Muravyov; Valeriia Efimova,,,statagents2026.txt
+1,2026,paper,Conformal Steering of LLMs via Posterior Sampling,Nicolas Emmenegger; Theo X. Olausson; Armando Solar-Lezama; Chara Podimata,,,statagents2026.txt
+1,2026,paper,E-valuator: Reliable Agent Verifiers with Sequential Hypothesis Testing,Shuvom Sadhuka; Drew Prinster; Clara Fannjiang; Gabriele Scalia; Bonnie Berger; Aviv Regev; Hanchen Wang,,,statagents2026.txt
+1,2026,paper,Betting on Equilibrium: Monitoring Strategic Behavior in Multi-Agent Systems,Etienne Gauthier; Francis Bach; Michael Jordan,,,statagents2026.txt
+1,2026,paper,Model-Free Assessment of Simulator Fidelity via Quantile Curves,Yu-Shiou Willy Lin; Kaizheng Wang; Garud Iyengar,,,statagents2026.txt
+1,2026,paper,PATCH: Panel-Aware Hierarchical Conformal Cell Typing or Spatial Proteomics under Marker-Panel Shift,Tianhao Luo; Bao Li; Kun-Hsing Yu,,,statagents2026.txt
+1,2026,paper,When to Trust the Cheap Check: Weak and Strong Verification for Reasoning,Shayan Kiyani; Sima Noorani; George Pappas; Hamed Hassani,,,statagents2026.txt
+1,2026,paper,RKSC: Reasoning-Aware KV Cache Sharing and Confident Early Exit for Multi-Step LLM Inference,Anirudh Sekar,,,statagents2026.txt
+1,2026,paper,Distributional Energy-Based Models for Uncertainty-Aware Structured LLM Reasoning,Shireen Kudukkil Manchingal; Abhey Kalia; Fernanda G Abrantes; Shebin Rawther,,,statagents2026.txt
+1,2026,paper,CASCADE Conformal Prediction: Uncertainty-Adaptive Prediction Intervals for Two-Stage Clinical Decision Support,Ricardo Diaz-Rincon; Muxuan Liang; Adolfo Ramirez-Zamora; Benjamin Shickel,,,statagents2026.txt
+1,2026,paper,On Cost-Effective LLM-as-a-Judge Improvement Techniques,Ryan Lail; Luke Markham,,,statagents2026.txt
+1,2026,paper,Conformal Agent Error Attribution,Naihe Feng; Yi Sui; Shiyi Hou; Ga Wu; Jesse Cresswell,,,statagents2026.txt
+1,2026,paper,Reliable LLM-as-a-judge Evaluation via Transferable Calibration,Kangjun Noh; Ryunyi LEE; Heejin Jung; Young Jin Kim; Kyungwoo Song,,,statagents2026.txt
+1,2026,paper,Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering,Manan Gupta; Dhruv Kumar,,,statagents2026.txt
+1,2026,paper,Knowing When to Stop: Bayesian Optimal Stopping for LLM Evaluations,Toby D. Pilditch,,,statagents2026.txt
+1,2026,paper,The Illusion of Intervention: Your LLM-Simulated Experiment is an Observational Study,Victoria Lin; Taedong Yun; Maja Mataric; John Canny; Arthur Gretton; Alexander D'Amour,,,statagents2026.txt
+1,2026,paper,Good Enough is Better: Uncertainty-Aware Aggregation for Multi-LLM Systems,Ahmet Faruk Cetinkaya; Enes Ağırman; Cem Tekin,,,statagents2026.txt
+1,2026,paper,Breaking the Martingale Curse: Multi-Agent Debate via Asymmetric Cognitive Potential Energy,Yuhan Liu; Juntian Zhang; Yichen WU; Martin Takac; Salem Lahlou; Xiuying Chen; Nils Lukas,,,statagents2026.txt
+1,2026,paper,Why Hierarchical Structure Matters for Uncertainty Quantification in Agentic AI Evaluation,Lennart Luettgau; Harry Coppock; Magda Dubois; Christopher Summerfield; Cozmin Ududec,,,statagents2026.txt
+1,2026,paper,The Orchestrator Bottleneck: Formal Coordination Strategies for Cost-Optimal Multi-Agent Enterprise Workflows,Rudrendu Kumar Paul; Sourav Nandy,,,statagents2026.txt
+1,2026,paper,Controlling the Risk of Corrupted Contexts for Language Models via Early-Exiting,Andrea Wynn; Metod Jazbec; Charith Peris; Rinat Khaziev; Anqi Liu; Daniel Khashabi; Eric Nalisnick,,,statagents2026.txt
+1,2026,paper,Unsupervised Confidence Calibration for Reasoning LLMs from a Single Generation,Tom Zollo; Jimmy Wang; Richard Zemel,,,statagents2026.txt
+1,2026,paper,Risk-Controlled Commitment in Instruction-Following Agents: A Controlled Diagnostic,Gyungbo Kim; KyungJoong Kim,,,statagents2026.txt
+1,2026,session,Talks and panels,,,,statagents2026.txt
+1,2026,invited,Talk,Ying Jin,Talks and panels,,statagents2026.txt
+1,2026,invited,Talk,Yarin Gal,Talks and panels,,statagents2026.txt
+1,2026,invited,Talk,Yaniv Romano,Talks and panels,,statagents2026.txt
+1,2026,invited,Talk,Adam Fisch,Talks and panels,,statagents2026.txt
+1,2026,invited,Talk,Seong Joon Oh,Talks and panels,,statagents2026.txt
+1,2026,invited,Talk,Andreas Vlachos,Talks and panels,,statagents2026.txt
+1,2026,talk,"Locally Coherent, Globally Incoherent: Detecting Compositional Incoherence in Multi-Component LLM Agents",Anany Kotawala,Talks and panels,,statagents2026.txt
+1,2026,talk,Bayesian Truth Serum for LLMs?,Shuo L Liu,Talks and panels,,statagents2026.txt
+1,2026,talk,Which Local Guarantees Compose? A Universal Factorization Theorem for Graph-Indexed E-Certificates on Adaptive Execution Graphs,Manoj Saravanan,Talks and panels,,statagents2026.txt
+1,2026,talk,Harmfulness Propagation Dynamics: Layer-wise Trajectories of Adversarial Intent in Large Language Models,Noor I Mohammad,Talks and panels,,statagents2026.txt
+1,2026,talk,Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering,Akash Das,Talks and panels,,statagents2026.txt
+1,2026,talk,Chorus: When Synthetic Audiences Should Decide or Abstain,Berat KARLI,Talks and panels,,statagents2026.txt
+1,2026,talk,Sparse Binary Reward Degrades Agent Uncertainty Quantification in Multi-Seed Evaluation,Teganmosibineba Jegede,Talks and panels,,statagents2026.txt
+1,2026,talk,The DECK Taxonomy: A Universal Blind Spot in LLM Uncertainty Quantification,Mohit Singh Chauhan,Talks and panels,,statagents2026.txt
+1,2026,talk,When Agents Disagree With Themselves: Behavioral Consistency as an Uncertainty Signal for LLM Agents,Aman Mehta,Talks and panels,,statagents2026.txt
+1,2026,session,Organizers,,,,statagents2026.txt
+1,2026,talk,Organizing committee,Aymeric Dieuleveut (organizer); Mahmoud Hegazy (organizer); Tijana Zrnic (organizer); Aaditya Ramdas (organizer); Stephen Bates (organizer); Maxim Panov (organizer),Organizers,,statagents2026.txt

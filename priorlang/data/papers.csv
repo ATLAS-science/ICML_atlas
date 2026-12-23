@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Constraints as Prior Knowledge,Ming-Wei Chang; Lev-Arie Ratinov; Dan Roth,,,priorlang2008.txt
+1,2008,paper,Using Participant Role in Multiparty Meetings as Prior Knowledge for Nonparametric Topic Modeling,Songfang Huang; Steve Renals,,,priorlang2008.txt
+1,2008,paper,Exponential family sparse coding with application to self-taught learning with text documents,Honglak Lee; Rajat Raina; Alex Teichman; Andrew Y. Ng,,,priorlang2008.txt
+1,2008,paper,Using Prior Domain Knowledge to Build HMM-Based Semantic Tagger Trained on Completely Unannotated Data,Kinfe Tadesse Mengistu; Mirko Hannemann; Tobias Baum; Andreas Wendemuth,,,priorlang2008.txt
+1,2008,paper,Knowledge as a Constraint on Uncertainty for Unsupervised Classification: A Study in Part-of-Speech Tagging,Thomas J. Murray; Panayiotis G. Georgiou; Shrikanth S. Narayanan,,,priorlang2008.txt
+1,2008,paper,Dirichlet Process Mixture Models for Verb Clustering,Andreas Vlachos; Zoubin Ghahramani; Anna Korhonen,,,priorlang2008.txt
+1,2008,paper,Expanding a Gazetteer-Based Approach for Geo-Parsing Disease Alerts,Mikaela Keller; John S. Brownstein; Clark C. Freifeld,,,priorlang2008.txt
+1,2008,paper,Bayesian Modeling of Dependency Trees Using Hierarchical Pitman-Yor Priors,Hanna M. Wallach; Charles Sutton; Andrew McCallum,,,priorlang2008.txt
+1,2008,paper,DRASO: Declaratively Regularized Alternating Structural Optimization,Partha Pratim Talukdar; Ted Sandler; Mark Dredze; Koby Crammer; John Blitzer; Fernando Pereira,,,priorlang2008.txt
+1,2008,session,Talks and panels,,,,priorlang2008.txt
+1,2008,invited,Learning Rules: From PCFGs to Adaptor Grammars,Mark Johnson,Talks and panels,,priorlang2008.txt
+1,2008,invited,"Some thoughts on prior knowledge, deep architectures and NLP",Jason Weston,Talks and panels,,priorlang2008.txt
+1,2008,invited,Incorporating Prior Knowledge into NLP with Markov Logic,Pedro M. Domingos,Talks and panels,,priorlang2008.txt
+1,2008,panel,Panel discussion,David M. Blei; Fabrizio Costa; Peter Grünwald; Mark Johnson; Jason Weston,Talks and panels,,priorlang2008.txt
+1,2008,session,Organizers,,,,priorlang2008.txt
+1,2008,talk,Organizing committee,Guillaume Bouchard (organizer); Hal Daumé III (organizer); Marc Dymetman (organizer); Yee Whye Teh (organizer),Organizers,,priorlang2008.txt

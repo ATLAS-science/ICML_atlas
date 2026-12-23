@@ -1,0 +1,11 @@
+# AutoML 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3503 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Transfer NAS: Knowledge Transfer between Search Spaces with Transformer Agents | Zalán Borsos {Zalán Borsos Dblpbdfxhjgd}; Andrey Khorlin {Andrey Khorlin Dblpicxfeji}; Andrea Gesmundo {Andrea Gesmundo Dblpadxbaeja}
+Random Search and Reproducibility for Neural Architecture Search | Liam Li {Liam Li Dblpccixhibg}; Ameet Talwalkar {Ameet Talwalkar Dblpfgxffci}
+@session Talks and panels |
+@invited Lessons Learned from Helping 200,000 non-ML experts use ML | Rachel Thomas {Rachel Thomas Dblpddgxjjdh}
+@invited An Overview of Google's Work on AutoML and Future Directions | Jeff Dean {Jeff Dean Dblpdxjeffreydean}
+@invited Towards Semi-Automated Machine Learning | Charles Sutton {Charles Sutton Dblpfjxfihj}
+@session Organizers |
+@talk Organizing committee | Frank Hutter {Frank Hutter Dblpijxfdid} [organizer]; Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef} [organizer]; Katharina Eggensperger {Katharina Eggensperger Dblpbfcxgbfa} [organizer]; Matthias Feurer {Matthias Feurer Dblpcfxegcjyb} [organizer]

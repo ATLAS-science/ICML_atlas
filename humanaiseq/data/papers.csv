@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Poster spotlight presentations 1,Sebastian Tschiatschek; Adish Singla; Besmira Nushi,,,humanaiseq2021.txt
+1,2021,paper,Poster spotlight presentations 2,Sebastian Tschiatschek; Adish Singla; Besmira Nushi,,,humanaiseq2021.txt
+1,2021,paper,Using Logical Specifications of Objectives in Multi-Objective Reinforcement Learning,Kolby Nottingham; Anand Balakrishnan; Jyotirmoy V. Deshmukh; Connor Christopherson; David Wingate,,,humanaiseq2021.txt
+1,2021,paper,"Convergence of a Human-in-the-Loop Policy-Gradient Algorithm With Eligibility Trace Under Reward, Policy, and Advantage Feedback",Ishaan Shah; David Halpern; Kavosh Asadi; Michael L. Littman,,,humanaiseq2021.txt
+1,2021,paper,Learning to Switch Among Agents in a Team,Manuel Gomez-Rodriguez; Vahid Balazadeh Meresht,,,humanaiseq2021.txt
+1,2021,paper,K-level Reasoning for Zero-Shot Coordination in Hanabi,Brandon Cui; Hengyuan Hu; Luis Pineda; Jakob N. Foerster,,,humanaiseq2021.txt
+1,2021,paper,Improving Human Decision-Making with Machine Learning,Hamsa Bastani; Osbert Bastani; Wichinpong Park Sinchaisri,,,humanaiseq2021.txt
+1,2021,paper,Safe Human-Interactive Control via Shielding,Jeevana Priya Inala; Yecheng Jason Ma; Osbert Bastani; Xin Zhang; Armando Solar-Lezama,,,humanaiseq2021.txt
+1,2021,paper,Explaining Algorithm Aversion with Metacognitive Bandits,Aakriti Kumar; Trisha Patel; Aaron S. Benjamin; Mark Steyvers,,,humanaiseq2021.txt
+1,2021,paper,Offline Preference-Based Apprenticeship Learning,Daniel Shin; Daniel S. Brown,,,humanaiseq2021.txt
+1,2021,paper,Learning from an Exploring Demonstrator: Optimal Reward Estimation for Bandits,Wenshuo Guo; Kumar Krishna Agrawal; Aditya Grover; Vidya K. Muthukumar; Ashwin Pananjady,,,humanaiseq2021.txt
+1,2021,session,Talks and panels,,,,humanaiseq2021.txt
+1,2021,talk,Scaling up Probabilistic Safe Learning,Scott Niekum,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Detecting and Influencing the Social Dynamics of a Human-Robot Team,Sarah Sebo,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,The Role of Conventions in Adaptive Human-AI Collaboration,Dorsa Sadigh,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Towards Human-like and Collaborative AI in Video Games,Katja Hofmann,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Robust Robot Learning via Human-Guided Intermediate Representations,Andreea Bobu,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Personalized Preference Learning - from Spinal Cord Stimulation to Exoskeletons,Yisong Yue,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Intervention Aware Shared Autonomy,Weihao Tan,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Off Belief Learning,Hengyuan Hu,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Reasoning about Human Behavior in Ad Hoc Teamwork,Reuth Mirsky,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,"Cogment: Open Source Framework For Distributed Multi-actor Training, Deployment And Operations",Sai Krishna Gottipati,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Identifying Missing Features in State Representation for Safe Decision-Making,Minori Narita,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Self-Explaining Deviations for Zero-Shot Coordination,Hengyuan Hu,Talks and panels,,humanaiseq2021.txt
+1,2021,talk,Interactive Grounded Language Understanding in a Collaborative Environment,Julia Kiseleva,Talks and panels,,humanaiseq2021.txt
+1,2021,session,Organizers,,,,humanaiseq2021.txt
+1,2021,talk,Organizing committee,Besmira Nushi (organizer); Adish Singla (organizer); Sebastian Tschiatschek (organizer),Organizers,,humanaiseq2021.txt

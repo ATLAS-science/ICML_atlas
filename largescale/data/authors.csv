@@ -1,0 +1,11 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:chun-nan-hsu-dblphxchunnanhsu,Chun-Nan Hsu,,1,0,0,0,0,0,0,2008,2008,2008,1,0,high,one spelling of the name
+name:han-shen-huang-dblpecxbhdi,Han-Shen Huang,,1,0,0,0,0,0,0,2008,2008,2008,1,0,high,one spelling of the name
+name:antoine-bordes-dblpejxefhc,Antoine Bordes,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:chih-jen-lin-dblpgbxbcbi,Chih-Jen Lin,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:hsiang-fu-yu-dblpjhxbhcj,Hsiang-Fu Yu,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:jochen-garcke-dblpijxgbic,Jochen Garcke,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:marc-boulle-dblpjexfcag,Marc Boullé,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:ronan-collobert-dblpadxeadc,Ronan Collobert,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:s-sathiya-keerthi-dblpdfxghdc,S. Sathiya Keerthi,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:yossi-richter-dblpebxfbhd,Yossi Richter,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"

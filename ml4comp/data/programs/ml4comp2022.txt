@@ -1,0 +1,19 @@
+# ML in Computational Design 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13459 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk University of Washington | Adriana Schulz {Adriana Schulz Dblpgjxibag}
+@talk Karl DD Willis, Autodesk | Karl D.D. Willis {Karl D.D. Willis Dblpicxbcb}
+@talk University of Tokyo | Nobuyuki Umetani {Nobuyuki Umetani Dblpcdxjjcf}
+@talk Spacemaker AI | Renaud Danhaive {Renaud Danhaive Dblpdahxciea}
+@talk ETH - Zurich | Iro Armeni {Iro Armeni Dblpbdcxfcbg}
+@talk Procedural Worlds | Adam Goodrich
+@talk University of Maryland | Mark Fuge
+@talk Talk | Martha Tsigkari {Martha Tsigkari Dblpeixbafej}; Sherif Eltarabishy
+@talk University of Toronto | Alan Aspuru-Guzik {Alan Aspuru-Guzik Dblpabxfdcj}
+@talk University of Illinois | Ranjitha Kumar {Ranjitha Kumar Dblpiexdbah}
+@talk Talk | Refik Anadol {Refik Anadol Dblpbggxbhib}
+@talk Debora S Marks, Harvard Medical School | Debora Marks {Debora Marks Dblphhxfaaj}
+@talk Generate Biomedicines | Gevorg Grigoryan {Gevorg Grigoryan Dblpgaxgcfb}
+@session Organizers |
+@talk Organizing committee | Andrew Spielberg {Andrew Spielberg Dblpbfbxjdge} [organizer]; Caitlin Mueller {Caitlin Mueller Dblpccixgjif} [organizer]; Lydia Chilton [organizer]; Rafael Gomez-Bombarelli {Rafael Gomez-Bombarelli Dblpbgixifbe} [organizer]; Vladimir Kim [organizer]; Daniel Ritchie {Daniel Ritchie Dblpbhxhbii} [organizer]; Wengong Jin {Wengong Jin Dblpbhdxggca} [organizer]

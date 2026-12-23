@@ -1,0 +1,10 @@
+# LLMs and Cognition 2024, held with ICML 2024
+# source: https://icml.cc/virtual/2024/workshop/29963 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Can LLMs Reason and Plan? | Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}
+@talk Identifying and Exploiting Pseudo-cognitive Processes in Large Language Models | Antoine Bosselut {Antoine Bosselut Dblpbiexdhec}
+@talk Language Modeling in People and Machines | Ethan Wilcox {Ethan Wilcox Dblpcchxdfaf}
+@talk Evaluating the Robustness of LLMs on Abstract Reasoning and Analogy | Melanie Mitchell {Melanie Mitchell Dblpgjxbafd}
+@session Organizers |
+@talk Organizing committee | Payel Das {Payel Das Dblpfgxhjcg} [organizer]; Anna Ivanova {Anna Ivanova Dblpcjxhjjh} [organizer]; Aurelie Lozano {Aurelie Lozano Dblpagxche} [organizer]; Subhajit Chaudhury {Subhajit Chaudhury Dblpbedxdiec} [organizer]; Ilia Sucholutsky {Ilia Sucholutsky Dblpcdjxfbai} [organizer]; Badr AlKhamissi {Badr AlKhamissi Dblpchhxjefd} [organizer]

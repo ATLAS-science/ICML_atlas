@@ -1,0 +1,56 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Effective Offline RL Needs Going Beyond Pessimism: Representations and Distributional Shift,Xinyang Geng; Kevin Li; Abhishek Gupta; Aviral Kumar; Sergey Levine,,,darl2022.txt
+1,2022,paper,Hyperbolically Discounted Advantage Estimation for Generalization in Reinforcement Learning,Nasik Muhammad Nafi; Raja Farrukh Ali; William Hsu,,,darl2022.txt
+1,2022,paper,Deep Policy Generators,Francesco Faccio; Vincent Herrmann; Aditya Ramesh; Louis Kirsch; Jürgen Schmidhuber,,,darl2022.txt
+1,2022,paper,CoMBiNED: Multi-Constrained Model Based Planning for Navigation in Dynamic Environments,Harit Pandya; Rudra Poudel; Stephan Liwicki,,,darl2022.txt
+1,2022,paper,Exploration Hurts in Bandits with Partially Observed Stochastic Contexts,Hongju Park; Mohamad Kazem Shirani Faradonbeh,,,darl2022.txt
+1,2022,paper,Exploration in Reward Machines with Low Regret,Hippolyte Bourel; Anders Jonsson; Odalric-Ambrym Maillard; Mohammad Sadegh Talebi,,,darl2022.txt
+1,2022,paper,Exploring Long-Horizon Reasoning with Deep RL in Combinatorially Hard Tasks,Andrew C Li; Pashootan Vaezipoor; Rodrigo A Toro Icarte; Sheila McIlraith,,,darl2022.txt
+1,2022,paper,VIPer: Iterative Value-Aware Model Learning on the Value Improvement Path,Romina Abachi; Claas Voelcker; Animesh Garg; Amir-massoud Farahmand,,,darl2022.txt
+1,2022,paper,Model-Based Meta Automatic Curriculum Learning,Zifan Xu; Yulin Zhang; Shahaf Shperberg; Reuth Mirsky; Yuqian Jiang; Bo Liu; Peter Stone,,,darl2022.txt
+1,2022,paper,Adaptive Interest for Emphatic Reinforcement Learning,Martin Klissarov; Rasool Fakoor; Jonas Mueller; Kavosh Asadi; Taesup Kim; Alex Smola,,,darl2022.txt
+1,2022,paper,General Policy Evaluation and Improvement by Learning to Identify Few But Crucial States,Francesco Faccio; Aditya Ramesh; Vincent Herrmann; Jean Harb; Jürgen Schmidhuber,,,darl2022.txt
+1,2022,paper,An Investigation into the Open World Survival Game Crafter,Aleksandar Stanic; Yujin Tang; David Ha; Jürgen Schmidhuber,,,darl2022.txt
+1,2022,paper,Unsupervised Model-based Pre-training for Data-efficient Reinforcement Learning from Pixels,Sai Rajeswar; Pietro Mazzaglia; Tim Verbelen; Alex Piche; Bart Dhoedt; Aaron Courville; Alexandre Lacoste,,,darl2022.txt
+1,2022,paper,Model-Based Reinforcement Learning with SINDy,Rushiv Arora; Eliot Moss; Bruno da Silva,,,darl2022.txt
+1,2022,paper,Toward Human Cognition-inspired High-Level Decision Making For Hierarchical Reinforcement Learning Agents,Rousslan F. J. Dossa; Takashi Matsubara,,,darl2022.txt
+1,2022,paper,MoCoDA: Model-based Counterfactual Data Augmentation,Silviu Pitis; Elliot Creager; Ajay Mandlekar; Animesh Garg,,,darl2022.txt
+1,2022,paper,An Adaptive Entropy-Regularization Framework for Multi-Agent Reinforcement Learning,WOOJUN KIM; Youngchul Sung,,,darl2022.txt
+1,2022,paper,Leader-based Decision Learning for Cooperative Multi-Agent Reinforcement Learning,Wenqi Chen; Xin Zeng; Amber Li,,,darl2022.txt
+1,2022,paper,Recursive History Representations for Unsupervised Reinforcement Learning in Multiple-Environments,Mirco Mutti; Pietro Maldini; Riccardo De Santi; Marcello Restelli,,,darl2022.txt
+1,2022,paper,Building a Subspace of Policies for Scalable Continual Learning,Jean-Baptiste Gaya; Thang Doan; Lucas Caccia; Laure Soulier; Ludovic Denoyer; Roberta Raileanu,,,darl2022.txt
+1,2022,paper,DASCO: Dual-Generator Adversarial Support Constrained Offline Reinforcement Learning,Quan Vuong; Aviral Kumar; Sergey Levine; Yevgen Chebotar,,,darl2022.txt
+1,2022,paper,Representation Gap in Deep Reinforcement Learning,Qiang He; Huangyuan Su; Jieyu Zhang; Xinwen Hou,,,darl2022.txt
+1,2022,paper,Challenges and Opportunities in Offline Reinforcement Learning from Visual Observations,Cong Lu; Philip Ball; Tim G. J Rudner; Jack Parker-Holder; Michael A Osborne; Yee-Whye Teh,,,darl2022.txt
+1,2022,paper,Giving Feedback on Interactive Student Programs with Meta-Exploration,Evan Liu; Moritz Stephan; Allen Nie; Chris Piech; Emma Brunskill; Chelsea Finn,,,darl2022.txt
+1,2022,paper,When to Ask for Help: Proactive Interventions in Autonomous Reinforcement Learning,Annie Xie; Fahim Tajwar; Archit Sharma; Chelsea Finn,,,darl2022.txt
+1,2022,paper,Beyond the Return: Off-policy Function Estimation under User-specified Error-measuring Distributions,Audrey Huang; Nan Jiang,,,darl2022.txt
+1,2022,paper,Maximum-Likelihood Inverse Reinforcement Learning with Finite-Time Guarantees,Siliang Zeng; Chenliang Li; Alfredo Garcia; Mingyi Hong,,,darl2022.txt
+1,2022,paper,You Can’t Count on Luck: Why Decision Transformers Fail in Stochastic Environments,Keiran Paster; Sheila McIlraith; Jimmy Ba,,,darl2022.txt
+1,2022,paper,Convergence and Price of Anarchy Guarantees of the Softmax Policy Gradient in Markov Potential Games,Dingyang Chen; Qi Zhang; Thinh Doan,,,darl2022.txt
+1,2022,paper,Fast Convergence for Unstable Reinforcement Learning Problems by Logarithmic Mapping,Wang Zhang; Lam Nguyen; Subhro Das; Alexandre Megretsky; Luca Daniel; Tsui-Wei Weng,,,darl2022.txt
+1,2022,paper,Self-Referential Meta Learning,Louis Kirsch; Jürgen Schmidhuber,,,darl2022.txt
+1,2022,paper,Distributionally Adaptive Meta Reinforcement Learning,Anurag Ajay; Dibya Ghosh; Sergey Levine; Pulkit Agrawal; Abhishek Gupta,,,darl2022.txt
+1,2022,paper,You Only Live Once: Single-Life Reinforcement Learning via Learned Reward Shaping,Annie Chen; Archit Sharma; Sergey Levine; Chelsea Finn,,,darl2022.txt
+1,2022,paper,Discovered Policy Optimisation,Christopher Lu; Jakub Grudzien Kuba; Alistair Letcher; Luke Metz; Christian Schroeder; Jakob Foerster,,,darl2022.txt
+1,2022,paper,Directed Exploration via Uncertainty-Aware Critics,Amarildo Likmeta; Matteo Sacco; Alberto Maria Metelli; Marcello Restelli,,,darl2022.txt
+1,2022,paper,Adversarial Cheap Talk,Christopher Lu; Timon Willi; Alistair Letcher; Jakob Foerster,,,darl2022.txt
+1,2022,paper,Adaptive Intrinsic Motivation with Decision Awareness,Suyoung Lee; Sae-Young Chung,,,darl2022.txt
+1,2022,paper,Leveraging Factored Action Spaces for Efficient Offline Reinforcement Learning in Healthcare,Shengpu Tang; Maggie Makar; Michael Sjoding; Finale Doshi-Velez; Jenna Wiens,,,darl2022.txt
+1,2022,paper,Dynamic Update-to-Data Ratio: Minimizing World Model Overfitting,Nicolai Dorka; Tim Welschehold; Wolfram Burgard,,,darl2022.txt
+1,2022,paper,Task Factorization in Curriculum Learning,Reuth Mirsky; Shahaf Shperberg; Yulin Zhang; Zifan Xu; Yuqian Jiang; Jiaxun Cui; Peter Stone,,,darl2022.txt
+1,2022,paper,SAFER: Data-Efficient and Safe Reinforcement Learning via Skill Acquisition,Dylan Slack; Yinlam Chow; Bo Dai; Nevan Wichers,,,darl2022.txt
+1,2022,paper,Guided Exploration in Reinforcement Learning via Monte Carlo Critic Optimization,Igor Kuznetsov,,,darl2022.txt
+1,2022,paper,Live in the Moment: Learning Dynamics Model Adapted to Evolving Policy,xiyao wang; Wichayaporn Wongkamjan; Furong Huang,,,darl2022.txt
+1,2022,paper,Deciding What to Model: Value-Equivalent Sampling for Reinforcement Learning,Dilip Arumugam; Benjamin Van Roy,,,darl2022.txt
+1,2022,paper,Generalization of Reinforcement Learning with Policy-Aware Adversarial Data Augmentation,Hanping Zhang; Yuhong Guo,,,darl2022.txt
+1,2022,paper,MEPG: A Minimalist Ensemble Policy Gradient Framework for Deep Reinforcement Learning,Qiang He; Huangyuan Su; Chen GONG; Xinwen Hou,,,darl2022.txt
+1,2022,session,Talks and panels,,,,darl2022.txt
+1,2022,talk,Differentiable optimization for control and reinforcement learning,Brandon Amos,Talks and panels,,darl2022.txt
+1,2022,talk,Discovering RL Algorithms,Junhyuk Oh,Talks and panels,,darl2022.txt
+1,2022,talk,The Value Equivalence Principle for Model-Based RL,Christopher Grimm,Talks and panels,,darl2022.txt
+1,2022,talk,A Model-Based Reinforcement Learning Wishlist,Erin Talvitie,Talks and panels,,darl2022.txt
+1,2022,talk,Policy Gradient: Theory for Making Best Use of It,Mengdi Wang,Talks and panels,,darl2022.txt
+1,2022,talk,General-purpose meta learning,Louis Kirsch,Talks and panels,,darl2022.txt
+1,2022,session,Organizers,,,,darl2022.txt
+1,2022,talk,Organizing committee,Evgenii Nikishin (organizer); Pierluca D'Oro (organizer); Doina Precup (organizer); Andre Barreto (organizer); Amir-massoud Farahmand (organizer); Pierre-Luc Bacon (organizer),Organizers,,darl2022.txt

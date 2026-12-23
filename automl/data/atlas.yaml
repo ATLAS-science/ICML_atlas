@@ -1,0 +1,24 @@
+# Settings of the AutoML atlas. It has no repository of its own: it lives in
+# the folder automl/ of this conference atlas, and its page is docs/automl/
+# (build: ATLAS_SUB=automl). Made by tools/import_workshops.py.
+id: automl
+short: "AutoML"
+name: "ICML Workshop on Automated Machine Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/automl/
+intro: >-
+  Every circle is a person who took part in AutoML (ICML Workshop on Automated Machine Learning).
+  It is about programs that choose and tune the learning method by themselves.
+  It was held together with ICML, the International Conference on Machine Learning (2016-2017, 2019-2021), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops before 2020 (their pages name the organizers, but not the people of the talks).
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

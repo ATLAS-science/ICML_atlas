@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Cooperative SGD: A Unified Framework for the Design and Analysis of Communication-Efficient SGD Algorithms,Jianyu Wang; Gauri Joshi,,,codml2019.txt
+1,2019,paper,Locality Driven Coded Computation,Michael Rudow; Rashmi Vinayak; Venkat Guruswami,,,codml2019.txt
+1,2019,paper,CodeNet: Training Large-Scale Neural Networks in Presence of Soft-Errors,Sanghamitra Dutta; Ziqian Bai; Tze Meng Low; Pulkit Grover,,,codml2019.txt
+1,2019,paper,Reliable Clustering with Redundant Data Assignment,Venkat Gandikota; Arya Mazumdar; Ankit Singh Rawat,,,codml2019.txt
+1,2019,paper,OverSketched Newton: Fast Convex Optimization for Serverless Systems,Vipul Gupta; Swanand Kadhe; Thomas Courtade; Michael Mahoney; Kannan Ramchandran,,,codml2019.txt
+1,2019,paper,"Secure Coded Multi-Party Computation for Massive Matrices with Adversarial Nodes,"" Seyed Reza",Mohammad Ali Maddah-Ali; Mohammad Reza Aref,,,codml2019.txt
+1,2019,session,Talks and panels,,,,codml2019.txt
+1,2019,invited,"Lagrange Coded Computing: Optimal Design for Resilient, Secure, and Private Distributed Learning",Salman Avestimehr,Talks and panels,,codml2019.txt
+1,2019,invited,Exploiting redundancy for efficient processing of DNNs and beyond,Vivienne Sze,Talks and panels,,codml2019.txt
+1,2019,invited,Resilient ML inference via coded computation: A learning-based approach,Rashmi Vinayak,Talks and panels,,codml2019.txt
+1,2019,invited,A case for coded computing on elastic compute,Markus Weimer,Talks and panels,,codml2019.txt
+1,2019,invited,Coding Theory for Distributed Learning,Alex Dimakis,Talks and panels,,codml2019.txt
+1,2019,invited,Distributed deep learning system building at IBM: Scale-up and Scale-out case studies,Wei Zhang,Talks and panels,,codml2019.txt
+1,2019,session,Organizers,,,,codml2019.txt
+1,2019,talk,Organizing committee,Viveck Cadambe (organizer); Pulkit Grover (organizer); Dimitris Papailiopoulos (organizer); Gauri Joshi (organizer),Organizers,,codml2019.txt

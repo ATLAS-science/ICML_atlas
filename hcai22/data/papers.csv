@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Prediction of Mortality and Intervention in COVID-19 Patients Using Generative Adversarial Networks,Uiwon Hwang; Euideuk Hwang; Minsoo Kang; Sungroh Yoon,,,hcai222022.txt
+1,2022,paper,Machine Learning-Powered Mitigation Policy Optimization in Epidemiological Models,Jayaraman J. Thiagarajan; Rushil Anirudh; Peer-Timo Bremer; Timothy C. Germann; Sara Y. Del Valle; Frederick H. Streitz,,,hcai222022.txt
+1,2022,paper,ASA-CoroNet: Adaptive Self-attention Network for COVID-19 Automated Diagnosis using Chest X-ray Images,Fujun Wu; Jianjun Yuan; Yuxi Li; Jinyi Li; Ming Ye,,,hcai222022.txt
+1,2022,paper,Accurate Calibration of Agent-based Epidemiological Models with Neural Network Surrogates,Rushil Anirudh; Jayaraman J. Thiagarajan; Peer-Timo Bremer; Timothy C. Germann; Sara Y. Del Valle; Frederick H. Streitz,,,hcai222022.txt
+1,2022,paper,Mixture of Input-Output Hidden Markov Models for Heterogeneous Disease Progression Modeling,Taha Ceritli; Andrew P. Creagh; David A. Clifton,,,hcai222022.txt
+1,2022,paper,A Comparison Study to Detect COVID-19 Chest X-Ray Images with SOTA Deep Learning Models,Qingzhong Liu; Zhongxue Chen; Henry C. Liu,,,hcai222022.txt
+1,2022,paper,Generating Immune-aware SARS-CoV-2 Spike Proteins for Universal Vaccine Design,Dominic Phillips; Hans-Christof Gasser; Sebesyén Kamp; Aleksander Palkowski; Lukasz Rabalski; Diego A. Oyarzún; Ajitha Rajan; Javier Antonio Alfaro,,,hcai222022.txt
+1,2022,paper,Temporal Multiresolution Graph Neural Networks For Epidemic Prediction,Truong Son Hy; Viet Bach Nguyen; Long Tran-Thanh; Risi Kondor,,,hcai222022.txt
+1,2022,paper,Detecting Biomedical Named Entities in COVID-19 Texts,Shaina Raza; Brian Schwartz,,,hcai222022.txt
+1,2022,paper,Improving Video-based Heart Rate and Respiratory Rate Estimation via Pulse-Respiration Quotient,Yuzhuo Ren; Braeden Syrnyk; Niranjan Avadhanam,,,hcai222022.txt
+1,2022,paper,Characterizing and Understanding Temporal Effects in COVID-19 Data,Bruno Barbosa Miranda de Paiva; Polianna Delfino Pereira; Virginia Mara Reis Gomes; Maira Viana Rego Souza-Silva; Cláudio Moisés Valiense de Andrade; Milena Soriano Marcolino; Marcos André Gonçalves,,,hcai222022.txt
+1,2022,paper,Deep Metric Learning by Exploring Confusing Triplet Embeddings for COVID-19 Medical Images Diagnosis,Tongtong Yuan; Lingmei Dong; Bo Liu; Jialiang Huang; Chuangbai Xiao,,,hcai222022.txt
+1,2022,paper,Real-time and Explainable Detection of Epidemics with Global News Data,Sungnyun Kim; Jaewoo Shin; Seongha Eom; Jihwan Oh; Se-Young Yun,,,hcai222022.txt
+1,2022,paper,Detecting and mitigating issues in image-based COVID-19 diagnosis,João Marcos Cardoso da Silva; Pedro Martelleto Bressane Rezende; Moacir Antonelli Ponti,,,hcai222022.txt
+1,2022,session,Organizers,,,,hcai222022.txt
+1,2022,talk,Organizing committee,Peng Xu (organizer); Tingting Zhu (organizer); Pengkai Zhu (organizer); Tianrui Chen (organizer); David A. Clifton (organizer); Danielle Belgrave (organizer); Yuanting Zhang (organizer),Organizers,,hcai222022.txt

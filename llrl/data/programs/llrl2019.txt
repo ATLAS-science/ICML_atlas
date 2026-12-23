@@ -1,0 +1,15 @@
+# LLRL 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3528 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Talks and panels |
+@invited Unsupervised Reinforcement Learning and Meta-Learning | Sergey Levine {Sergey Levine Dblpiaxhfje}
+@invited Learning Curricula for Transfer Learning in RL | Peter Stone {Peter Stone Dblpsxpeterstone}
+@invited Linguistic Scaffolds for Policy Learning | Jacob Andreas {Jacob Andreas Dblpjhxibfe}
+@invited Skill Representation and Supervision in Multi-Task Reinforcement Learning | Karol Hausman {Karol Hausman Dblpbdfxibge}
+@invited Learning Representations for Continual Learning | Martha White {Martha White Dblpgaxhafh}
+@invited Continual Learning and Robotics: an overview | Natalia Diaz-Rodriguez {Natalia Diaz-Rodriguez Dblpbaxjjga}
+@invited Towards Solving Catastrophic Forgetting with Neuromodulation & Learning Curricula by Generating Environments | Jeff Clune {Jeff Clune Dblpejxchjj}
+@invited Talk | Nicolas Heess {Nicolas Heess Dblphgxjbib}
+@invited Exploiting Structure For Accelerating Reinforcement Learning | Benjamin Rosman {Benjamin Rosman Dblpefxefjb}
+@session Organizers |
+@talk Organizing committee | Sarath Chandar {Sarath Chandar Dblpefxifec} [organizer]; Shagun Sodhani {Shagun Sodhani Dblpbhdxfbbb} [organizer]; Khimya Khetarpal {Khimya Khetarpal Dblpbigxdaei} [organizer]; Tom Zahavy {Tom Zahavy Dblpbejxabec} [organizer]; Daniel J. Mankowitz {Daniel J. Mankowitz Dblpbgexgcch} [organizer]; Shie Mannor {Shie Mannor Dblpcaxbggj} [organizer]; Balaraman Ravindran {Balaraman Ravindran Dblpgjxccib} [organizer]; Doina Precup {Doina Precup Dblppxdoinaprecup} [organizer]; Chelsea Finn {Chelsea Finn Dblpbdbxbhid} [organizer]; Abhishek Gupta {Abhishek Gupta Dblpbixgeaeye} [organizer]; Amy Zhang {Amy Zhang Dblpedxchfeyb} [organizer]; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg} [organizer]; Andrei A Rusu {Andrei A Rusu Dblpjaxiidh} [organizer]; Facebook Rob Fergus [organizer]

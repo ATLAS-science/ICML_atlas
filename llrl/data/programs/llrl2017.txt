@@ -1,0 +1,9 @@
+# LLRL 2017, held with ICML 2017
+# source: https://icml.cc/Conferences/2017/Schedule?showEvent=8 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Talks and panels |
+@talk A few modest insights from my lifelong learning | Joelle Pineau {Joelle Pineau Dblppxjoellepineau}
+@talk Sequential Learning in Complex Environments | Andrei Rusu {Andrei A Rusu Dblpjaxiidh}
+@talk Self-supervision as a path to lifelong learning | Sergey Levine {Sergey Levine Dblpiaxhfje}
+@session Organizers |
+@talk Organizing committee | Sarath Chandar {Sarath Chandar Dblpefxifec} [organizer]; Balaraman Ravindran {Balaraman Ravindran Dblpgjxccib} [organizer]; Daniel J. Mankowitz {Daniel J. Mankowitz Dblpbgexgcch} [organizer]; Shie Mannor {Shie Mannor Dblpcaxbggj} [organizer]; Tom Zahavy {Tom Zahavy Dblpbejxabec} [organizer]

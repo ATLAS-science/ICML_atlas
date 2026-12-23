@@ -1,0 +1,5 @@
+# WHI 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5746 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Adrian Weller {Adrian Weller Dblphdxidce} [organizer]; Alice Xiang {Alice Xiang Dblpceixjcca} [organizer]; Amit Dhurandhar {Amit Dhurandhar Dblpggxdcij} [organizer]; Been Kim {Been Kim Dblphhxidgf} [organizer]; Dennis Wei {Dennis Wei Dblpfjxihgb} [organizer]; Kush Varshney {Kush Varshney Dblpacxdagj} [organizer]; Umang Bhatt {Umang Bhatt Dblpcahxhjff} [organizer]

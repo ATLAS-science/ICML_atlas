@@ -1,0 +1,52 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Adapting Tabular Foundation Models for Graph Node-Level Tasks,Dmitry Eremeev; Gleb Bazhenov; Oleg Platonov; Artem Babenko; Liudmila Prokhorenkova,,,gfm2026.txt
+1,2026,paper,Anchored SubgraphRAG: Structurally Gated Message Passing for Multi-Hop KG-RAG Retrieval,Konstantin Sturtzkopf; Lorenzo Giusti; Pietro Lió,,,gfm2026.txt
+1,2026,paper,TFMLinker: Universal Link Predictor by Graph In-Context Learning with Tabular Foundation Models,Tianyin Liao; Chunyu Hu; Yicheng Sui; Xingxuan Zhang; Peng Cui; Jianxin Li; Jingyi Liu,,,gfm2026.txt
+1,2026,paper,Generative Representation Learning on Hyper-relational Knowledge Graphs via Masked Discrete Diffusion,Jaejun Lee; Seheon Kim; Joyce Whang,,,gfm2026.txt
+1,2026,paper,Temporal Graph Pattern Machine,Yijun Ma; Zehong Wang; Weixiang Sun; Yanfang Ye,,,gfm2026.txt
+1,2026,paper,A Fair Evaluation of Graph Foundation Models for Node Property Prediction,Oleg Platonov; Dmitry Eremeev; Gleb Bazhenov; Liudmila Prokhorenkova,,,gfm2026.txt
+1,2026,paper,Disentangling Dynamics: A Compositional Framework for Temporal Graph Foundation Models,Fabrizio De Castelli; Alessio Gravina; Davide Bacciu; Moshe Eliasof,,,gfm2026.txt
+1,2026,paper,Beyond Accuracy on RelBench: Item Response Theory Analysis of Relational Deep Learning Benchmarks,Dinesh Katupputhur Ramprasath; Tom Palczewski; Joe Meyer; Roshan R Upendra; Minghua Li,,,gfm2026.txt
+1,2026,paper,Neural Networks With Dense Weights Are Not Universal Approximators,Levi Rauchwerger; Stefanie Jegelka; Ron Levie,,,gfm2026.txt
+1,2026,paper,Position: Reinforcement Learning Foundation Models Should Already Be A Thing,Abdelrahman Zighem; Jill-Jênn Vie,,,gfm2026.txt
+1,2026,paper,Hydra: Towards Transferable Multi-Task Learning on Temporal Graphs,Kiarash Shamsi; Farimah Poursafaei; Tran Gia Bao Ngo; Reihaneh Rabbany; Baris Coskunuzer; Guillaume Rabusseau; Michael Bronstein; Shenyang Huang; Cuneyt Akcora,,,gfm2026.txt
+1,2026,paper,"GraphPTQ: Post-Training Quantization for Graph Models, Memory Savings and Generalization",Itay Niv; Neta Rabin,,,gfm2026.txt
+1,2026,paper,MedJudgeRAG: Option-Wise Evidence Judgment with Dynamic Knowledge Graphs for Medical MCQA,Seongwon Seo; Seung Hwan Cho; Young-Min Kim,,,gfm2026.txt
+1,2026,paper,"KERMT: Improving Graph Foundation Models for Drug Discovery through Multi-task Fine-Tuning, Data Scaling, and Accelerated Training",Matthew Adrian; Yunsie Chung; Kevin Boyd; Saee Paliwal; Srimukh Veccham; Alan Cheng,,,gfm2026.txt
+1,2026,paper,RelAgent: LLM Agents as Data Scientists for Relational Learning,Xingyue Huang; Louis Tichelman; Jinwoo Kim; Krzysztof Olejniczak; Ismail Ceylan,,,gfm2026.txt
+1,2026,paper,Beyond Predefined Schemas: TRACE-KG for Context-Enriched Knowledge Graph Generation,Mohammad S Abolhasani; Yang Ba; Yixuan He; Rong Pan,,,gfm2026.txt
+1,2026,paper,Towards Geometry-Grounded Layer-Wise Adaptivity for Graph Foundation Models,Shruti Sarika Chakraborty; Peter Minary,,,gfm2026.txt
+1,2026,paper,Edge-aware FlexAttention Network for Efficient Graph Generation,Vincent Jung; Alba Carballo-Castro; Yiming Qin; Lonneke van der Plas; Pascal Frossard,,,gfm2026.txt
+1,2026,paper,"Linear GCNs Need Better Bias, Not More Expressive Power",Celia Rubio-Madrigal; Rebekka Burkholz,,,gfm2026.txt
+1,2026,paper,Deep Neural Sheaf Diffusion,Rémi Bourgerie; Sarunas Girdzijauskas; Viktoria Fodor,,,gfm2026.txt
+1,2026,paper,Node4All: Learning Node Representation Beyond Datasets,Dooho Lee; Jaemin Yoo,,,gfm2026.txt
+1,2026,paper,Lost in Serialization: Invariance and Generalization of LLM Graph Reasoners,Daniel Herbst; Lea Karbevska; Divyanshu Kumar; Akanksha Ahuja; Fatemeh Gholamzadeh Nasrabadi; Fabrizio Frasca,,,gfm2026.txt
+1,2026,paper,Graph Learning on Ensembles of Cyclic Peptides: An Investigation of Molecular Ensemble Modeling,Aaron Feller; Maxim Secor; Kristine Deibler,,,gfm2026.txt
+1,2026,paper,Diagnosing Graph Neural Networks: Do They Operate in the Feature Learning Regime and How?,Tao Wen; Gael C Popescu; Dawei Zhou; Yaoqing Yang; Yujun Yan,,,gfm2026.txt
+1,2026,paper,Learning Task-Adaptive Connectivity for Graph Transformers,Anita Yang; Ken-ichi Kawarabayashi,,,gfm2026.txt
+1,2026,paper,MixUni: Graph Foundation Modeling for Multi-Property Prediction of Molecular Mixtures,Qinan Huang; Weizhi Xue; Weizhou Wang; Mingxuan Cao; Ian Su,,,gfm2026.txt
+1,2026,paper,MedReason: Eliciting Factual Medical Reasoning Steps in LLMs via Knowledge Graphs,Juncheng Wu; wenlong deng; Xingxuan Li; Sheng Liu; Taomian Mi; Yifan Peng; Ziyang Xu; Yi Liu; Hyunjin Cho; Chang-In Choi; Yihan Cao; Hui Ren; Xiang Li; Xiaoxiao Li; Yuyin Zhou,,,gfm2026.txt
+1,2026,paper,LoReC: Rethinking Large Language Models for Graph Data Analysis,Hongyu Zhan; Qixin Wang; Yusen Tan; Haitao YU; Jingbo Zhou; Shuai Chen; Jia Li; Xiao Tan; Jun Xia,,,gfm2026.txt
+1,2026,paper,REL-RAG: Relation-Aware Retrieval-Augmented Generation for Generalizable Knowledge Graph Question Answering,Tianjun Yao; Haoxuan Li; Zhiqiang Shen; Pan Li; Tongliang Liu; Kun Zhang,,,gfm2026.txt
+1,2026,paper,GraphPFN: A Prior-Data Fitted Network for Graph Node-Level Tasks,Dmitry Eremeev; Oleg Platonov; Gleb Bazhenov; Artem Babenko; Liudmila Prokhorenkova,,,gfm2026.txt
+1,2026,paper,Towards Direct Latent-Space Synthesis for Parallel Branches in LLM-Agent Workflows,Shikun Liu; Mufei Li; Dongqi Fu; Haoyu Wang; Yinglong Xia; Hong Li; Hong Yan; Pan Li,,,gfm2026.txt
+1,2026,paper,"GILT: An LLM-Free, Tuning-Free Graph Foundational Model for In-Context Learning",Weishuo Ma; Yanbo Wang; Xiyuan Wang; Lei Zou; Muhan Zhang,,,gfm2026.txt
+1,2026,paper,Consistent Geometric Deep Learning via Hilbert Bundles and Cellular Sheaves,Kartik Tandon; Julian J Gould; Tanishq Bhatia; Francesca Dominici; Alejandro Ribeiro; Claudio Battiloro,,,gfm2026.txt
+1,2026,paper,Rethinking Neural Vehicle Routing as Multi-Agent Decision Making,Jiwoo Son; Chuanbo Hua; Federico Berto; Bongseok Kim; Jinkyoo Park,,,gfm2026.txt
+1,2026,paper,Contractive Monoids: The Algebra Behind Stable Residual Propagation in Deep Graph Neural Networks,Rohit Sinha; saroj Kumar,,,gfm2026.txt
+1,2026,paper,Graph Tokenization Meets JEPA: Self-Supervised Learning on Spatial Cell Graphs,Sebastian Birk; Amirhossein Vahidi; Mohammad V Sanian; Arpit Merchant; Mohammad Lotfollahi,,,gfm2026.txt
+1,2026,paper,Uni-Bond: Learning Chemical Bonds from Atomic Coordinates,Stepan Pavlenko; Pavel Maslov; Ivan B Alexandrovich; Artem Tsypin; Alexander Telepov; Konstantin Ushenin; Kuzma Khrabrov; Denis Potapov; Artur Kadurin,,,gfm2026.txt
+1,2026,paper,Deep Generative Models for Phylogenetic Inference with Complex Evolutionary Processes,Alan Amin; Ethan Baron; Andrew Wilson,,,gfm2026.txt
+1,2026,paper,Large-Scale Pretraining unlocks Few-Shot Prediction for Relational Data,Rishabh Ranjan; Vignesh Kothapalli; Harshvardhan Agarwal; Charilaos Kanatsoulis; Roshan R Upendra; Tom Palczewski; Carlos Guestrin; Jure Leskovec,,,gfm2026.txt
+1,2026,paper,"DeXposure-FM: A Time-series, Graph Foundation Model for Credit Exposures and Stability on Decentralised Financial Networks",Aijie Shu; Wenbin Wu; Gbenga Ibikunle; Fengxiang He,,,gfm2026.txt
+1,2026,paper,Providing Context: Enriching Graph Learning Using Language Model Priors,Ziv Mor; Roy Mahlab; Moshe Eliasof; Chaim Baskin,,,gfm2026.txt
+1,2026,paper,GraphBench: Next-generation Graph Learning Benchmarking,Timo Stoll; Chendi Qian; Ben Finkelshtein; Ali Parviz; Darius Weber; Fabrizio Frasca; Hadar Shavit; Antoine Siraudin; Arman Mielke; Erik Müller; Marie Anastacio; Maya Bechler-Speicher; Michael Bronstein; Mikhail Galkin; Holger Hoos; Mathias Niepert; Bryan Perozzi; Jan M Tönshoff; Christopher Morris,,,gfm2026.txt
+1,2026,paper,GRATE: Temporal Extensions for Inductive KG Foundation Models via Gated Rotary Attention,Jiaxin Pan; Osama Mohammed; Daniel Hernández; Steffen Staab,,,gfm2026.txt
+1,2026,paper,What Structural Inductive Bias Helps Transformers Reason Over Knowledge Graphs?,Jonas Petersen; Camilla Mazzoleni; Gian-Alessandro Lombardi; Federico Martelli; Riccardo Maggioni,,,gfm2026.txt
+1,2026,paper,Towards Graph Foundation Models for Dynamics in Complex Networked Systems: Lessons from Super-Spreader Identification in Multilayer Networks,Michał Czuba; Mateusz Stolarski; Adam Piróg; Piotr Bielak; Piotr Bródka,,,gfm2026.txt
+1,2026,session,Talks and panels,,,,gfm2026.txt
+1,2026,talk,Per-Link Attention for Cross-Embodiment Graph-Conditioned Diffusion Policies,Oliver Y Chen,Talks and panels,,gfm2026.txt
+1,2026,talk,Schema Is the Benchmark: Testing Cross-Schema Transfer in Graph Foundation Models,Muhammet A Yagiz,Talks and panels,,gfm2026.txt
+1,2026,talk,Graph Tokens before Graph Propagation: Atom-Keyed Retrieval Interfaces for Graph Foundation Models,Jiayi Qiu,Talks and panels,,gfm2026.txt
+1,2026,session,Organizers,,,,gfm2026.txt
+1,2026,talk,Organizing committee,Charilaos Kanatsoulis (organizer); Xingyue Huang (organizer); Ben Finkelshtein (organizer); Michael Bronstein (organizer),Organizers,,gfm2026.txt

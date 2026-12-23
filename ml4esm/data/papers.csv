@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Probabilistic Emulation of a Global Climate Model with Spherical DYffusion,Salva Ruhling Cachay; Brian Henn; Oliver Watt-Meyer; Christopher Bretherton; Rose Yu,,,ml4esm2024.txt
+1,2024,paper,Machine Learning Global Simulation of Nonlocal Gravity Wave Propagation,Aman Gupta; Aditi Sheshadri; Sujit Roy; Vishal Gaur; Manil Maskey; Rahul Ramachandran,,,ml4esm2024.txt
+1,2024,paper,Graph Neural Networks and Spatial Information Learning for Post-Processing Ensemble Weather Forecasts,Moritz Feik; Sebastian Lerch; Jan Stuehmer,,,ml4esm2024.txt
+1,2024,paper,Learning Optimal Filters Using Variational Inference,Enoch Luk; Eviatar Bach; Ricardo Baptista; Andrew Stuart,,,ml4esm2024.txt
+1,2024,paper,Transfer Learning for Emulating Ocean Climate Variability across CO2 forcing,Adam Subel; Surya Dheeshjith; Shubham Gupta; Laure Zanna; Carlos Fernandez-Granda; Alistair Adcroft; Julius Busecke,,,ml4esm2024.txt
+1,2024,paper,Graph Neural Networks for Emulation of Finite-Element Ice Dynamics in Greenland and Antarctic Ice Sheets,Maryam Rahnemoonfar; Younghyun Koo,,,ml4esm2024.txt
+1,2024,paper,Dynamic Basis Function Interpolation for Adaptive In Situ Data Integration in Ocean Modeling,Derek DeSantis; Earl Lawrence; Ayan Biswas; Phillip Wolfram,,,ml4esm2024.txt
+1,2024,paper,ArchesWeather: An efficient AI weather forecasting model at 1.5º resolution,Guillaume Couairon; Christian Lessig; Anastase Charantonis; Claire Monteleoni,,,ml4esm2024.txt
+1,2024,paper,A Generative Machine Learning Approach for Improving Precipitation from Earth System Models,Philipp Hess; Niklas Boers,,,ml4esm2024.txt
+1,2024,paper,Using Neural Networks for Data Cleaning in Weather Datasets,Jack Hanslope; Laurence Aitchison,,,ml4esm2024.txt
+1,2024,paper,SRViT: Vision Transformers for Estimating Radar Reflectivity from Satellite Observations at Scale,Jason Stock; Kyle Hilburn; Imme Ebert-Uphoff; Chuck Anderson,,,ml4esm2024.txt
+1,2024,paper,Valid Error Bars for Neural Weather Models using Conformal Prediction,Vignesh Gopakumar; Ander Gray; Joel Oskarsson; Lorenzo Zanisi; Daniel Giles; Matt Kusner; Marc Deisenroth; Stanislas Pamela,,,ml4esm2024.txt
+1,2024,paper,Towards diffusion models for large-scale sea-ice modelling,Tobias Finn; Charlotte Durand; Alban Farchi; Marc Bocquet; Julien Brajard,,,ml4esm2024.txt
+1,2024,paper,Latent Diffusion Model for Generating Ensembles of Climate Simulations,Johannes Meuer; Maximilian Witte; Tobias Finn; Claudia Timmreck; Christopher Kadow,,,ml4esm2024.txt
+1,2024,paper,LUCIE: A Lightweight Uncoupled ClImate Emulator with long-term stability and physical consistency for O(1000)-member ensembles,Haiwen Guan; Troy Arcomano; Ashesh Chattopadhyay; Romit Maulik,,,ml4esm2024.txt
+1,2024,paper,A Physics-Informed Machine Learning Approach utilizing Multiband Satellite Data for Solar Irradiance Estimation,Jun Sasaki; Maki Okada; Kenji Utsunomiya; Koji Yamaguchi,,,ml4esm2024.txt
+1,2024,paper,Learning Spatio-Temporal Patterns of Polar Ice Layers With Physics-Informed Graph Neural Network,Zesheng Liu; Maryam Rahnemoonfar,,,ml4esm2024.txt
+1,2024,paper,VarteX: Enhancing Weather Forecast through Distributed Variable Representation,Ayumu Ueyama; Kazuhiko Kawamoto; Hiroshi Kera,,,ml4esm2024.txt
+1,2024,paper,Evaluating the potential of pretrained deep learning models for climate downscaling,Ayush Prasad; Paula Harder; David Rolnick,,,ml4esm2024.txt
+1,2024,session,Talks and panels,,,,ml4esm2024.txt
+1,2024,talk,Talk,Kara Lamb,Talks and panels,,ml4esm2024.txt
+1,2024,talk,Talk,Julia Kaltenborn,Talks and panels,,ml4esm2024.txt
+1,2024,talk,Talk,David Rolnick,Talks and panels,,ml4esm2024.txt
+1,2024,talk,Talk,Aditi Krishnapriyan,Talks and panels,,ml4esm2024.txt
+1,2024,talk,Talk,Nils Thuerey,Talks and panels,,ml4esm2024.txt
+1,2024,talk,A Likelihood-Based Generative Approach for Precipitation Downscaling,Jose González-Abad,Talks and panels,,ml4esm2024.txt
+1,2024,session,Organizers,,,,ml4esm2024.txt
+1,2024,talk,Organizing committee,Jerry Lin (organizer); Laura Mansfield (organizer); Ritwik Gupta (organizer); Tian Zheng (organizer); Margarita Geleta (organizer); Yongquan Qu (organizer); Maja Rudolph (organizer); Michael Pritchard (organizer),Organizers,,ml4esm2024.txt

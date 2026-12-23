@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Continuous-time event-based GRU for activity-sparse inference and learning,Mark Schoene; Anand Subramoney; David Kappel; Khaleelulla Khan Nazeer; Christian Mayr,,,conttime2022.txt
+1,2022,paper,Irregularly-Sampled Time Series Modeling with Spline Networks,Marin Biloš; Emanuel Ramneantu; Stephan Günnemann,,,conttime2022.txt
+1,2022,paper,Implicit Bias of Gradient Descent on Reparametrized Models: On Equivalence toMirror Descent,Zhiyuan Li; Tianhao Wang; Jason Lee; Sanjeev Arora,,,conttime2022.txt
+1,2022,paper,Heat Diffusion Based Recurrent Neural Differential Equations,srinivas anumasa; geetakrishnasai gunapati; Srijith Prabhakaran nair kusumam,,,conttime2022.txt
+1,2022,paper,Continuous vs. Discrete Optimization of Deep Neural Networks,Omer Elkabetz; Nadav Cohen,,,conttime2022.txt
+1,2022,paper,On the SDEs and Scaling Rules for Adaptive Gradient Algorithms,Sadhika Malladi; Kaifeng Lyu; Abhishek Panigrahi; Sanjeev Arora,,,conttime2022.txt
+1,2022,paper,Markovian Gaussian Process Autoencoders,Harrison Zhu; Carles Balsells Rodas; Yingzhen Li,,,conttime2022.txt
+1,2022,paper,Contrasting Discrete and Continuous Time Methods for Bayesian System Identification,Talay Cheema; Carl E Rasmussen,,,conttime2022.txt
+1,2022,paper,A Multistep Frank-Wolfe Method,zhaoyue chen; Yifan Sun,,,conttime2022.txt
+1,2022,paper,Everyone Matters: Customizing the Dynamics of Decision Boundary for Adversarial Robustness,Yuancheng Xu; Yanchao Sun; Furong Huang,,,conttime2022.txt
+1,2022,paper,Accelerated Methods for Distributed Optimization Problems using Fixed-time Stability of Continuous-time Dynamical Systems,Kunal Garg; Mayank Baranwal,,,conttime2022.txt
+1,2022,paper,Faster Training of Neural ODEs Using Gauß–Legendre Quadrature,Alexander Norcliffe; Marc Deisenroth,,,conttime2022.txt
+1,2022,paper,Non-convex online learning via algorithmic equivalence,Udaya Ghai; Zhou Lu; Elad Hazan,,,conttime2022.txt
+1,2022,paper,Gradient Flows for L2 Support Vector Machine Training,Christian Bauckhage; Rafet Sifa; Helen Schneider; Benjamin Wulff,,,conttime2022.txt
+1,2022,paper,Recovering Stochastic Dynamics via Gaussian Schrödinger Bridges,Ya-Ping Hsieh; Charlotte Bunne; Marco Cuturi; Andreas Krause,,,conttime2022.txt
+1,2022,paper,Modeling Solutions to Ordinary and Partial Differential Equations with Continuous Initial Value Networks,Marin Biloš; Andrei Smirdin; Stephan Günnemann,,,conttime2022.txt
+1,2022,paper,Temporal Graph Neural Networks with Time-Continuous Latent States,Joel Oskarsson; Per Sidén; Fredrik Lindsten,,,conttime2022.txt
+1,2022,paper,Continuous Methods : Adaptively intrusive reduced order model closure,Emmanuel Menier; Michele Alessandro Bucci; Mouadh Yagoubi; Lionel Mathelin; Raphael Meunier; Thibault Dairay; Marc Schoenauer,,,conttime2022.txt
+1,2022,paper,Continuous Methods : Hamiltonian Domain Translation,Emmanuel Menier; Michele Alessandro Bucci; Mouadh Yagoubi; Lionel Mathelin; Marc Schoenauer,,,conttime2022.txt
+1,2022,paper,"When Neural ODE Meets Adaptive Moment Estimation: Boosting Efficiency, Stability and Accuracy of Neural ODEs Together",Seunghyeon Cho; Sanghyun Hong; Kookjin Lee; Noseong Park,,,conttime2022.txt
+1,2022,paper,A New Look on Diffusion Times for Score-based Generative Models,Giulio Franzese; Simone Rossi; Lixuan YANG; alessandro finamore; Dario Rossi; Maurizio Filippone; Pietro Michiardi,,,conttime2022.txt
+1,2022,paper,Towards a General Purpose CNN for Long Range Dependencies in $N$D,David Romero; David Knigge; Albert Gu; Erik Bekkers; Efstratios Gavves; Jakub Tomczak; Mark Hoogendoorn,,,conttime2022.txt
+1,2022,paper,Learning to Discretize for Continuous-time Sequence Compression,Ricky T. Q. Chen; Maximilian Nickel; Matthew Le; Matthew Muckley; Karen Ullrich,,,conttime2022.txt
+1,2022,paper,The Gap Between Continuous and Discrete Gradient Descent,Amirkeivan Mohtashami; Martin Jaggi; Sebastian Stich,,,conttime2022.txt
+1,2022,paper,Principle of Least Action Approach to Accelerate Neural Ordinary Differential Equations,srinivas anumasa; Srijith Prabhakaran nair kusumam,,,conttime2022.txt
+1,2022,paper,Estimating Treatment Effects in Continuous Time with Hidden Confounders,Defu Cao; James Enouen; Yan Liu,,,conttime2022.txt
+1,2022,paper,Continuous-time Analysis for Variational Inequalities: An Overview & Desiderata,Tatjana Chavdarova; Ya-Ping Hsieh,,,conttime2022.txt
+1,2022,paper,MQTransformer: Context Dependent Attention and Bregman Volatility,Carson Eisenach; Dhruv Madeka; Kevin Chen; Lee Dicker,,,conttime2022.txt
+1,2022,paper,Physics-Informed Neural Operator for Learning Partial Differential Equations,Zongyi Li; Hongkai Zheng; Nikola Kovachki; David Jin; Haoxuan Chen; Burigede Liu; Kamyar Azizzadenesheli; Animashree Anandkumar,,,conttime2022.txt
+1,2022,paper,"Riemannian Diffusion Schr\""odinger Bridge",James Thornton; Valentin De Bortoli; Michael Hutchinson; Emile Mathieu; Yee Whye Teh; Arnaud Doucet,,,conttime2022.txt
+1,2022,paper,Data Assimilation and Neural ODEs for learning latent dynamics,Matthew Levine; Andrew Stuart,,,conttime2022.txt
+1,2022,paper,Identification of Hidden Clusters of Time Series with Hybrid Neural Networks Integrating Expert Models,András Formanek; Edward De Brouwer; Péter Antal; Yves Moreau; Adam Arany,,,conttime2022.txt
+1,2022,paper,Should You Follow the Gradient Flow? Insights from Runge-Kutta Gradient Descent,Xiang Li; Antonio Orvieto,,,conttime2022.txt
+1,2022,session,Talks and panels,,,,conttime2022.txt
+1,2022,talk,Deep neural network approximations for PDEs,Diyora Salimova,Talks and panels,,conttime2022.txt
+1,2022,talk,Reinforcement learning in continuous-time and space,Cagatay Yildiz,Talks and panels,,conttime2022.txt
+1,2022,talk,Generative Modeling with Stochastic Differential Equations,Stefano Ermon,Talks and panels,,conttime2022.txt
+1,2022,talk,ResNet after all? How (not) to design continuous neural network architectures,Katharina Ott,Talks and panels,,conttime2022.txt
+1,2022,talk,Epsilon-Greedy Reinforcement Learning Policy in Continuous-Time Systems,Mohamad Kazem Shirani Faradonbeh,Talks and panels,,conttime2022.txt
+1,2022,talk,Two-Timescale Stochastic Approximation for Bilevel Optimisation Problems in Continuous-Time Models,Louis Sharrock,Talks and panels,,conttime2022.txt
+1,2022,talk,Connections between Kernel Analog Forecasting and Gaussian Process Regression,Dmitry Burov,Talks and panels,,conttime2022.txt
+1,2022,session,Organizers,,,,conttime2022.txt
+1,2022,talk,Organizing committee,Mihaela Rosca (organizer); Chongli Qin (organizer); Julien Mairal (organizer); Marc Deisenroth (organizer),Organizers,,conttime2022.txt

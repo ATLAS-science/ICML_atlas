@@ -1,0 +1,15 @@
+# DL Phenomena 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3522 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Bad Global Minima Exist and SGD Can Reach Them | Shengchao Liu {Shengchao Liu Dblpcbhxhacc}; Dimitris S. Papailiopoulos {Dimitris S. Papailiopoulos Dblphhxdee}; Dimitris Achlioptas {Dimitris Achlioptas Dblpdexeagg}
+Deconstructing Lottery Tickets: Zeros, Signs, and the Supermask | Hattie Zhou {Hattie Zhou Dblpcebxfcic}; Janice Lan {Janice Lan Dblpcebxfcji}; Rosanne Liu {Rosanne Liu Dblpcbixgefd}; Jason Yosinski {Jason Yosinski Dblpdbxjiic}
+On the Convex Behavior of Deep Neural Networks in Relation to the Layers' Width | Etai Littwin {Etai Littwin Dblpbgjxeijb}; Lior Wolf {Lior Wolf Dblpidxebad}
+@session Talks and panels |
+@invited Intriguing phenomena in training and generalization dynamics of deep networks | Andrew Saxe {Andrew Saxe Dblpdjxgije}
+@invited Talk | Olga Russakovsky {Olga Russakovsky Dblpfcxgiid}
+@talk Optimization’s Untold Gift to Learning: Implicit Regularization | Nati Srebro {Nati Srebro Dblpfaxdgdd}
+@talk Are all layers created equal? -- Studies on how neural networks represent functions | Chiyuan Zhang {Chiyuan Zhang Dblpcbxidbf}
+@talk Reverse engineering neuroscience and cognitive science principles | Aude Oliva {Aude Oliva Dblpjjxffdi}
+@panel Panel discussion | Kevin Murphy {Kevin Murphy Dblpcgxcfjj}; Nati Srebro {Nati Srebro Dblpfaxdgdd}; Aude Oliva {Aude Oliva Dblpjjxffdi}; Andrew Saxe {Andrew Saxe Dblpdjxgije}; Ali Rahimi {Ali Rahimi Dblpfgxchbgyf}
+@session Organizers |
+@talk Organizing committee | Hanie Sedghi {Hanie Sedghi Dblpggxiddc} [organizer]; Samy Bengio {Samy Bengio Dblpbxsamybengio} [organizer]; Kenji Hata {Kenji Hata Dblpgixihjh} [organizer]; Aleksander Madry {Aleksander Madry Dblpghxcefe} [organizer]; Ari Morcos {Ari Morcos Dblpcbhxdhca} [organizer]; Behnam Neyshabur {Behnam Neyshabur Dblpbdbxjiji} [organizer]; Maithra Raghu {Maithra Raghu Dblpbgdxgdhe} [organizer]; Ali Rahimi {Ali Rahimi Dblpfgxchbgyf} [organizer]; Ludwig Schmidt {Ludwig Schmidt Dblpbebxchca} [organizer]; Ying Xiao [organizer]

@@ -1,0 +1,29 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:maksym-andriushchenko-dblpcaaxiigf,Maksym Andriushchenko,,2,0,0,0,0,0,0,2026,2026,2026,10,0,high,one spelling of the name
+name:alexis-roger-dblpddbxdeig,Alexis Roger,,1,0,0,0,0,0,0,2026,2026,2026,6,1,high,one spelling of the name
+name:ameya-pandurang-prabhu-dblpbibxefbc,Ameya Pandurang Prabhu,,1,0,0,0,0,0,0,2026,2026,2026,7,0,high,one spelling of the name
+name:andrei-mircea-dblpciaxjddd,Andrei Mircea,,1,0,0,0,0,0,0,2026,2026,2026,6,1,high,one spelling of the name
+name:arvindh-arun-dblpdccxgifb,Arvindh Arun,,1,0,0,0,0,0,0,2026,2026,2026,7,0,high,one spelling of the name
+name:atin-aboutorabi-dblpeddxdhdf,Atin Aboutorabi,,1,0,0,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:carl-doersch-dblpbcxigfe,Carl Doersch,,1,0,0,0,0,0,0,2026,2026,2026,5,2,high,one spelling of the name
+name:gaetan-de-rassenfosse-dblpbeexhdce,Gaétan de Rassenfosse,,1,0,0,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:gwen-legate-dblpdeexfecc,Gwen Legate,,1,0,0,0,0,0,0,2026,2026,2026,6,1,high,one spelling of the name
+name:irina-rish-dblprxirinarish,Irina Rish,,1,0,0,0,0,0,0,2026,2026,2026,6,1,high,one spelling of the name
+name:jacob-c-walker-dblpcjfxfbjh,Jacob C Walker,,1,0,0,0,0,0,0,2026,2026,2026,5,2,high,one spelling of the name
+name:jitendra-malik-dblpfixcjee,Jitendra Malik,,1,0,0,0,0,0,0,2026,2026,2026,5,2,high,one spelling of the name
+name:joao-carreira-dblpgbxfgcbyb,Joao Carreira,,1,0,0,0,0,0,0,2026,2026,2026,5,2,high,one spelling of the name
+name:jonas-geiping-dblpbjaxhccj,Jonas Geiping,,1,0,0,0,0,0,0,2026,2026,2026,7,0,high,one spelling of the name
+name:kevin-murphy-dblpidxig,Kevin Murphy,,1,0,0,0,0,0,0,2026,2026,2026,0,3,high,one spelling of the name
+name:moritz-hardt-dblpcgxegid,Moritz Hardt,,1,0,0,0,0,0,0,2026,2026,2026,7,0,high,one spelling of the name
+name:neerja-thakkar-dblpcebxdbbg,Neerja Thakkar,,1,0,0,0,0,0,0,2026,2026,2026,5,2,high,one spelling of the name
+name:nicolas-flammarion-dblpbgexhebh,Nicolas Flammarion,,1,0,0,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:nikhil-chandak-dblpdbjxjjga,Nikhil Chandak,,1,0,0,0,0,0,0,2026,2026,2026,7,0,high,one spelling of the name
+name:prateek-humane-dblpcicxdhfa,Prateek Humane,,1,0,0,0,0,0,0,2026,2026,2026,6,1,high,one spelling of the name
+name:shashwat-goel-dblpdaaxiddd,Shashwat Goel,,1,0,0,0,0,0,0,2026,2026,2026,7,0,high,one spelling of the name
+name:shiry-ginosar-dblpjaxfgii,Shiry Ginosar,,1,0,0,0,0,0,0,2026,2026,2026,5,2,high,one spelling of the name
+name:steffen-staab-dblpsxsteffenstaab,Steffen Staab,,1,0,0,0,0,0,0,2026,2026,2026,7,0,high,one spelling of the name
+name:vasilii-feofanov-dblpcefxddgb,Vasilii Feofanov,,1,0,0,0,0,0,0,2026,2026,2026,6,1,high,one spelling of the name
+name:zhenghan-tai-dblpeafxfbeb,Zhenghan Tai,,1,0,0,0,0,0,0,2026,2026,2026,6,1,high,one spelling of the name
+name:anri-gu-dblpdjaxadbg,Anri Gu,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:haifeng-xu,Haifeng Xu,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:jibang-wu-dblpcfixaeib,Jibang Wu,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

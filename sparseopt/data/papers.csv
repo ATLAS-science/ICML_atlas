@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Low l1-norm and guarantees on sparsifiability,Shai Shalev-Shwartz; Nathan Srebro,,,sparseopt2008.txt
+1,2008,paper,Elastic net regularization in learning theory,Christine De Mol; Ernesto De Vito; Lorenzo Rosasco,,,sparseopt2008.txt
+1,2008,paper,Consistency of the group Lasso and multiple kernel learning,Francis R. Bach,,,sparseopt2008.txt
+1,2008,paper,Semi-supervised multi-task feature selection for learning discriminative image representations,Ariadna Quattoni; Michael Collins; Trevor Darrell,,,sparseopt2008.txt
+1,2008,paper,A norm concentration argument for non-convex regularization,Ata Kabán; Robert J. Durrant,,,sparseopt2008.txt
+1,2008,paper,In defense of l0,Dongyu Lin; Emily Pitler; Dean P. Foster; Lyle H. Ungar,,,sparseopt2008.txt
+1,2008,session,Talks and panels,,,,sparseopt2008.txt
+1,2008,invited,Exploiting sparsity in compressed sensing,Richard G. Baraniuk,Talks and panels,,sparseopt2008.txt
+1,2008,invited,Hierarchical statistical methods in compressive sensing,Lawrence Carin,Talks and panels,,sparseopt2008.txt
+1,2008,invited,Talk,Gert R. G. Lanckriet,Talks and panels,,sparseopt2008.txt
+1,2008,invited,Sparse Optimizations for Speech and Audio Processing,Lawrence K. Saul,Talks and panels,,sparseopt2008.txt
+1,2008,talk,Convex relaxations and sparsity in high-dimensional machine learning,Martin J. Wainwright,Talks and panels,,sparseopt2008.txt
+1,2008,session,Organizers,,,,sparseopt2008.txt
+1,2008,talk,Organizing committee,Irina Rish (organizer),Organizers,,sparseopt2008.txt

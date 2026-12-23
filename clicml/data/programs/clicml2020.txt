@@ -1,0 +1,12 @@
+# Continual Learning 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5743 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Learning Theory for Continual and Meta-Learning | Christoph H. Lampert {Christoph H. Lampert Dblpghxcbdg}
+@invited Continual Learning from an Optimization/Learning-dynamics perspective | Razvan Pascanu {Razvan Pascanu Dblpgfxidgi}
+@invited Learning on the Job in the Open World | Bing Liu {Bing Liu Dblpbibxciff}
+@invited Continual learning though consolidation – a neuroscience angle | Claudia Clopath {Claudia Clopath Dblpdhxgdii}
+@invited Talk | Jeff Clune {Jeff Clune Dblpejxchjj}
+@invited Live Invited Talk: Alexi Efros "Imagining a Post-Dataset Era | Alexei Efros {Alexei Efros Dblpeaxgbfi}
+@session Organizers |
+@talk Organizing committee | Haytham Fayek {Haytham Fayek Dblpdecxahjg} [organizer]; Arslan Chaudhry {Arslan Chaudhry Dblpcadxiidf} [organizer]; David Lopez-Paz {David Lopez-Paz Dblphexbaeib} [organizer]; Eugene Belilovsky {Eugene Belilovsky Dblpecxbbeef} [organizer]; Jonathan Schwarz {Jonathan Schwarz Dblpcbbxhghd} [organizer]; Marc Pickett {Marc Pickett Dblpbcxcdbe} [organizer]; Rahaf Aljundi {Rahaf Aljundi Dblpbgjxejha} [organizer]; Sayna Ebrahimi {Sayna Ebrahimi Dblpcahxhfie} [organizer]; Razvan Pascanu {Razvan Pascanu Dblpgfxidgi} [organizer]; Puneet Dokania {Puneet Dokania Dblpbfaxecbb} [organizer]

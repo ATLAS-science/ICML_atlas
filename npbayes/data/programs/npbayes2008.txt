@@ -1,0 +1,12 @@
+# Nonparametric Bayes 2008, held with ICML 2008
+# source: https://icml.cc/Conferences/2008/workshops.shtml.html (read 2026-12-23)
+The Infinite Factorial Hidden Markov Model | Jurgen Van Gael {Jurgen Van Gael Dblpjbxghif}
+Dynamic Non-Parametric Mixture Models and The Recurrent Chinese Restaurant Process | Amr Ahmed {Amr Ahmed Dblpejxcjfb}
+Nonparametric Bayesian Density Modeling with Gaussian Processes | Ryan P. Adams {Ryan P. Adams Dblpdcxjaj}
+Nonparametric Learning of Switching Autoregressive Processes | Emily B. Fox {Emily B. Fox Dblpgixbcbc}
+On a Sub-optimality Conjecture | Catia Scricciolo {Catia Scricciolo Dblpjcxigje}
+The Mondrian Process | Daniel M. Roy {Daniel M. Roy Dblpaexcagi}
+@session Talks and panels |
+@invited Talk | Jim E. Griffin {Jim E. Griffin Dblpfexidcc}
+@invited Nonparametric Functional Data Analysis | Sonia Petrone {Sonia Petrone Dblpbehxdija}
+@invited Covariate Dependent Random Partitions | Peter Müller

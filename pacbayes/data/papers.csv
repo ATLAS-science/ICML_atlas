@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Improved Time-Uniform PAC-Bayes Bounds using Coin Betting,Kyoungseok Jang; Kwang-Sung Jun; Ilja Kuzborskij; Francesco Orabona,,,pacbayes2023.txt
+1,2023,paper,PAC-Bayesian Offline Contextual Bandits with Guarantees,Otmane Sakhi; Pierre Alquier; Nicolas Chopin,,,pacbayes2023.txt
+1,2023,paper,PAC-Bayes bounds’ parameter optimization via events’ space discretization: new bounds for losses with general tail behaviors,Borja Rodríguez Gálvez; Ragnar Thobaben; Mikael Skoglund,,,pacbayes2023.txt
+1,2023,paper,Anytime Model Selection in Linear Bandits,Parnian Kassraie; Aldo Pacchiano; Nicolas Emmenegger; Andreas Krause,,,pacbayes2023.txt
+1,2023,paper,"PAC-Bayesian Error Bound, via R\'enyi Divergence, for a Class of Linear Time-Invariant State-Space Models",Deividas Eringis; john leth; Rafal Wisniewski; Zheng-Hua Tan; Mihaly Petreczky,,,pacbayes2023.txt
+1,2023,paper,Experiment Planning with Function Approximation,Aldo Pacchiano; Jonathan Lee; Emma Brunskill,,,pacbayes2023.txt
+1,2023,paper,Flat minima can fail to transfer to downstream tasks,Deepansha Singh; Ekansh Sharma; Daniel Roy; Gintare Karolina Dziugaite,,,pacbayes2023.txt
+1,2023,paper,Computing non-vacuous PAC-Bayes generalization bounds for Models under Adversarial Corruptions,Waleed Mustafa; Philipp Liznerski; Dennis Wagner; Puyu Wang; Marius Kloft,,,pacbayes2023.txt
+1,2023,paper,XLDA: Linear Discriminant Analysis for Scaling Continual Learning to Extreme Classification Settings at the Edge,Karan Shah; Vishruth Veerendranath; Anushka Hebbar; Raghavendra Bhat,,,pacbayes2023.txt
+1,2023,paper,Information-Theoretic Generalization Bounds for the Subtask Problem,Firas Laakom; Yuheng Bu; Moncef Gabbouj,,,pacbayes2023.txt
+1,2023,paper,Bayesian Feasibility Determination with Multiple Constraints,Tingnan Gong; Di Liu; Yao Xie; Seong-Hee Kim,,,pacbayes2023.txt
+1,2023,paper,PAC-Bayesian Domain Adaptation Bounds for Multi-view learning,Mehdi Hennequin; Khalid Benabdeslem; Haytham Elghazel,,,pacbayes2023.txt
+1,2023,paper,Tighter fast and mixed rate PAC-Bayes bounds,Borja Rodríguez Gálvez; Ragnar Thobaben; Mikael Skoglund,,,pacbayes2023.txt
+1,2023,paper,Bayesian Risk-Averse Q-Learning with Streaming Data,Yuhao Wang; Enlu Zhou,,,pacbayes2023.txt
+1,2023,session,Talks and panels,,,,pacbayes2023.txt
+1,2023,invited,Lessons Learned from Studying PAC-Bayes and Generalization,Gintare Karolina Dziugaite,Talks and panels,,pacbayes2023.txt
+1,2023,invited,A unified recipe for deriving (time-uniform) PAC-Bayes bounds,Aaditya Ramdas,Talks and panels,,pacbayes2023.txt
+1,2023,invited,Meta-Learning Reliable Priors for Interactive Learning,Jonas Rothfuss,Talks and panels,,pacbayes2023.txt
+1,2023,invited,Generalization Theory for Robot Learning,Anirudha Majumdar,Talks and panels,,pacbayes2023.txt
+1,2023,session,Organizers,,,,pacbayes2023.txt
+1,2023,talk,Organizing committee,Hamish Flynn (organizer); Maxime Heuillet (organizer); Audrey Durand (organizer); Melih Kandemir (organizer); Benjamin Guedj (organizer),Organizers,,pacbayes2023.txt

@@ -1,0 +1,16 @@
+# Negative Dependence 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5727 (read 2026-12-23)
+Ensemble Kernel Methods, Implicit Regularization and Determinantal Point Processes | Joachim Schreurs {Joachim Schreurs Dblpccjxfdjf}; Michaël Fanuel {Michaël Fanuel Dblpbicxcfbb}; Johan Suykens {Johan Suykens Dblpgbxdcce}
+Mode Finding for SLC Distributions via Regularized Submodular Maximization | Ehsan Kazemi {Ehsan Kazemi Dblpbdcxjbab}; Amin Karbasi {Amin Karbasi Dblpejxhebb}; Moran Feldman {Moran Feldman Dblpebxhhb}
+Constrained Maximization of Lattice Submodular Functions | Aytunc Sahin {Aytunc Sahin Dblpcbhxdeff}; Joachim Buhmann {Joachim Buhmann Dblpbxjmbuhmann}; Andreas Krause {Andreas Krause Dblpihxbidbyb}
+On the Relationship Between Probabilistic Circuits and Determinantal Point Processes | Honghua Zhang {Honghua Zhang Dblpgfxgbda}; Steven Holtzen {Steven Holtzen Dblpbjaxifac}; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}
+@session Talks and panels |
+@talk Diversity in reinforcement learning | Takayuki Osogami {Takayuki Osogami Dblpjfxfgdb}
+@talk Talk | Rémi Bardenet {Rémi Bardenet Dblpajxiebc}
+@talk Scaling DPP MAP Inference | Jennifer Gillenwater {Jennifer Gillenwater Dblphdxdici}
+@talk Negative Dependence and Sampling | Stefanie Jegelka {Stefanie Jegelka Dblpdixhaad}
+@talk Exponentially Faster Algorithms for Machine Learning | Yaron Singer {Yaron Singer Dblpicxehaj}
+@talk Searching for Diverse Biological Sequences | Lucy Colwell {Lucy Colwell Dblpbdxbadfj}
+@talk Determinantal Point Processes in Randomized Numerical Linear Algebra | Michael Mahoney {Michael Mahoney Dblpbaxgjhi}
+@session Organizers |
+@talk Organizing committee | Zelda Mariet {Zelda Mariet Dblpbgexhdbj} [organizer]; Michal Derezinski {Michal Derezinski Dblpbffxbjag} [organizer]; Mike Gartrell {Mike Gartrell Dblphfxdacb} [organizer]

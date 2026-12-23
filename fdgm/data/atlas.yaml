@@ -1,0 +1,23 @@
+# Settings of the FoGen atlas. It has no repository of its own: it lives in
+# the folder fdgm/ of this conference atlas, and its page is docs/fdgm/
+# (build: ATLAS_SUB=fdgm). Made by tools/import_workshops.py.
+id: fdgm
+short: "FoGen"
+name: "Foundations of Deep Generative Models: Understanding Memorization, Generalization, and Reasoning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/fdgm/
+intro: >-
+  Every circle is a person who took part in FoGen (Foundations of Deep Generative Models: Understanding Memorization, Generalization, and Reasoning).
+  It is about why models that draw and write make something new.
+  It was held together with ICML, the International Conference on Machine Learning (2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

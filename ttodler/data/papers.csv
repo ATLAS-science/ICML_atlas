@@ -1,0 +1,37 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,"Too Big to Think: Capacity, Memorization, and Generalization in Pre-Trained Transformers",Joshua Barron; Devin White,,,ttodler2025.txt
+1,2025,paper,Kinetics: Rethinking Test-Time Scaling Laws,Ranajoy Sadhukhan; Zhuoming Chen; Haizhong Zheng; Yang Zhou; Emma Strubell; Beidi Chen,,,ttodler2025.txt
+1,2025,paper,Preserve then Quantize: Dominant-Subspace Guided Low-Rank Reconstruction,Yoonjun Cho; Dongjae Jeon; Soeun Kim; Albert No,,,ttodler2025.txt
+1,2025,paper,WhisperKit: On-device Real-time ASR with Billion-Scale Transformers,Berkin Durmus; Arda Okan; Eduardo Pacheco; Zach Nagengast; Atila Orhon,,,ttodler2025.txt
+1,2025,paper,Randomized Asymmetric Chain of LoRA: The First Meaningful Theoretical Framework for Low-Rank Adaptation for Federated Learning,Grigory Malinovsky; Umberto Michieli; Hasan Hammoud; Taha Ceritli; Hayder Elesedy; Mete Ozay; Peter Richtarik,,,ttodler2025.txt
+1,2025,paper,Unlocking the Potential of Extremely Low-Bit Sparse Transformers through Adaptive Multi-bit Supermasks and Random Weights,Yasuyuki Okoshi; Hikari Otsuka; Junnosuke Suzuki; Daichi Fujiki; Masato Motomura,,,ttodler2025.txt
+1,2025,paper,Addition is almost all you need: Compressing neural networks with double binary factorization,Vladimír Boža; Vladimír Macko,,,ttodler2025.txt
+1,2025,paper,Capability Transfer from Large to Small Models with Synthetically-Generated Data,Lillian Sun; Emma Yang; Arif Dayi,,,ttodler2025.txt
+1,2025,paper,TensorSLM: Energy-efficient Embedding Compression of Sub-billion Parameter Language Models on Low-end Devices,Mingxue Xu; Yao Lei Xu; Danilo Mandic,,,ttodler2025.txt
+1,2025,paper,Leveraging Coordinate Momentum in SignSGD and Muon: Memory-Optimized Zero-Order LLM Fine-Tuning,Egor Petrov; Evseev Grigoriy; Aleksey Antonov; Andrey Veprikov; Pavel Plyusnin; Nikolay Bushkov; Stanislav Moiseev; Aleksandr Beznosikov,,,ttodler2025.txt
+1,2025,paper,Higher Acceptance Rates for Speculative Decoding with Randomised Drafting,William Toner; Martin Asenov; Rajkarn Singh; Artjom Joosen,,,ttodler2025.txt
+1,2025,paper,Zoop it! Efficient Zero-Order Optimization with Output Perturbation,Xixi Hu; Bo Liu; qiang liu; Xiaocong Du; Bhargav Bhushanam; Louis Feng; Chengyue Gong; Kaizhao Liang,,,ttodler2025.txt
+1,2025,paper,MatMuls are Enough for Efficient and Performant Linear-Time Attention,Andrew Argatkiny; Ilya Makarov,,,ttodler2025.txt
+1,2025,paper,Zeroth-Order Optimization is Secretly Single-Step Policy Optimization,Junbin Qiu; Zhengpeng Xie; Xiangda Yan; Yongjie Yang; Yao Shu,,,ttodler2025.txt
+1,2025,paper,Spec-LLaVA: Accelerating Vision-Language Models with Dynamic Tree-Based Speculative Decoding,Mingxiao Huo; Jiayi Zhang; Hewei Wang; Jinfeng Xu; Zheyu Chen; Huilin Tai; Ian Chen,,,ttodler2025.txt
+1,2025,paper,LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning,Nurbek Tastan; Stefanos Laskaridis; Martin Takac; Karthik Nandakumar; Samuel Horváth,,,ttodler2025.txt
+1,2025,paper,FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training,Filipp Zmushko; Aleksandr Beznosikov; Martin Takac; Samuel Horváth,,,ttodler2025.txt
+1,2025,paper,Towards understanding of orthogonalization in Muon,Valentyn Boreiko; Zhiqi Bu; Sheng Zha,,,ttodler2025.txt
+1,2025,paper,Offloaded Reasoning: Efficient Inference for Large Language Models via Modular Reasoning and Refinement,Ishan Jindal; Jayant Taneja; Badrinath chandana; Vikas Kapur; SACHIN SHARMA,,,ttodler2025.txt
+1,2025,paper,Enhancing Reasoning Capabilities of Small Language Models with Blueprints and Prompt Template Search,Dongge Han; Menglin Xia; Daniel Madrigal; Samuel Kessler; Ankur Mallick; Xuchao Zhang; Mirian Hipolito Garcia; Jin Xu; Victor Ruehle; Saravan Rajmohan,,,ttodler2025.txt
+1,2025,paper,FGFP: A Fractional Gaussian Filter and Pruning for Deep Neural Networks Compression,Kuan-Ting Tu; Po-Hsien Yu; Yu-Syuan Tseng; Shao-Yi Chien,,,ttodler2025.txt
+1,2025,paper,Gatekeeper: Improving Model Cascades Through Confidence Tuning,Stephan Rabanser; Nathalie Rauschmayr; Achin Kulshrestha; Petra Poklukar; Wittawat Jitkrittum; Sean Augenstein; Congchao Wang; Federico Tombari,,,ttodler2025.txt
+1,2025,paper,DiffusionBlocks: Continuous-Time Blockwise Training Through Score-Based Diffusion Models,Makoto Shing; Takuya Akiba,,,ttodler2025.txt
+1,2025,paper,Compression of Large Language Models by Neuron Summary,Yancheng Wang; Dongfang Sun; Yingzhen Yang,,,ttodler2025.txt
+1,2025,paper,Predictive Scheduling for Efficient Inference-Time Reasoning in Large Language Models,Katrina Brown; Aneesh Muppidi; Rana Shahout,,,ttodler2025.txt
+1,2025,paper,FAST: Federated Active Learning with Foundation Models for Communication-efficient Sampling and Training,Haoyuan Li; Mathias Funk; Jindong Wang; Aaqib Saeed,,,ttodler2025.txt
+1,2025,paper,Overcoming label shift in targeted federated learning,Adam Breitholtz; Edvin Listo Zec; Fredrik Johansson,,,ttodler2025.txt
+1,2025,paper,Token-Efficient RL for LLM Reasoning,Alan Lee; Harry Tong,,,ttodler2025.txt
+1,2025,paper,Dynamic Guardian Models: Realtime Content Moderation With User-Defined Policies,Monte Hoover; Vatsal Baherwani; Neel Jain; Khalid Saifullah; Joseph Vincent; Chirag Jain; Melissa Rad; C. Bayan Bruss; Ashwinee Panda; Tom Goldstein,,,ttodler2025.txt
+1,2025,paper,First Provable Guarantees for Practical Private FL: Beyond Restrictive Assumptions,Egor Shulgin; Grigory Malinovsky; Sarit Khirirat; Peter Richtarik,,,ttodler2025.txt
+1,2025,paper,Lion Cub: Minimizing Communication Overhead in Distributed Lion,Satoki Ishikawa; Tal Ben-Nun; Brian Van Essen; Rio Yokota; Nikoli Dryden,,,ttodler2025.txt
+1,2025,paper,SPAM: Stochastic Proximal Point Method with Momentum Variance Reduction for Non-convex Cross-Device Federated Learning,Avetik Karagulyan; Egor Shulgin; Abdurakhmon Sadiev; Peter Richtarik,,,ttodler2025.txt
+1,2025,session,Talks and panels,,,,ttodler2025.txt
+1,2025,panel,Panel discussion,Kangwook Lee; Zechun Liu; Fartash Faghri,Talks and panels,,ttodler2025.txt
+1,2025,session,Organizers,,,,ttodler2025.txt
+1,2025,talk,Organizing committee,Stefanos Laskaridis (organizer); Samuel Horváth (organizer); Berivan Isik (organizer); Peter Kairouz (organizer); Bilge Acun (organizer); Christina Giannoula (organizer); Angelos Katharopoulos (organizer); Martin Takac (organizer); Nicholas Lane (organizer),Organizers,,ttodler2025.txt

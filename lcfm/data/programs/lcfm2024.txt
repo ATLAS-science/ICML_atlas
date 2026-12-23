@@ -1,0 +1,5 @@
+# LCFM 2024, held with ICML 2024
+# source: https://icml.cc/virtual/2024/workshop/29970 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Tianyu Gao {Tianyu Gao Dblpcahxiijdyb} [organizer]; Weijia Shi {Weijia Shi Dblpbdcxiaga} [organizer]; Amanda Bertsch {Amanda Bertsch Dblpdafxhgbf} [organizer]; Tri Dao {Tri Dao Dblpcagxhabi} [organizer]; Danqi Chen {Danqi Chen Dblpihxhjej} [organizer]; Graham Neubig {Graham Neubig Dblpadxibff} [organizer]; Christopher Re {Christopher Re Dblprxchristopherre} [organizer]

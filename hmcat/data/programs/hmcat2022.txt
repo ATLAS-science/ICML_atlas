@@ -1,0 +1,28 @@
+# HMCaT 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13478 (read 2026-12-23)
+Perspectives on Incorporating Expert Feedback into Model Updates | Valerie Chen {Valerie Chen Dblpcdexgadd}; Umang Bhatt {Umang Bhatt Dblpcahxhjff}; Hoda Heidari {Hoda Heidari Dblpahxjdhh}; Adrian Weller {Adrian Weller Dblphdxidce}; Ameet Talwalkar {Ameet Talwalkar Dblpfgxffci}
+Machine Explanations and Human Understanding | Chacha Chen {Chacha Chen Dblpcebxgbah}; Shi Feng {Shi Feng Dblpjhxbdheyf}; Amit Sharma {Amit Sharma Dblphcxcfeayh}; Chenhao Tan {Chenhao Tan Dblpjfxidbe}
+Argumentative reward learning: Reasoning about human preferences | Francis Rhys Ward {Francis Rhys Ward Dblpchdxaihe}; Francesco Belardinelli {Francesco Belardinelli Dblpfjxcjbg}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}
+Human-AI Collaborative Decision-Making: Beyond Learning to Defer | Diogo Leitao {Diogo Leitao Dblpdadxidef}; Pedro Saleiro {Pedro Saleiro Dblpbefxjihb}
+Counterfactual Inference of Second Opinions | Nina Corvelo Benz {Nina Corvelo Benz Dblpceexidhi}; Manuel Gomez Rodriguez {Manuel Gomez Rodriguez Dblphdxicga}
+A Human-Centric Assessment Framework for AI | Sascha Saralajew {Sascha Saralajew Dblpbhixefbe}; Ammar Shaker {Ammar Shaker Dblpaixiebj}; Zhao Xu {Zhao Xu Dblpjgxfaegyb}; Kiril Gashteovski {Kiril Gashteovski Dblpcafxjaed}; Bhushan Kotnis {Bhushan Kotnis Dblpbedxhbdb}; Wiem Ben Rim {Wiem Ben Rim Dblpciaxihgj}; Jürgen Quittek {Jürgen Quittek Dblpgfxddhj}; Carolin Lawrence {Carolin Lawrence Dblpbjbxgafg}
+Predicting Human Similarity Judgments Using Large Language Models | Raja Marjieh {Raja Marjieh Dblpchbxhigh}; Ilia Sucholutsky {Ilia Sucholutsky Dblpcdjxfbai}; Theodore R. Sumers {Theodore R Sumers Dblpchfxiiia}; Nori Jacoby {Nori Jacoby Dblpefxbbcfj}; Tom Griffiths {Tom Griffiths Dblpdexeehc}
+Training Novices: The Role of Human-AI Collaboration and Knowledge Transfer | Philipp Spitzer {Philipp Spitzer Dblpcgdxdcbf}; Niklas Kühl {Niklas Kühl Dblpbiixbgagyb}; Marc Goutier {Marc Goutier Dblpbiixbgej}
+Diverse Concept Proposals for Concept Bottleneck Models | Katrina Brown {Katrina Brown Dblpdhjxgdhg}; Marton Havasi {Marton Havasi Dblpcccxdddc}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+The Influence of Explainable Artificial Intelligence: Nudging Behaviour or Boosting Capability? | Matija Franklin {Matija Franklin Dblpdacxeffh}
+@session Talks and panels |
+@talk Human-machine collaboration for reusable and scalable models for remote sensing imagery analysis | Philipe Ambrozio Dias {Philipe Ambrozio Dias Dblpcbfxejai}
+@talk CrowdPlay: Crowdsourcing demonstrations for learning human-AI interaction | Matthias Gerstgrasser {Matthias Gerstgrasser Dblpbicxbddi}
+@talk Elicit: A Framework for Human-in-the-Loop High-Precision Information Extraction from Text Documents | Bradley Butcher {Bradley Butcher Dblpcgaxgiee}
+@talk Towards Effective Case-Based Decision Support with Human-Compatible Representations | Han Liu {Han Liu Dblpdfxcijj}
+@talk Adaptive Out-of-Distribution Detection with Human-in-the-Loop | Heguang Lin {Heguang Lin Dblpdbexfjdh}
+@talk Learning to Play with the Machines in Social Science Research: Bringing the Theory Back In | Giovanna Maria Dora Dore {Giovanna Maria Dora Dore Dblpddaxgiha}
+@talk A Framework for Learning to Request Rich and Contextually Useful Information from Humans | Khanh Nguyen {Khanh Nguyen Dblpfdxghjb}
+@talk Effects of Algorithmic Fairness Constraints on Human Hiring Decisions | Prasanna Parasurama {Prasanna Parasurama Dblpdaixfifg}
+@talk A Human-Centric Take on Model Monitoring | Murtuza Shergadwala {Murtuza Shergadwala Dblpdccxghci}
+@talk On the Calibration of Learning to Defer to Multiple Experts | Rajeev Verma {Rajeev Verma Dblpigxddcc}
+@talk Bayesian Weak Supervision via an Optimal Transport Approach | Putra Manggala {Putra Manggala Dblpjjxfahb}
+@talk A Taxonomy Characterizing Human and ML Predictive Decision-making | Charvi Rastogi {Charvi Rastogi Dblpcajxjgcj}
+@talk How to Talk so Robots will Learn: Instructions, Descriptions, and Alignment | Theodore R Sumers {Theodore R Sumers Dblpchfxiiia}
+@session Organizers |
+@talk Organizing committee | Umang Bhatt {Umang Bhatt Dblpcahxhjff} [organizer]; Katie Collins {Katie Collins Dblpciexejfj} [organizer]; Maria De-Arteaga {Maria De-Arteaga Dblpbfaxfbee} [organizer]; Bradley Love {Bradley Love Dblpebxiidf} [organizer]; Adrian Weller {Adrian Weller Dblphdxidce} [organizer]

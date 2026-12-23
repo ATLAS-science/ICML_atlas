@@ -1,0 +1,12 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:petri-myllymaki-dblpmxpmyllymaki,Petri Myllymäki,,2,0,0,0,0,1,0,2008,2008,2008,2,0,high,one spelling of the name
+name:ioan-tabus-dblpicxfgfc,Ioan Tabus,,1,0,0,0,0,1,0,2008,2008,2008,0,2,high,one spelling of the name
+name:teemu-roos-dblpchxcgh,Teemu Roos,,1,0,0,0,0,1,0,2008,2008,2008,2,0,high,one spelling of the name
+name:janne-ojanen-dblpbhixiabd,Janne Ojanen,,1,0,0,0,0,0,0,2008,2008,2008,1,1,high,one spelling of the name
+name:jukka-heikkonen-dblpgexfjgc,Jukka Heikkonen,,1,0,0,0,0,0,0,2008,2008,2008,1,1,high,one spelling of the name
+name:matthias-w-seeger-dblpedxfidc,Matthias W. Seeger,,1,0,0,0,0,0,0,2008,2008,2008,0,3,high,one spelling of the name
+name:steven-de-rooij-dblpefxcgje,Steven de Rooij,,1,0,0,0,0,0,0,2008,2008,2008,0,4,high,one spelling of the name
+name:tomi-silander-dblpbhxebji,Tomi Silander,,1,0,0,0,0,0,0,2008,2008,2008,2,0,high,one spelling of the name
+name:tong-zhang-dblpahxecchyb,Tong Zhang,,1,0,0,0,0,0,0,2008,2008,2008,0,5,high,one spelling of the name
+name:peter-grunwald-dblpgxpgrunwald,Peter Grünwald,,0,0,0,0,0,2,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:tim-van-erven-dblpicxbigi,Tim van Erven,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"

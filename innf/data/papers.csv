@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Glow: Generative Flow with Invertible 1x1 Convolutions,Diederik P. Kingma; Prafulla Dhariwal,,,innf2019.txt
+1,2019,session,Organizers,,,,innf2019.txt
+1,2019,talk,Organizing committee,Chin-Wei Huang (organizer); David Krueger (organizer); Rianne Van den Berg (organizer); George Papamakarios (organizer); Aidan Gomez (organizer); Chris Cremer (organizer); Aaron Courville (organizer); Ricky T. Q. Chen (organizer); Danilo J. Rezende (organizer),Organizers,,innf2019.txt
+2,2020,session,Talks and panels,,,,innf2020.txt
+2,2020,invited,Unifying VAEs and Flows,Max Welling,Talks and panels,,innf2020.txt
+2,2020,invited,Detecting Distribution Shift with Deep Generative Models,Eric Nalisnick,Talks and panels,,innf2020.txt
+2,2020,invited,Representational limitations of invertible models,Emilien Dupont,Talks and panels,,innf2020.txt
+2,2020,invited,Divergence Measures in Variational Inference and How to Choose Them,Cheng Zhang,Talks and panels,,innf2020.txt
+2,2020,invited,Adversarial Learning of Prescribed Generative Models,Adji Bousso Dieng,Talks and panels,,innf2020.txt
+2,2020,invited,Likelihood Models for Science,Kyle Cranmer,Talks and panels,,innf2020.txt
+2,2020,invited,Flows in Probabilistic Modeling & Inference,Martin Jankowiak,Talks and panels,,innf2020.txt
+2,2020,session,Organizers,,,,innf2020.txt
+2,2020,talk,Organizing committee,Chin-Wei Huang (organizer); David Krueger (organizer); Rianne Van den Berg (organizer); George Papamakarios (organizer); Chris Cremer (organizer); Ricky T. Q. Chen (organizer); Danilo J. Rezende (organizer),Organizers,,innf2020.txt
+3,2021,session,Talks and panels,,,,innf2021.txt
+3,2021,invited,): On the use of density models for anomaly detection,Charline Le Lan,Talks and panels,,innf2021.txt
+3,2021,invited,"): Inference with scores: slices, diffusions and flows",Yingzhen Li,Talks and panels,,innf2021.txt
+3,2021,invited,): Flow models for theoretical particle and nuclear physics,Phiala Shanahan,Talks and panels,,innf2021.txt
+3,2021,invited,(Marcus Brubaker): Wavelet Flow: Fast Training of High Resolution Normalizing Flows,Marcus A Brubaker,Talks and panels,,innf2021.txt
+3,2021,invited,): Maximum Likelihood Training of Score-Based Diffusion Models,Stefano Ermon,Talks and panels,,innf2021.txt
+3,2021,invited,): Modeling Spatio-Temporal Events via Normalizing Flows,Maximilian Nickel,Talks and panels,,innf2021.txt
+3,2021,invited,): Scaling up generative models,Aditya Ramesh,Talks and panels,,innf2021.txt
+3,2021,session,Organizers,,,,innf2021.txt
+3,2021,talk,Organizing committee,Chin-Wei Huang (organizer); David Krueger (organizer); Rianne Van den Berg (organizer); George Papamakarios (organizer); Ricky T. Q. Chen (organizer); Danilo J. Rezende (organizer),Organizers,,innf2021.txt

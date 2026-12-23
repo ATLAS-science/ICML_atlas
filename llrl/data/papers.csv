@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Talks and panels,,,,llrl2017.txt
+1,2017,talk,A few modest insights from my lifelong learning,Joelle Pineau,Talks and panels,,llrl2017.txt
+1,2017,talk,Sequential Learning in Complex Environments,Andrei A Rusu,Talks and panels,,llrl2017.txt
+1,2017,talk,Self-supervision as a path to lifelong learning,Sergey Levine,Talks and panels,,llrl2017.txt
+1,2017,session,Organizers,,,,llrl2017.txt
+1,2017,talk,Organizing committee,Sarath Chandar (organizer); Balaraman Ravindran (organizer); Daniel J. Mankowitz (organizer); Shie Mannor (organizer); Tom Zahavy (organizer),Organizers,,llrl2017.txt
+2,2019,session,Talks and panels,,,,llrl2019.txt
+2,2019,invited,Unsupervised Reinforcement Learning and Meta-Learning,Sergey Levine,Talks and panels,,llrl2019.txt
+2,2019,invited,Learning Curricula for Transfer Learning in RL,Peter Stone,Talks and panels,,llrl2019.txt
+2,2019,invited,Linguistic Scaffolds for Policy Learning,Jacob Andreas,Talks and panels,,llrl2019.txt
+2,2019,invited,Skill Representation and Supervision in Multi-Task Reinforcement Learning,Karol Hausman,Talks and panels,,llrl2019.txt
+2,2019,invited,Learning Representations for Continual Learning,Martha White,Talks and panels,,llrl2019.txt
+2,2019,invited,Continual Learning and Robotics: an overview,Natalia Diaz-Rodriguez,Talks and panels,,llrl2019.txt
+2,2019,invited,Towards Solving Catastrophic Forgetting with Neuromodulation & Learning Curricula by Generating Environments,Jeff Clune,Talks and panels,,llrl2019.txt
+2,2019,invited,Talk,Nicolas Heess,Talks and panels,,llrl2019.txt
+2,2019,invited,Exploiting Structure For Accelerating Reinforcement Learning,Benjamin Rosman,Talks and panels,,llrl2019.txt
+2,2019,session,Organizers,,,,llrl2019.txt
+2,2019,talk,Organizing committee,Sarath Chandar (organizer); Shagun Sodhani (organizer); Khimya Khetarpal (organizer); Tom Zahavy (organizer); Daniel J. Mankowitz (organizer); Shie Mannor (organizer); Balaraman Ravindran (organizer); Doina Precup (organizer); Chelsea Finn (organizer); Abhishek Gupta (organizer); Amy Zhang (organizer); Kyunghyun Cho (organizer); Andrei A Rusu (organizer); Facebook Rob Fergus (organizer),Organizers,,llrl2019.txt
+3,2020,paper,Challenges & Opportunities in Lifelong Reinforcement Learning by Katja Hoffman,Katja Hofmann; Rika Antonova; Luisa Zintgraf,,,llrl2020.txt
+3,2020,paper,Continual Deep Learning by Functional Regularisation of Memorable Past,Pingbo Pan; Siddharth Swaroop; Alexander Immer; Runa Eschenhagen; Richard E. Turner; Mohammad Emtiyaz Khan,,,llrl2020.txt
+3,2020,paper,Wandering Within a World: Online Contextualized Few-Shot Learning,Mengye Ren; Michael Louis Iuzzolino; Michael Curtis Mozer; Richard S. Zemel,,,llrl2020.txt
+3,2020,paper,Deep Reinforcement Learning amidst Lifelong Non-Stationarity,Annie Xie; James Harrison; Chelsea Finn,,,llrl2020.txt
+3,2020,paper,Gradient Based Memory Editing for Task-Free Continual Learning,Xisen Jin; Junyi Du; Xiang Ren,,,llrl2020.txt
+3,2020,session,Talks and panels,,,,llrl2020.txt
+3,2020,invited,Lifelong Learning: Towards Broad and Robust AI,Irina Rish,Talks and panels,,llrl2020.txt
+3,2020,talk,Never-ending Learning by Partha Pratim Talukdar,Partha Talukdar,Talks and panels,,llrl2020.txt
+3,2020,talk,Credit assignment and meta-learning in a single lifelong trial,Jürgen Schmidhuber,Talks and panels,,llrl2020.txt
+3,2020,talk,Combining Variational Continual Learning with FiLM Layers,Noel Loo,Talks and panels,,llrl2020.txt
+3,2020,talk,Lifelong Learning of Factored Policies via Policy Gradients,Jorge Mendez Mendez,Talks and panels,,llrl2020.txt
+3,2020,talk,The FOAK Cycle for Model-based Life-long Learning by Rich Sutton,Richard Sutton,Talks and panels,,llrl2020.txt
+3,2020,panel,Panel discussion,Eric Eaton; Martha White; Doina Precup; Irina Rish; Harm van Seijen,Talks and panels,,llrl2020.txt
+3,2020,session,Organizers,,,,llrl2020.txt
+3,2020,talk,Organizing committee,Shagun Sodhani (organizer); Sarath Chandar (organizer); Balaraman Ravindran (organizer); Doina Precup (organizer),Organizers,,llrl2020.txt

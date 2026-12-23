@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,A Bi-metric Framework for Efficient Nearest Neighbor Search,Haike Xu; Piotr Indyk; Sandeep Silwal,,,vecdb2025.txt
+1,2025,paper,The RaBitQ Library,Jianyang Gao; Yutong Gou; Yuexuan Xu; Jifan Shi; Zhonghao Yang; Cheng Long,,,vecdb2025.txt
+1,2025,paper,IVF$^{2}$ Index: Fusing Classic and Spatial Inverted Indices for Fast Filtered ANNS,Ben Landrum; Magdalen Manohar; Mazin Karjikar; Laxman Dhulipala,,,vecdb2025.txt
+1,2025,paper,Scalable k-Means Clustering for Large k via Seeded Approximate Nearest-Neighbor Search,Eliot Robson; Jack Spalding-Jamieson; Da Wei Zheng,,,vecdb2025.txt
+1,2025,paper,Unified Multimodal Interleaved Document Representation for Retrieval,Jaewoo Lee; Joonho Ko; Jinheon Baek; Soyeong Jeong; Sung Ju Hwang,,,vecdb2025.txt
+1,2025,paper,FrugalRAG: Learning to retrieve and reason for multi-hop QA,Abhinav Java; Srivathsan Koundinyan; Nagarajan Natarajan; Amit Sharma,,,vecdb2025.txt
+1,2025,paper,Graph-Based Vector Search: An Experimental Evaluation of the State-of-the-Art,Ilias Azizi; Karima Echihabi; Themis Palpanas; VASSILIS CHRISTOPHIDES,,,vecdb2025.txt
+1,2025,paper,DistributedANN: Efficient Scaling of a Single DiskANN Graph Across Thousands of Computers,Philip Adams; Menghao Li; Shi Zhang; Li Tan; Qi Chen; Mingqin Li; Zengzhong Li; Knut Risvik; Harsha Vardhan Simhadri,,,vecdb2025.txt
+1,2025,paper,"Don’t Lag, RAG: Training-Free Adversarial Detection Using RAG",Roie Kazoom; Raz Lapid; Moshe Sipper; Ofer Hadar,,,vecdb2025.txt
+1,2025,paper,ConvSearch-R1: Enhancing Query Reformulation for Conversational Search with Reasoning via Reinforcement Learning,Changtai Zhu; Siyin Wang; Ruijun Feng; Kai Song; Xipeng Qiu,,,vecdb2025.txt
+1,2025,paper,$\alpha$-Reachable Graphs for Multi-vector Nearest Neighbor Search,Siddharth Gollapudi; Ravishankar Krishnaswamy; Ben Landrum; Nikhil Rao; Kirankumar Shiragur; Sandeep Silwal; Harsh Wardhan,,,vecdb2025.txt
+1,2025,paper,Scaling Laws for Nearest Neighbor Search,Philip Sun; Felix Chern; Yaroslav Akhremtsev; Ruiqi Guo; David Simcha; Sanjiv Kumar,,,vecdb2025.txt
+1,2025,paper,LEANN: A Low-Storage Vector Index for Personal Devices,Yichuan Wang; Shu Liu; Zhifei Li; Yongji Wu; Ziming Mao; Yilong Zhao; Xiao Yan; Zhiying Xu; Yang Zhou; Ion Stoica; Sewon Min; Matei Zaharia; Joseph E Gonzalez,,,vecdb2025.txt
+1,2025,paper,Enhancing Retrieval Systems with Inference-Time Logical Reasoning,Felix Faltings; Wei Wei; Yujia Bao,,,vecdb2025.txt
+1,2025,paper,Learning Filter-Aware Distance Metrics for Nearest Neighbor Search with Multiple Filters,Gopal R Srinivasa; Ananya Sutradhar; Suryansh Gupta; Ravishankar Krishnaswamy; Kirankumar Shiragur,,,vecdb2025.txt
+1,2025,paper,Vector Data Search with Sorting Transformation,Hongzhi Wang; Tanveer Syeda-Mahmood,,,vecdb2025.txt
+1,2025,paper,Entropy-Based Dynamic Hybrid Retrieval for Adaptive Query Weighting in RAG Pipelines,John Perez; James Zhou; Nguyen Le; Alexander Menchtchikov; Ryan Lagasse,,,vecdb2025.txt
+1,2025,paper,Accurate and Efficient Metadata Filtering in Pinecone’s Serverless Vector Database,Amir Ingber; Edo Liberty,,,vecdb2025.txt
+1,2025,paper,Rewrite-to-Rank: Optimizing Ad Visibility via Retrieval-Aware Text Rewriting,Chloe Ho; Ishneet Singh; Diya Sharma; Tanvi Anumandla; Kevin Zhu; Michael Lu; Vasu Sharma,,,vecdb2025.txt
+1,2025,paper,Down with the Hierarchy: The ‘H’ in HNSW Stands for “Hubs,Blaise Munyampirwa; Vihan Lakshman; Benjamin Coleman,,,vecdb2025.txt
+1,2025,paper,Exploiting Sparsity for Long Context Inference: Million Token Contexts on Commodity GPUs,Ryan Synk; Monte Hoover; John Kirchenbauer; Neel Jain; Alex Stein; Manli Shu; Josue Melendez Sanchez; Ramani Duraiswami; Tom Goldstein,,,vecdb2025.txt
+1,2025,session,Talks and panels,,,,vecdb2025.txt
+1,2025,invited,Vector search for machine learning and machine learning for vector search,Matthijs Douze,Talks and panels,,vecdb2025.txt
+1,2025,invited,GPU-oriented High-Performance Graph-based Approximate Nearest Neighbor Search,Hiroyuki Ootomo,Talks and panels,,vecdb2025.txt
+1,2025,invited,Vector Search for Large-Scale Genomic Discovery,Prashant Pandey,Talks and panels,,vecdb2025.txt
+1,2025,session,Organizers,,,,vecdb2025.txt
+1,2025,talk,Organizing committee,Yusuke Matsui (organizer); Martin Aumüller (organizer); Magdalen Dobson Manohar (organizer); Harsha Vardhan Simhadri (organizer),Organizers,,vecdb2025.txt

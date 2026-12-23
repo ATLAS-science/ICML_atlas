@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,DynaMITE-RL: A Dynamic Model for Improved Temporal Meta-Reinforcement Learning,Anthony Liang; Guy Tennenholtz; Chih-wei Hsu; Yinlam Chow; Erdem Biyik; Craig Boutilier,,,autorl2024.txt
+1,2024,paper,Recursive Introspection: Teaching Foundation Model Agents How to Self-Improve,Yuxiao Qu; Tianjun Zhang; Naman Garg; Aviral Kumar,,,autorl2024.txt
+1,2024,paper,Conditional Meta-Reinforcement Learning with State Representation,YUXUAN SUN; Laura Toni; Yiannis Andreopoulos,,,autorl2024.txt
+1,2024,paper,Learning In-Context Decision Making with Synthetic MDPs,Akarsh Kumar; Christopher Lu; Louis Kirsch; Phillip Isola,,,autorl2024.txt
+1,2024,paper,Self-Exploring Language Models: Active Preference Elicitation for Online Alignment,Shenao Zhang; Donghan Yu; Hiteshi Sharma; Ziyi Yang; Shuohang Wang; Hany Hassan Awadalla; Zhaoran Wang,,,autorl2024.txt
+1,2024,paper,Is Value Functions Estimation with Classification Plug-and-play for Offline Reinforcement Learning?,Denis Tarasov; Kirill Brilliantov; Dmitrii Kharlapenko,,,autorl2024.txt
+1,2024,paper,Strategist: Learning Strategic Skills by LLMs via Bi-Level Tree Search,Jonathan Light; Min Cai; WEIQIN CHEN; Guanzhi Wang; Xiusi Chen; Wei Cheng; Yisong Yue; ziniu hu,,,autorl2024.txt
+1,2024,paper,BOFormer: Learning to Solve Multi-Objective Bayesian Optimization via Non-Markovian RL,Yu-Heng Hung; Kai-Jie Lin; Yu-Heng Lin; Chien-Yi Wang; Ping-Chun Hsieh,,,autorl2024.txt
+1,2024,paper,Skill-Enhanced Reinforcement Learning Acceleration from Demonstrations,Hanping Zhang; Yuhong Guo,,,autorl2024.txt
+1,2024,paper,Intelligent Go-Explore: Standing on the Shoulders of Giant Foundation Models,Cong Lu; Shengran Hu; Jeff Clune,,,autorl2024.txt
+1,2024,paper,Concept-Based Interpretable Reinforcement Learning with Limited to No Human Labels,Zhuorui Ye; Stephanie Milani; Fei Fang; Geoff Gordon,,,autorl2024.txt
+1,2024,paper,Assessing the Zero-Shot Capabilities of LLMs for Action Evaluation in RL,Eduardo Pignatelli; Johan Ferret; Davide Paglieri; Samuel Coward; Tim Rocktäschel; Edward Grefenstette; Laura Toni,,,autorl2024.txt
+1,2024,paper,Trace is the New AutoDiff — Unlocking Efficient Optimization of Computational Workflows,Ching-An Cheng; Allen Nie; Adith Swaminathan,,,autorl2024.txt
+1,2024,paper,Snapshot Reinforcement Learning: Leveraging Prior Trajectories for Efficiency,Yanxiao Zhao; Yangge Qian; Tianyi Wang; Jingyang Shan; Xiaolin Qin,,,autorl2024.txt
+1,2024,paper,Scalable and Provable Exploration via HyperAgent for Foundation Model Decision-making,Yingru Li; Jiawei Xu; Zhi-Quan Luo,,,autorl2024.txt
+1,2024,paper,Discovering Preference Optimization Algorithms with and for Large Language Models,Christopher Lu; Samuel Holt; Claudio Fanconi; Alexander Chan; Jakob Foerster; M van der Schaar; Robert Lange,,,autorl2024.txt
+1,2024,paper,Vision-Language Models Provide Promptable Representations for Reinforcement Learning,William Chen; Oier Mees; Aviral Kumar; Sergey Levine,,,autorl2024.txt
+1,2024,paper,DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning,Yifei Zhou; Hao Bai; Mert Cemri; Jiayi Pan; Alane Suhr; Sergey Levine; Aviral Kumar,,,autorl2024.txt
+1,2024,paper,Adaptive $Q$-Network: On-the-fly Target Selection for Deep Reinforcement Learning,Théo Vincent; Fabian Wahren; Jan Peters; Boris Belousov; Carlo D& x27 Eramo,,,autorl2024.txt
+1,2024,paper,XLand-MiniGrid: Scalable Meta-Reinforcement Learning Environments in JAX,Alexander Nikulin; Vladislav Kurenkov; Ilya Zisman; Artem Agarkov; Viacheslav Sinii; Sergey Kolesnikov,,,autorl2024.txt
+1,2024,paper,Distilling LLMs’ Decomposition Abilities into Compact Language Models,Denis Tarasov; Kumar Shridhar,,,autorl2024.txt
+1,2024,paper,Can Learned Optimization Make Reinforcement Learning Less Difficult?,Alexander D. Goldie; Matthew T Jackson; Christopher Lu; Jakob Foerster; Shimon Whiteson,,,autorl2024.txt
+1,2024,paper,Unfamiliar Finetuning Examples Control How Language Models Hallucinate,Katie Kang; Eric Wallace; Claire Tomlin; Aviral Kumar; Sergey Levine,,,autorl2024.txt
+1,2024,paper,STRIDE: A Tool-Assisted LLM Agent Framework for Strategic and Interactive Decision-Making,Chuanhao Li; Runhan Yang; Tiankai Li; Milad Bafarassat; Kourosh Sharifi; Dirk Bergemann; Zhuoran Yang,,,autorl2024.txt
+1,2024,paper,Higher Order and Self-Referential Evolution for Population-based Methods,Samuel Coward; Christopher Lu; Alistair Letcher; Minqi Jiang; Jack Parker-Holder; Jakob Foerster,,,autorl2024.txt
+1,2024,paper,Sequential Decision Making with Expert Demonstrations under Unobserved Heterogeneity,Vahid Balazadeh; Keertana Chidambaram; Viet Nguyen; Rahul G. Krishnan; Vasilis Syrgkanis,,,autorl2024.txt
+1,2024,session,Organizers,,,,autorl2024.txt
+1,2024,talk,Organizing committee,Theresa Eimer (organizer); Raghu Rajan (organizer); Julian Dierkes (organizer); André Biedenkapp (organizer); Vu Nguyen (organizer); Aleksandra Faust (organizer),Organizers,,autorl2024.txt

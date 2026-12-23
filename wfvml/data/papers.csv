@@ -1,0 +1,69 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Backward Reachability for Neural Feedback Loops,Nicholas Rober; Michael Everett; Jonathan How,,,wfvml2022.txt
+1,2022,paper,Characterizing Neural Network Verification for Systems with NN4SysBench,Haoyu He; Tianhao Wei; Huan Zhang; Changliu Liu; Cheng Tan,,,wfvml2022.txt
+1,2022,paper,IBP Regularization for Verified Adversarial Robustness via Branch-and-Bound,Alessandro De Palma; Rudy Bunel; Krishnamurthy Dvijotham; M. Pawan Kumar; Robert Stanforth,,,wfvml2022.txt
+1,2022,paper,Improved Certified Defenses against Data Poisoning with (Deterministic) Finite Aggregation,Wenxiao Wang; Alexander Levine; Soheil Feizi,,,wfvml2022.txt
+1,2022,paper,Towards Optimal Randomized Smoothing: A Semi-Infinite Linear Programming Approach,Brendon G. Anderson; Samuel Pfrommer; Somayeh Sojoudi,,,wfvml2022.txt
+1,2022,paper,Don't Lie to Me! Robust and Efficient Explainability with Verified Perturbation Analysis,Melanie Ducoffe; David Vigouroux; Thomas Serre; Remi Cadene; Thomas FEL; Mikael Capelle,,,wfvml2022.txt
+1,2022,paper,On Quantum Computing for Neural Network Robustness Verification,Nicola Franco; Tom Wollschläger; Jeanette Lorenz; Stephan Günnemann,,,wfvml2022.txt
+1,2022,paper,Verification-friendly Networks: the Case for Parametric ReLUs,Patrick Henriksen; Francesco Leofante; Alessio Lomuscio,,,wfvml2022.txt
+1,2022,paper,Formal Privacy Guarantees for Neural Network queries by estimating local Lipschitz constant,Abhishek Singh; Praneeth Vepakomma; Vivek Sharma; Ramesh Raskar,,,wfvml2022.txt
+1,2022,paper,Sound randomized smoothing in floating-point arithmetics,Václav Voráček; Matthias Hein,,,wfvml2022.txt
+1,2022,paper,Optimized Symbolic Interval Propagation for Neural Network Verification,Philipp Kern; Marko Kleine Büning; Carsten Sinz,,,wfvml2022.txt
+1,2022,paper,Sound and Complete Verification of Polynomial Networks,Elias Abad Rocamora; Mehmet Fatih Sahin; Fanghui Liu; Grigorios Chrysos; Volkan Cevher,,,wfvml2022.txt
+1,2022,paper,Safety Verification and Repair of Deep Neural Networks,Xiaodong Yang; Tomoya Yamaguchi; Bardh Hoxha; Danil Prokhorov; Taylor Johnson,,,wfvml2022.txt
+1,2022,paper,Robustness Verification for Contrastive Learning,Zekai Wang; Weiwei Liu,,,wfvml2022.txt
+1,2022,paper,CertiFair: A Framework for Certified Global Fairness of Neural Networks,Haitham Khedr; Yasser Shoukry,,,wfvml2022.txt
+1,2022,paper,Neural Network Compression of ACAS Xu Early Prototype is Unsafe: Closed-Loop Verification through Quantized State Backreachability,Stanley Bak; Dung Tran,,,wfvml2022.txt
+1,2022,paper,Programmatic Reinforcement Learning with Formal Verification,Yuning Wang; He Zhu,,,wfvml2022.txt
+1,2022,paper,Toward Certified Robustness Against Real-World Distribution Shifts,Haoze Wu; TERUHIRO TAGOMORI; Alex Robey; Fengjun Yang; Nikolai Matni; George J. Pappas; Hamed Hassani; Corina Pasareanu; Clark Barrett,,,wfvml2022.txt
+1,2022,paper,Verification of Neural Ordinary Differential Equations using Reachability Analysis,Diego Manzanas Lopez; Patrick Musau; Nathaniel Hamilton; Taylor T Johnson,,,wfvml2022.txt
+1,2022,paper,Robust Training and Verification of Implicit Neural Networks: A Non-Euclidean Contractive Approach,Saber Jafarpour; Alexander Davydov; Matthew Abate; Francesco Bullo; Samuel Coogan,,,wfvml2022.txt
+1,2022,paper,Improving adversarial robustness via joint classification and multiple explicit detection classes,Sina Baharlouei; Fatemeh Sheikholeslami; Meisam Razaviyayn; Zico Kolter,,,wfvml2022.txt
+1,2022,paper,ReCIPH: Relational Coefficients for Input Partitioning Heuristic,Serge Durand; Augustin Lemesle,,,wfvml2022.txt
+1,2022,paper,Certified Robustness Against Natural Language Attacks by Causal Intervention,Haiteng Zhao; Chang Ma; Xinshuai Dong; Anh Tuan Luu; Zhi-Hong Deng; Hanwang Zhang,,,wfvml2022.txt
+1,2022,session,Talks and panels,,,,wfvml2022.txt
+1,2022,invited,): Proof Sharing and Transfer for Boosting Neural Network Verification,Gagandeep Singh,Talks and panels,,wfvml2022.txt
+1,2022,invited,): Undeterminism and the AI Uncertainty Principle,Anton Dahbura,Talks and panels,,wfvml2022.txt
+1,2022,invited,): Neural Networks for Neural Network Verification,M. Pawan Kumar,Talks and panels,,wfvml2022.txt
+1,2022,invited,): Efficient Neural Network Verification using Branch and Bound,Suman Jana,Talks and panels,,wfvml2022.txt
+1,2022,invited,): Computational Methods for Non-convex Machine Learning Problems,Somayeh Sojoudi,Talks and panels,,wfvml2022.txt
+1,2022,invited,): Applications of Neural Verification on Robotics,Changliu Liu,Talks and panels,,wfvml2022.txt
+1,2022,session,Organizers,,,,wfvml2022.txt
+1,2022,talk,Organizing committee,Huan Zhang (organizer); Leslie Rice (organizer); Kaidi Xu (organizer); aditi raghunathan (organizer); Wan-Yi Lin (organizer); Cho-Jui Hsieh (organizer); Clark Barrett (organizer); Martin Vechev (organizer); Zico Kolter (organizer),Organizers,,wfvml2022.txt
+2,2023,paper,Formal Verification for Counting Unsafe Inputs in Deep Neural Networks,Luca Marzari; Davide Corsi; Ferdinando Cicalese; Alessandro Farinelli,,,wfvml2023.txt
+2,2023,paper,Formal Control Synthesis for Stochastic Neural Network Dynamic Models,Steven Adams; Morteza Lahijanian; Luca Laurenti,,,wfvml2023.txt
+2,2023,paper,Probabilistic Global Robustness Verification of Arbitrary Supervised Machine Learning Models,Max-Lion Schumacher; Marco Huber,,,wfvml2023.txt
+2,2023,paper,DeepBern-Nets: Taming the Complexity of Certifying Neural Networks using Bernstein Polynomial Activations and Precise Bound Propagation,Haitham Khedr; Yasser Shoukry,,,wfvml2023.txt
+2,2023,paper,Stability Guarantees for Feature Attributions with Multiplicative Smoothing,Anton Xue; Rajeev Alur; Eric Wong,,,wfvml2023.txt
+2,2023,paper,Towards Verifying Monotonicity and Robustness Properties for Domain-Specific DRL Algorithms,Mohammad Zangooei; Mina Tahmasbi Arashloo; Raouf Boutaba,,,wfvml2023.txt
+2,2023,paper,Toward Continuous Verification of DNNs,Shubham Ugare; Debangshu Banerjee; Tarun Suresh; Sasa Misailovic; Gagandeep Singh,,,wfvml2023.txt
+2,2023,paper,A Toolbox for Fast Interval Arithmetic in numpy with an Application to Formal Verification of Neural Network Controlled Systems,Akash Harapanahalli; Saber Jafarpour; Samuel Coogan,,,wfvml2023.txt
+2,2023,paper,Fast Feature Selection with Fairness Constraints,Francesco Quinzan; Rajiv Khanna; Moshik Hershcovitch; Sarel Cohen; Daniel Waddington; Tobias Friedrich; Michael Mahoney,,,wfvml2023.txt
+2,2023,paper,Formal Verification for Neural Networks with General Nonlinearities via Branch-and-Bound,Zhouxing Shi; Qirui Jin; Huan Zhang; Zico Kolter; Suman Jana; Cho-Jui Hsieh,,,wfvml2023.txt
+2,2023,paper,Benchmarking Formal Verification for Autonomous Driving in the Wild,Yonggang Luo; Jinyan Ma; Sanchu Han,,,wfvml2023.txt
+2,2023,paper,Understanding Certified Training with Interval Bound Propagation,Yuhao Mao; Mark Müller; Marc Fischer; Martin Vechev,,,wfvml2023.txt
+2,2023,paper,and Yuhao Zhang (UW-Madison): Certifying Robustness: From Training to Inference,Aws Albarghouthi; Yuhao Zhang,,,wfvml2023.txt
+2,2023,paper,Provably Correct Physics-Informed Neural Networks,Francisco Girbal Eiras; Adel Bibi; Rudy Bunel; Krishnamurthy Dvijotham; Phil Torr; M. Pawan Kumar,,,wfvml2023.txt
+2,2023,paper,(Almost) Provable Error Bounds Under Distribution Shift via Disagreement Discrepancy,Elan Rosenfeld; Saurabh Garg,,,wfvml2023.txt
+2,2023,paper,One Pixel Adversarial Attacks via Sketched Programs,Tom Yuviler; Dana Drachsler-Cohen,,,wfvml2023.txt
+2,2023,paper,Your Value Function is a Control Barrier Function,Daniel Tan; Fernando Acero; Zhibin Li,,,wfvml2023.txt
+2,2023,paper,Constraint Satisfied Sampling for Formal Verification in Geometric Deep Learning and Molecular Modelling,Justin Diamond; Markus Lill,,,wfvml2023.txt
+2,2023,paper,Learning Counterfactually Invariant Predictors,Francesco Quinzan; Cecilia Casolo; Krikamol Muandet; Yucen Luo; Niki Kilbertus,,,wfvml2023.txt
+2,2023,paper,Efficient Estimation of Local Robustness of Machine Learning Models,Tessa Han; Suraj Srinivas; Hima Lakkaraju,,,wfvml2023.txt
+2,2023,paper,Robustness Verification for Perception Models against Camera Motion Perturbations,Hanjiang Hu; Changliu Liu; Ding Zhao,,,wfvml2023.txt
+2,2023,paper,Interpreting Robustness Proofs of Deep Neural Networks,Debangshu Banerjee; Avaljot Singh; Gagandeep Singh,,,wfvml2023.txt
+2,2023,paper,Meaning in Language Models: A Formal Semantics Approach,Charles Jin; Martin Rinard,,,wfvml2023.txt
+2,2023,paper,Connecting Certified and Adversarial Training,Yuhao Mao; Mark Müller; Marc Fischer; Martin Vechev,,,wfvml2023.txt
+2,2023,session,Talks and panels,,,,wfvml2023.txt
+2,2023,talk,Robustness Guarantees for Bayesian Neural Networks,Marta Kwiatkowska,Talks and panels,,wfvml2023.txt
+2,2023,talk,Trust and Safety with Certified AI,Gagandeep Singh,Talks and panels,,wfvml2023.txt
+2,2023,talk,Prof. Sam Coogan (GA Tech): Contraction-guided safety and reachability analysis of neural network controlled systems,Samuel Coogan,Talks and panels,,wfvml2023.txt
+2,2023,talk,"Outstanding Paper: Interpreting Robustness Proofs of Deep Neural Networks - Debangshu Banerjee, Avaljot Singh, Gagandeep Singh",Debangshu Banerjee,Talks and panels,,wfvml2023.txt
+2,2023,talk,"Outstanding Paper: Provably Correct Physics-Informed Neural Networks - Francisco Eiras, Adel Bibi, Rudy Bunel, Krishnamurthy Dj Dvijotham, Philip H.S. Torr, M. Pawan Kumar",Francisco Girbal Eiras,Talks and panels,,wfvml2023.txt
+2,2023,talk,Density of Reachable States for Safe Autonomous Motion Planning,Chuchu Fan,Talks and panels,,wfvml2023.txt
+2,2023,talk,"Outstanding Paper: Formal Control Synthesis for Stochastic Neural Network Dynamic Models - Steven Adams, Morteza Lahijanian, Luca Laurenti",Steven Adams,Talks and panels,,wfvml2023.txt
+2,2023,talk,"Outstanding Paper: Your Value Function is a Control Barrier Function - Daniel C.H. Tan, Fernando Acero, Robert McCarthy, Dimitrios Kanoulas, Zhibin Li",Daniel Tan,Talks and panels,,wfvml2023.txt
+2,2023,talk,Neurosymbolic Learning as a Path to Learning with Guarantees,Armando Solar-Lezama,Talks and panels,,wfvml2023.txt
+2,2023,session,Organizers,,,,wfvml2023.txt
+2,2023,talk,Organizing committee,Mark Müller (organizer); Brendon G. Anderson (organizer); Leslie Rice (organizer); Zhouxing Shi (organizer); Shubham Ugare (organizer); Huan Zhang (organizer); Martin Vechev (organizer); Zico Kolter (organizer); Somayeh Sojoudi (organizer); Cho-Jui Hsieh (organizer),Organizers,,wfvml2023.txt

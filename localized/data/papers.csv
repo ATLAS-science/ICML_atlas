@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Training Spiking Neural Networks with Local Tandem Learning,Qu Yang; Jibin Wu; Malu Zhang; Yansong Chua; Xinchao Wang; Haizhou Li,,,localized2023.txt
+1,2023,paper,Understanding Predictive Coding as an Adaptive Trust-Region Method,Francesco Innocenti; Ryan Singh; Christopher L. Buckley,,,localized2023.txt
+1,2023,paper,Decentralized Plasticity in Reservoir Dynamical Networks for Pervasive Environments,Valerio De Caro; Davide Bacciu; Claudio Gallicchio,,,localized2023.txt
+1,2023,paper,Localizing Partial Model for Personalized Federated Learning,Heewon Park; Miru Kim; Minhae Kwon,,,localized2023.txt
+1,2023,paper,Learning Recurrent Models with Temporally Local Rules,Azwar Abdulsalam; Joseph Makin,,,localized2023.txt
+1,2023,paper,Metric Compatible Training for Online Backfilling in Large-Scale Retrieval,Seonguk Seo; Mustafa Gokhan Uzunbas; Bohyung Han; Xuefei Cao; Joena Zhang; Taipeng Tian; Ser Nam Lim,,,localized2023.txt
+1,2023,paper,Towards Modular Machine Learning Pipelines,Aditya Modi; JIVAT NEET KAUR; Maggie Makar; Pavan Mallapragada; Amit Sharma; Emre Kiciman; Adith Swaminathan,,,localized2023.txt
+1,2023,paper,Lightweight Learner for Shared Knowledge Lifelong Learning,Yunhao Ge; Yuecheng Li; Di Wu; Ao Xu; Adam Jones; Amanda Rios; Iordanis Fostiropoulos; shixian wen; Po-Hsuan Huang; Zachary W. Murdock; Gozde Sahin; Shuo Ni; Kiran Lekkala; Sumedh Sontakke; Laurent Itti,,,localized2023.txt
+1,2023,paper,Internet Learning: Preliminary Steps Towards Highly Fault-Tolerant Learning on Device Networks,Surojit Ganguli; Avi Amalanshu; Amritanshu Ranjan; David I. Inouye,,,localized2023.txt
+1,2023,paper,Simplifying Distributed Neural Network Training on Massive Graphs: Randomized Partitions Improve Model Aggregation,Jiong Zhu; Aishwarya Naresh Reganti; Edward Huang; Charles Dickens; Nikhil Rao; Karthik Subbian; Danai Koutra,,,localized2023.txt
+1,2023,paper,Co-Dream: Collaborative data synthesis with decentralized models,Abhishek Singh; Gauri Gupta; Charles Lu; Yogesh Koirala; Sheshank Shankar; Mohammed Ehab; Ramesh Raskar,,,localized2023.txt
+1,2023,paper,Energy-Based Learning Algorithms: A Comparative Study,Benjamin Scellier; Maxence Ernoult; Jack Kendall; Suhas Kumar,,,localized2023.txt
+1,2023,paper,Associative memory and deep learning with Hebbian synaptic and structural plasticity,Naresh Balaji Ravichandran; Anders Lansner; Pawel Herman,,,localized2023.txt
+1,2023,paper,Dataset Pruning Using Early Exit Networks,Alperen Gormez; Erdem Koyuncu,,,localized2023.txt
+1,2023,paper,Dual Propagation: Accelerating Contrastive Hebbian Learning with Dyadic Neurons,Rasmus Kjær Høier; D. Staudt; Christopher Zach,,,localized2023.txt
+1,2023,paper,MOLE: MOdular Learning FramEwork via Mutual Information Maximization,Tianchao Li; Yulong Pei,,,localized2023.txt
+1,2023,paper,Preventing Dimensional Collapse in Contrastive Local Learning with Subsampling,Louis Fournier; Adeetya Patel; Michael Eickenberg; Edouard Oyallon; Eugene Belilovsky,,,localized2023.txt
+1,2023,paper,Gradient Scaling on Deep Spiking Neural Networks with Spike-Dependent Local Information,Seongsik Park; Jeonghee Jo; Jongkil Park; Yeonjoo Jeong; Jaewook Kim; Suyoun Lee; Joon Young Kwak; Inho Kim; Jong-keuk Park; Kyeong Lee; Hwang Weon; Hyun Jae Jang,,,localized2023.txt
+1,2023,paper,Breaking the Curse of Multiagents in a Large State Space: RL in Markov Games with Independent Linear Function Approximation,Qiwen Cui; Kaiqing Zhang; Simon Du,,,localized2023.txt
+1,2023,paper,Understanding Predictive Coding as a Second-Order Trust-Region Method,Francesco Innocenti; Ryan Singh; Christopher L. Buckley,,,localized2023.txt
+1,2023,paper,"Unlocking the Potential of Similarity Matching: Scalability, Supervision and Pre-training",Yanis Bahroun; Shagesh Sridharan; Atithi Acharya; Dmitri Chklovskii; Anirvan Sengupta,,,localized2023.txt
+1,2023,paper,Beyond weight plasticity: Local learning with propagation delays in spiking neural networks,Jørgen Farner; Ola Ramstad; Stefano Nichele; Kristine Heiney,,,localized2023.txt
+1,2023,paper,Auto-Aligning Multiagent Incentives with Global Objectives,Minae Kwon; John Agapiou; Edgar Duéñez-Guzmán; Romuald Elie; Georgios Piliouras; Kalesha Bullard; Ian Gemp,,,localized2023.txt
+1,2023,paper,Layer-Wise Feedback Alignment is Conserved in Deep Neural Networks,Zach Robertson; Sanmi Koyejo,,,localized2023.txt
+1,2023,session,Talks and panels,,,,localized2023.txt
+1,2023,talk,Emergent learning that outperforms global objectives,Timoleon Moraitis,Talks and panels,,localized2023.txt
+1,2023,talk,Local learning in recurrent networks modelling motor cortex,Claudia Clopath,Talks and panels,,localized2023.txt
+1,2023,talk,Local Learning for Higher Parallelism,Edouard Oyallon,Talks and panels,,localized2023.txt
+1,2023,talk,Backpropagation Alternatives and Scalable AI,Irina Rish,Talks and panels,,localized2023.txt
+1,2023,talk,Lessons of Local Learning in Training LLMs,Stephen Gou,Talks and panels,,localized2023.txt
+1,2023,talk,The Local Inconsistency Resolution Algorithm,Oliver Richardson,Talks and panels,,localized2023.txt
+1,2023,panel,"Localized Learning: Past, Present and Future",Geoffrey Hinton; Irina Rish; Edouard Oyallon; Timoleon Moraitis; Mengye Ren,Talks and panels,,localized2023.txt
+1,2023,session,Organizers,,,,localized2023.txt
+1,2023,talk,Organizing committee,David I. Inouye (organizer); Mengye Ren (organizer); Mateusz Malinowski (organizer); Michael Eickenberg (organizer); Gao Huang (organizer); Eugene Belilovsky (organizer),Organizers,,localized2023.txt

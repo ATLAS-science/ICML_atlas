@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,[12:52 - 01:45 PM UTC] Invited Talk 2: Toward Explainable AI,Klaus-robert Mueller; Wojciech Samek; Grégoire Montavon,,,xaitheory2021.txt
+1,2021,paper,A Turing Test for Transparency,Felix Biessmann; Viktor Treu,,,xaitheory2021.txt
+1,2021,paper,Dynamic Defense Approach for Adversarial Robustness in Deep Neural Networks via Stochastic Ensemble Smoothed Model,Ruoxi Qin; Linyuan Wang; Xingyuan Chen; Xuehui Du; Bin Yan,,,xaitheory2021.txt
+1,2021,paper,Quality Metrics for Transparent Machine Learning With and Without Humans In the Loop Are Not Correlated,Felix Biessmann; Dionysius Irza Refiano,,,xaitheory2021.txt
+1,2021,paper,Minimum sharpness: Scale-invariant parameter-robustness of neural networks,Hikaru Ibayashi; Takuo Hamaguchi; Masaaki Imaizumi,,,xaitheory2021.txt
+1,2021,paper,Understanding Instance-based Interpretability of Variational Auto-Encoders,Zhifeng Kong; Kamalika Chaudhuri,,,xaitheory2021.txt
+1,2021,paper,This Looks Like That... Does it? Shortcomings of Latent Space Prototype Interpretability in Deep Networks,Adrian Hoffmann; Claudio Fanconi; Rahul Rade; Jonas Kohler,,,xaitheory2021.txt
+1,2021,paper,How Not to Measure Disentanglement,Julia Kiseleva; Maarten de Rijke,,,xaitheory2021.txt
+1,2021,paper,Diverse and Amortised Counterfactual Explanations for Uncertainty Estimates,Dan Ley; Umang Bhatt; Adrian Weller,,,xaitheory2021.txt
+1,2021,paper,Towards the Unification and Robustness of Perturbation and Gradient Based Explanations,Sushant Agarwal; Shahin Jabbari; Chirag Agarwal; Sohini Upadhyay; Steven Wu; Hima Lakkaraju,,,xaitheory2021.txt
+1,2021,paper,Improving the Transferability of Adversarial Examples with New Iteration Framework and Input Dropout,Pengfei Xie; Linyuan Wang; Ruoxi Qin; Kai Qiao; Shuhao Shi; Guoen Hu; Bin Yan,,,xaitheory2021.txt
+1,2021,paper,Interpretable Face Manipulation Detection via Feature Whitening,Yingying Hua; Pengju Wang; Shiming Ge,,,xaitheory2021.txt
+1,2021,paper,Synthetic Benchmarks for Scientific Research in Explainable Machine Learning,Yang Liu; Colin White; Willie Neiswanger,,,xaitheory2021.txt
+1,2021,paper,A Probabilistic Representation of DNNs: Bridging Mutual Information and Generalization,Xinjie Lan; Kenneth E. Barner,,,xaitheory2021.txt
+1,2021,paper,A MaxSAT Approach to Inferring Explainable Temporal Properties,Rajarshi Roy; Zhe Xu; Ufuk Topcu; Jean-Raphaël Gaglione,,,xaitheory2021.txt
+1,2021,paper,Active Automaton Inference for Reinforcement Learning using Queries and Counterexamples,Aditya Ojha; Zhe Xu; Ufuk Topcu,,,xaitheory2021.txt
+1,2021,paper,Learned Interpretable Residual Extragradient ISTA for Sparse Coding,Connie Kong; Fanhua Shang,,,xaitheory2021.txt
+1,2021,paper,Neural Network Classifier as Mutual Information Evaluator,Zhenyue Qin; Dongwoo Kim; Tom Gedeon,,,xaitheory2021.txt
+1,2021,paper,Evaluation of Saliency-based Explainability Methods,Sam Zabdiel Samuel; Vidhya Kamakshi; Narayanan Chatapuram Krishnan,,,xaitheory2021.txt
+1,2021,paper,Order in the Court: Explainable AI Methods Prone to Disagreement,Michael Neely; Stefan F. Schouten; Ana Lucic,,,xaitheory2021.txt
+1,2021,paper,On the overlooked issue of defining explanation objectives for local-surrogate explainers,Rafael Poyiadzi; Xavier Renard; Thibault Laugel; Raul Santos-Rodriguez; Marcin Detyniecki,,,xaitheory2021.txt
+1,2021,paper,How Well do Feature Visualizations Support Causal Understanding of CNN Activations?,Roland S. Zimmermann; Judith Borowski; Robert Geirhos; Matthias Bethge; Thomas SA Wallis; Wieland Brendel,,,xaitheory2021.txt
+1,2021,paper,On the Connections between Counterfactual Explanations and Adversarial Examples,Martin Pawelczyk; Shalmali Joshi; Chirag Agarwal; Sohini Upadhyay; Hima Lakkaraju,,,xaitheory2021.txt
+1,2021,paper,Promises and Pitfalls of Black-Box Concept Learning Models,Anita Mahinpei; Justin Clark; Isaac Lage; Finale Doshi-Velez; Weiwei Pan,,,xaitheory2021.txt
+1,2021,paper,On the (Un-)Avoidability of Adversarial Examples,Sadia Chowdhury; Ruth Urner,,,xaitheory2021.txt
+1,2021,paper,Towards a Rigorous Theoretical Analysis and Evaluation of GNN Explanations,Chirag Agarwal; Marinka Zitnik; Hima Lakkaraju,,,xaitheory2021.txt
+1,2021,paper,Reliable graph neural network explanations through adversarial training,Donald Loveland; Bhavya Kailkhura; T. Yong-Jin Han,,,xaitheory2021.txt
+1,2021,paper,Towards Fully Interpretable Deep Neural Networks: Are We There Yet?,Sandareka Wickramanayake; Wynne Hsu; Mong-Li Lee,,,xaitheory2021.txt
+1,2021,paper,Towards Automated Evaluation of Explanations in Graph Neural Networks,Balaji Ganesan; Devbrat Sharma,,,xaitheory2021.txt
+1,2021,paper,Quantitative Evaluation of Explainable Graph Neural Networks for Molecular Property prediction,Jiahua Rao; SHUANGJIA ZHENG,,,xaitheory2021.txt
+1,2021,paper,What will it take to generate fairness-preserving explanations?,Jessica Dai; Sohini Upadhyay; Hima Lakkaraju,,,xaitheory2021.txt
+1,2021,paper,Gradient-Based Interpretability Methods and Binarized Neural Networks,Amy Widdicombe; Simon J. Julier,,,xaitheory2021.txt
+1,2021,paper,Meaningfully Explaining a Model's Mistakes,Abubakar Abid; James Zou,,,xaitheory2021.txt
+1,2021,paper,Feature Attributions and Counterfactual Explanations Can Be Manipulated,Dylan Slack; Sophie Hilgard; Sameer Singh; Hima Lakkaraju,,,xaitheory2021.txt
+1,2021,paper,SalKG: Learning From Knowledge Graph Explanations for Commonsense Reasoning,Aaron Chan; Xiang Ren,,,xaitheory2021.txt
+1,2021,paper,Re-imagining GNN Explanations with ideas from Tabular Data,Anjali Singh; Shamanth Nayak K; Balaji Ganesan,,,xaitheory2021.txt
+1,2021,paper,Deep Interpretable Criminal Charge Prediction Based on Temporal Trajectory,Jia Xu; Abdul Khan,,,xaitheory2021.txt
+1,2021,session,Talks and panels,,,,xaitheory2021.txt
+1,2021,invited,[12:02 - 12:47 PM UTC] Invited Talk 1: Explainable AI: How Machines Gain Justified Trust from Humans,Song-Chun Zhu,Talks and panels,,xaitheory2021.txt
+1,2021,invited,[01:50 - 02:35 PM UTC] Invited Talk 3: Interpretability in High Dimensions: Concept Bottlenecks and Beyond,Finale Doshi-Velez,Talks and panels,,xaitheory2021.txt
+1,2021,invited,[05:00 - 05:45 PM UTC] Invited Talk 4: Analysis Not Explainability,Mukund Sundararajan,Talks and panels,,xaitheory2021.txt
+1,2021,invited,[05:50 - 06:35 PM UTC] Invited Talk 5: Interpretable Machine Learning: Fundamental Principles And 10 Grand Challenges,Cynthia Rudin,Talks and panels,,xaitheory2021.txt
+1,2021,invited,[06:40 - 07:25 PM UTC] Invited Talk 6: Deciphering Neural Networks through the Lenses of Feature Interactions,Yan Liu,Talks and panels,,xaitheory2021.txt
+1,2021,talk,[12:00 - 12:02 PM UTC] Welcome,Quanshi Zhang,Talks and panels,,xaitheory2021.txt
+1,2021,talk,Informative Class Activation Maps: Estimating Mutual Information Between Regions and Labels,Zhenyue Qin,Talks and panels,,xaitheory2021.txt
+1,2021,talk,Learning Sparse Representations with Alternating Back-Propagation,Tian Han,Talks and panels,,xaitheory2021.txt
+1,2021,session,Organizers,,,,xaitheory2021.txt
+1,2021,talk,Organizing committee,Quanshi Zhang (organizer); Tian Han (organizer); Lixin Fan (organizer); Zhanxing Zhu (organizer); Hang Su (organizer); Ying Nian Wu (organizer),Organizers,,xaitheory2021.txt

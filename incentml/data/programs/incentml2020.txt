@@ -1,0 +1,26 @@
+# Incentives in ML 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5716 (read 2026-12-23)
+Incentive-Aware PAC Learning | Hanrui Zhang {Hanrui Zhang Dblpbgixiieh}; Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+Loss Functions, Axioms, and Peer Review | Ritesh Noothigattu {Ritesh Noothigattu Dblpbiaxjbgh}; Nihar Shah {Nihar Shah Dblpdehxicai}; Ariel Procaccia {Ariel Procaccia Dblppxarieldprocaccia}
+Incentives for Federated Learning: a Hypothesis Elicitation Approach | Yang Liu {Yang Liu Dblpfbxdhbaybi}; Jiaheng Wei {Jiaheng Wei Dblpchaxijdg}
+Linear Models are Robust Optimal Under Strategic Behavior | Wei Tang {Wei Tang Dblpfixbihe}; Chien-Ju Ho {Chien-Ju Ho Dblpifxejcj}; Yang Liu {Yang Liu Dblpfbxdhbaybi}
+Classification with Strategically Withheld Data | Irving Rein; Hanrui Zhang {Hanrui Zhang Dblpbgixiieh}; Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+Incentivizing Bandit Exploration:Recommendations as Instruments | Dung Ngo {Dung Ngo Dblpcjgxidhj}; Logan Stapleton {Logan Stapleton Dblpcebxjhid}; Vasilis Syrgkanis {Vasilis Syrgkanis Dblpdcxiica}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Causal Feature Discovery through Strategic Modification | Yahav Bechavod {Yahav Bechavod Dblpcadxjaei}; Steven Wu {Steven Wu Dblpbdhxidfa}; Juba Ziani {Juba Ziani Dblpbfhxdhie}
+Incentivizing and Rewarding High-Quality Data via Influence Functions | Adam Richardson {Adam Richardson Dblpbigxibhb}; Boi Faltings {Boi Faltings Dblpfxboifaltings}
+Bridging Truthfulness and Corruption-Robustness in Multi-Armed Bandit Mechanisms | Jacob Abernethy {Jacob Abernethy Dblpjbxcfca}; Bhuvesh Kumar {Bhuvesh Kumar Dblpcffxhafe}; Thodoris Lykouris {Thodoris Lykouris Dblpbfaxhcfa}; Yinglun Xu {Yinglun Xu Dblpdbjxejci}
+Multi-Principal Assistance Games | Arnaud Fickinger {Arnaud Fickinger Dblpcdgxeijg}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+Mitigating Manipulation in Peer Review via Randomized Reviewer Assignments | Steven Jecmen {Steven Jecmen Dblpcggxeidg}; Hanrui Zhang {Hanrui Zhang Dblpbgixiieh}; Ryan Liu {Ryan Liu Dblpcgixghcayb}; Nihar Shah {Nihar Shah Dblphexhbbd}; Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+Debiasing Evaluations That are Biased by Evaluations | Jingyan Wang {Jingyan Wang Dblpfjxicagyb}; Nihar Shah {Nihar Shah Dblphexhbbd}
+Catch Me if I Can: Detecting Strategic Behaviour in Peer Assessment | Ivan Stelmakh {Ivan Stelmakh Dblpcccxdcaa}; Nihar Shah {Nihar Shah Dblphexhbbd}; Aarti Singh {Aarti Singh Dblpgexfdci}
+Talk | Nir Rosenfeld {Nir Rosenfeld Dblpbefxjiaa}; Sai Srivatsa Ravindranath {Sai Srivatsa Ravindranath Dblpbgjxadij}; David Parkes {David Parkes Dblpbjixfbge}
+Classification with Few Tests through Self-Selection | Hanrui Zhang {Hanrui Zhang Dblpbgixiieh}; Yu Cheng {Yu Cheng Dblpjgxdagayc}; Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+@session Talks and panels |
+@invited Follow the money, not the majority: Incentivizing and aggregating expert opinions with Bayesian markets | Aurelien Baillon {Aurelien Baillon Dblpabxhiif}
+@invited Strategic Considerations in Statistical Estimation and Learning | Yiling Chen {Yiling Chen Dblphcxdhgcyb}
+@invited What is my data worth? Towards a Principled and Practical Approach for Data Valuation | Ruoxi Jia {Ruoxi Jia Dblpbehxfdffyb}
+@invited Dominantly Truthful Multi-task Peer Prediction with a Constant Number of Tasks | Yuqing Kong {Yuqing Kong Dblpbhhxjddj}
+@invited Thwarting Dr. Deceit's Malicious Activities in Conference Peer Review | Nihar Shah
+@invited Incentive-Compatible Forecasting Competitions | Jens Witkowski {Jens Witkowski Dblpbdxheec}
+@session Organizers |
+@talk Organizing committee | Boi Faltings {Boi Faltings Dblpfxboifaltings} [organizer]; Yang Liu {Yang Liu Dblpfbxdhbaybi} [organizer]; David Parkes {David Parkes Dblpbjixfbge} [organizer]; Goran Radanovic {Goran Radanovic Dblpbddxbhhb} [organizer]; Dawn Song {Dawn Song Dblpsxdxsong} [organizer]

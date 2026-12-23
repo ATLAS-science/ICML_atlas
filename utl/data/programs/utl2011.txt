@@ -1,0 +1,22 @@
+# UTL 2011, held with ICML 2011
+# source: http://proceedings.mlr.press/v27/ (read 2026-12-23)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Self-measuring Similarity for Multi-task Gaussian Process | Kohei Hayashi {Kohei Hayashi Dblpiexbbab}; Takashi Takenouchi {Takashi Takenouchi Dblpfhxecha}; Ryota Tomioka {Ryota Tomioka Dblpfaxcjef}; Hisashi Kashima {Hisashi Kashima Dblpchxeeei}
+Autoencoders, Unsupervised Learning, and Deep Architectures | Pierre Baldi {Pierre Baldi Dblpfexbfge}
+Inductive Transfer for Bayesian Network Structure Learning | Alexandru Niculescu-Mizil {Alexandru Niculescu-Mizil Dblphbxbjhe}; Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+Deep Learning of Representations for Unsupervised and Transfer Learning | Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Multitask Learning in Computational Biology | Christian Widmer {Christian Widmer Dblpgcxchji}; Gunnar Rätsch {Gunnar Rätsch Dblpddxdhjg}
+One-Shot Learning with a Hierarchical Nonparametric Bayesian Model | Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}; Joshua B. Tenenbaum {Joshua B. Tenenbaum Dblptxjoshuabtenenbaum}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
+ICML2011 Unsupervised and Transfer Learning Workshop | Daniel L. Silver {Daniel L. Silver Dblphaxhjb}; Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}; Graham W. Taylor {Graham W. Taylor Dblpbhxbgdd}; Gideon Dror {Gideon Dror Dblpagxgcbg}; Vincent Lemaire {Vincent Lemaire Dblpjgxeieayb}
+Divide and Transfer: an Exploration of Segmented Transfer to Detect Wikipedia Vandalism | Si-Chi Chin {Si-Chi Chin Dblpjfxiacd}; W. Nick Street {W. Nick Street Dblpibxdjaj}
+Clustering: Science or Art? | Ulrike von Luxburg {Ulrike von Luxburg Dblpagxbaic}; Robert C. Williamson {Robert C. Williamson Dblpcjxfbjj}; Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}
+Transfer Learning for Auto-gating of Flow Cytometry Data | Gyemin Lee {Gyemin Lee Dblpjgxgjaa}; Lloyd Stoolman {Lloyd Stoolman Dblpbcdxfbag}; Clayton Scott {Clayton Scott Dblpjgxiifj}
+Stochastic Unsupervised Learning on Unlabeled Data | Chuanren Liu {Chuanren Liu Dblpaexhcbc}; Jianjun Xie {Jianjun Xie Dblpeexbbcj}; Yong Ge {Yong Ge Dblpdjxieeyb}; Hui Xiong {Hui Xiong Dblpcgcxbgigyb}
+Transfer Learning in Sequential Decision Problems: A Hierarchical Bayesian Approach | Aaron Wilson {Aaron Wilson Dblpjgxface}; Alan Fern {Alan Fern Dblpejxghge}; Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}
+Transfer Learning with Cluster Ensembles | Ayan Acharya {Ayan Acharya Dblpfdxhha}; Eduardo R. Hruschka {Eduardo R. Hruschka Dblpdbxefhj}; Joydeep Ghosh {Joydeep Ghosh Dblpfbxcchc}; Sreangsu Acharyya {Sreangsu Acharyya Dblpgfxdgda}
+Unsupervised and Transfer Learning Challenge: a Deep Learning Approach | Grégoire Mesnil {Grégoire Mesnil Dblpahxjfaj}; Yann N. Dauphin {Yann N. Dauphin Dblpccxjjii}; Xavier Glorot {Xavier Glorot Dblpjaxifhg}; Salah Rifai {Salah Rifai Dblpaexifhh}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Ian J. Goodfellow {Ian J. Goodfellow Dblpedxhjea}; Erick Lavoie {Erick Lavoie Dblpadxbbceh}; Xavier Muller {Xavier Muller Dblpbhxifhh}; Guillaume Desjardins {Guillaume Desjardins Dblpcdxijbb}; David Warde-Farley {David Warde-Farley Dblphbxjecb}; Pascal Vincent {Pascal Vincent Dblpedxigb}; Aaron C. Courville {Aaron C. Courville Dblpfgxbgii}; James Bergstra {James Bergstra Dblpcexdbcj}
+Transfer Learning by Kernel Meta-Learning | Fabio Aiolli {Fabio Aiolli Dblpggxbfhe}
+Unsupervised dimensionality reduction via gradient-based matrix factorization with two adaptive learning rates | Vladimir Nikulin {Vladimir Nikulin Dblpafxejdh}; Tian-Hsiang Huang {Tian-Hsiang Huang Dblpcaxefif}
+Information Theoretic Model Selection for Pattern Analysis | Joachim M. Buhmann {Joachim M. Buhmann Dblpbxjmbuhmann}; Morteza Haghir Chehreghani {Morteza Haghir Chehreghani Dblpghxdfig}; Mario Frank {Mario Frank Dblpcbxfhbayb}; Andreas P. Streich {Andreas P. Streich Dblphexiag}
+@session Organizers |
+@talk Organizing committee | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg} [organizer]; Gideon Dror {Gideon Dror Dblpagxgcbg} [organizer]; Vincent Lemaire {Vincent Lemaire Dblpjgxeieayb} [organizer]; Graham W. Taylor {Graham W. Taylor Dblpbhxbgdd} [organizer]; Daniel L. Silver {Daniel L. Silver Dblphaxhjb} [organizer]

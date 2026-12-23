@@ -1,0 +1,25 @@
+# OOL 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5731 (read 2026-12-23)
+Unsupervised Object Keypoint Learning using Local Spatial Predictability | Anand Gopalakrishnan {Anand Gopalakrishnan Dblpbjbxbaea}; Sjoerd van Steenkiste {Sjoerd van Steenkiste Dblpbidxjdcg}; Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+Counterfactual Data Augmentation using Locally Factored Dynamics | Silviu Pitis {Silviu Pitis Dblpcbcxbceb}; Elliot Creager {Elliot Creager Dblpbicxcaff}; Animesh Garg {Animesh Garg Dblpbcdxfhci}
+Amodal 3D Reconstruction for Robotic Manipulation via Stability and Connectivity | William Agnew {William Agnew Dblpbhixdcah}; Christopher Xie {Christopher Xie Dblpbgexiegg}; Aaron Walsman {Aaron Walsman Dblpbfjxbgfi}; Octavian Murad {Octavian Murad Dblpchfxdihi}; Yubo Wang {Yubo Wang Dblpffxebge}; Pedro Domingos {Pedro Domingos Dblpcfjxjjcc}; Siddhartha S. Srinivasa {Siddhartha S. Srinivasa Dblpigxgcg}
+@session Talks and panels |
+@talk What are Objects | Klaus Greff {Klaus Greff Dblphgxbbeda}
+@talk Attentive Grouping and Graph Neural Networks for Object-Centric Learning | Thomas Kipf {Thomas Kipf Dblpbigxicag}
+@talk Learning Affordances in Object-Centric Generative Models | Yizhe Wu {Yizhe Wu Dblpcejxiajg}
+@talk Learning Object-Centric Representations for High-Level Planning in Minecraft | Steven James {Steven James Dblpbjfxicac}
+@talk Capsule Networks: A Generative Probabilistic Perspective | Lewis Smith {Lewis Smith Dblpcbhxddag}
+@talk Generative Adversarial Set Transformers | Karl Stelzner {Karl Stelzner Dblpcccxbjed}
+@talk Object-level video understanding | Fabien Baradel {Fabien Baradel Dblpbjixbdfc}
+@talk The treachery of images": How the realness of objects affects brain activation and behavior | Jody Culham
+@talk Object-Oriented Drawings | Moira R Dillon {Moira R Dillon Dblpcigxfafc}
+@talk Learning from an infant's point of view | Linda Smith
+@talk Implicit Neural Scene Representations | Vincent Sitzmann {Vincent Sitzmann Dblpbjcxbjfi}
+@talk Energy-Based Models for Object-Oriented Learning | Igor Mordatch {Igor Mordatch Dblpcbxbh}
+@talk Learning 3D Object-Oriented World Models from Unlabeled Videos | Eric Crawford {Eric Crawford Dblpbhgxdfbi}
+@talk Rapid policy updating in human physical construction | William P McCarthy {William P McCarthy Dblpcjgxdidg}
+@talk Hierarchical Decomposition and Generation of Scenes with Compositional Objects | Fei Deng {Fei Deng Dblpegxbaadhyb}
+@talk Conditional Set Generation with Transformers | Adam Kosiorek {Adam Kosiorek Dblpcacxbiec}
+@panel Panel discussion | Jessica Hamrick {Jessica Hamrick Dblpbffxbiif}
+@session Organizers |
+@talk Organizing committee | Sungjin Ahn {Sungjin Ahn Dblpjbxidc} [organizer]; Adam Kosiorek {Adam Kosiorek Dblpcacxbiec} [organizer]; Jessica Hamrick {Jessica Hamrick Dblpbffxbiif} [organizer]; Sjoerd van Steenkiste {Sjoerd van Steenkiste Dblpbidxjdcg} [organizer]; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd} [organizer]

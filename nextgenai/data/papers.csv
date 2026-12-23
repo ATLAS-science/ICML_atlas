@@ -1,0 +1,97 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Gone With the Bits: Benchmarking Bias in Facial Phenotype Degradation Under Low-Rate Neural Compression,Tian Qiu; Arjun Nichani; Rasta Tadayon; Haewon Jeong,,,nextgenai2024.txt
+1,2024,paper,AI Alignment with Changing and Influenceable Reward Functions,Micah Carroll; Davis Foote; Anand Siththaranjan; Stuart Russell; Anca Dragan,,,nextgenai2024.txt
+1,2024,paper,CoSy: Evaluating Textual Explanations of Neurons,Laura Kopf; Philine Bommer; Anna Hedström; Sebastian Lapuschkin; Marina Höhne; Kirill Bykov,,,nextgenai2024.txt
+1,2024,paper,Eliciting Black-Box Representations from LLMs through Self-Queries,Dylan Sam; Marc Finzi,,,nextgenai2024.txt
+1,2024,paper,Unfamiliar Finetuning Examples Control How Language Models Hallucinate,Katie Kang; Eric Wallace; Claire Tomlin; Aviral Kumar; Sergey Levine,,,nextgenai2024.txt
+1,2024,paper,Distillation based Robustness Verification with PAC Guarantees,Patrick Indri; Peter Blohm; Anagha Athavale; Ezio Bartocci; Georg Weissenbacher; Matteo Maffei; Dejan Nickovic; Thomas Gärtner; SAGAR MALHOTRA,,,nextgenai2024.txt
+1,2024,paper,Accuracy on the wrong line: On the pitfalls of noisy data for OOD generalisation,Amartya Sanyal; Yaxi Hu; Yaodong Yu; Yian Ma; Yixin Wang; Bernhard Schölkopf,,,nextgenai2024.txt
+1,2024,paper,Open LLMs are Necessary for Private Adaptations and Outperform their Closed Alternatives,Vincent Hanke; Tom Blanchard; Franziska Boenisch; Iyiola Emmanuel Olatunji; Michael Backes; Adam Dziedzic,,,nextgenai2024.txt
+1,2024,paper,Talking Nonsense: Probing Large Language Models' Understanding of Adversarial Gibberish Inputs,Valeriia Cherepanova; James Zou,,,nextgenai2024.txt
+1,2024,paper,Weak-to-Strong Jailbreaking on Large Language Models,Xuandong Zhao; Xianjun Yang; Tianyu Pang; Chao Du; Lei Li; Yu-Xiang Wang; William Wang,,,nextgenai2024.txt
+1,2024,paper,Certifiably Robust RAG against Retrieval Corruption,Chong Xiang; Tong Wu; Zexuan Zhong; David Wagner; Danqi Chen; Prateek Mittal,,,nextgenai2024.txt
+1,2024,paper,On the Calibration of Conditional-Value-at-Risk,Rajeev Verma; Volker Fischer; Eric Nalisnick,,,nextgenai2024.txt
+1,2024,paper,Fairness Through Controlled (Un)Awareness in Node Embeddings,Dennis Vetter; Jasper Forth; Gemma Roig; Holger Dell,,,nextgenai2024.txt
+1,2024,paper,A statistical framework for weak-to-strong generalization,Seamus Somerstep; Felipe Maia Polo; Moulinath Banerjee; Yaacov Ritov; Mikhail Yurochkin; Yuekai Sun,,,nextgenai2024.txt
+1,2024,paper,Automatic Pseudo-Harmful Prompt Generation for Evaluating False Refusals in Large Language Models,Bang An; Sicheng Zhu; Ruiyi Zhang; Michael-Andrei Panaitescu-Liess; Yuancheng Xu; Furong Huang,,,nextgenai2024.txt
+1,2024,paper,Consistency Checks for Language Model Forecasters,Abhimanyu Pallavi Sudhir; Alejandro Alvarez; Adam Shen; Daniel Paleka,,,nextgenai2024.txt
+1,2024,paper,A Sim2Real Approach for Identifying Task-Relevant Properties in Interpretable Machine Learning,Eura Nofshin; Esther Brown; Brian Lim; Weiwei Pan; Finale Doshi-Velez,,,nextgenai2024.txt
+1,2024,paper,Chained Tuning Leads to Biased Forgetting,Megan Ung; Alicia Sun; Samuel Bell; Levent Sagun; Adina Williams,,,nextgenai2024.txt
+1,2024,paper,ProFeAT: Projected Feature Adversarial Training for Self-Supervised Learning of Robust Representations,Sravanti Addepalli; Priyam Dey; Venkatesh Babu Radhakrishnan,,,nextgenai2024.txt
+1,2024,paper,Private Attribute Inference from Images with Vision-Language Models,Batuhan Tömekçe; Mark Vero; Robin Staab; Martin Vechev,,,nextgenai2024.txt
+1,2024,paper,Leveraging Multi-Color Spaces as a Defense Mechanism Against Model Inversion Attack,Sofiane Ouaari; Ali Burak Ünal; Mete Akgün; Nico Pfeifer,,,nextgenai2024.txt
+1,2024,paper,JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models,Patrick Chao; Edoardo Debenedetti; Alex Robey; Maksym Andriushchenko; Francesco Croce; Vikash Sehwag; Edgar Dobriban; Nicolas Flammarion; George J. Pappas; Florian Tramer; Hamed Hassani; Eric Wong,,,nextgenai2024.txt
+1,2024,paper,Alignment Calibration: Machine Unlearning for Contrastive Learning under Auditing,Yihan Wang; Yiwei Lu; Guojun Zhang; Franziska Boenisch; Adam Dziedzic; Yaoliang Yu; Xiao-Shan Gao,,,nextgenai2024.txt
+1,2024,paper,Adversarial Robustness Limits via Scaling-Law and Human-Alignment Studies,Brian Bartoldson; James Diffenderfer; Konstantinos Parasyris; Bhavya Kailkhura,,,nextgenai2024.txt
+1,2024,paper,Enhancing the Resilience of LLMs Against Grey-box Extractions,Hanbo Huang; Yihan Li; Bowen Jiang; Bo Jiang; Lin Liu; Zhuotao Liu; Ruoyu Sun; Shiyu Liang,,,nextgenai2024.txt
+1,2024,paper,Robust Knowledge Unlearning via Mechanistic Localizations,Phillip Guo; Aaquib Syed; Abhay Sheshadri; Aidan Ewart; Gintare Karolina Dziugaite,,,nextgenai2024.txt
+1,2024,paper,Using Large Language Models for Humanitarian Frontline Negotiation: Opportunities and Considerations,Zilin Ma; Susannah Su; Nathan Zhao; Linn Bieske; Blake Bullwinkel; Jinglun Gao; Gekai Liao; Siyao Li; Ziqing Luo; Boxiang Wang; Zihan Wen; Yanrui Yang; Yanyi Zhang; Claude Bruderlein; Weiwei Pan,,,nextgenai2024.txt
+1,2024,paper,Fairness through partial awareness: Evaluation of the addition of demographic information for bias mitigation methods,Chung Peng Lee; Rachel Hong; Jamie Morgenstern,,,nextgenai2024.txt
+1,2024,paper,FairPFN: Transformers can do Counterfactual Fairness,Jake Robertson; Noah Hollmann; Noor Awad; Frank Hutter,,,nextgenai2024.txt
+1,2024,paper,Marginal Fairness Sliced Wasserstein Barycenter,Khai Nguyen; Hai Nguyen; Nhat Ho,,,nextgenai2024.txt
+1,2024,paper,Exploiting LLM Quantization,Kazuki Egashira; Mark Vero; Robin Staab; Jingxuan He; Martin Vechev,,,nextgenai2024.txt
+1,2024,paper,AI Agents with Formal Security Guarantees,Mislav Balunovic; Luca Beurer-Kellner; Marc Fischer; Martin Vechev,,,nextgenai2024.txt
+1,2024,paper,A Geometric Framework for Understanding Memorization in Generative Models,Brendan Ross; Hamidreza Kamkari; Zhaoyan Liu; Tongzi Wu; George Stein; Gabriel Loaiza-Ganem; Jesse Cresswell,,,nextgenai2024.txt
+1,2024,paper,On the Robustness of Neural Networks Quantization against Data Poisoning Attacks,Yiwei Lu; Yihan Wang; Guojun Zhang; Yaoliang Yu,,,nextgenai2024.txt
+1,2024,paper,Is My Data Safe? Predicting Membership Inference Success for Individual Instances,Tobias Leemann; Bardh Prenkaj; Gjergji Kasneci,,,nextgenai2024.txt
+1,2024,paper,DiveR-CT: Diversity-enhanced Red Teaming with Relaxing Constraints,Andrew Zhao; Quentin Xu; Matthieu Lin; Shenzhi Wang; Yong-Jin Liu; Zilong Zheng; Gao Huang,,,nextgenai2024.txt
+1,2024,paper,Automatic Jailbreaking of the Text-to-Image Generative AI Systems,Minseon Kim; Hyomin Lee; Boqing Gong; Huishuai Zhang; Sung Ju Hwang,,,nextgenai2024.txt
+1,2024,paper,Robustness Analysis of AI Models in Critical Energy Systems,Panteleimon Tsampikos Dogoulis; matthieu jimenez; Maxime Cordy; Salah GHAMIZI; YVES LE TRAON,,,nextgenai2024.txt
+1,2024,paper,Decomposed evaluations of geographic disparities in text-to-image models,Abhishek Sureddy; Dishant Padalia; Nandhinee Periyakaruppan; Oindrila Saha; Adina Williams; Adriana Romero Soriano; Megan Richards; Polina Kirichenko; Melissa Hall,,,nextgenai2024.txt
+1,2024,paper,Catastrophic Goodhart: regularizing RLHF with KL divergence does not mitigate heavy-tailed reward misspecification,Thomas Kwa; Drake Thomas; Adrià Garriga-Alonso,,,nextgenai2024.txt
+1,2024,paper,Mimicking User Data: On Mitigating Fine-Tuning Risks in Closed Large Language Models,Francisco Eiras; Aleksandar Petrov; Phil Torr; M. Pawan Kumar; Adel Bibi,,,nextgenai2024.txt
+1,2024,paper,ContextCite: Attributing Model Generation to Context,Benjamin Cohen-Wang; Harshay Shah; Kristian Georgiev; Aleksander Madry,,,nextgenai2024.txt
+1,2024,paper,Models That Prove Their Own Correctness,Noga Amit; Shafi Goldwasser; Orr Paradise; Guy Rothblum,,,nextgenai2024.txt
+1,2024,paper,"Explaining the Model, Protecting Your Data: Revealing and Mitigating the Data Privacy Risks of Post-Hoc Model Explanations via Membership Inference",Catherine Huang; Martin Pawelczyk; Himabindu Lakkaraju,,,nextgenai2024.txt
+1,2024,paper,Neural Interactive Proofs,Lewis Hammond; Sam Adam-Day,,,nextgenai2024.txt
+1,2024,paper,Towards Adversarially Robust Vision-Language Models: Insights from Design Choices and Prompt Formatting Techniques,Rishika Bhagwatkar; Perampalli Shravan Nayak; Reza Bayat; Alexis Roger; Daniel Kaplan; Pouya Bashivan; Irina Rish,,,nextgenai2024.txt
+1,2024,paper,Rule Based Rewards for fine-grained LLM Safety,Tong Mu; Alec Helyar; Johannes Heidecke; Joshua Achiam; Andrea Vallone; Ian Kivlichan; Molly Lin; Alex Beutel; John Schulman; Lilian Weng,,,nextgenai2024.txt
+1,2024,paper,AdaptiveBackdoor: Backdoored Language Model Agents that Detect Human Overseers,Heng Wang; Ruiqi Zhong; Jiaxin Wen; Jacob Steinhardt,,,nextgenai2024.txt
+1,2024,paper,Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?,Rylan Schaeffer; Hailey Schoelkopf; Brando Miranda; Gabriel Mukobi; Varun Madan; Adam Ibrahim; Herbie Bradley; Stella Biderman; Sanmi Koyejo,,,nextgenai2024.txt
+1,2024,paper,Measuring Goal-Directedness,Matt MacDermott; James Fox; Francesco Belardinelli; Tom Everitt,,,nextgenai2024.txt
+1,2024,paper,Ethical-Lens: Curbing Malicious Usages of Open-Source Text-to-Image Models,Yuzhu Cai; Sheng Yin; Yuxi Wei; Chenxin Xu; Weibo Mao; Felix Juefei-Xu; Siheng Chen; Yanfeng Wang,,,nextgenai2024.txt
+1,2024,paper,Manipulating Feature Visualizations with Gradient Slingshots,Dilyara Bareeva; Marina Höhne; Alexander Warnecke; Lukas Pirch; Klaus-robert Mueller; Konrad Rieck; Kirill Bykov,,,nextgenai2024.txt
+1,2024,paper,Generating Potent Poisons and Backdoors from Scratch with Guided Diffusion,Hossein Souri; Arpit Bansal; Hamid Kazemi; Liam Fowl; Aniruddha Saha; Jonas Geiping; Andrew Wilson; Rama Chellappa; Tom Goldstein; Micah Goldblum,,,nextgenai2024.txt
+1,2024,paper,"In-Context Learning, Can It Break Safety?",Sophie Xhonneux; David Dobre; Michael Noukhovitch; Jian Tang; Gauthier Gidel; Dhanya Sridhar,,,nextgenai2024.txt
+1,2024,paper,Efficient Differentially Private Fine-Tuning of Diffusion Models,Jing Liu; Andrew Lowy; Toshiaki Koike-Akino; Kieran Parsons; Ye Wang,,,nextgenai2024.txt
+1,2024,paper,Deciphering the Definition of Adversarial Robustness for post-hoc OOD Detectors,Peter Lorenz; Mario Fernandez; Jens Müller; Ullrich Koethe,,,nextgenai2024.txt
+1,2024,paper,POST: A Framework for Privacy of Soft-prompt Transfer,Xun Wang; Jing Xu; Franziska Boenisch; Michael Backes; Adam Dziedzic,,,nextgenai2024.txt
+1,2024,paper,Uncovering a Culture of AI Grassroots Experimentation by Boston City Employees: Safety Risks and Mitigation,Jude Ha; Audrey Chang,,,nextgenai2024.txt
+1,2024,paper,Black-Box Detection of Language Model Watermarks,Thibaud Gloaguen; Nikola Jovanović; Robin Staab; Martin Vechev,,,nextgenai2024.txt
+1,2024,paper,WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models,Liwei Jiang; Kavel Rao; Seungju Han; Allyson Ettinger; Faeze Brahman; Sachin Kumar; Niloofar Mireshghallah; Ximing Lu; Maarten Sap; Nouha Dziri; Yejin Choi,,,nextgenai2024.txt
+1,2024,paper,Adversarial Training with Synthesized Data: A Path to Robust and Generalizable Neural Networks,Reza Bayat; Irina Rish,,,nextgenai2024.txt
+1,2024,paper,PrimeGuard: Safe and Helpful LLMs through Tuning-Free Routing,Blazej Manczak; Eric Lin; Eliott Zemour; Vaikkunth Mugunthan,,,nextgenai2024.txt
+1,2024,paper,Improving the Efficiency of Self-Supervised Adversarial Training through Latent Clustering-based Selection,Somrita Ghosh; Yuelin Xu; Xiao Zhang,,,nextgenai2024.txt
+1,2024,paper,Bias Transmission in Large Language Models: Evidence from Gender-Occupation Bias in GPT-4,Kirsten Morehouse; Weiwei Pan; Juan Manuel Contreras; Mahzarin Banaji,,,nextgenai2024.txt
+1,2024,paper,Large Language Models as Misleading Agents in Conversation,Betty L Hou; Kejian Shi; Jason Phang; Steven Adler; James Aung; Rosie Campbell,,,nextgenai2024.txt
+1,2024,paper,Towards Safe Large Language Models for Medicine,Tessa Han; Aounon Kumar; Chirag Agarwal; Himabindu Lakkaraju,,,nextgenai2024.txt
+1,2024,paper,Towards Adaptive Attacks on Constrained Tabular Machine Learning,Thibault Simonetto; Salah GHAMIZI; Maxime Cordy,,,nextgenai2024.txt
+1,2024,paper,AnonFair: A Flexible Toolkit for Algorithmic Fairness,Eoin Delaney; Zihao Fu; Sandra Wachter; Brent Mittelstadt; Chris Russell,,,nextgenai2024.txt
+1,2024,paper,Can Go AIs be adversarially robust?,Tom Tseng; Euan McLean; Kellin Pelrine; Tony Wang; Adam Gleave,,,nextgenai2024.txt
+1,2024,paper,One-Shot Safety Alignment for Large Language Models via Optimal Dualization,Xinmeng Huang; Shuo Li; Edgar Dobriban; Osbert Bastani; Hamed Hassani; Dongsheng Ding,,,nextgenai2024.txt
+1,2024,paper,Tree of Attacks: Jailbreaking Black-Box LLMs Automatically,Anay Mehrotra; Manolis Zampetakis; Paul Kassianik; Blaine Nelson; Hyrum Anderson; Yaron Singer; Amin Karbasi,,,nextgenai2024.txt
+1,2024,paper,Lottery Ticket Adaptation: Mitigating Destructive Interference in LLMs,Ashwinee Panda; Berivan Isik; Xiangyu Qi; Sanmi Koyejo; Tsachy Weissman; Prateek Mittal,,,nextgenai2024.txt
+1,2024,paper,Improved Few-Shot Jailbreaking Can Circumvent Aligned Language Models and Their Defenses,Xiaosen Zheng; Tianyu Pang; Chao Du; Qian Liu; Jing Jiang; Min Lin,,,nextgenai2024.txt
+1,2024,paper,"Can Language Models Safeguard Themselves, Instantly and For Free?",Dyah Adila; Changho Shin; Yijing Zhang; Frederic Sala,,,nextgenai2024.txt
+1,2024,paper,Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks,Maksym Andriushchenko; Francesco Croce; Nicolas Flammarion,,,nextgenai2024.txt
+1,2024,paper,Cascade Reward Sampling for Efficient Decoding-Time Alignment,Bolian Li; Yifan Wang; Ananth Grama; Ruqi Zhang,,,nextgenai2024.txt
+1,2024,paper,Medical Unlearnable Examples: Securing Medical Data from Unauthorized Traning via Sparsity-Aware Local Masking,Weixiang Sun; Yixin Liu; Zhiling Yan; Kaidi Xu; Lichao Sun,,,nextgenai2024.txt
+1,2024,paper,AssistanceZero: Scalably Solving Assistance Games,Cassidy Laidlaw; Eli Bronstein; Timothy Guo; Dylan Feng; Lukas Berglund; Justin Svegliato; Stuart Russell; Anca Dragan,,,nextgenai2024.txt
+1,2024,paper,Can Editing LLMs Inject Harm?,Canyu Chen; Baixiang Huang; Zekun Li; Zhaorun Chen; Shiyang Lai; Xiongxiao Xu; Jia-Chen Gu; Jindong Gu; Huaxiu Yao; Chaowei Xiao; Xifeng Yan; William Wang; Phil Torr; Dawn Song; Kai Shu,,,nextgenai2024.txt
+1,2024,paper,Can Watermarking Large Language Models Prevent Copyrighted Text Generation and Hide Training Data?,Michael-Andrei Panaitescu-Liess; Zora Che; Bang An; Yuancheng Xu; Pankayaraj Pathmanathan; Souradip Chakraborty; Sicheng Zhu; Tom Goldstein; Furong Huang,,,nextgenai2024.txt
+1,2024,paper,Privacy Auditing of Large Language Models,Ashwinee Panda; Xinyu Tang; Milad Nasr; Christopher A. Choquette Choo; Prateek Mittal,,,nextgenai2024.txt
+1,2024,paper,Enhancing Concept-based Learning with Logic,Deepika Vemuri; Gautham Bellamkonda; Vineeth N Balasubramanian,,,nextgenai2024.txt
+1,2024,paper,Certified Robustness in NLP Under Bounded Levenshtein Distance,Elias Abad Rocamora; Grigorios Chrysos; Volkan Cevher,,,nextgenai2024.txt
+1,2024,paper,BELLS: A Framework Towards Future Proof Benchmarks for the Evaluation of LLM Safeguards,Diego Dorn; Alexandre Variengien; Charbel-Raphaël Segerie; Vincent Corruble,,,nextgenai2024.txt
+1,2024,paper,Attacking Large Language Models with Projected Gradient Descent,Simon Geisler; Tom Wollschläger; M. Hesham Abdalla; Johannes Gasteiger; Stephan Günnemann,,,nextgenai2024.txt
+1,2024,paper,Robust CLIP: Unsupervised Adversarial Fine-Tuning of Vision Embeddings for Robust Large Vision-Language Models,Christian Schlarmann; Naman Singh; Francesco Croce; Matthias Hein,,,nextgenai2024.txt
+1,2024,paper,DiffusionGuard: A Robust Defense Against Malicious Diffusion-based Image Editing,June Suk Choi; Kyungmin Lee; Jongheon Jeong; Saining Xie; Jinwoo Shin; Kimin Lee,,,nextgenai2024.txt
+1,2024,paper,$\nabla \tau$: Gradient-based and Task-Agnostic Machine Unlearning,Daniel Trippa; Cesare Campagnano; Maria Sofia Bucarelli; Gabriele Tolomei; Fabrizio Silvestri,,,nextgenai2024.txt
+1,2024,paper,Exploring Scaling Trends in LLM Robustness,Nikolaus Howe; Michał Zając; Ian McKenzie; Oskar Hollinsworth; Pierre-Luc Bacon; Adam Gleave,,,nextgenai2024.txt
+1,2024,paper,Hummer: Towards Limited Competitive Preference Dataset,Li Jiang; Yusen Wu; Junwu Xiong; Jingqing Ruan; Qingpei Guo; zujie wen; JUN ZHOU; Xiaotie Deng,,,nextgenai2024.txt
+1,2024,paper,Generated Audio Detectors Are Not Robust in Real-World Conditions,Soumya Shaw; Ben Nassi; Lea Schönherr,,,nextgenai2024.txt
+1,2024,paper,Is ChatGPT Transforming Academics' Writing Style?,Mingmeng Geng; Roberto Trotta,,,nextgenai2024.txt
+1,2024,session,Talks and panels,,,,nextgenai2024.txt
+1,2024,talk,Safer Reinforcement Learning by Going Off-policy: a Benchmark,Igor Kuznetsov,Talks and panels,,nextgenai2024.txt
+1,2024,session,Organizers,,,,nextgenai2024.txt
+1,2024,talk,Organizing committee,Ian Kivlichan (organizer); Shibani Santurkar (organizer); Alex Beutel (organizer); Aleksander Madry (organizer); Preethi Lahoti (organizer); Ahmad Beirami (organizer); Adina Williams (organizer); Beyza Ermis (organizer); Tatsunori Hashimoto (organizer),Organizers,,nextgenai2024.txt

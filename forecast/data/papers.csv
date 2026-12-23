@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Agentic Forecasting using Sequential Bayesian Updating of Linguistic Beliefs,Kevin Murphy,,,forecast2026.txt
+1,2026,paper,"Allocation, Not Volume: Test-Time Compute for Agentic Forecasting",Atin Aboutorabi; Gaétan de Rassenfosse; Nicolas Flammarion; Maksym Andriushchenko,,,forecast2026.txt
+1,2026,paper,Forecasting Emerges from Auto-Regressive Pretraining: Latent Predictive Structure in Language Models,Alexis Roger; Prateek Humane; Zhenghan Tai; Gwen Legate; Andrei Mircea; Vasilii Feofanov; Irina Rish,,,forecast2026.txt
+1,2026,paper,Forecasting Motion in the Wild,Neerja Thakkar; Shiry Ginosar; Jacob C Walker; Jitendra Malik; Joao Carreira; Carl Doersch,,,forecast2026.txt
+1,2026,paper,FutureSim: Replaying World Events to Evaluate Adaptive Agents,Shashwat Goel; Nikhil Chandak; Arvindh Arun; Ameya Pandurang Prabhu; Steffen Staab; Moritz Hardt; Maksym Andriushchenko; Jonas Geiping,,,forecast2026.txt
+1,2026,session,Organizers,,,,forecast2026.txt
+1,2026,talk,Organizing committee,Haifeng Xu (organizer); Jibang Wu (organizer); Anri Gu (organizer),Organizers,,forecast2026.txt

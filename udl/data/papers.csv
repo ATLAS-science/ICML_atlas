@@ -1,0 +1,50 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Detecting Adversarial Examples and Other Misclassifications in Neural Networks by Introspection,Jonathan Aigrain; Marcin Detyniecki,,,udl2019.txt
+1,2019,paper,Why ReLU networks yield high-confidence predictions far away from the training data and how to mitigate the problem,Matthias Hein; Maksym Andriushchenko; Julian Bitterwolf,,,udl2019.txt
+1,2019,paper,Subspace Inference for Bayesian Deep Learning,Pavel Izmailov; Wesley J. Maddox; Polina Kirichenko; Timur Garipov; Dmitry P. Vetrov; Andrew Gordon Wilson,,,udl2019.txt
+1,2019,paper,Quality of Uncertainty Quantification for Bayesian Neural Network Inference,Jiayu Yao; Weiwei Pan; Soumya Ghosh; Finale Doshi-Velez,,,udl2019.txt
+1,2019,paper,'In-Between' Uncertainty in Bayesian Neural Networks,Andrew Y. K. Foong; Yingzhen Li; José Miguel Hernández-Lobato; Richard E. Turner,,,udl2019.txt
+1,2019,session,Talks and panels,,,,udl2019.txt
+1,2019,invited,A Nonparametric Bayesian Approach to Deep Learning (without GPs),Max Welling,Talks and panels,,udl2019.txt
+1,2019,invited,Safety Challenges with Black-Box Predictors and Novel Learning Approaches for Failure Proofing,Suchi Saria,Talks and panels,,udl2019.txt
+1,2019,invited,"Adversarial Machine Learning: Challenges, Lessons, and Future Directions",Dawn Song,Talks and panels,,udl2019.txt
+1,2019,panel,Panel discussion,Thomas Dietterich,Talks and panels,,udl2019.txt
+1,2019,session,Organizers,,,,udl2019.txt
+1,2019,talk,Organizing committee,Sharon Yixuan Li (organizer); Dan Hendrycks (organizer); Thomas Dietterich (organizer); Balaji Lakshminarayanan (organizer); Justin Gilmer (organizer),Organizers,,udl2019.txt
+2,2020,paper,Likelihood Regret: An Out-of-Distribution Detection Score For Variational Auto-encoder,Zhisheng Xiao; Qing Yan; Yali Amit,,,udl2020.txt
+2,2020,paper,A Closer Look at Accuracy vs. Robustness,Yao-Yuan Yang; Cyrus Rashtchian; Hongyang Zhang; Ruslan Salakhutdinov; Kamalika Chaudhuri,,,udl2020.txt
+2,2020,paper,Depth Uncertainty in Neural Networks,Javier Antorán; James Allingham,,,udl2020.txt
+2,2020,paper,Detecting Failure Modes in Image Reconstructions with Interval Neural Network Uncertainty,Luis Oala; Cosmas Heiß; Jan MacDonald; Maximilian März; Gitta Kutyniok; Wojciech Samek,,,udl2020.txt
+2,2020,paper,Confidence-Calibrated Adversarial Training: Generalizing to Unseen Attacks,David Stutz; Matthias Hein; Bernt Schiele,,,udl2020.txt
+2,2020,paper,Improving robustness against common corruptions by covariate shift adaptation,Steffen Schneider; Evgenia Rusak; Luisa Eck; Oliver Bringmann; Wieland Brendel; Matthias Bethge,,,udl2020.txt
+2,2020,paper,A Unified View of Label Shift Estimation,Saurabh Garg; Yifan Wu; Sivaraman Balakrishnan; Zachary C. Lipton,,,udl2020.txt
+2,2020,paper,A Benchmark of Medical Out of Distribution Detection,Tianshi Cao; Chinwei Huang; David Yu-Tung Hui; Joseph Paul Cohen,,,udl2020.txt
+2,2020,paper,Neural Ensemble Search for Performant and Calibrated Predictions,Sheheryar Zaidi; Arber Zela; Thomas Elsken; Chris C. Holmes; Frank Hutter; Yee Whye Teh,,,udl2020.txt
+2,2020,session,Talks and panels,,,,udl2020.txt
+2,2020,invited,Talk,Matthias Hein,Talks and panels,,udl2020.txt
+2,2020,invited,Talk,Finale Doshi-Velez,Talks and panels,,udl2020.txt
+2,2020,invited,Talk,Percy Liang,Talks and panels,,udl2020.txt
+2,2020,invited,Talk,Raquel Urtasun,Talks and panels,,udl2020.txt
+2,2020,invited,Talk,Justin Gilmer,Talks and panels,,udl2020.txt
+2,2020,talk,Few-shot Out-of-Distribution Detection,Kuan-Chieh Wang,Talks and panels,,udl2020.txt
+2,2020,talk,On using Focal Loss for Neural Network Calibration,Jishnu Mukhoti,Talks and panels,,udl2020.txt
+2,2020,talk,AutoAttack: reliable evaluation of adversarial robustness with an ensemble of diverse parameter-free attacks,Francesco Croce,Talks and panels,,udl2020.txt
+2,2020,talk,Calibrated Top-1 Uncertainty estimates for classification by score based models,Adam Oberman,Talks and panels,,udl2020.txt
+2,2020,talk,Bayesian model averaging is suboptimal for generalization under model misspecification,Andres Arrendondo,Talks and panels,,udl2020.txt
+2,2020,session,Organizers,,,,udl2020.txt
+2,2020,talk,Organizing committee,Sharon Yixuan Li (organizer); Balaji Lakshminarayanan (organizer); Dan Hendrycks (organizer); Thomas Dietterich (organizer); Jasper Snoek (organizer),Organizers,,udl2020.txt
+3,2021,paper,Repulsive Deep Ensembles are Bayesian,Francesco D'Angelo; Vincent Fortuin,,,udl2021.txt
+3,2021,paper,Wide Mean-Field Variational Bayesian Neural Networks Ignore the Data,Beau Coker; Weiwei Pan; Finale Doshi-Velez,,,udl2021.txt
+3,2021,paper,Are Bayesian neural networks intrinsically good at out-of-distribution detection?,Christian Henning; Francesco D'Angelo; Benjamin F. Grewe,,,udl2021.txt
+3,2021,paper,Provably Robust Detection of Out-of-distribution Data (almost) for free,Alexander Meinke; Julian Bitterwolf; Matthias Hein,,,udl2021.txt
+3,2021,paper,Out-of-Distribution Dynamics Detection: RL-Relevant Benchmarks and Results,Mohamad H. Danesh; Alan Fern,,,udl2021.txt
+3,2021,session,Talks and panels,,,,udl2021.txt
+3,2021,talk,Uncertainty Modeling from 50M to 1B,Dustin Tran,Talks and panels,,udl2021.txt
+3,2021,talk,"Some Thoughts on Generalization, Robustness, and their application with CLIP",Alec Radford,Talks and panels,,udl2021.txt
+3,2021,talk,Improving Robustness to Distribution Shifts: Methods and Benchmarks,Shiori Sagawa,Talks and panels,,udl2021.txt
+3,2021,talk,Evaluating deep learning models with applications to NLP,Nazneen Rajani,Talks and panels,,udl2021.txt
+3,2021,talk,Calibrated Out-of-Distribution Detection with Conformal P-values,Lihua Lei,Talks and panels,,udl2021.txt
+3,2021,talk,Contrastive Learning for Novelty Detection,Jinwoo Shin,Talks and panels,,udl2021.txt
+3,2021,panel,Live Panel Discussion,Thomas Dietterich; Chelsea Finn; Kamalika Chaudhuri; Yarin Gal; Uri Shalit,Talks and panels,,udl2021.txt
+3,2021,session,Organizers,,,,udl2021.txt
+3,2021,talk,Organizing committee,Balaji Lakshminarayanan (organizer); Dan Hendrycks (organizer); Sharon Yixuan Li (organizer); Jasper Snoek (organizer); Silvia Chiappa (organizer); Sebastian Nowozin (organizer); Thomas Dietterich (organizer),Organizers,,udl2021.txt

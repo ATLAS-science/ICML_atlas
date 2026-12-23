@@ -1,0 +1,28 @@
+# Shift Happens 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13467 (read 2026-12-23)
+When does dough become a bagel?Analyzing the remaining mistakes on ImageNet | Vijay Vasudevan {Vijay Vasudevan Dblpaixchjd}; Benjamin Caine {Benjamin Caine Dblpceixcefh}; Raphael Gontijo Lopes {Raphael Gontijo Lopes Dblpcahxhhba}; Sara Fridovich-Keil {Sara Fridovich-Keil Dblpcdgxhacd}; Rebecca Roelofs {Rebecca Roelofs Dblpbefxccce}
+MetaShift: A Dataset of Datasets for Evaluating Contextual Distribution Shifts | Weixin Liang {Weixin Liang Dblpcdbxbiad}; Xinyu Yang {Xinyu Yang Dblpijxehdyg}; James Zou {James Zou Dblphcxidjj}
+OOD-CV: A Benchmark for Robustness to Individual Nuisances in Real-World Out-of-Distribution Shifts | Bingchen Zhao {Bingchen Zhao Dblpbcaxdgac}; Shaozuo Yu {Shaozuo Yu Dblpcgdxgjgc}; Wufei Ma {Wufei Ma Dblpcedxcibe}; Mingxin Yu {Mingxin Yu Dblpbhhxcdbi}; Shenxiao Mei {Shenxiao Mei Dblpdaexigbh}; Angtian Wang {Angtian Wang Dblpcchxehdj}; Ju He {Ju He Dblpgfxbcha}; Alan Yuille {Alan Yuille Dblpyxalanlyuille}; Adam Kortylewski {Adam Kortylewski Dblpbgbxahhc}
+Wild-Time: A Benchmark of in-the-Wild Distribution Shift over Time | Huaxiu Yao {Huaxiu Yao Dblpbjhxbgdf}; Caroline Choi {Caroline Choi Dblpddexeadc}; Yoonho Lee {Yoonho Lee Dblpcbdxiaig}; Pang Wei Koh {Pang Wei Koh Dblpbaxbaefd}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Growing ObjectNet: Adding speech, VQA, occlusion, and measuring dataset difficulty | David Mayo {David Mayo Dblpbjaxiidg}; David Lu; Chris Zhang; Jesse Cummings {Jesse Cummings Dblpdcexffba}; Xinyu Lin {Xinyu Lin Dblpdcxdjha}; Boris Katz {Boris Katz Dblpkxboriskatz}; James Glass {James Glass Dblpdhxgfia}; Andrei Barbu {Andrei Barbu Dblpfixidgf}
+Classifiers Should Do Well Even on Their Worst Classes | Julian Bitterwolf {Julian Bitterwolf Dblpcdcxbiih}; Alexander Meinke {Alexander Meinke Dblpcejxfhgh}; Valentyn Boreiko {Valentyn Boreiko Dblpdcaxhiea}; Matthias Hein {Matthias Hein Dblpjhxbcbdyb}
+Towards Systematic Robustness for Scalable Visual Recognition | Mohamed Omran {Mohamed Omran Dblpbfexghbd}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+Lost in Translation: Modern Image Classifiers still degrade even under simple Translations | Leander Kurscheidt {Leander Kurscheidt Dblpeacxedcc}; Matthias Hein {Matthias Hein Dblpjhxbcbdyb}
+Evaluating Model Robustness to Patch Perturbations | Jindong Gu {Jindong Gu Dblpcdcxcbci}; Volker Tresp {Volker Tresp Dblptxvolkertresp}; Yao Qin {Yao Qin Dblpggxbaecayb}
+ImageNet-Cartoon and ImageNet-Drawing: two domain shift datasets for ImageNet | Tiago Salvador {Tiago Salvador Dblpbgaxbcfb}; Adam Oberman {Adam Oberman Dblpdbxibig}
+CCC: Continuously Changing Corruptions | Ori Press {Ori Press Dblpcefxegia}; Steffen Schneider {Steffen Schneider Dblpbgxigedyb}; Matthias Kuemmerer; Matthias Bethge {Matthias Bethge Dblphhxdaaf}
+SI-Score | Jessica Yung {Jessica Yung Dblpcffxgacg}; Rob Romijnders {Rob Romijnders Dblpbifxagge}; Alexander Kolesnikov {Alexander Kolesnikov Dblpbdhxgjgdyd}; Lucas Beyer {Lucas Beyer Dblpbcgxehca}; Josip Djolonga {Josip Djolonga Dblpbdjxbdec}; Neil Houlsby {Neil Houlsby Dblpjbxbaggj}; Sylvain Gelly {Sylvain Gelly Dblphfxfjhe}; Mario Lucic {Mario Lucic Dblpbffxbjef}; Xiaohua Zhai {Xiaohua Zhai Dblpggxgdg}
+ImageNet-D: A new challenging robustness dataset inspired by domain adaptation | Evgenia Rusak {Evgenia Rusak Dblpcefxcffg}; Steffen Schneider {Steffen Schneider Dblpbgxigedyb}; Peter V Gehler {Peter V Gehler Dblphixbfac}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wieland Brendel {Wieland Brendel Dblpdhxbbbah}; Matthias Bethge {Matthias Bethge Dblphhxdaaf}
+The Semantic Shift Benchmark | Sagar Vaze {Sagar Vaze Dblpccgxehaf}; Kai Han {Kai Han Dblpfbxehfhyb}; Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+3D Common Corruptions for Object Recognition | Oguzhan Fatih Kar {Oguzhan Fatih Kar Dblpccfxdcca}; Teresa Yeo {Teresa Yeo Dblpcdaxdiha}; Amir Zamir {Amir Zamir Dblphgxigba}
+ImageNet-Patch: A Dataset for Benchmarking Machine Learning Robustness against Adversarial Patches | Maura Pintor {Maura Pintor Dblpcchxddhd}; Daniele Angioni {Daniele Angioni Dblpchaxaeag}; Angelo Sotgiu {Angelo Sotgiu Dblpcaexjjej}; Luca Demetrio {Luca Demetrio Dblpcdexhghj}; Ambra Demontis {Ambra Demontis Dblpbghxaibf}; Battista Biggio {Battista Biggio Dblpcjxbida}; Fabio Roli {Fabio Roli Dblpcixijg}
+@session Talks and panels |
+@invited Talk | Aleksander Madry {Aleksander Madry Dblpghxcefe}
+@invited Talk | Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+@invited Talk | Alexei Efros {Alexei Efros Dblpeaxgbfi}
+@talk Community presentation 1: Robust Vision Challenge | Adam Kortylewski {Adam Kortylewski Dblpbgbxahhc}
+@talk Community presentation 2: Challenge on Out-of-Distribution Generalization in Computer Vision | Adam Kortylewski {Adam Kortylewski Dblpbgbxahhc}
+@talk Community presentation 3: Shifts Challenge 2.0 | Andrey Malinin {Andrey Malinin Dblpbhexfhaf}
+@panel Panel discussion | Steffen Schneider {Steffen Schneider Dblpbgxigedyb}; Aleksander Madry {Aleksander Madry Dblpghxcefe}; Alexei Efros {Alexei Efros Dblpeaxgbfi}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Soheil Feizi {Soheil Feizi Dblpfhxcbdc}
+@session Organizers |
+@talk Organizing committee | Roland S. Zimmermann {Roland S. Zimmermann Dblpcchxcgad} [organizer]; Julian Bitterwolf {Julian Bitterwolf Dblpcdcxbiih} [organizer]; Evgenia Rusak {Evgenia Rusak Dblpcefxcffg} [organizer]; Steffen Schneider {Steffen Schneider Dblpbgxigedyb} [organizer]; Matthias Bethge {Matthias Bethge Dblphhxdaaf} [organizer]; Wieland Brendel {Wieland Brendel Dblpdhxbbbah} [organizer]; Matthias Hein {Matthias Hein Dblpjhxbcbdyb} [organizer]

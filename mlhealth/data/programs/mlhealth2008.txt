@@ -1,0 +1,15 @@
+# MLHealth 2008, held with ICML 2008
+# source: https://icml.cc/Conferences/2008/workshops.shtml.html (read 2026-12-23)
+Machine learning techniques in intensive care monitoring | Wiebke Sieben {Wiebke Sieben Dblpaexdbbh}; Karen Schettlinger {Karen Schettlinger Dblpbhxbgfh}; Silvia Kuhls; Michael Imhoff {Michael Imhoff Dblphexbdif}; Ursula Gather {Ursula Gather Dblpiaxgab}
+Probabilistic modeling of sensor artifacts in critical care | Norm Aleks {Norm Aleks Dblphcxdiia}; Stuart Russell {Stuart Russell Dblprxsjrussell}; Michael G. Madden {Michael G. Madden Dblpccxfaah}; Diane Morabito {Diane Morabito Dblpdcxcgih}; Geoffrey Manley; Kristan Staudenmayer {Kristan Staudenmayer Dblpehxdebj}; Mitchell Cohen
+Machine Learning to Automate the Assignment of Diagnosis Codes to Free-text Radiology Reports: a Method Description | Hanna Suominen {Hanna Suominen Dblpcixdagh}; Filip Ginter {Filip Ginter Dblpacxcgie}; Sampo Pyysalo {Sampo Pyysalo Dblpbjxcihh}; Antti Airola {Antti Airola Dblpfaxeeeg}; Tapio Pahikkala {Tapio Pahikkala Dblpjaxhja}; Sanna Salanterä {Sanna Salanterä Dblpbjxcgfe}; Tapio Salakoski {Tapio Salakoski Dblpgbxbhig}
+Conditional anomaly detection methods for patient-management alert systems | Michal Valko {Michal Valko Dblpadxfeff}; Gregory F. Cooper {Gregory F. Cooper Dblpjgxchag}; Melissa Saul; Amy Seybert {Amy Seybert Dblpcjdxbjdh}; Shyam Visweswaran {Shyam Visweswaran Dblpfexbba}; Milos Hauskrecht {Milos Hauskrecht Dblpfexeiji}
+Bayesian Modelling of Multi-View Mammography | Nivea Ferreira {Nivea Ferreira Dblphfxfcga}; Marina Velikova {Marina Velikova Dblpbdxecci}; Peter J. F. Lucas {Peter J. F. Lucas Dblplxpeterjflucas}
+Facilitating Clinico-Genomic Knowledge Discovery by Automatic Selection of KDD Processes | Natalja Punko {Natalja Punko Dblpdgxbhjd}; Stefan Rüping {Stefan Rüping Dblpcgxedfcyb}
+Identifying Active Compounds from Chinese Medicinal Plants via Causal Variable Selection | Xuewei Wang
+Optimizing Treatment Strategies for Epilepsy Using Reinforcement Learning | Joelle Pineau {Joelle Pineau Dblppxjoellepineau}; Arthur Guez {Arthur Guez Dblphjxghbd}; Robert D. Vincent {Robert D. Vincent Dblpdexefjh}; Massimo Avoli {Massimo Avoli Dblpddxbed}
+@session Talks and panels |
+@invited Methods and tools for mining multivariate temporal data in clinical and research applications | Riccardo Bellazzi {Riccardo Bellazzi Dblpchxdahc}
+@invited Machine Learning for in vivo Central Nervous System (CNS) Drug Discovery | Jeff G. Schneider {Jeff G. Schneider Dblpdixceh}
+@session Organizers |
+@talk Organizing committee | Milos Hauskrecht {Milos Hauskrecht Dblpfexeiji} [organizer]; Csaba Szepesvári {Csaba Szepesvári Dblpgcxfgh} [organizer]; Dale Schuurmans {Dale Schuurmans Dblpjgxggga} [organizer]

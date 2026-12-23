@@ -1,0 +1,150 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Position: Offline-Dataset Evaluation for Online Decision-Making Needs an Identification Standard,Zezheng Lin; Jinhao Gan,,,offon2026.txt
+1,2026,paper,XQCfD: Accelerating Fast Actor-Critic Algorithms with Prior Data and Prior Policies,Daniel Palenicek; Florian Vogt; Joe Watson; Ingmar Posner; Danica Kragic; Jan Peters,,,offon2026.txt
+1,2026,paper,Soft Forward-Backward Representations for Zero-shot Reinforcement Learning with General Utilities,Georg Martius; Marco Bagatella; Thomas Rupf; Andreas Krause,,,offon2026.txt
+1,2026,paper,Belief-Aware Decision Transformers for Offline-to-Online Decision-Making under Partial Observability: A Geosteering Case Study,Kristian Fossum; Hibat Errahmen DJECTA; Sergey Alyaev,,,offon2026.txt
+1,2026,paper,Talk,Tianwei Ni; Vineet Jain; Akash Karthikeyan; Pierre-Luc Bacon,,,offon2026.txt
+1,2026,paper,Rethinking Bayesian Optimization for Co-Optimizing LLM Training Configurations,Zhiliang Chen; Alfred Leong; Shao Yong Ong; Apivich Hemachandra; Gregory Kang Ruey Lau; Chuan-Sheng Foo; Zhengyuan Liu; Nancy Chen; Bryan Kian Hsiang Low,,,offon2026.txt
+1,2026,paper,Pitfalls and Remedies for Multi-Task Bayesian Optimization,Carl Hvarfner; Samuel Daulton; Maximilian Balandat; Eytan Bakshy,,,offon2026.txt
+1,2026,paper,Can K Heads Explore Better Than One in Online Reinforcement Learning?,Abhishek Jha; Satyapragnya Kar; Kishlay Kumar; Stephanie Milani; Rajesh Ranganath,,,offon2026.txt
+1,2026,paper,Cost-Aware Learning,Clara Mohri; Amir Globerson; Haim Kaplan; Tomer Koren; Yishay Mansour,,,offon2026.txt
+1,2026,paper,Practical Bayesian Optimization for Scientific Discovery,Hamza Chaudhry; Sean Murphy; Umesh Padia; Cengiz Pehlevan; James Harrison; George Church; Jasper Snoek,,,offon2026.txt
+1,2026,paper,Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation,Yu-Du Feng; Niels Mündler; Mark Vero; Martin Vechev,,,offon2026.txt
+1,2026,paper,Hidden Failure Modes in Latent World-Model Planning from Offline Data (Order Switched),Kanpat Vesessook; Kevin Yang,,,offon2026.txt
+1,2026,paper,The Three Regimes of Offline-to-Online Reinforcement Learning,Lu Li; Tianwei Ni; Yihao Sun; Pierre-Luc Bacon,,,offon2026.txt
+1,2026,paper,Molten Pot: Evaluations & Datasets for Social Offline Reinforcement Learning,Juan Formanek; Marcel Hedman; Kale-ab Tessera; Christopher Holmes,,,offon2026.txt
+1,2026,paper,Q-Flow: Stable and Expressive Reinforcement Learning with Flow-Based Policy,JaeHyeok Doo; Byeongguk Jeon; Seonghyeon Ye; Kimin Lee; Minjoon Seo,,,offon2026.txt
+1,2026,paper,Uncertainty-Guided Reward Labeling for Reinforcement Learning under Limited Feedback,Renhao Zhang; Shreyas Chaudhari; Bruno C. da Silva,,,offon2026.txt
+1,2026,paper,Abstraction for Offline Goal-Conditioned Reinforcement Learning,Clarisse Wibault; Alexander D. Goldie; Antonio León Villares; Michael A Osborne; Jakob Foerster,,,offon2026.txt
+1,2026,paper,Meta-GC-TTT: Training Offline Goal-Conditioned Policies for Test-Time Adaptation,Antonio Mari; Marco Bagatella; Jonas Hübotter; Andreas Krause,,,offon2026.txt
+1,2026,paper,Fast Rates for Offline Contextual Bandits with Forward-KL Regularization under Single-Policy Concentrability,Qingyue Zhao; Kaixuan Ji; Heyang Zhao; Quanquan Gu,,,offon2026.txt
+1,2026,paper,Efficient Cost-Aware LLM Evaluation via Bayesian Bandit Gittins Indices,Qian Xie; Yueli He; Nairen Cao,,,offon2026.txt
+1,2026,paper,"Less Tuning, Better Planning: Simplifying Offline Model-Based Planning",Co Yong; Chan-Hung Yu; Shao-Hua Sun,,,offon2026.txt
+1,2026,paper,Efficient Off-Policy RL for Video Generation via Forward-Consistent Reward Matching,Hongzheng Yang; Mengyang LIU; Haoxuan Wu; Kun Li; Yuzhi Zhao; Wei Liu,,,offon2026.txt
+1,2026,paper,Can We Really Learn One Representation to Optimize All Rewards?,Chongyi Zheng; Royina Karegoudra Jayanth; Benjamin Eysenbach,,,offon2026.txt
+1,2026,paper,Boosting for Reinforcement Learning in Structured MDPs,Anh Do; Jessica Sorrell,,,offon2026.txt
+1,2026,paper,Curvature-Aware Active Statistical Inference : Reducing Labeling via Data Coherence,Pinaki Mohanty; Rajiv Khanna,,,offon2026.txt
+1,2026,paper,Improve Reasoning Ability by Reinforcing Only from Positive Rollouts,Mingwei Xu; Hao Fang,,,offon2026.txt
+1,2026,paper,Receding-Horizon Control via Drifting Models,Alessio Russo; Daniele Foffano; Alexandre Proutiere,,,offon2026.txt
+1,2026,paper,When Valid Signals Fail: Regime Boundaries Between LLM Features and RL Trading Policies,Zhengzhe Yang,,,offon2026.txt
+1,2026,paper,Long-Horizon Model-Based Offline Reinforcement Learning Without Explicit Conservatism,Tianwei Ni; Esther Derman; Vineet Jain; Vincent Taboga; Siamak Ravanbakhsh; Pierre-Luc Bacon,,,offon2026.txt
+1,2026,paper,CoRDE: Concept-Prior Routed Diffusion Experts for Structural Generalization in Robot Manipulation,Haidong Huang; Xixin Zhao; Yaohua Zhou; Jiayi Zhang; Jun Ma; Xiaocong Li,,,offon2026.txt
+1,2026,paper,When Does Deep RL Beat Calibrated Baselines? A Benchmark Study on Adaptive Resource Control,Guilin Zhang; Kai Zhao; Summer Sun; SHAHRYAR SARKANI; John M Fossaceca,,,offon2026.txt
+1,2026,paper,Safe-CDT: Adaptive Target Scheduling for Safe Cross-Domain Deployment of Constrained Decision Transformers,Jiajun Shen; Bijan Sayyarrodsari,,,offon2026.txt
+1,2026,paper,Static Benchmarks Are Broken: The Case for Dynamic Evaluation of LLMs,Farhan Ahmed; Chad DeLuca,,,offon2026.txt
+1,2026,paper,Conformal Candidate Certification for Offline Model-Based Optimization,Seungjin Choi,,,offon2026.txt
+1,2026,paper,Orchestrating LLMs as Hierarchical Multi-Agent Reinforcement Learning System for Automotive Software Development,R Raghav; Mohammed Farag,,,offon2026.txt
+1,2026,paper,Sample-Mean Anchored Thompson Sampling for Offline-to-Online Learning with Distribution Shift,Bochao Li; Yao Fu; Wei Chen; Fang Kong,,,offon2026.txt
+1,2026,paper,Toward Deployable Personalization in Robotics: Learning Representative Rewards from Offline Preferences,Taehyung Kim; Gwangmo Lee; Jonghak Bae; dongjae kim; Jaewoong Han; Jongeun Choi,,,offon2026.txt
+1,2026,paper,Is Temporal-Difference Learning the Only Path to Stitching in RL?,Władysław Pałucki; Mateusz Ostaszewski; Benjamin Eysenbach,,,offon2026.txt
+1,2026,paper,TRACER: Trust-Calibrated Offline-to-Online Reinforcement Learning,Yutong Zhang; Yaoran Yang,,,offon2026.txt
+1,2026,paper,Bellman--Whitney Envelopes: Sharp Partial Identification in Offline Control under Support Holes,Manoj Saravanan; Rohit Kumar Salla,,,offon2026.txt
+1,2026,paper,Hazard Compression: Catastrophic Forgetting in Diffusion-Based Generative Replay for Safe Reinforcement Learning,Wei Gao; Ellie Du; Akeel Majeed,,,offon2026.txt
+1,2026,paper,PubSwap: Public-Data Off-Policy Coordination for Federated RLVR,Anupam Nayak; Baris Askin; Muhammed Ustaomeroglu; Carlee Joe-Wong; Gauri Joshi,,,offon2026.txt
+1,2026,paper,Online Self-Training for Co-Adaptation in Hierarchical Diffusion Policies,Salim Aissi; Mathilde Kappel; Olivier Sigaud; Mohamed Chetouani,,,offon2026.txt
+1,2026,paper,Automated Kernel Discovery Towards Understanding High-dimensional Bayesian Optimization,Taeyoung Yun; Woocheol Shin; Inhyuck Song; Jaewoo Lee; Jinkyoo Park,,,offon2026.txt
+1,2026,paper,UNIQ: Conformal Calibration for Adaptive Conservatism in Offline Reinforcement Learning,Aditya Upadhyay,,,offon2026.txt
+1,2026,paper,Tight Gap-Dependent Regret Bounds and Problem-Independent Bounds for Cost-aware Cascading Bandits,Yuji Tamakoshi; Shinji Ito,,,offon2026.txt
+1,2026,paper,Learning through Adaptive Queries: a Directional Derivative Approach,Doyoung Heo; Hwankyu Sung; Sanghwa Kim; Seungki Min,,,offon2026.txt
+1,2026,paper,Neuron-Aware Data Selection for Annotation-Free LLM Self-Distillation,Zhuowei Chen; Xiang Lorraine Li,,,offon2026.txt
+1,2026,paper,PC3D: Zero-Shot Cooperation Across Variable Rosters via Personalized Context Distillation,Ahmet Onur Akman; Rafal Kucharski,,,offon2026.txt
+1,2026,paper,Offline Preference Learning with Clustering and Active Data-Augmentation,Jingyuan Liu; Fatemeh Ghaffari; Xuchuang Wang; Xutong Liu; Mohammad Hajiesmaili; Carlee Joe-Wong,,,offon2026.txt
+1,2026,paper,Mamba as Decision Maker: Exploring Multi-scale Sequence Modeling in Offline Reinforcement Learning,Jiahang Cao; Ziqing Wang; Jingkai SUN; Hao Cheng; Yecheng Shao; Wen Zhao; Gang Han; Yijie Guo; Renjing Xu,,,offon2026.txt
+1,2026,paper,Neutral Reward Filtering for Fair Offline-to-Online Diffusion Alignment,YeonGyu Han; Junah Jung; Dongheon Lee,,,offon2026.txt
+1,2026,paper,"Clarifying Uncertainty Quantification in Off-Policy Evaluation: Beyond Effective Sample Sizes, Towards Confidence Intervals",Aditya Dutta; Kaixuan Liu; Shengpu Tang,,,offon2026.txt
+1,2026,paper,Information-Directed Offline-to-Online Reinforcement Learning,Keru Chen,,,offon2026.txt
+1,2026,paper,Decision Titan: Test-Time Training for Long-Term Memory in Offline Reinforcement Learning,Jude Waide; Robert Lieck,,,offon2026.txt
+1,2026,paper,Auditing Offline Demonstration Pruning for Online Robot Deployment,Joy Z. Yang; Socrates Osorio,,,offon2026.txt
+1,2026,paper,Adaptive Querying with AI Persona Priors,Kaizheng Wang; Yuhang Wu; Assaf Zeevi,,,offon2026.txt
+1,2026,paper,FASTER: Value-Guided Sampling for Fast RL,Perry Dong; Alexander Swerdlow; Dorsa Sadigh; Chelsea Finn,,,offon2026.txt
+1,2026,paper,DUO: Diffusion Models for Universal Offline Black-Box Optimization,Yihao Zheng; Ke Xue; Chao Qian,,,offon2026.txt
+1,2026,paper,A Planning-Based Reinforcement Learning Approach to Numerical Optimization,Uma Maheswari Natarajan; Sai Shruti Prakhya; Shivani S Shukla; Chandramouli Kamanchi; Raghuram Bharadwaj Diddigi,,,offon2026.txt
+1,2026,paper,OrthoBO: Orthogonalized Bayesian Hyperparameter Optimization,Maresa Schröder; Pascal Janetzky; Michael Klar; Stefan Feuerriegel,,,offon2026.txt
+1,2026,paper,On the Role of Proposal Support in Diffusion-Based Offline RL for Sequential Decision-Making,Yunho Kim; JAEHYUN PARK; Sejin Kim; Byung-Jun Lee; Sundong Kim,,,offon2026.txt
+1,2026,paper,Leveraging Offline Supervision for Efficient and Generalizable Reinforcement Learning in Large-Scale Vision--Language--Action Models,Dmitriy Poyarkov; Aleksei Staroverov; Aleksandr Panov,,,offon2026.txt
+1,2026,paper,REVES: REvision and VErification–Augmented Training for Test-Time Scaling,Yuanxin Liu; Ruida Zhou; Xinyan Zhao; Amr Sharaf; Hongzhou Lin; Arijit Biswas; Zhaoran Wang; Mingyi Hong,,,offon2026.txt
+1,2026,paper,CODA: Coordination via On-Policy Diffusion for Multi-Agent Offline Reinforcement Learning,Marcel Hedman; Juan Formanek; Anya Sims; Riccardo Zamboni; Trevor McInroe; John Torr; Elliot Fosong,,,offon2026.txt
+1,2026,paper,RLRank: Distilling Offline Oracles into Online Policies for Document Reranking,Sagnik Palchaudhuri; Tadisetty S Yashwanth,,,offon2026.txt
+1,2026,paper,Unified Latent Steering and Residual Refinement for Online Improvement of Diffusion Policy Models,Zhengbang Zhu; Ziyan Li; Xiu Yuan; Hanbo Zhang; Yuxiao Liu; Chongjie Zhang; Yong Yu; Weinan Zhang; Minghuan Liu,,,offon2026.txt
+1,2026,paper,Combinatorial Allocation Bandits with Nonlinear Arm Utility,Yuki Shibukawa; Koichi Tanaka; Yuta Saito; Shinji Ito,,,offon2026.txt
+1,2026,paper,Boosting Direct Preference Optimization with Penalization,Pengwei Sun,,,offon2026.txt
+1,2026,paper,Instability and Interpretability Discrepancies Between CNNs and Vision Transformers in Keratoconus Detection,Shankar Harikrishnan,,,offon2026.txt
+1,2026,paper,A Mutual Information Lower Bound for Multimodal Regression Active Learning,Leonardo Ferreira Guilhoto; Akshat Kaushal; Paris Perdikaris,,,offon2026.txt
+1,2026,paper,On the Optimal Sample Complexity of Offline Multi-Armed Bandits with KL Regularization,Kaixuan Ji; Qiwei Di; Heyang Zhao; Qingyue Zhao; Quanquan Gu,,,offon2026.txt
+1,2026,paper,Learning Reasoning Rewards from Expert Demonstrations with Inverse Reinforcement Learning,Claudio Fanconi; Nicolás Astorga; Mihaela van der Schaar,,,offon2026.txt
+1,2026,paper,MIRT: Multi-Dimensional IRT for SLO-Adaptive Multi-Agent Routing,Hak Hyun Kim; Benjamin Huh; Jimin Moon; Chia-Wei Lee; Jason Peng; Wesley J. Marrero; Soroush Vosoughi,,,offon2026.txt
+1,2026,paper,Adaptive Stratified Active Statistical Inference,Pinaki Mohanty; Rajiv Khanna,,,offon2026.txt
+1,2026,paper,Learning When to Stop: Selective Imitation Learning Under Arbitrary Dynamics Shift,Surbhi Goel; Jonathan Pei; James Wang,,,offon2026.txt
+1,2026,paper,Disentangled Differentiable Model Predictive Control for Data-efficient and Interpretable Imitation Learning,Jonghak Bae; Taehyung Kim; Yonghwa Seo; Jongeun Choi,,,offon2026.txt
+1,2026,paper,Reward-Wise Value Estimation for Multi-Reward Optimization in Large Language Models,Quan Wei; Zhongruo Wang; Chenliang Li; Xi Chen; Oana Frunza; Mingyi Hong,,,offon2026.txt
+1,2026,paper,V-VLAPS: Value-Guided Planning for Vision-Language-Action Models,Ke Ren; Ali Salamatian; Kieran Pattison; Cyrus Neary,,,offon2026.txt
+1,2026,paper,BoLT: A Benchmark to Democratize Black-box Optimization Research for Expensive LLM Tasks,Zhiliang Chen; Apivich Hemachandra; Bryan Kian Hsiang Low,,,offon2026.txt
+1,2026,paper,"Freeze the Policy, Infer the Goal: Cross-Domain Imitation with World Models",Xingyuan Zhang; Marvin Alles; Patrick van der Smagt; Philip Becker-Ehmck,,,offon2026.txt
+1,2026,paper,Imitating the Imperfect: Offline-to-Online Robust Imitation Learning from Heterogeneous Demonstrators,Cheng Pan; Nan Lu; Kai Arulkumaran; Josie Hughes,,,offon2026.txt
+1,2026,paper,Online Regret Minimization in Linear Bandits with Offline data,Sushant Vijayan; Karthikeyan Shanmugam; Arun Sai Suggala; Soumyabrata Pal,,,offon2026.txt
+1,2026,paper,Bayesian Optimization with Early Trial Termination for Speeding Up Parallel Neural Network Training,Apivich Hemachandra; Yizhan Han; See-Kiong Ng; Bryan Kian Hsiang Low,,,offon2026.txt
+1,2026,paper,When Loss Signals Dominate Context: Adaptive Expert Routing in the Loss-Dominance Regime,Vatsal Khanna; Samridhi Saini,,,offon2026.txt
+1,2026,paper,Dual Advantage Fields,Alexey Zemtsov; Maksim Bobrin; Alexander Nikulin; Fakhri Karray; Vladislav Kurenkov; Arip Asadulaev,,,offon2026.txt
+1,2026,paper,VLA Grounder: Language-Conditioning Space Optimization for Black-Box VLA Models,Damir Shodiev; Aleksei Staroverov; Nikita Kachaev; Aleksey Kovalev; Aleksandr Panov,,,offon2026.txt
+1,2026,paper,Fairness of Exposure in Stochastic Multiple-play Multi-armed Bandits,Youngmi Jin; Dongdeok Kim; Young-Joo Suh,,,offon2026.txt
+1,2026,paper,Globally Convergent Offline Reinforcement Learning with Smoothed Bellman Residual Minimization,Byungjun Park; Kyoungseok Jang,,,offon2026.txt
+1,2026,paper,How Many Initial Points Does Bayesian Optimization Need?,Mujin Cheon; Dong-Yeun Koh; Calvin Tsay,,,offon2026.txt
+1,2026,paper,A Language-Guided Bayesian Optimization for Efficient LoRA Hyperparameter Search,Kim Sung-Bin; Tae-Hyun Oh,,,offon2026.txt
+1,2026,paper,AsyncOPD: How Stale Can On-Policy Distillation Be?,Wonjun Kang; Kevin Galim; Seunghyuk Oh; Minjun Kang; Sanghyun Park; Donghoon Kim; Minseo Kim; Rishabh Tiwari; Yuchen Zeng; HYUNG IL KOO; Kangwook Lee,,,offon2026.txt
+1,2026,paper,Receding-Horizon Execution for Action Chunking in Offline-to-Online Reinforcement Learning,Jihwan Lee; Geonwoo Cho; Hojun Yi; Jaegyun Im; Giseung Park; Sundong Kim,,,offon2026.txt
+1,2026,paper,A Diffusion Approximation for Temporal-Difference Learning with Linear Features under Markovian Noise,Mattia Forzo; Alessio Russo; Enea Monzio Compagnoni; Aldo Pacchiano,,,offon2026.txt
+1,2026,paper,In-context Learning for Latent Space Bayesian Optimization,Harri Lähdesmäki; Julien Martinelli,,,offon2026.txt
+1,2026,paper,Policy-Only Power Sampling for Vision-Language-Action Control,Jimin Park; Wonjeong Choi; Jaekyun Moon,,,offon2026.txt
+1,2026,paper,Behavior Cloning is Not All You Need: The Optimality of On-Policy Distillation for Noisy Expert Feedback,Ved Sriraman; Peihan Liu; Daniel Hsu; Adam Block,,,offon2026.txt
+1,2026,paper,In-Context Pure Exploration in Continuous Decision Spaces,Alessio Russo; Yin-Ching Lee; Ryan Welch; Aldo Pacchiano,,,offon2026.txt
+1,2026,paper,Learning to Orchestrate Heterogeneous Agents under Uncertainty,Mary Chriselda Antony Oliver; Lan Jiang; Aaron B Anampiu; Elaf Almahmoud; Francesco Quinzan; Umang Bhatt,,,offon2026.txt
+1,2026,paper,Aligning Flow Map Policies with Optimal $Q$-Guidance,Christos Ziakas; Alessandra Russo; Joey Bose,,,offon2026.txt
+1,2026,paper,Future Information-Directed Sampling for Bayesian Nonstationary Bandits,Yichen Song; Alessio Russo; Aldo Pacchiano,,,offon2026.txt
+1,2026,paper,AdaDPO: Self-Adaptive Direct Preference Optimization with Balanced Gradient Updates,Shaolong Chen; Madalina Ciobanu; Qingqing Mao; Ritankar Das,,,offon2026.txt
+1,2026,paper,Offline Policy Learning for Clinical-Trial Strategy,William Bolton; Phil Torr,,,offon2026.txt
+1,2026,paper,When Offline Selectors Cannot Beat the Best Single Model: A Diagnostic Study on edX Dropout Prediction,Tyler Crosse; Dustin K LeDuc; Thomas Trask,,,offon2026.txt
+1,2026,paper,Structured Behavioral Heterogeneity as Latent Regime Constraints,Yuting Yan; Haozhou Gao; Xinye Chen; Yinghao Fu; Shuang Li,,,offon2026.txt
+1,2026,paper,Offline Multi-Agent Reinforcement Learning for Objective-Weight Adaptation in Three-Sided Marketplace Dispatch,Haochen Wu; Yi Hou; Shiguang Xie,,,offon2026.txt
+1,2026,paper,Forgetting to Improve: Principled Data Removal in Active Learning,Manuel Wendl; Erik Englesson; Andreas Krause; Carl Henrik Ek,,,offon2026.txt
+1,2026,paper,Utilizing Historical Data for Neural Bandits with Domain Shift,Donovan Barcelona; Lily Xu,,,offon2026.txt
+1,2026,paper,Sampling-Based Safe Reinforcement Learning,Luca Vignola; Bruce D Lee; Manish Prajapat; Manuel Wendl; Andreas Krause; Yarden As,,,offon2026.txt
+1,2026,paper,Learning Insider-Threat Intervention Policies from Offline Logs,Cyrine Fekih; Ashish Sai; Adriana Iamnitchi; Dennis J. N. J. Soemers,,,offon2026.txt
+1,2026,paper,Efficient Post-training of LLMs for Code Generation With Offline Reinforcement Learning,Abhinav Anand; mingze wu; Shweta Verma; Mira Mezini,,,offon2026.txt
+1,2026,paper,Learning from the Right Mistakes: When Do Low-Performing Data Help Offline Policy Gradients?,Jesse Silverberg; Glen Berseth; Marc Bellemare,,,offon2026.txt
+1,2026,paper,Rationale-Guided Policy Optimization: Learning to Reason with Adaptive Rationale Scaffolding,Hoang Phan; Minh Pham; Chau Pham; Chinmay Hegde; Trung Le; Qi Lei,,,offon2026.txt
+1,2026,paper,Hidden Failure Modes in Latent World-Model Planning from Offline Data,Kanpat Vesessook; Kevin Yang,,,offon2026.txt
+1,2026,paper,FICReg: Forward-Inverse Consistency Regularization for Latent World Models,Sungwon Seo; Jean Seong Bjorn Choe; Jong-Kook Kim,,,offon2026.txt
+1,2026,paper,CombiLatent: Neural Combinatorial Optimization via Latent Space Search under Sinkhorn Divergence Regularization,Younes Boukacem; Hodhaifa Benouaklil; Ait S Yassine; Houssem Talbi; Mehdi Z Adjal; Faissal IZERMINE,,,offon2026.txt
+1,2026,paper,UA2C: Uncertainty-Aware Adaptive Action Chunking for Offline-to-Online Decision-Making in Mixed Traffic,Hongki Kim; Sangeun Park; Minhae Kwon,,,offon2026.txt
+1,2026,paper,Towards Adapting Contrastive RL to the Offline Setting,Catherine Ji; Grace Tan; Benjamin Eysenbach,,,offon2026.txt
+1,2026,paper,Noisy-Space Policy Gradient for Diffusion Policies in Offline Reinforcement Learning,Mahmoud Selim; Cristina Cipriani; Karl Johansson,,,offon2026.txt
+1,2026,paper,Second-Order Actor-Critic Methods for Discounted MDPs via Policy Hessian Decomposition,Sanjeev Manivannan; Shuban V,,,offon2026.txt
+1,2026,paper,Efficient Algorithms for Contextual Apple Tasting with Log-Loss,Byeongwoo An; Kapilan Balagopalan; sehwa jeong; Jiun Jeong; Kyoungseok Jang; Hyowon Wi; Noseong Park; Gi-Soo Kim; Kwang-Sung Jun,,,offon2026.txt
+1,2026,paper,Qantara: Bridge-Flow Training for Multi-Paradigm JEPA Control,Ruslan Rakhimov; George Bredis; Yuriy Maksyuta; Daniil Gavrilov,,,offon2026.txt
+1,2026,paper,LLM-PriorCB: Textual Contextual Bandits with LLM-Induced Priors,Geon-Hyeong Kim; Yu Jin Kim; June Yong Yang; Woohyung Lim; Youngsoo Jang; Moontae Lee,,,offon2026.txt
+1,2026,paper,SALT: Learning State- and Temporally-Abstracted World Models for Offline Long-Horizon Decision-Making,William Huang; Benjamin Freed,,,offon2026.txt
+1,2026,paper,Improving Multi-Agent Coordination with a Drift-Aware RL Objective,Sangeun Park; Guhyeon Kang; Minhae Kwon,,,offon2026.txt
+1,2026,paper,"Trust the Batch, Online or Offline: Adaptive Policy Optimization for Post-Training",Rasool Fakoor; Murdock Aubry; Nicholas Stranges; Alex Smola,,,offon2026.txt
+1,2026,paper,Good Experience Maximization,Anthony GX-Chen; Stephanie Milani; Jatin Prakash; Sumit Chopra; Rob Fergus; Rajesh Ranganath,,,offon2026.txt
+1,2026,paper,Pessimism’s Paradox: Conservative Offline Training Amplifies Reward Hacking During Online Adaptation in Reasoning Models,Subramanyam Sahoo; Aman Chadha; Vinija Jain; Divya Chaudhary,,,offon2026.txt
+1,2026,paper,Beyond One-Size-Fits-All: Diagnosis-Driven Online Reinforcement Learning with Offline Priors,Guozheng Ma; Lu Li; Zilin Wang; Pierre-Luc Bacon; Dacheng Tao,,,offon2026.txt
+1,2026,paper,What Makes Value Learning Efficient in Residual Reinforcement Learning?,Guozheng Ma; Lu Li; Haoyu Wang; Zixuan Liu; Pierre-Luc Bacon; Dacheng Tao,,,offon2026.txt
+1,2026,session,Talks and panels,,,,offon2026.txt
+1,2026,invited,Talk,Sergey Levine,Talks and panels,,offon2026.txt
+1,2026,invited,Talk,Aarti Singh,Talks and panels,,offon2026.txt
+1,2026,invited,Talk,Clara Wong-Fannjiang,Talks and panels,,offon2026.txt
+1,2026,invited,Talk,Wen Sun,Talks and panels,,offon2026.txt
+1,2026,talk,An Information-Theoretic Analysis of OOD Generalization in Meta-Reinforcement Learning,Xingtu Liu,Talks and panels,,offon2026.txt
+1,2026,talk,Flow-Based Offline Reinforcement Learning for Voltage Regulation in Distribution Networks,Yongli Zhu,Talks and panels,,offon2026.txt
+1,2026,talk,Spectral Perturbation Bounds for Experience Replay: A Bias–Variance Decomposition for Offline Decision-Making,Saket Atreya,Talks and panels,,offon2026.txt
+1,2026,talk,A Differentiable Bayesian Optimization Framework via Variational Mutual Information Estimation,Farhad Mirkarimi,Talks and panels,,offon2026.txt
+1,2026,talk,Action-Free Offline RL via Demonstrator Diversity,Felix Schur,Talks and panels,,offon2026.txt
+1,2026,talk,ARCA: Adapter-Residual Credit Assignment When Token Signals Degenerate,Rodney Lafuente-Mercado,Talks and panels,,offon2026.txt
+1,2026,talk,Statistical Complexity of Soft Bellman Residual Minimization,Kyoungseok Jang,Talks and panels,,offon2026.txt
+1,2026,talk,Transfer-Ready Critics: Auditing Conservatism Footprints for Offline-to-Online RL,Bopeng Zhang,Talks and panels,,offon2026.txt
+1,2026,talk,Provably Stable Neural Dynamics via Koopman Operator Certificates,Aryan Dadwal,Talks and panels,,offon2026.txt
+1,2026,talk,The Illusion of State: Sharp Memory-Decay Bounds in Linear SSMs,Aryan Dadwal,Talks and panels,,offon2026.txt
+1,2026,talk,ElementMindX: Offline Supplier-Substitution Ranking for Natural-Language Trade-Shock Decision Support,Sharv Murgai,Talks and panels,,offon2026.txt
+1,2026,talk,Offline Policy Learning under Compliance Uncertainty: Adoption-Aware Decision-Making with Observational-to-RCT Calibration Drift,Vairaaj Bindal,Talks and panels,,offon2026.txt
+1,2026,session,Organizers,,,,offon2026.txt
+1,2026,talk,Organizing committee,Aryan Deshwal (organizer); Haruka Kiyohara (organizer); Nghia Hoang (organizer); Tang Thanh Nguyen (organizer); Willie Neiswanger (organizer); Syrine Belakaria (organizer); Jana Doppa (organizer),Organizers,,offon2026.txt

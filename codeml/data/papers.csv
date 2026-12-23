@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Developing and Maintaining an Open-Source Repository of AI Evaluations: Challenges and Insights,Alexandra Abbas; Celia Waggoner; Justin Olive,,,codeml2025.txt
+1,2025,paper,"If open source is to win, it must go public",Joshua Tan; Nicholas Vincent; Katherine Elkins; Magnus Sahlgren,,,codeml2025.txt
+1,2025,paper,ZKLoRA: Efficient Zero-Knowledge Proofs for LoRA Verification,Bidhan Roy; Peter Potash; Marcos Villagra,,,codeml2025.txt
+1,2025,paper,Library X: User-Friendly Differential Privacy Library in PyTorch,Sai Aparna Aketi; Will Bullock; Iden Kalemaj; Enayat Ullah; Huanyu Zhang,,,codeml2025.txt
+1,2025,paper,Maintaining MTEB: Towards Long Term Usability and Reproducibility of Embedding Benchmarks,Isaac Chung; Imene Kerboua; Márton Kardos; Roman Solomatin; Kenneth Enevoldsen,,,codeml2025.txt
+1,2025,paper,LIB_NAME: API-first feature extraction for image-based profiling workflows,Ala Muñoz; Tim Treis; Alexandr A. Kalinin; Shatavisha Dasgupta; Fabian Theis; Anne Carpenter; Shantanu Singh,,,codeml2025.txt
+1,2025,paper,Write Code that People Want to Use,Stella Biderman; Jennifer Mickel; Baber Abbasi,,,codeml2025.txt
+1,2025,paper,Deploying User-Friendly Software: Six Recommendations to Make Single-Cell Foundation Models More Usable For Scientific Discovery,Izumi Ando; Hassaan Maan; Kieran Campbell,,,codeml2025.txt
+1,2025,paper,An LLM-Powered Tool for Enhancing Scientific Open-Source Repositories,Nikolay Nikitin; Andrey Getmanov; Zakhar Popov; Ulyanova Alekseevna; Yaroslav Aksenkin; Ilya Sokolov; Alexander Boukhanovsky,,,codeml2025.txt
+1,2025,paper,Common Task Framework For a Critical Evaluation of Scientific Machine Learning Algorithms,Philippe M. Wyder; Judah A Goldfeder; Alexey Yermakov; Yue Zhao; Stefano Riva; Jan Williams; David Zoro; Amy Rude; Matteo Tomasetto; Joe Germany; Joseph Bakarji; Georg Maierhofer; Miles Cranmer; J. Nathan Kutz,,,codeml2025.txt
+1,2025,paper,N$^2$: A Unified Python Package and Test Bench for Nearest Neighbor-Based Matrix Completion,Caleb Chin; Aashish Khubchandani; Harshvardhan Maskara; Kyuseong Choi; Jacob Feitelberg; Albert Gong; Manit Paul; Tathagata Sadhukhan; Anish Agarwal; Raaz Dwivedi,,,codeml2025.txt
+1,2025,paper,"Swizz: One-Liner Figures, LaTeX Tables, and Flexible Layouts for Scientific Papers",Lars Quaedvlieg; Andrea Miele; Caglar Gulcehre,,,codeml2025.txt
+1,2025,paper,DeepChem-Variant: A Modular Open Source Framework for Genomic Variant Calling,Ankita Bisoi; Shreyas Vinaya Sathyanarayana; Jose Siguenza; Bharath Ramsundar,,,codeml2025.txt
+1,2025,paper,Open-Source Foosball Benchmark for Deep Reinforcement Learning,Matthew So; Kwansoo Lee; Judah A Goldfeder; Hod Lipson,,,codeml2025.txt
+1,2025,paper,RepoST: Scalable Repository-Level Coding Environment Construction with Sandbox Testing,Yiqing Xie; Alex Xie; Divyanshu Sheth; Pengfei Liu; Daniel Fried; Carolyn Rose,,,codeml2025.txt
+1,2025,paper,An Open-Source Software Toolkit & Benchmark Suite for the Evaluation and Adaptation of Multimodal Action Models,Pranav Guruprasad; Yangyue Wang; Harsh Sikka,,,codeml2025.txt
+1,2025,paper,"Meta-World+: An Improved, Standardized, RL Benchmark",Reginald McLean; Evangelos Chatzaroulas; Luc McCutcheon; Frank Röder; Tianhe Yu; Zhanpeng He; K.R. Zentner; Ryan Julian; Jordan Terry; Isaac Woungang; Nariman Farsad; Pablo Samuel Castro,,,codeml2025.txt
+1,2025,paper,skglm: Improving scikit-learn for regularized Generalized Linear Models,Mathurin Massias; Badr MOUFAD; Quentin Bertrand,,,codeml2025.txt
+1,2025,paper,KernelBot: A Competition Platform for Writing Heterogeneous GPU Code,Alex Zhang; Matej Sirovatka; Erik Schultheis; Benjamin Horowitz; Mark Saroufim,,,codeml2025.txt
+1,2025,paper,"Orthogonium: A Unified, Efficient Library of Orthogonal and 1‑Lipschitz Building Blocks",Thibaut Boissin; Franck Mamalet; Valentin Lafargue; Mathieu Serrurier,,,codeml2025.txt
+1,2025,paper,Gundam: A PyTorch Native Platform for Training Generative AI Models,Tianyu Liu; Wanchao Liang,,,codeml2025.txt
+1,2025,paper,Provenance Design and Evolution in a Production ML Library,Adam C Pocock; Joseph Wonsil; Romina Mahinpei; Jack Sullivan; Margo Seltzer,,,codeml2025.txt
+1,2025,paper,ABC Gym: a simulation environment for low-bandwidth training,Seth Howes; Matt Beton; Mohamed Baioumy; Alex Cheema,,,codeml2025.txt
+1,2025,paper,AIF-GEN: Open-Source Platform and Synthetic Dataset Suite for Reinforcement Learning on Large Language Models,Jacob Chmura; Shahrad Mohammadzadeh; Ivan Anokhin; Jacob-Junqi Tian; Mandana Samiei; Taz Scott-Talib; Irina Rish; Doina Precup; Reihaneh Rabbany; Nishanth V Anand,,,codeml2025.txt
+1,2025,paper,LUQ: Language Models Uncertainty Quantification Toolkit,Alexander V Nikitin; Martin Trapp; Pekka Marttinen,,,codeml2025.txt
+1,2025,paper,DISCO: A Browser-Based Privacy-Preserving Framework for Distributed Collaborative Learning,Julien Vignoud; Martin Jaggi; Mary-Anne Hartley; Tahseen Rabbani; Valérian Rousset,,,codeml2025.txt
+1,2025,paper,Reproducible sampling from intractable distributions with Pigeons.jl,Miguel Biron-Lattes; Nikola Surjanovic; Paul Tiede; Saifuddin Syed; Trevor Campbell; Alexandre Bouchard-Côté,,,codeml2025.txt
+1,2025,paper,FedRAG: A Framework for Fine-Tuning Retrieval-Augmented Generation Systems,Val Andrei Fajardo; D. Emerson; Amandeep Singh; Marcelo Lotif; Veronica Chatrath; Izuki Matsuba; Chi Cheung; Ravi Theja Desetty,,,codeml2025.txt
+1,2025,paper,DINOHash: Learning Adversarially Robust Perceptual Hashes from Self-Supervised Features,Shree Singhi; Aayush Gupta; Lukas Struppek,,,codeml2025.txt
+1,2025,paper,TorchAO: PyTorch-Native Training-to-Serving Model Optimization,Andrew Or; Apurva Jain; Daniel Vega-Myhre; Jesse Cai; Charles Hernandez; Zhenrui Zhang; Driss Guessous; Vasiliy Kuznetsov; Christian Puhrsch; Mark Saroufim; Supriya Rao,,,codeml2025.txt
+1,2025,paper,$\texttt{markovml}$: A Python Package for Verifying Markov Processes with Embedded Machine Learning Models,Muhammad Maaz; Timothy Chan,,,codeml2025.txt
+1,2025,paper,Control Flow Operators in PyTorch,Yidi Wu; Thomas Ortner; Edward Yang; Horace He; Yanan Cao,,,codeml2025.txt
+1,2025,paper,A2Perf: Benchmarking Autonomous Agents End-to-End in Realistic Domains,Ikechukwu Uchendu; Jason Jabbour; Korneel Van den Berghe; Joel Runevic; Matthew Stewart; Jeffrey Ma; Srivatsan Krishnan; Izzeddin Gur; Austin Huang; Colton Bishop; Paige Bailey; Wenjie Jiang; Ebrahim M. Songhori; Sergio Guadarrama; Jie Tan; Jordan Terry; Aleksandra Faust; Vijay Janapa Reddi,,,codeml2025.txt
+1,2025,paper,laplax - Laplace Approximations with JAX,Tobias Weber; Bálint Mucsányi; Lenard Rommel; Thomas Christie; Lars Kasüschke; Marvin Pförtner; Philipp Hennig,,,codeml2025.txt
+1,2025,paper,PyLO: Towards Accessible Learned Optimizers in Pytorch,Paul Janson; Benjamin Thérien; Quentin Anthony; Xiaolong Huang; Abhinav Moudgil; Eugene Belilovsky,,,codeml2025.txt
+1,2025,paper,SAGDA: Open-Source Synthetic Agriculture Data for Africa,Abdelghani Belgaid; Oumnia Ennaji,,,codeml2025.txt
+1,2025,paper,BoFire: Bayesian Optimization Framework Intended for Real Experiments,Johannes P. Dürholt; Thomas Asche; Johanna Kleinekorte; Gabriel Mancino-Ball; Benjamin Schiller; Simon Sung; Julian Keupp; Aaron P. Osburg; Toby Boyne; Ruth Misener; Rosona Eldred; Chrysoula Kappatou; Robert Lee; Dominik Linzner; Wagner Steuer Costa; David Walz; Niklas Wulkow; Behrang Shafei,,,codeml2025.txt
+1,2025,paper,Spatial Reasoning over Continuous Variables with PySpaRe,Bartlomiej Pogodzinski; Christopher Wewer; Bernt Schiele; Jan Eric Lenssen,,,codeml2025.txt
+1,2025,paper,OpenDG: A Modular Framework for Machine Learning on Dynamic Graphs,Jacob Chmura; Shenyang Huang; Ali Parviz; Farimah Poursafaei; Michael Bronstein; Guillaume Rabusseau; Matthias Fey; Reihaneh Rabbany,,,codeml2025.txt
+1,2025,paper,M(M)ORE : Massive Multimodal Open RAG & Extraction,Alexandre Sallinen; Stefan Krsteski; Paul Teiletche; Allard Marc-Antoine; Baptiste Lecoeur; Michael Zhang; Fabrice Nemo; David Kalajdzic; Matthias Meyer; Mary-Anne Hartley,,,codeml2025.txt
+1,2025,paper,Liger-Kernel: Efficient Triton Kernels for LLM Training,Pin-Lun Hsu; Yun Dai; Vignesh Kothapalli; Qingquan Song; Shao Tang; Siyu Zhu; Steven Shimizu; Shivam Sahni; Haowen Ning; Yanning Chen; Zhipeng Wang,,,codeml2025.txt
+1,2025,paper,Bencher: Simple and Reproducible Benchmarking for Black-Box Optimization,Leonard Papenmeier; Luigi Nardi,,,codeml2025.txt
+1,2025,paper,olmOCR: Unlocking Trillions of Tokens in PDFs with Vision Language Models,Jake Poznanski; Aman Rangapur; Jon Borchardt; Jason Dunkelberger; Christopher Wilhelm; Kyle Lo; Luca Soldaini,,,codeml2025.txt
+1,2025,paper,Vulnerability of Text-Matching in ML/AI Conference Reviewer Assignments to Collusions,Jhih-Yi Hsieh; Aditi Raghunathan; Nihar Shah,,,codeml2025.txt
+1,2025,paper,Lessons from the Trenches on Reproducible Evaluation of Language Models,Stella Biderman; Hailey Schoelkopf; Lintang Sutawika; Leo Gao; Jonathan Tow; Baber Abbasi; Alham Fikri Aji; Pawan Sasanka Ammanamanchi; Sidney Black; Jordan Clive; Anthony DiPofi; Julen Etxaniz; Benjamin Fattori; Jessica Zosa Forde; Charles Foster; Jeffrey Hsu; Mimansa Jaiswal; Wilson Y. Lee; Haonan Li; Charles Lovering; Niklas Muennighoff; Ellie Pavlick; Jason Phang; Aviya Skowron; Samson Tan; Xiangru Tang; Kevin A. Wang; Genta Indra Winata; François Yvon; Andy Zou,,,codeml2025.txt
+1,2025,session,Talks and panels,,,,codeml2025.txt
+1,2025,talk,Open-Source Attention Optimizations,Tri Dao,Talks and panels,,codeml2025.txt
+1,2025,talk,DIY Deep Learning a Decade Later: a Retrospective on Brewing Community with Caffe,Evan Shelhamer,Talks and panels,,codeml2025.txt
+1,2025,talk,Beyond the Research Paper: Why the Way Breakthroughs Happen is Ripe for Revolution,Sara Hooker,Talks and panels,,codeml2025.txt
+1,2025,talk,JAX and OSS at Google / DeepMind,Matthew Johnson,Talks and panels,,codeml2025.txt
+1,2025,talk,Differentiating and Integrating Open Source Development with Research in Julia's SciML,Christopher Rackauckas,Talks and panels,,codeml2025.txt
+1,2025,panel,Panel discussion,Evan Shelhamer; Matthew Johnson; Stella Biderman; Tri Dao,Talks and panels,,codeml2025.txt
+1,2025,session,Organizers,,,,codeml2025.txt
+1,2025,talk,Organizing committee,Geoff Pleiss (organizer); Jonathan Wenger (organizer); Jūlija Pečerska (organizer); Alina Selega (organizer); Frank Schneider (organizer),Organizers,,codeml2025.txt

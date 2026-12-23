@@ -1,0 +1,11 @@
+# WCB 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3524 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Marttinen Pekka | Jacopo Cirrone {Jacopo Cirrone Dblpcchxcadj}; Elior Rahmani {Elior Rahmani Dblpbegxjici}; Harri Lähdesmäki {Harri Lähdesmäki Dblpifxeegg}
+@session Talks and panels |
+@invited Talk | Caroline Uhler {Caroline Uhler Dblpggxbaibd}
+@invited Talk | Daphne Koller {Daphne Koller Dblpkxdaphnekoller}
+@talk Talk | Ali Oskooei {Ali Oskooei Dblpcaaxdaja}
+@talk Talk | Bryan He {Bryan He Dblpcdaxdfga}
+@session Organizers |
+@talk Organizing committee | Donna Pe'er [organizer]; Sandhya Prabhakaran {Sandhya Prabhakaran Dblpjexiebb} [organizer]; Elham Azizi {Elham Azizi Dblpbegxaeje} [organizer]; Abdoulaye Baniré Diallo {Abdoulaye Baniré Diallo Dblpbbxbehi} [organizer]; Anshul Kundaje {Anshul Kundaje Dblpjfxbbah} [organizer]; Barbara Engelhardt {Barbara Engelhardt Dblpfdxdci} [organizer]; Wajdi Dhifli {Wajdi Dhifli Dblpjaxhidd} [organizer]; Engelbert MEPHU NGUIFO {Engelbert MEPHU NGUIFO Dblpbaxdidc} [organizer]; Wesley Tansey {Wesley Tansey Dblpcdxgcje} [organizer]; Julia Vogt {Julia Vogt Dblpbdxiebc} [organizer]; Jennifer Listgarten {Jennifer Listgarten Dblplxjenniferlistgarten} [organizer]; Cassandra Burdziak {Cassandra Burdziak Dblpcdgxgadj} [organizer]

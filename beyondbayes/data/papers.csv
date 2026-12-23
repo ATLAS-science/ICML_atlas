@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Part 1,David Dohan; Winnie Xu; Sugandha Sharma; Tan Zhi-Xuan,,,beyondbayes2022.txt
+1,2022,paper,New Reasoning Problems and Modes of Reasoning,Robert O Ness; Rosemary Nan Ke; Armando Solar-Lezama,,,beyondbayes2022.txt
+1,2022,paper,Part 2,Ching Fang; Kartik Chandra; Scott C Lowe; Ria Das,,,beyondbayes2022.txt
+1,2022,paper,Reasoning in Brains vs Machines,Emily Mackevicius; Kim Stachenfeld; tyler bonnen; Ishita Dasgupta,,,beyondbayes2022.txt
+1,2022,paper,New Computational Technologies for Reasoning,Armando Solar-Lezama; Guy Van den Broeck; Jan-Willem van de Meent; Charles Sutton,,,beyondbayes2022.txt
+1,2022,paper,P23: Language Model Cascades,David Dohan; Winnie Xu,,,beyondbayes2022.txt
+1,2022,paper,P24: Unifying Generative Models with GFlowNets,Dinghuai Zhang; Ricky T. Q. Chen,,,beyondbayes2022.txt
+1,2022,paper,P27: Explanatory Paradigms in Neural Networks,Mohit Prabhushankar; Ghassan AlRegib,,,beyondbayes2022.txt
+1,2022,paper,P30: Meta-Learning Real-Time Bayesian AutoML For Small Tabular Data,Frank Hutter; Katharina Eggensperger,,,beyondbayes2022.txt
+1,2022,paper,P34: ZeroC: A Neuro-Symbolic Model for Zero-shot Concept Recognition and Acquisition at Inference Time,Xuelin Yang; Tailin Wu,,,beyondbayes2022.txt
+1,2022,session,Talks and panels,,,,beyondbayes2022.txt
+1,2022,talk,P01: Maximum Entropy Function Learning,Simon Segert,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P02: Designing Perceptual Puzzles by Differentiating Probabilistic Programs,Kartik Chandra,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,"P03: Interoception as Modeling, Allostasis as Control",Eli Sennesh,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P04: People Construct Simplified Mental Representations to Plan,Mark K Ho,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P05: Using Language and Programs to Instill Human Inductive Biases in Machines,Sreejan Kumar,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P06: Automatic Inference with Pseudo-Marginal Hamiltonian Monte Carlo,Jinlin Lai,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P07: MoCa: Cognitive Scaffolding for Language Models in Causal and Moral Judgment Tasks,Allen Nie,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P08: Map Induction: Compositional Spatial Submap Learning for Efficient Exploration in Novel Environments,Sugandha Sharma,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,"P09: Towards a Neuroscience of ""Stories”: Metric Space Learning in the Hippocampus",Zhenrui Liao,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P10: Combining Functional and Automata Synthesis to Discover Causal Reactive Programs,Ria Das,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P11: MetaCOG: Learning a Meta-cognition to Recover what Objects are Actually There,Marlene Berke,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P12: Desiderata for Abstraction,Simon Alford,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P13: Estimating Categorical Counterfactuals via Deep Twin Networks,Alexander Fabian Spies,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P14: Logical Activation Functions: Logit-space Equivalents of Probabilistic Boolean Operators,Scott C Lowe,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P15: Bias of Causal Identification using Non-IID Data,Chi Zhang,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P16: Bayesian Reasoning with Trained Neural Networks,Jakob Knollmüller,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P17: Correcting Model Bias with Sparse Implicit Processes,Simon R Santana,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P18: Abstract Interpretation for Generalized Heuristic Search in Model-Based Planning,Tan Zhi-Xuan,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P19: Logical Satisfiability of Counterfactuals for Faithful Explanations in NLI,Suzanna Sia,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P20: Learning to Reason about and to Act on Cascading Events,Eli Meirom,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P21: Reverse-Mode Automatic Differentiation and Optimization of GPU Kernels via Enzyme,William Moses,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P22: Type Theory for Inference and Learning in Minds and Machines,Felix Sosa,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P25: Proving Theorems using Incremental Learning and Hindsight Experience Replay,Shibl Mourad,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P26: Biological Mechanisms for Learning Predictive Models of the World and Generating Flexible Predictions,Ching Fang,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P28: On the Generalization and Adaption Performance of Causal Models,Rosemary Nan Ke,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P29: Predicting Human Similarity Judgments Using Large Language Models,Ilia Sucholutsky,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P31: Can Humans Do Less-Than-One-Shot Learning?,Maya Malaviya,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P32: Collapsed Inference for Bayesian Deep Learning,Zhe Zeng,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P33: ViRel: Unsupervised Visual Relations Discovery with Graph-level Analogy,Daniel Zeng,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P35: Hybrid AI Integration Using Implicit Representations With Scruff,Avi Pfeffer,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,P36: Large Language Models are Zero-Shot Reasoners,Shixiang Gu,Talks and panels,,beyondbayes2022.txt
+1,2022,talk,"P37: Structured, Flexible, and Robust: Benchmarking and Improving Large Language Models Towards More Human-like Behavior in Out-of-Distribution Reasoning Tasks",Jiahai Feng,Talks and panels,,beyondbayes2022.txt
+1,2022,session,Organizers,,,,beyondbayes2022.txt
+1,2022,talk,Organizing committee,Zenna Tavares (organizer); Emily Mackevicius (organizer); Elias Bingham (organizer); Rosemary Nan Ke (organizer); Talia Ringer (organizer); Armando Solar-Lezama (organizer); Nada Amin (organizer); John Krakauer (organizer); Robert O Ness (organizer); Alexis Avedisian (organizer),Organizers,,beyondbayes2022.txt

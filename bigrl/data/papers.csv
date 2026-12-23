@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Automatic Data Augmentation for Generalization in Reinforcement Learning,Roberta Raileanu; Maxwell Goldstein; Denis Yarats; Ilya Kostrikov; Rob Fergus,,,bigrl2020.txt
+1,2020,paper,Off-Dynamics Reinforcement Learning: Training for Transfer with Domain Classifiers,Swapnil Asawa; Benjamin Eysenbach,,,bigrl2020.txt
+1,2020,paper,Evaluating Agents without Rewards,Brendon Matusch; Jimmy Ba; Danijar Hafner,,,bigrl2020.txt
+1,2020,paper,Reinforcement Learning Generalization with Surprise Minimization,Jerry Zikun Chen,,,bigrl2020.txt
+1,2020,paper,MOPO: Model-based Offline Policy Optimization,Tianhe Yu; Garrett Thomas; Lantao Yu; Stefano Ermon; James Y. Zou; Sergey Levine; Chelsea Finn; Tengyu Ma,,,bigrl2020.txt
+1,2020,paper,Spatially Structured Recurrent Modules,Nasim Rahaman; Anirudh Goyal; Muhammad Waleed Gondal; Manuel Wuthrich; Stefan Bauer; Yash Sharma; Yoshua Bengio; Bernhard Schölkopf,,,bigrl2020.txt
+1,2020,paper,Neural Dynamic Policies for End-to-End Sensorimotor Learning,Shikhar Bahl; Mustafa Mukadam; Abhinav Gupta; Deepak Pathak,,,bigrl2020.txt
+1,2020,paper,HAT: Hierarchical Alternative Training for Long Range Policy Transfer,Min Sun; Wei-Cheng Tseng,,,bigrl2020.txt
+1,2020,paper,Meta-Reinforcement Learning for Robotic Industrial Insertion Tasks,Gerrit Schoettler; Ashvin Nair; Juan Aparicio Ojea; Sergey Levine; Eugen Solowjow,,,bigrl2020.txt
+1,2020,paper,Bridging Worlds in Reinforcement Learning with Model-Advantage,Ashwin Kalyan; Nirbhay Modhe,,,bigrl2020.txt
+1,2020,paper,Long-Horizon Visual Planning with Goal-Conditioned Hierarchical Predictors,Karl Pertsch; Oleh Rybkin; Frederik Ebert; Shenghao Zhou; Dinesh Jayaraman; Chelsea Finn; Sergey Levine,,,bigrl2020.txt
+1,2020,paper,Planning to Explore via Self-Supervised World Models,Ramanan Sekar; Oleh Rybkin; Kostas Daniilidis; Pieter Abbeel; Danijar Hafner; Deepak Pathak,,,bigrl2020.txt
+1,2020,paper,Robust Reinforcement Learning using Adversarial Populations,Eugene Vinitsky; Yuqing Du; Kanaad Parvate; Kathy Jang; Pieter Abbeel; Alexandre M. Bayen,,,bigrl2020.txt
+1,2020,paper,Structure Mapping for Transferability of Causal Models,Purva Pruthi; Javier González; Xiaoyu Lu; Madalina Fiterau,,,bigrl2020.txt
+1,2020,paper,A Differentiable Newton Euler Algorithm for Multi-body Model Learning,Michael Lutter; Johannes Silberbauer; Joe Watson; Jan Peters,,,bigrl2020.txt
+1,2020,paper,DisCor: Corrective Feedback in Reinforcement Learning via Distribution Correction,Aviral Kumar; Abhishek Gupta; Sergey Levine,,,bigrl2020.txt
+1,2020,paper,One Solution is Not All You Need: Few-Shot Extrapolation via Structured MaxEnt RL,Saurabh Kumar; Aviral Kumar,,,bigrl2020.txt
+1,2020,paper,Group Equivariant Deep Reinforcement Learning,Arnab Kumar Mondal; Pratheeksha Nair; Kaleem Siddiqi,,,bigrl2020.txt
+1,2020,paper,Learning Invariant Representations for Reinforcement Learning without Reconstruction,Amy Zhang; Rowan Thomas McAllister; Roberto Calandra; Yarin Gal; Sergey Levine,,,bigrl2020.txt
+1,2020,paper,Meta-Reinforcement Learning Robust to Distributional Shift via Model Identification and Experience Relabeling,Russell Mendonca; Xinyang Geng; Chelsea Finn; Sergey Levine,,,bigrl2020.txt
+1,2020,paper,Learning Off-Policy with Online Planning,Harshit Sikchi; Wenxuan Zhou; David Held,,,bigrl2020.txt
+1,2020,paper,Model-based Adversarial Meta-Reinforcement Learning,Tengyu Ma; Zichuan Lin,,,bigrl2020.txt
+1,2020,paper,"If MaxEnt RL is the Answer, What is the Question?",Benjamin Eysenbach; Sergey Levine,,,bigrl2020.txt
+1,2020,paper,Multi-Task Reinforcement Learning as a Hidden-Parameter Block MDP,Amy Zhang; Shagun Sodhani; Khimya Khetarpal; Joelle Pineau,,,bigrl2020.txt
+1,2020,paper,Maximum Entropy Model Rollouts: Fast Model Based Policy Optimization without Compounding Errors,Chi Zhang; Sanmukh Rao Kuppannagari; Viktor K. Prasanna,,,bigrl2020.txt
+1,2020,paper,Counterfactual Data Augmentation using Locally Factored Dynamics,Silviu Pitis; Elliot Creager; Animesh Garg,,,bigrl2020.txt
+1,2020,paper,Image Augmentation Is All You Need: Regularizing Deep Reinforcement Learning from Pixels,Denis Yarats; Ilya Kostrikov; Rob Fergus,,,bigrl2020.txt
+1,2020,session,Talks and panels,,,,bigrl2020.txt
+1,2020,invited,Invited talk 1 Silver,David Silver,Talks and panels,,bigrl2020.txt
+1,2020,invited,Invited talk 2 Uhler,Caroline Uhler,Talks and panels,,bigrl2020.txt
+1,2020,invited,Invited talk 3 Yang,Fanny Yang,Talks and panels,,bigrl2020.txt
+1,2020,invited,Invited talk 4 Bengio,Yoshua Bengio,Talks and panels,,bigrl2020.txt
+1,2020,invited,Invited talk 5 White,Martha White,Talks and panels,,bigrl2020.txt
+1,2020,invited,Invited talk 6 Heess,Nicolas Heess,Talks and panels,,bigrl2020.txt
+1,2020,invited,Invited talk 7 Wang,Mengdi Wang,Talks and panels,,bigrl2020.txt
+1,2020,invited,Invited talk 8 Kakade,Sham Kakade,Talks and panels,,bigrl2020.txt
+1,2020,talk,Learning Action Priors for Visuomotor transfer,Anurag Ajay,Talks and panels,,bigrl2020.txt
+1,2020,talk,Meta Attention Networks: Meta Learning Attention To Modulate Information Between Sparsely Interacting Recurrent Modules,Kanika Madan,Talks and panels,,bigrl2020.txt
+1,2020,talk,Watch your Weight Reinforcement Learning,Robert Müller,Talks and panels,,bigrl2020.txt
+1,2020,talk,Learning to Learn from Failures Using Replay,Tao Chen,Talks and panels,,bigrl2020.txt
+1,2020,talk,Fighting Copycat Agents in Behavioral Cloning From Multiple Observations,Chuan Wen,Talks and panels,,bigrl2020.txt
+1,2020,talk,Conditioning of Reinforcement Learning Agents and its Policy Regularization Application,Arip Asadulaev,Talks and panels,,bigrl2020.txt
+1,2020,talk,Efficient Imitation Learning with Local Trajectory Optimization,Jialin Song,Talks and panels,,bigrl2020.txt
+1,2020,talk,Efficient Adaptation for End-to-End Vision-Based Robotic Manipulation,Gaurav Sukhatme,Talks and panels,,bigrl2020.txt
+1,2020,talk,Exact (Then Approximate) Dynamic Programming for Deep Reinforcement Learning,Henrik Marklund,Talks and panels,,bigrl2020.txt
+1,2020,talk,Learning Long-term Dependencies Using Cognitive Inductive Biases in Self-attention RNNs,Giancarlo Kerg,Talks and panels,,bigrl2020.txt
+1,2020,talk,Nesterov Momentum Adversarial Perturbations in the Deep Reinforcement Learning Domain,Ezgi Korkmaz,Talks and panels,,bigrl2020.txt
+1,2020,talk,Attention Option-Critic,Raviteja Chunduru,Talks and panels,,bigrl2020.txt
+1,2020,talk,Towards Self-Paced Context Evaluation for Contextual Reinforcement Learning,Theresa Eimer,Talks and panels,,bigrl2020.txt
+1,2020,talk,Probing Dynamic Environments with Informed Policy Regularization,Pierre-Alexandre Kamienny,Talks and panels,,bigrl2020.txt
+1,2020,talk,Counterfactual Transfer via Inductive Bias in Clinical Settings,Taylor W. Killian,Talks and panels,,bigrl2020.txt
+1,2020,talk,Towards TempoRL: Learning When to Act,André Biedenkapp,Talks and panels,,bigrl2020.txt
+1,2020,talk,On the Equivalence of Bi-Level Optimization and Game-Theoretic Formulations of Invariant Risk Minimization,Kartik Ahuja,Talks and panels,,bigrl2020.txt
+1,2020,talk,PAC Imitation and Model-based Batch Learning of Contextual MDPs,Yash Nair,Talks and panels,,bigrl2020.txt
+1,2020,talk,Learning Robust Representations with Score Invariant Learning,Daksh Idnani,Talks and panels,,bigrl2020.txt
+1,2020,talk,Discrete Planning with End-to-end Trained Neuro-algorithmic Policies,Marin Vlastelica,Talks and panels,,bigrl2020.txt
+1,2020,session,Organizers,,,,bigrl2020.txt
+1,2020,talk,Organizing committee,Anirudh Goyal (organizer); Rosemary Nan Ke (organizer); Jane Wang (organizer); Stefan Bauer (organizer); Theophane Weber (organizer); Fabio Viola (organizer); Bernhard Schölkopf (organizer),Organizers,,bigrl2020.txt

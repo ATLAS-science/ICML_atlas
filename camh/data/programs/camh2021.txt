@@ -1,0 +1,11 @@
+# Computational Mental Health 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8352 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Multiple steps to the precipice: Risk aversion and worry in sequential decision-making | Peter Dayan {Peter Dayan Dblpccxfcc}
+@talk Anxiety and decision making under second-order uncertainty | Sonia J Bishop {Sonia J Bishop Dblpbegxeife}
+@talk Employing Social Media and Machine Learning to Improve Mental Health: Harnessing the Potentials and Avoiding the Pitfalls | Munmun De Chaudhury
+@talk Developing digital mental health screening and intervention tools with end users | Daniel Vigo
+@talk Multimodal sensor-based Machine Learning for Mental Health | Akane Sano {Akane Sano Dblpbcjxfajf}
+@session Organizers |
+@talk Organizing committee | Niranjani Prasad {Niranjani Prasad Dblpbfjxcbcc} [organizer]; Caroline Weis {Caroline Weis Dblpchhxbahh} [organizer]; Shems Saleh {Shems Saleh Dblpchjxfeae} [organizer]; Rosanne Liu {Rosanne Liu Dblpcbixgefd} [organizer]; Jake Vasilakes {Jake Vasilakes Dblpcdexdgjf} [organizer]; Agni Kumar {Agni Kumar Dblpcgjxafcc} [organizer]; Tianlin Zhang [organizer]; Ida Momennejad {Ida Momennejad Dblpcgxbbcdc} [organizer]; Danielle Belgrave {Danielle Belgrave Dblpcbdxbgih} [organizer]

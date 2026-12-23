@@ -1,0 +1,24 @@
+# UDL 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5717 (read 2026-12-23)
+Likelihood Regret: An Out-of-Distribution Detection Score For Variational Auto-encoder | Zhisheng Xiao {Zhisheng Xiao Dblpcebxjdgj}; Qing Yan {Qing Yan Dblpbixeaif}; Yali Amit {Yali Amit Dblpbhxfgjc}
+A Closer Look at Accuracy vs. Robustness | Yao-Yuan Yang {Yao-Yuan Yang Dblpbjaxhacj}; Cyrus Rashtchian {Cyrus Rashtchian Dblpgjxigba}; Hongyang Zhang {Hongyang Zhang Dblpcdxbafdhyb}; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}; Kamalika Chaudhuri {Kamalika Chaudhuri Dblpfgxgedf}
+Depth Uncertainty in Neural Networks | Javier Antorán {Javier Antorán Dblpcdexiibi}; James Allingham {James Allingham Dblpcggxciji}
+Detecting Failure Modes in Image Reconstructions with Interval Neural Network Uncertainty | Luis Oala {Luis Oala Dblpcgbxjcbf}; Cosmas Heiß {Cosmas Heiß Dblpcgbxjghi}; Jan MacDonald {Jan MacDonald Dblpcdcxaiff}; Maximilian März {Maximilian März Dblpbhhxddbf}; Gitta Kutyniok {Gitta Kutyniok Dblpbdxchdg}; Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+Confidence-Calibrated Adversarial Training: Generalizing to Unseen Attacks | David Stutz {David Stutz Dblpbhxjdje}; Matthias Hein {Matthias Hein Dblpjhxbcbdyb}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+Improving robustness against common corruptions by covariate shift adaptation | Steffen Schneider {Steffen Schneider Dblpbgxigedyb}; Evgenia Rusak {Evgenia Rusak Dblpcefxcffg}; Luisa Eck {Luisa Eck Dblpcgixggfc}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wieland Brendel {Wieland Brendel Dblpdhxbbbah}; Matthias Bethge {Matthias Bethge Dblphhxdaaf}
+A Unified View of Label Shift Estimation | Saurabh Garg {Saurabh Garg Dblpiaxcai}; Yifan Wu {Yifan Wu Dblpcfxhabj}; Sivaraman Balakrishnan {Sivaraman Balakrishnan Dblpfcxbaghb}; Zachary C. Lipton {Zachary C. Lipton Dblpbecxcidj}
+A Benchmark of Medical Out of Distribution Detection | Tianshi Cao {Tianshi Cao Dblpcchxcfhe}; Chinwei Huang {Chinwei Huang Dblpchaxagcd}; David Yu-Tung Hui {David Yu-Tung Hui Dblpcfixaegf}; Joseph Paul Cohen {Joseph Paul Cohen Dblpfcxbaffe}
+Neural Ensemble Search for Performant and Calibrated Predictions | Sheheryar Zaidi {Sheheryar Zaidi Dblpcghxfgfg}; Arber Zela {Arber Zela Dblpccdxfhhi}; Thomas Elsken {Thomas Elsken Dblpidxccfd}; Chris C. Holmes {Chris C. Holmes Dblpaixgbcj}; Frank Hutter {Frank Hutter Dblpijxfdid}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}
+@session Talks and panels |
+@invited Talk | Matthias Hein {Matthias Hein Dblpjhxbcbdyb}
+@invited Talk | Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+@invited Talk | Percy Liang {Percy Liang Dblpaexbhab}
+@invited Talk | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@invited Talk | Justin Gilmer {Justin Gilmer Dblpbdbxgfef}
+@talk Few-shot Out-of-Distribution Detection | Kuan-Chieh Wang {Kuan-Chieh Wang Dblpebhxjdic}
+@talk On using Focal Loss for Neural Network Calibration | Jishnu Mukhoti {Jishnu Mukhoti Dblpbijxhidd}
+@talk AutoAttack: reliable evaluation of adversarial robustness with an ensemble of diverse parameter-free attacks | Francesco Croce {Francesco Croce Dblpfcxecii}
+@talk Calibrated Top-1 Uncertainty estimates for classification by score based models | Adam Oberman {Adam Oberman Dblpdbxibig}
+@talk Bayesian model averaging is suboptimal for generalization under model misspecification | Andres Arrendondo
+@session Organizers |
+@talk Organizing committee | Sharon Yixuan Li {Sharon Yixuan Li Dblpbeexgaihyb} [organizer]; Balaji Lakshminarayanan {Balaji Lakshminarayanan Dblphbxidce} [organizer]; Dan Hendrycks {Dan Hendrycks Dblpbicxcfae} [organizer]; Thomas Dietterich {Thomas Dietterich Dblpdxtgdietterich} [organizer]; Jasper Snoek {Jasper Snoek Dblpjfxgajh} [organizer]

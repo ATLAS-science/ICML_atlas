@@ -1,0 +1,17 @@
+# UDL 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8374 (read 2026-12-23)
+Repulsive Deep Ensembles are Bayesian | Francesco D'Angelo {Francesco D'Angelo Dblpdcxbageg}; Vincent Fortuin {Vincent Fortuin Dblpcbixheij}
+Wide Mean-Field Variational Bayesian Neural Networks Ignore the Data | Beau Coker {Beau Coker Dblpcbixgheg}; Weiwei Pan {Weiwei Pan Dblpgaxjgbb}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+Are Bayesian neural networks intrinsically good at out-of-distribution detection? | Christian Henning {Christian Henning Dblpehxcbcg}; Francesco D'Angelo {Francesco D'Angelo Dblpdcxbageg}; Benjamin F. Grewe {Benjamin F. Grewe Dblpcecxhjbd}
+Provably Robust Detection of Out-of-distribution Data (almost) for free | Alexander Meinke {Alexander Meinke Dblpcejxfhgh}; Julian Bitterwolf {Julian Bitterwolf Dblpcdcxbiih}; Matthias Hein {Matthias Hein Dblpjhxbcbdyb}
+Out-of-Distribution Dynamics Detection: RL-Relevant Benchmarks and Results | Mohamad H. Danesh {Mohamad H. Danesh Dblpcghxbjdf}; Alan Fern {Alan Fern Dblpejxghge}
+@session Talks and panels |
+@talk Uncertainty Modeling from 50M to 1B | Dustin Tran {Dustin Tran Dblpbgdxcbag}
+@talk Some Thoughts on Generalization, Robustness, and their application with CLIP | Alec Radford {Alec Radford Dblpbhcxbbfe}
+@talk Improving Robustness to Distribution Shifts: Methods and Benchmarks | Shiori Sagawa {Shiori Sagawa Dblpceixhfhi}
+@talk Evaluating deep learning models with applications to NLP | Nazneen Rajani {Nazneen Rajani Dblpbggxbhcj}
+@talk Calibrated Out-of-Distribution Detection with Conformal P-values | Lihua Lei {Lihua Lei Dblpicxhhcb}
+@talk Contrastive Learning for Novelty Detection | Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}
+@panel Live Panel Discussion | Thomas Dietterich {Thomas Dietterich Dblpdxtgdietterich}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Kamalika Chaudhuri {Kamalika Chaudhuri Dblpfgxgedf}; Yarin Gal {Yarin Gal Dblpghxjahg}; Uri Shalit {Uri Shalit Dblpihxhaej}
+@session Organizers |
+@talk Organizing committee | Balaji Lakshminarayanan {Balaji Lakshminarayanan Dblphbxidce} [organizer]; Dan Hendrycks {Dan Hendrycks Dblpbicxcfae} [organizer]; Yixuan Li {Sharon Yixuan Li Dblpbeexgaihyb} [organizer]; Jasper Snoek {Jasper Snoek Dblpjfxgajh} [organizer]; Silvia Chiappa {Silvia Chiappa Dblpegxhaaa} [organizer]; Sebastian Nowozin {Sebastian Nowozin Dblpbfxcdbc} [organizer]; Thomas Dietterich {Thomas Dietterich Dblpdxtgdietterich} [organizer]

@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,lcfm2024.txt
+1,2024,talk,Organizing committee,Tianyu Gao (organizer); Weijia Shi (organizer); Amanda Bertsch (organizer); Tri Dao (organizer); Danqi Chen (organizer); Graham Neubig (organizer); Christopher Re (organizer),Organizers,,lcfm2024.txt
+2,2025,paper,Kinetics: Rethinking Test-Time Scaling Laws,Ranajoy Sadhukhan; Zhuoming Chen; Haizhong Zheng; Yang Zhou; Emma Strubell; Beidi Chen,,,lcfm2025.txt
+2,2025,session,Talks and panels,,,,lcfm2025.txt
+2,2025,invited,Talk,Tri Dao,Talks and panels,,lcfm2025.txt
+2,2025,invited,Talk,Pang We Koh,Talks and panels,,lcfm2025.txt
+2,2025,invited,Talk,Dima Rekesh,Talks and panels,,lcfm2025.txt
+2,2025,invited,Talk,Volodymyr Kuleshov,Talks and panels,,lcfm2025.txt
+2,2025,invited,Talk,Jiajun Wu,Talks and panels,,lcfm2025.txt
+2,2025,talk,Orals 2: PhantomWiki: On-Demand Datasets for Reasoning and Retrieval Evaluation,Albert Gong,Talks and panels,,lcfm2025.txt
+2,2025,talk,Orals 3: IceFormer: Accelerated Inference with Long-Sequence Transformers on CPUs,Yuzhen Mao,Talks and panels,,lcfm2025.txt
+2,2025,talk,Orals 4: e3: Learning to Explore Enables Extrapolation of Test-Time Compute for LLMs,Aviral Kumar,Talks and panels,,lcfm2025.txt
+2,2025,talk,Orals 5: OracleKV: Oracle Guidance for Question-Independent KV Cache Compression,Yuanbing Zhu,Talks and panels,,lcfm2025.txt
+2,2025,panel,Panel Discussion: How to evaluate long-context foundation models?,Yuandong Tian; Mohit Iyyer; Beidi Chen; Dima Rekesh,Talks and panels,,lcfm2025.txt
+2,2025,session,Organizers,,,,lcfm2025.txt
+2,2025,talk,Organizing committee,Zexue He (organizer); Tianyu Gao (organizer); Amanda Bertsch (organizer); Howard Yen (organizer),Organizers,,lcfm2025.txt

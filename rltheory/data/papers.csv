@@ -1,0 +1,115 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,A Unifying View of Optimism in Episodic Reinforcement Learning,Gergely Neu; Ciara Pike-Burke,,,rltheory2020.txt
+1,2020,paper,Crush Optimism with Pessimism: Structured Bandits Beyond Asymptotic Optimality,Kwang-Sung Jun; Chicheng Zhang,,,rltheory2020.txt
+1,2020,paper,Adaptive Discretization for Model-Based Reinforcement Learning,Sean R. Sinclair; Tianyu Wang; Gauri Jain; Siddhartha Banerjee; Christina Lee Yu,,,rltheory2020.txt
+1,2020,paper,A Kernel-Based Approach to Non-Stationary Reinforcement Learning in Metric Spaces,Omar Darwiche Domingues; Pierre Ménard; Matteo Pirotta; Emilie Kaufmann; Michal Valko,,,rltheory2020.txt
+1,2020,paper,Near-Optimal Reinforcement Learning with Self-Play,Yu Bai; Chi Jin; Tiancheng Yu,,,rltheory2020.txt
+1,2020,paper,Preference learning along multiple criteria: A game-theoretic perspective,Kush Bhatia; Ashwin Pananjady; Peter L. Bartlett; Anca D. Dragan; Martin Wainwright,,,rltheory2020.txt
+1,2020,paper,Efficient Planning in Large MDPs with Weak Linear Function Approximation,Roshan Shariff; Csaba Szepesvari,,,rltheory2020.txt
+1,2020,session,Talks and panels,,,,rltheory2020.txt
+1,2020,talk,"Exploration, Policy Gradient Methods, and the Deadly Triad",Sham Kakade,Talks and panels,,rltheory2020.txt
+1,2020,talk,An Off-policy Policy Gradient Theorem: A Tale About Weightings,Martha White,Talks and panels,,rltheory2020.txt
+1,2020,talk,Adaptive Regret for Online Control,Edgar Minasyan,Talks and panels,,rltheory2020.txt
+1,2020,talk,Representation learning and exploration in reinforcement learning,Akshay Krishnamurthy,Talks and panels,,rltheory2020.txt
+1,2020,talk,Learning to price under the Bass model for dynamic demand,Shipra Agrawal,Talks and panels,,rltheory2020.txt
+1,2020,panel,Panel discussion,Csaba Szepesvari; Martha White; Sham Kakade; Gergely Neu; Shipra Agrawal; Akshay Krishnamurthy,Talks and panels,,rltheory2020.txt
+1,2020,session,Organizers,,,,rltheory2020.txt
+1,2020,talk,Organizing committee,Emma Brunskill (organizer); Thodoris Lykouris (organizer); Max Simchowitz (organizer); Wen Sun (organizer); Mengdi Wang (organizer),Organizers,,rltheory2020.txt
+2,2021,paper,Sparsity in the Partially Controllable LQR,Yonathan Efroni; Sham Kakade; Akshay Krishnamurthy; Cyril Zhang,,,rltheory2021.txt
+2,2021,paper,On the Theory of Reinforcement Learning with Once-per-Episode Feedback,Niladri Chatterji; Aldo Pacchiano; Peter L. Bartlett; Michael Jordan,,,rltheory2021.txt
+2,2021,paper,Implicit Finite-Horizon Approximation for Stochastic Shortest Path,Liyu Chen; Mehdi Jafarnia; Rahul Jain; Haipeng Luo,,,rltheory2021.txt
+2,2021,paper,Provable Benefits of Actor-Critic Methods for Offline Reinforcement Learning,Andrea Zanette; Martin Wainwright; Emma Brunskill,,,rltheory2021.txt
+2,2021,paper,Bad-Policy Density: A Measure of Reinforcement-Learning Hardness,David Abel; Cameron Allen; Dilip Arumugam; D Ellis Hershkowitz; Michael L. Littman; Lawson Wong,,,rltheory2021.txt
+2,2021,paper,Sample-Efficient Learning of Stackelberg Equilibria in General-Sum Games,Yu Bai; Chi Jin; Huan Wang; Caiming Xiong,,,rltheory2021.txt
+2,2021,paper,Solving Multi-Arm Bandit Using a Few Bits of Communication,Osama Hanna; Lin Yang; Christina Fragouli,,,rltheory2021.txt
+2,2021,paper,CRPO: A New Approach for Safe Reinforcement Learning with Convergence Guarantee,Tengyu Xu; Yingbin LIANG; Guanghui Lan,,,rltheory2021.txt
+2,2021,paper,Finding the Near Optimal Policy via Reductive Regularization in MDPs,Wenhao Yang; Xiang Li; Guangzeng Xie; Zhihua Zhang,,,rltheory2021.txt
+2,2021,paper,Finite Sample Analysis of Average-Reward TD Learning and $Q$-Learning,Sheng Zhang; Zhe Zhang; Siva Maguluri,,,rltheory2021.txt
+2,2021,paper,Sample Complexity of Offline Reinforcement Learning with Deep ReLU Networks,Tang Thanh Nguyen; Sunil Gupta; Hung Tran-The; Svetha Venkatesh,,,rltheory2021.txt
+2,2021,paper,Triple-Q: A Model-Free Algorithm for Constrained Reinforcement Learning with Sublinear Regret and Zero Constraint Violation,Honghao Wei; Xin Liu; Lei Ying,,,rltheory2021.txt
+2,2021,paper,Subgaussian Importance Sampling for Off-Policy Evaluation and Learning,Alberto Maria Metelli; Alessio Russo; Marcello Restelli,,,rltheory2021.txt
+2,2021,paper,Minimax Regret for Stochastic Shortest Path,Alon Cohen; Yonathan Efroni; Yishay Mansour; Aviv Rosenberg,,,rltheory2021.txt
+2,2021,paper,Collision Resolution in Multi-player Bandits Without Observing Collision Information,Eleni Nisioti; Nikolaos Thomos; Boris Bellalta; Anders Jonsson,,,rltheory2021.txt
+2,2021,paper,Marginalized Operators for Off-Policy Reinforcement Learning,Yunhao Tang; Mark Rowland; Remi Munos; Michal Valko,,,rltheory2021.txt
+2,2021,paper,On Overconservatism in Offline Reinforcement Learning,Karush Suri; Florian Shkurti,,,rltheory2021.txt
+2,2021,paper,Nonstationary Reinforcement Learning with Linear Function Approximation,Huozhi Zhou; Jinglin Chen; Lav Varshney; Ashish Jagmohan,,,rltheory2021.txt
+2,2021,paper,Finite-Sample Analysis of Off-Policy TD-Learning via Generalized Bellman Operators,Zaiwei Chen; Siva Maguluri; Sanjay Shakkottai; Karthikeyan Shanmugam,,,rltheory2021.txt
+2,2021,paper,Derivative-Free Policy Optimization for Linear Risk-Sensitive and Robust Control Design: Implicit Regularization and Sample Complexity,Kaiqing Zhang; Xiangyuan Zhang; Bin Hu; Tamer Basar,,,rltheory2021.txt
+2,2021,paper,When Is Generalizable Reinforcement Learning Tractable?,Dhruv Malik; Yuanzhi Li; Pradeep Ravikumar,,,rltheory2021.txt
+2,2021,paper,Finite-Sample Analysis of Off-Policy Natural Actor-Critic With Linear Function Approximation,Zaiwei Chen; sajad khodadadian; Siva Maguluri,,,rltheory2021.txt
+2,2021,paper,The Importance of Non-Markovianity in Maximum State Entropy Exploration,Mirco Mutti; Riccardo De Santi; Marcello Restelli,,,rltheory2021.txt
+2,2021,paper,Global Convergence of Multi-Agent Policy Gradient in Markov Potential Games,Stefanos Leonardos; Will Overman; Ioannis Panageas; Georgios Piliouras,,,rltheory2021.txt
+2,2021,paper,Efficient Inverse Reinforcement Learning of Transferable Rewards,Giorgia Ramponi; Alberto Maria Metelli; Marcello Restelli,,,rltheory2021.txt
+2,2021,paper,Learning to Observe with Reinforcement Learning,Mehmet Koseoglu; Ece Kunduracioglu; Ayca Ozcelikkale,,,rltheory2021.txt
+2,2021,paper,Sample Efficient Reinforcement Learning In Continuous State Spaces: A Perspective Beyond Linearity,Dhruv Malik; Aldo Pacchiano; Vishwak Srinivasan; Yuanzhi Li,,,rltheory2021.txt
+2,2021,paper,Reinforcement Learning in Linear MDPs: Constant Regret and Representation Selection,Matteo Papini; Andrea Tirinzoni; Aldo Pacchiano; Marcello Restelli; Alessandro Lazaric; Matteo Pirotta,,,rltheory2021.txt
+2,2021,paper,A Fully Problem-Dependent Regret Lower Bound for Finite-Horizon MDPs,Andrea Tirinzoni; Matteo Pirotta; Alessandro Lazaric,,,rltheory2021.txt
+2,2021,paper,Optimal and instance-dependent oracle inequalities for policy evaluation,Wenlong Mou; Ashwin Pananjady; Martin Wainwright,,,rltheory2021.txt
+2,2021,paper,Optimistic Exploration with Backward Bootstrapped Bonus for Deep Reinforcement Learning,Chenjia Bai; Lingxiao Wang; Lei Han; Jianye Hao; Animesh Garg; Peng Liu; Zhaoran Wang,,,rltheory2021.txt
+2,2021,paper,Reward-Weighted Regression Converges to a Global Optimum,Francesco Faccio; Rupesh Kumar Srivastava; Jürgen Schmidhuber,,,rltheory2021.txt
+2,2021,paper,Comparison and Unification of Three Regularization Methods in Batch Reinforcement Learning,Sarah Rathnam; Susan A. Murphy; Finale Doshi-Velez,,,rltheory2021.txt
+2,2021,paper,Oracle-Efficient Regret Minimization in Factored MDPs with Unknown Structure,Aviv Rosenberg; Yishay Mansour,,,rltheory2021.txt
+2,2021,paper,Learning Adversarial Markov Decision Processes with Delayed Feedback,Tal Lancewicki; Aviv Rosenberg; Yishay Mansour,,,rltheory2021.txt
+2,2021,paper,Why Generalization in RL is Difficult: Epistemic POMDPs and Implicit Partial Observability,Dibya Ghosh; Jad Rahme; Aviral Kumar; Amy Zhang; Ryan P. Adams; Sergey Levine,,,rltheory2021.txt
+2,2021,paper,Statistical Inference with M-Estimators on Adaptively Collected Data,Kelly Zhang; Lucas Janson; Susan Murphy,,,rltheory2021.txt
+2,2021,paper,Randomized Least Squares Policy Optimization,Haque Ishfaq; Zhuoran Yang; Andrei Lupu; Viet Nguyen; Lewis Liu; Riashat Islam; Zhaoran Wang; Doina Precup,,,rltheory2021.txt
+2,2021,paper,Gap-Dependent Unsupervised Exploration for Reinforcement Learning,Jingfeng Wu; Vladimir Braverman; Lin Yang,,,rltheory2021.txt
+2,2021,paper,Online Learning for Stochastic Shortest Path Model via Posterior Sampling,Mehdi Jafarnia; Liyu Chen; Rahul Jain; Haipeng Luo,,,rltheory2021.txt
+2,2021,paper,"Provable Model-based Nonlinear Bandit and Reinforcement Learning: Shelve Optimism, Embrace Virtual Curvature",Kefan Dong; Jiaqi Yang; Tengyu Ma,,,rltheory2021.txt
+2,2021,paper,Linear Convergence of Entropy-Regularized Natural Policy Gradient with Linear Function Approximation,Semih Cayci; Niao He; R Srikant,,,rltheory2021.txt
+2,2021,paper,Decentralized Q-Learning in Zero-sum Markov Games,Kaiqing Zhang; David Leslie; Tamer Basar; Asuman Ozdaglar,,,rltheory2021.txt
+2,2021,paper,Model-based Offline Reinforcement Learning with Local Misspecification,Kefan Dong; Ramtin Keramati; Emma Brunskill,,,rltheory2021.txt
+2,2021,paper,Nearly Minimax Optimal Regret for Learning Infinite-horizon Average-reward MDPs with Linear Function Approximation,Yue Wu; Dongruo Zhou; Quanquan Gu,,,rltheory2021.txt
+2,2021,paper,Learning from an Exploring Demonstrator: Optimal Reward Estimation for Bandits,Wenshuo Guo; Kumar Agrawal; Aditya Grover; Vidya Muthukumar; Ashwin Pananjady,,,rltheory2021.txt
+2,2021,paper,Model-Free Approach to Evaluate Reinforcement Learning Algorithms,Denis Belomestny; Ilya Levin; Eric Moulines; Alexey Naumov; Sergey Samsonov; Veronika Zorina,,,rltheory2021.txt
+2,2021,paper,Provable RL with Exogenous Distractors via Multistep Inverse Dynamics,Yonathan Efroni; Dipendra Misra; Akshay Krishnamurthy; Alekh Agarwal; John Langford,,,rltheory2021.txt
+2,2021,paper,Learning Pareto-Optimal Policies in Low-Rank Cooperative Markov Games,Abhimanyu Dubey; Alex `Sandy' Pentland,,,rltheory2021.txt
+2,2021,paper,"Optimal Uniform OPE and Model-based Offline Reinforcement Learning in Time-Homogeneous, Reward-Free and Task-Agnostic Settings",Ming Yin; Yu-Xiang Wang,,,rltheory2021.txt
+2,2021,paper,Bridging The Gap between Local and Joint Differential Privacy in RL,Evrard Garcelon; Vianney Perchet; Ciara Pike-Burke; Matteo Pirotta,,,rltheory2021.txt
+2,2021,paper,Near-Optimal Offline Reinforcement Learning via Double Variance Reduction,Ming Yin; Yu Bai; Yu-Xiang Wang,,,rltheory2021.txt
+2,2021,paper,Mixture of Step Returns in Bootstrapped DQN,PoHan Chiang; Hsuan-Kung Yang; Zhang-Wei Hong; Chun-Yi Lee,,,rltheory2021.txt
+2,2021,paper,Nearly Optimal Regret for Learning Adversarial MDPs with Linear Function Approximation,Jiafan He; Dongruo Zhou; Quanquan Gu,,,rltheory2021.txt
+2,2021,paper,Provably efficient exploration-free transfer RL for near-deterministic latent dynamics,Yao Liu; Dipendra Misra; Miroslav Dudik; Robert Schapire,,,rltheory2021.txt
+2,2021,paper,"Stochastic Shortest Path: Minimax, Parameter-Free and Towards Horizon-Free Regret",Jean Tarbouriech; Simon Du; Matteo Pirotta; Michal Valko; Alessandro Lazaric,,,rltheory2021.txt
+2,2021,paper,A Spectral Approach to Off-Policy Evaluation for POMDPs,Yash Nair; Nan Jiang,,,rltheory2021.txt
+2,2021,paper,Mind the Gap: Safely Bridging Offline and Online Reinforcement Learning,Wanqiao Xu; Kan Xu; Hamsa Bastani; Osbert Bastani,,,rltheory2021.txt
+2,2021,paper,Learning Nash Equilibria in Zero-Sum Stochastic Games via Entropy-Regularized Policy Approximation,Yue Guan; Qifan Zhang; Panagiotis Tsiotras,,,rltheory2021.txt
+2,2021,paper,Invariant Policy Learning: A Causal Perspective,Sorawit Saengkyongam; Nikolaj Thams; Jonas Peters; Niklas Pfister,,,rltheory2021.txt
+2,2021,paper,A functional mirror ascent view of policy gradient methods with function approximation,Sharan Vaswani; Olivier Bachem; Simone Totaro; Matthieu Geist; Marlos C. Machado; Pablo Samuel Castro; Nicolas Le Roux,,,rltheory2021.txt
+2,2021,paper,Policy Finetuning: Bridging Sample-Efficient Offline and Online Reinforcement Learning,Tengyang Xie; Nan Jiang; Huan Wang; Caiming Xiong; Yu Bai,,,rltheory2021.txt
+2,2021,paper,Robust online control with model misspecification,Xinyi Chen; Udaya Ghai; Elad Hazan; Alexandre Megretsky,,,rltheory2021.txt
+2,2021,paper,Online Sub-Sampling for Reinforcement Learning with General Function Approximation,Dingwen Kong; Ruslan Salakhutdinov; Ruosong Wang; Lin Yang,,,rltheory2021.txt
+2,2021,paper,Is Pessimism Provably Efficient for Offline RL?,Ying Jin; Zhuoran Yang; Zhaoran Wang,,,rltheory2021.txt
+2,2021,paper,Topological Experience Replay for Fast Q-Learning,Zhang-Wei Hong; Tao Chen; Yen-Chen Lin; Joni Pajarinen; Pulkit Agrawal,,,rltheory2021.txt
+2,2021,paper,Nearly Minimax Optimal Reinforcement Learning for Discounted MDPs,Jiafan He; Dongruo Zhou; Quanquan Gu,,,rltheory2021.txt
+2,2021,paper,A general sample complexity analysis of vanilla policy gradient,Rui Yuan; Robert Gower; Alessandro Lazaric,,,rltheory2021.txt
+2,2021,paper,The Power of Exploiter: Provable Multi-Agent RL in Large State Spaces,Chi Jin; Qinghua Liu; Tiancheng Yu,,,rltheory2021.txt
+2,2021,paper,"Bellman Eluder Dimension: New Rich Classes of RL Problems, and Sample-Efficient Algorithms",Chi Jin; Qinghua Liu; Sobhan Miryoosefi,,,rltheory2021.txt
+2,2021,paper,Estimating Optimal Policy Value in Linear Contextual Bandits beyond Gaussianity,Jonathan Lee; Weihao Kong; Aldo Pacchiano; Vidya Muthukumar; Emma Brunskill,,,rltheory2021.txt
+2,2021,paper,A Short Note on the Relationship of Information Gain and Eluder Dimension,Kaixuan Huang; Sham Kakade; Jason Lee; Qi Lei,,,rltheory2021.txt
+2,2021,paper,Convergence and Optimality of Policy Gradient Methods in Weakly Smooth Settings,Shunshi Zhang; Murat Erdogdu; Animesh Garg,,,rltheory2021.txt
+2,2021,paper,Almost Optimal Algorithms for Two-player Markov Games with Linear Function Approximation,Zixiang Chen; Dongruo Zhou; Quanquan Gu,,,rltheory2021.txt
+2,2021,paper,A Boosting Approach to Reinforcement Learning,Nataly Brukhim; Elad Hazan; Karan Singh,,,rltheory2021.txt
+2,2021,paper,Meta Learning MDPs with linear transition models,Robert Müller; Aldo Pacchiano; Jack Parker-Holder,,,rltheory2021.txt
+2,2021,paper,The best of both worlds: stochastic and adversarial episodic MDPs with unknown transition,Tiancheng Jin; Longbo Huang; Haipeng Luo,,,rltheory2021.txt
+2,2021,paper,Identification and Adaptive Control of Markov Jump Systems: Sample Complexity and Regret Bounds,Yahya Sattar; Zhe Du; Davoud Ataee Tarzanagh; Necmiye Ozay; Laura Balzano; Samet Oymak,,,rltheory2021.txt
+2,2021,paper,Non-Stationary Representation Learning in Sequential Multi-Armed Bandits,Qin Yuzhen; Tommaso Menara; Samet Oymak; ShiNung Ching; Fabio Pasqualetti,,,rltheory2021.txt
+2,2021,paper,Value-Based Deep Reinforcement Learning Requires Explicit Regularization,Aviral Kumar; Rishabh Agarwal; Aaron Courville; Tengyu Ma; George Tucker; Sergey Levine,,,rltheory2021.txt
+2,2021,paper,Policy Optimization in Adversarial MDPs: Improved Exploration via Dilated Bonuses,Haipeng Luo; Chen-Yu Wei; Chung-Wei Lee,,,rltheory2021.txt
+2,2021,paper,Finite time analysis of temporal difference learning with linear function approximation: the tail averaged case,Gandharv Patil; Prashanth L.A; Doina Precup,,,rltheory2021.txt
+2,2021,paper,Multi-Task Offline Reinforcement Learning with Conservative Data Sharing,Tianhe Yu; Aviral Kumar; Yevgen Chebotar; Karol Hausman; Sergey Levine; Chelsea Finn,,,rltheory2021.txt
+2,2021,paper,Provably Efficient Multi-Task Reinforcement Learning with Model Transfer,Chicheng Zhang; Zhi Wang,,,rltheory2021.txt
+2,2021,session,Talks and panels,,,,rltheory2021.txt
+2,2021,invited,On pure-exploration in Markov Decision Processes,Emilie Kaufmann,Talks and panels,,rltheory2021.txt
+2,2021,invited,Recent Advances in Iterative Methods for Large-Scale Game Solving,Christian Kroer,Talks and panels,,rltheory2021.txt
+2,2021,invited,Stability-aware reinforcement learning in dynamical systems,Animashree Anandkumar,Talks and panels,,rltheory2021.txt
+2,2021,invited,Lenient Regret,Shie Mannor,Talks and panels,,rltheory2021.txt
+2,2021,invited,Leveraging Non-uniformity in Policy Gradient,Bo Dai,Talks and panels,,rltheory2021.txt
+2,2021,invited,Reinforcement Learning for Zero-Sum Markov Games Using Function Approximation and Correlated Equilibrium,Qiaomin Xie,Talks and panels,,rltheory2021.txt
+2,2021,talk,Bagged Critic for Continuous Control,Payal Bawa,Talks and panels,,rltheory2021.txt
+2,2021,talk,Improved Estimator Selection for Off-Policy Evaluation,George Tucker,Talks and panels,,rltheory2021.txt
+2,2021,talk,Learning Stackelberg Equilibria in Sequential Price Mechanisms,Gianluca Brero,Talks and panels,,rltheory2021.txt
+2,2021,talk,Refined Policy Improvement Bounds for MDPs,Mark Gluzman,Talks and panels,,rltheory2021.txt
+2,2021,talk,On the Sample Complexity of Average-reward MDPs,Yujia Jin,Talks and panels,,rltheory2021.txt
+2,2021,session,Organizers,,,,rltheory2021.txt
+2,2021,talk,Organizing committee,Shipra Agrawal (organizer); Simon Du (organizer); Niao He (organizer); Csaba Szepesvari (organizer); Lin Yang (organizer),Organizers,,rltheory2021.txt

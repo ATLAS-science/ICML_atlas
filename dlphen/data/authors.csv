@@ -1,0 +1,26 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:dimitris-achlioptas-dblpdexeagg,Dimitris Achlioptas,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:dimitris-s-papailiopoulos-dblphhxdee,Dimitris S. Papailiopoulos,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:etai-littwin-dblpbgjxeijb,Etai Littwin,,1,0,0,0,0,0,0,2019,2019,2019,1,2,high,one spelling of the name
+name:hattie-zhou-dblpcebxfcic,Hattie Zhou,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:janice-lan-dblpcebxfcji,Janice Lan,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:jason-yosinski-dblpdbxjiic,Jason Yosinski,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:lior-wolf-dblpidxebad,Lior Wolf,,1,0,0,0,0,0,0,2019,2019,2019,1,2,high,one spelling of the name
+name:rosanne-liu-dblpcbixgefd,Rosanne Liu,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:shengchao-liu-dblpcbhxhacc,Shengchao Liu,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:ali-rahimi-dblpfgxchbgyf,Ali Rahimi,,0,0,0,0,0,2,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:andrew-saxe-dblpdjxgije,Andrew Saxe,,0,0,0,0,0,2,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:aude-oliva-dblpjjxffdi,Aude Oliva,,0,0,0,0,0,2,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:nati-srebro-dblpfaxdgdd,Nati Srebro,,0,0,0,0,0,2,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:aleksander-madry-dblpghxcefe,Aleksander Madry,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ari-morcos-dblpcbhxdhca,Ari Morcos,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:behnam-neyshabur-dblpbdbxjiji,Behnam Neyshabur,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:chiyuan-zhang-dblpcbxidbf,Chiyuan Zhang,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:hanie-sedghi-dblpggxiddc,Hanie Sedghi,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:kenji-hata-dblpgixihjh,Kenji Hata,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:kevin-murphy-dblpcgxcfjj,Kevin Murphy,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ludwig-schmidt-dblpbebxchca,Ludwig Schmidt,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:maithra-raghu-dblpbgdxgdhe,Maithra Raghu,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:olga-russakovsky-dblpfcxgiid,Olga Russakovsky,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:samy-bengio-dblpbxsamybengio,Samy Bengio,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ying-xiao,Ying Xiao,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

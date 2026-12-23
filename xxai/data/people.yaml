@@ -1,0 +1,85 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:a-sophia-koepke-dblpccdxjifj, dblp: "223/9859"}
+  - {id: name:amir-hossein-karimi-dblpbicxcdadyf, dblp: "182/2303-5"}
+  - {id: name:andrea-zunino-dblpbhgxbace, dblp: "176/1024"}
+  - {id: name:andreas-holzinger-dblphxandreasholzinger, dblp: "h/AndreasHolzinger"}
+  - {id: name:anna-saranti-dblpecxiced, dblp: "42/8243"}
+  - {id: name:antonios-mamalakis-dblpcgdxgjdc, dblp: "263/6932"}
+  - {id: name:armando-solar-lezama-dblpjfxgjbj, dblp: "95/6919"}
+  - {id: name:bernd-bischl-dblpeixfdcg, dblp: "48/5326"}
+  - {id: name:bernhard-scholkopf-dblpjhxbbj, dblp: "97/119"}
+  - {id: name:bin-yu-dblpchxbbgyb, dblp: "27/116-1"}
+  - {id: name:bolei-zhou-dblpegxiagg, dblp: "46/8066"}
+  - {id: name:chandan-singh-dblpdixcdbh, dblp: "38/2317"}
+  - {id: name:christian-a-scholbeck-dblpcdjxfbjc, dblp: "239/5192"}
+  - {id: name:christoph-molnar-dblpcbixgife, dblp: "218/6854"}
+  - {id: name:chun-hua-tsai-dblpbehxcgcb, dblp: "147/2621"}
+  - {id: name:daniel-becking-dblpcgcxddgi, dblp: "262/3368"}
+  - {id: name:devis-tuia-dblpjjxgag, dblp: "99/606"}
+  - {id: name:diego-marcos-dblpbhbxafbi, dblp: "171/0518"}
+  - {id: name:duc-anh-nguyen-dblpbhixegjh, dblp: "178/4697"}
+  - {id: name:elizabeth-a-barnes-dblpcffxhbbj, dblp: "255/7119"}
+  - {id: name:fang-chen-dblpfcxeiiyb, dblp: "52/488-1"}
+  - {id: name:gitta-kutyniok-dblpbdxchdg, dblp: "13/2736"}
+  - {id: name:giuseppe-casalicchio-dblpbjexcied, dblp: "194/2843"}
+  - {id: name:gregoire-montavon-dblpjgxbaefc, dblp: "96/10452"}
+  - {id: name:gunnar-konig-dblpcghxbcjj, dblp: "267/1299"}
+  - {id: name:hendrik-p-a-lensch-dblpjjxgffc, dblp: "99/6552"}
+  - {id: name:imme-ebert-uphoff-dblpibxdcgi, dblp: "81/3268"}
+  - {id: name:isabel-valera-dblpbcgxbhgi, dblp: "126/1768"}
+  - {id: name:jacob-r-kauffmann-dblpccaxfegf, dblp: "220/5465"}
+  - {id: name:jan-hendrik-passoth-dblpccaxdiea, dblp: "220/3840"}
+  - {id: name:jana-kierdorf-dblpcjcxhcae, dblp: "292/7204"}
+  - {id: name:jeevana-priya-inala-dblpbggxbdec, dblp: "166/1342"}
+  - {id: name:jianlong-zhou-dblpadxebeh, dblp: "03/4147"}
+  - {id: name:jianming-zhang-dblpbcxdjddyb, dblp: "12/3933-1"}
+  - {id: name:joan-bruna-dblpeexihhg, dblp: "44/8776"}
+  - {id: name:johannes-brandstetter-dblpcfbxigjb, dblp: "251/8691"}
+  - {id: name:john-m-carroll-dblpcxjohnmcarroll, dblp: "c/JohnMCarroll"}
+  - {id: name:jose-a-arjona-medina-dblpbhexaebg, dblp: "174/0416"}
+  - {id: name:julia-herbinger-dblpchaxdbch, dblp: "270/3127"}
+  - {id: name:julius-von-kugelgen-dblpccdxfggg, dblp: "223/5666"}
+  - {id: name:karsten-muller-dblpedxfaiyb, dblp: "43/508-1"}
+  - {id: name:kate-saenko-dblpiixchfe, dblp: "88/2754"}
+  - {id: name:klaus-robert-mueller-dblpcgxgeje, dblp: "26/6494"}
+  - {id: name:klaus-robert-muller-dblpmxkrmuller, dblp: "m/KRMuller"}
+  - {id: name:leonard-salewski-dblpcefxhfae, dblp: "245/7504"}
+  - {id: name:marius-constantin-dinu-dblpchfxddih, dblp: "275/3387"}
+  - {id: name:markus-hofmarcher-dblpccexjjga, dblp: "224/9960"}
+  - {id: name:matthias-dorfer-dblpbdexjifj, dblp: "134/9859"}
+  - {id: name:maximilian-dreyer-dblpdabxjdch, dblp: "301/9327"}
+  - {id: name:moritz-grosse-wentrup-dblpgjxdgfe, dblp: "69/3654"}
+  - {id: name:osbert-bastani-dblpcbxbbchf, dblp: "21/11275"}
+  - {id: name:patrick-m-blies-dblpchfxdfed, dblp: "275/3543"}
+  - {id: name:philipp-hacker-dblpcbbxhica, dblp: "211/7820"}
+  - {id: name:przemyslaw-biecek-dblpgixcebe, dblp: "68/2414"}
+  - {id: name:randy-goebel-dblpgxrandygoebel, dblp: "g/RandyGoebel"}
+  - {id: name:ribana-roscher-dblpbbxbabba, dblp: "11/10110"}
+  - {id: name:ron-levie-dblpbefxeidb, dblp: "145/4831"}
+  - {id: name:ruth-fong-dblpbjixafai, dblp: "198/0508"}
+  - {id: name:sarah-adel-bargal-dblpbggxeici, dblp: "166/4828"}
+  - {id: name:sebastian-lapuschkin-dblpbiexhiid, dblp: "184/7883"}
+  - {id: name:sepp-hochreiter-dblphxsepphochreiter, dblp: "h/SeppHochreiter"}
+  - {id: name:stan-sclaroff-dblpsxstansclaroff, dblp: "s/StanSclaroff"}
+  - {id: name:stefan-kolek-dblpdaexcehi, dblp: "304/2478"}
+  - {id: name:susanne-dandl-dblpcgdxhehg, dblp: "263/7476"}
+  - {id: name:taesup-moon-dblpafxeaie, dblp: "05/4084"}
+  - {id: name:ted-cheeseman-dblpdbixgjbc, dblp: "318/6912"}
+  - {id: name:timo-freiesleben-dblpchaxdcch, dblp: "270/3227"}
+  - {id: name:vihang-prakash-patil-dblpchfxcjec, dblp: "275/2942"}
+  - {id: name:vitali-petsiuk-dblpcccxdajb, dblp: "222/3091"}
+  - {id: name:vittorio-murino-dblpgcxghja, dblp: "62/6790"}
+  - {id: name:wojciech-samek-dblphjxjhdg, dblp: "79/9736"}
+  - {id: name:wooseok-ha-dblpbhixdchf, dblp: "178/3275"}
+  - {id: name:zeynep-akata-dblpbbhxeidi, dblp: "117/4838"}

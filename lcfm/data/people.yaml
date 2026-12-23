@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:albert-gong-dblpcbhxcdja, dblp: "217/2390"}
+  - {id: name:amanda-bertsch-dblpdafxhgbf, dblp: "305/7615"}
+  - {id: name:aviral-kumar-dblpcacxhjgb, dblp: "202/7961"}
+  - {id: name:beidi-chen-dblpbjcxbddj, dblp: "192/1339"}
+  - {id: name:christopher-re-dblprxchristopherre, dblp: "r/ChristopherRe"}
+  - {id: name:danqi-chen-dblpihxhjej, dblp: "87/7949"}
+  - {id: name:dima-rekesh-dblpdegxfahg, dblp: "346/5076"}
+  - {id: name:emma-strubell-dblpbfdxccfd, dblp: "153/2253"}
+  - {id: name:graham-neubig-dblpadxibff, dblp: "03/8155"}
+  - {id: name:haizhong-zheng-dblpbfixeibh, dblp: "158/4817"}
+  - {id: name:howard-yen-dblpdeixfjii, dblp: "348/5988"}
+  - {id: name:jiajun-wu-dblpbbhxehgi, dblp: "117/4768"}
+  - {id: name:mohit-iyyer-dblpbeixjbhi, dblp: "148/9178"}
+  - {id: name:pang-we-koh-dblpbaxbaefd, dblp: "10/10453"}
+  - {id: name:ranajoy-sadhukhan-dblpchhxfjgf, dblp: "277/5965"}
+  - {id: name:tianyu-gao-dblpcahxiijdyb, dblp: "207/8893-1"}
+  - {id: name:tri-dao-dblpcagxhabi, dblp: "206/7018"}
+  - {id: name:volodymyr-kuleshov-dblpibxigbc, dblp: "81/8612"}
+  - {id: name:weijia-shi-dblpbdcxiaga, dblp: "132/8060"}
+  - {id: name:yang-zhou-dblpahxefia, dblp: "07/4580"}
+  - {id: name:yuanbing-zhu-dblpdgfxbbgc, dblp: "365/1162"}
+  - {id: name:yuandong-tian-dblptxyuandongtian, dblp: "t/YuandongTian"}
+  - {id: name:yuzhen-mao-dblpddgxccej, dblp: "336/2249"}
+  - {id: name:zexue-he-dblpcbfxegii, dblp: "215/4688"}
+  - {id: name:zhuoming-chen-dblpccgxfhcj, dblp: "226/5729"}

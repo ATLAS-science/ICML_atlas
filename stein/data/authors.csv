@@ -1,0 +1,14 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:jeanna-neefe-matthews-dblpibxfacf,Jeanna Neefe Matthews,,1,0,0,0,0,0,0,2019,2019,2019,0,0,high,one spelling of the name
+name:larry-goldstein-dblpjcxdggg,Larry Goldstein,,0,0,0,0,0,2,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:andrew-duncan-dblpbiixiage,Andrew Duncan,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:anima-anandkumar-dblpcfxbfcj,Anima Anandkumar,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:arthur-gretton-dblpfgxcfhe,Arthur Gretton,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:chris-oates-dblpcexjgef,Chris Oates,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:francois-xavier-briol-dblpbhdxejic,Francois-Xavier Briol,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:lester-mackey-dblpafxcjgb,Lester Mackey,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:louis-chen-dblpchhxfeie,Louis Chen,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:paul-valiant-dblpicxcebh,Paul Valiant,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:qiang-liu-dblpgbxdcdeyb,Qiang Liu,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ruiyi-zhang,Ruiyi Zhang,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:yingzhen-li-dblpbbhxjcda,Yingzhen Li,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

@@ -1,0 +1,78 @@
+# Game-Theoretic Learning 2026, held with ICML 2026
+# source: https://icml.cc/virtual/2026/workshop/54068 (read 2026-12-23)
+When Agents Lie: Premeditation, Persistence, and Exploitation in Repeated Games | Jerick Shi {Jerick Shi Dblpecdxhahj}; Terry Zhang {Terry Zhang Dblpedfxaagb}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}; Zhijing Jin {Zhijing Jin Dblpccjxecghyb}
+Towards Learning Representations of Policies in Two-Player Zero-Sum Games -- Wang et al | Arjun Prakash {Arjun Prakash Dblpcgdxhida}; Kevin Yang
+Markov Chain from Human Feedback | Takuya Koriyama {Takuya Koriyama Dblpdjdxcfjj}; Tengyuan Liang {Tengyuan Liang Dblpbdfxgaaa}
+Position: Alignment Needs Rule-Class Routing Before Preference Learning | Zezheng Lin {Zezheng Lin Dblpedaxfcei}; Jinhao Gan {Jinhao Gan Dblpceexhbcb}
+EngineLab: Evaluating Strategic Generalization Under Rule Shifts | Tianyi Gu; Lucas Yuan {Lucas Yuan Dblpeejxgcgf}
+EMAgnet: Parameter-Space EMA Regularization for Policy Gradient Self-Play in Large Games | Tristan Maidment {Tristan Maidment Dblpcijxabgh}; JB Lanier {JB Lanier Dblpdfdxahjd}; Chase McDonald {Chase McDonald Dblpdfcxehhg}; Nathan K Tsang {Nathan K Tsang Dblpcegxjaha}; Eugene Vinitsky {Eugene Vinitsky Dblpcahxhhhc}; Roy Fox {Roy Fox Dblpdcxhaah}; Albert Wang {Albert Wang Dblpdixfiayf}; Wesley N Kerr {Wesley N Kerr Dblpcaxcigi}
+Beyond Task Success: Evaluating Cooperation in LLM-Based Multi Agent Systems | Ashish Raj Shekhar {Ashish Raj Shekhar Dblpecgxjfgd}; Saniya Mulla {Saniya Mulla Dblpedfxcgif}; Upasana Biswas {Upasana Biswas Dblpdehxhhjg}; Priyanuj Bordoloi {Priyanuj Bordoloi Dblpechxbbee}; Vivek Gupta {Vivek Gupta Dblphbxfddcyb}
+Optimism as a Vulnerability: Deceptive Stackelberg Control of UCB Bandit Followers | Şuayp Talha Kocabay {Şuayp Talha Kocabay Dblpecaxgcfe}; Kerem Yalçın {Kerem Yalçın Dblpeeaxedjc}; Talha Rüzgar Akkuş {Talha Rüzgar Akkuş Dblpdjhxdgfb}
+Signaling in Data Markets via Free Samples | Nivasini Ananthakrishnan {Nivasini Ananthakrishnan Dblpcghxgegd}; Alireza Fallah {Alireza Fallah Dblpbicxcfccyb}; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}
+Zero Shot Coordination for Sparse Reward Tasks with Diverse Reward Shapings | Keenan Powell {Keenan Powell Dblpeacxfded}; Peihong Yu {Peihong Yu Dblpcabxieeg}; Pratap Tokekar {Pratap Tokekar Dblpbexidgh}
+The Symmetry Trap: Parametric Equilibria and the Welfare Cost of Architectural Monoculture | Siddharth Karuturi; Kaustubh Bukkapatnam; Soham Batra; Mithil Shah {Mithil Shah Dblpdgbxdhci}; Tanush A Shastry; Akshath Sharma; Laksh Patel {Laksh Patel Dblpebaxegfe}; Aarav Lala {Aarav Lala Dblpeafxifae}; Andrew Bae {Andrew Bae Dblpddjxgiha}
+Strategic Testing in Games | Angelos Korakitis {Angelos Korakitis Dblpeejxjeac}; Christos Tzamos {Christos Tzamos Dblphjxiibj}
+Dynamics of Adversarial Attacks on Large Language Model-Based Search Engines | Xiyang Hu {Xiyang Hu Dblpcdjxiheb}
+First-Order Efficiency for Probabilistic Value Estimation via A Statistical Viewpoint | Ziqi Liu {Ziqi Liu Dblpbcbxajfg}; Kiljae Lee {Kiljae Lee Dblpcaaxbgcf}; Yuan Zhang {Yuan Zhang Dblpeixcbgi}; Weijing Tang {Weijing Tang Dblpcahxiiff}
+Self-Play Reinforcement Learning under Imperfect Information in Big 2 | Aalok Patwa {Aalok Patwa Dblpedixbaci}
+Opponent Modeling and Value of Information in Deep Reinforcement Learning for the Iterated Prisoner’s Dilemma | Oleksii Ignatenko {Oleksii Ignatenko Dblpbfhxjiad}; Nazarii Tkach {Nazarii Tkach Dblpdfdxfgab}
+PALS: Preference-guided Active Automata Learning for Symbolic Reinforcement Learning in Games | William P Fishell; Sam Kouteili; Mark P Santolucito; Christian Scaff {Christian Scaff Dblpedcxaccb}
+Non-Linear Strategic Classification Made Practical | Jack Geary {Jack Geary Dblpchaxbjhe}; Henry Gouk {Henry Gouk Dblpbhcxajed}
+Do Prompted Strategic Personas Influence Decision Making in Large Language Models? A Chess-Based Experimental Study | AADIT SHAH {AADIT SHAH Dblpeabxgbgh}; Yash Sinha {Yash Sinha Dblpbiaxcjfe}
+Equilibrium Selection in Multi-Agent Policy Gradients via Opponent-Aware Basin Entry | Yevhen Shcherbinin {Yevhen Shcherbinin Dblpedhxibja}; Arina Redina {Arina Redina Dblpedhxhdfd}; Maxim Kalpin {Maxim Kalpin Dblpedhxhdjc}; Vlad Kochetov {Vlad Kochetov Dblpedhxgfah}
+Designing Training Objectives for Iterative Reasoning Agents: Dense Supervision as an Adaptive Mechanism | Bryan Truong; Hoyeon Chang {Hoyeon Chang Dblpddaxejaj}; Alexander Rubinstein {Alexander Rubinstein Dblpbcjxbdgiyc}; Seong Joon Oh {Seong Joon Oh Dblpbgixiidf}
+Nash Bargaining for Gate-Free Mixture-of-Experts | Abien Fred Agarap {Abien Fred Agarap Dblpcagxhdaa}; Inigo M Benavides; Sara A Venturina
+COMRAD: A Benchmark for Embodied Cooperative Multi-Agent Reinforcement Learning | Khoi Nguyen; Dimitar Z Zhekov; Tristan Tomilin {Tristan Tomilin Dblpddaxbjgb}
+In-Context Credit Assignment via the Core | Keegan Harris {Keegan Harris Dblpcjexfaee}; Siddharth Prasad {Siddharth Prasad Dblpcchxchih}; Asher Trockman {Asher Trockman Dblpccbxbfeb}
+Learning to Diffuse: Mechanism Design in Social Networks with Information Propagation Costs | Sebastiano Messina {Sebastiano Messina Dblpdfaxjjcj}; Tatjana Chavdarova {Tatjana Chavdarova Dblpbgaxgadi}
+MafiaPersona: A Multi-Agent Adversarial Benchmark for Evaluating Persona Persistence in Large Language Models | Ojaswi Prakash; Dhruv Kumar {Dhruv Kumar Dblpbfjxjebjyb}; Murari Mandal {Murari Mandal Dblpbhfxigci}; Mohan Kankanhalli {Mohan Kankanhalli Dblpajxdgbd}; Yash Sinha {Yash Sinha Dblpbiaxcjfe}
+Attention as Natural Gradient: In-Context Mirror Descent for Opponent Modelling | Alexander Chernyavskiy {Alexander Chernyavskiy Dblpchexcefa}; Natalia Gusarova; Aleksandra Vatian {Aleksandra Vatian Dblpcfixgaib}
+Incentive design in sequential statistical protocols | Drew T Nguyen {Drew T Nguyen Dblpdhcxhhai}; Alireza Fallah {Alireza Fallah Dblpbicxcfccyb}; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}
+Neural Algorithmic Reasoning for Nash Equilibrium | Mateusz Korytkowski; Dobrik Georgiev {Dobrik Georgiev Dblpcggxbege}; Davide Buffelli {Davide Buffelli Dblpcghxbgfb}; Pietro Lió {Pietro Lió Dblplxpietrolio}
+AlphaZero in Sparsely Rewarded Games: Limits and Auxiliary Supervision | Brent Kong {Brent Kong Dblpeecxhabb}; Tejas Ram {Tejas Ram Dblpeecxhajb}; Tony YU {Tony YU Dblpeecxiijf}
+Poker Arena: Multi-Axis Profiling of Strategic Reasoning and Memory in LLMs | Pratham Singla {Pratham Singla Dblpdjaxadci}; Shivank Garg {Shivank Garg Dblpdfixgdjd}; VIHAN SINGH {VIHAN SINGH Dblpedjxjdci}
+AgentSociety: Incentivizing Agentic Social Intelligence | Aditya Kesari {Aditya Kesari Dblpeahxjaii}; Krishna Reddy Kesari {Krishna Reddy Kesari Dblpcgexbjhf}
+Bayesian Persuasion with a Risk-Conscious Receiver | Yujing Chen {Yujing Chen Dblpbjaxhjdf}
+Superhuman AI for Generals.io Using Self-Play Reinforcement Learning | Matej Straka {Matej Straka Dblpdgexeiha}; Martin Schmid {Martin Schmid Dblpjgxdgfeyd}
+Parametric Open Source Games | Aleksandar Todorov {Aleksandar Todorov Dblpegxfbda}; Jesse t Napel {Jesse t Napel Dblpeeaxdjaf}; Alexander Müller {Alexander Müller Dblpjhxichj}
+GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory | Pepijn Cobben {Pepijn Cobben Dblpedaxgggh}; Xuanqiang A Huang {Xuanqiang A Huang Dblpedaxggab}; Thao Pham {Thao Pham Dblpfbxddjh}; Isabel Dahlgren {Isabel Dahlgren Dblpedaxgiee}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Terry Zhang {Terry Zhang Dblpedfxaagb}; Zhijing Jin {Zhijing Jin Dblpccjxecghyb}
+Seeing Through Distractions: Stable Attribution via the Core | Sai Ganesh Nagarajan {Sai Ganesh Nagarajan Dblpbhbxgjbg}; Toshinori Yamauchi {Toshinori Yamauchi Dblpddjxbjej}; Hiroshi Kera {Hiroshi Kera Dblpbjaxcghb}
+A Causal Approach to Game Theory | Aurghya Maiti {Aurghya Maiti Dblpcffxfaae}; Prateek Jain {Prateek Jain Dblpdcxegf}; Elias Bareinboim {Elias Bareinboim Dblpifxjaaf}
+No-Regret Learning in Bayesian Stackelberg Games with Unknown Follower Types | Matteo Bollini {Matteo Bollini Dblpdhhxjdjh}; Francesco Bacchiocchi {Francesco Bacchiocchi Dblpdbcxehje}; Samuel Coutts {Samuel Coutts Dblpecjxabjh}; Matteo Castiglioni {Matteo Castiglioni Dblpccfxhhca}; Alberto Marchesi {Alberto Marchesi Dblpcaexbhbiyb}
+Learned Coordination Conventions in Cooperative MARL: Measuring the Translation Gap Between Theory-Informed Roles and Learned Routing | Yoosung Hong {Yoosung Hong Dblpdgfxecce}
+PoolBench:Benchmarking Large Language Models on Continuous Physical Action Selection in Eight-Ball Pool | Prapti Patra; Dhruv Kumar {Dhruv Kumar Dblpbfjxjebjyb}
+Power and Limitations of Aggregation in Compound AI Systems | Nivasini Ananthakrishnan {Nivasini Ananthakrishnan Dblpcghxgegd}; Meena Jagadeesan {Meena Jagadeesan Dblpcafxceah}
+The Cost of Blind Confidence: Opponent Modeling under Imperfect Information | Andrea Menta {Andrea Menta Dblpdhcxiaad}; Francesca Maifredi; Matteo Papini {Matteo Papini Dblpcajxeijh}
+Multi-Agent Reinforcement Learning of Karma Bidding Strategies | Kevin Riehl {Kevin Riehl Dblpcggxhhea}; Anastasia Psarou {Anastasia Psarou Dblpdihxjgha}; Robert Müller {Robert Müller Dblpiexcgdg}; Fan Wu; Patrick Langer {Patrick Langer Dblpdbdxgaaj}; Robert Jakob {Robert Jakob Dblpbdbxghbg}; Gabor Hollbeck {Gabor Hollbeck Dblpdjfxgdej}; Anastasios Kouvelas {Anastasios Kouvelas Dblpdhxiegc}; Rafal Kucharski {Rafal Kucharski Dblpbghxdhhj}; Michail Makridis {Michail Makridis Dblpbixfeii}
+Adversarial Training with Large Step Sizes: Implicit Bias and Evolution of Sharpness | Yi Feng {Yi Feng Dblpdjxghfi}; Andrea Paudice {Andrea Paudice Dblpbfgxccid}; Stratis Skoulakis {Stratis Skoulakis Dblpbidxajhj}
+Failure Modes in AI Retraining Dynamics | Kiarash Banihashem {Kiarash Banihashem Dblpcifxfagb}; Natalie Collina {Natalie Collina Dblpcgjxfabg}; Alex Slivkins {Alex Slivkins Dblpjbxeabe}
+The computational complexity of computing refunds | Stelios Drakontaeidis; Christos Tzamos {Christos Tzamos Dblphjxiibj}
+Preference-Based Distributed Welfare Maximization: A Game-Theoretic Approach | Antoine Bergerault {Antoine Bergerault Dblpedaxjiea}; Anna M Maddux {Anna M Maddux Dblpdbdxcfii}; Andreas Schlaginhaufen {Andreas Schlaginhaufen Dblpdaexifgi}; Maryam Kamgarpour {Maryam Kamgarpour Dblpdexhbdi}
+Fair Robust Strategic Classification under Decision-Dependent Cost Uncertainty | Sura Alhanouti {Sura Alhanouti Dblpdjixidjg}; Guzin Bayraksan {Guzin Bayraksan Dblpdgxfdga}; Parinaz Naghizadeh {Parinaz Naghizadeh Dblpbccxgadb}
+Towards Learning Representations of Policies in Two-Player Zero-Sum Games | Kevin A. Wang {Kevin A. Wang Dblpdbfxaibc}; Kevin Yang; Arjun Prakash {Arjun Prakash Dblpcgdxhida}; Amy Greenwald {Amy Greenwald Dblpgxamyrgreenwald}
+Scaling Laws for Strategic Interactions | Joie Zhang {Joie Zhang Dblpdjhxdjhg}; Danqi Chen {Danqi Chen Dblpihxhjej}; Peter Henderson {Peter Henderson Dblphxpeterhendersonc}; Lewis Hammond {Lewis Hammond Dblpccixggeh}
+Learning to Mediate Equilibrium Selection in LLM Games | Miao Liu {Miao Liu Dblpgaxgdeiyb}; Matthew Riemer {Matthew Riemer Dblpbggxbejj}; Maria Chang; Murray Campbell {Murray Campbell Dblphcxdddj}; Djallel Bouneffouf {Djallel Bouneffouf Dblpefxbbceayb}
+Learning Bidding Strategies for Karma Economies in Realistic Traffic Settings with Multi-Agent Reinforcement Learning | Anastasia Psarou {Anastasia Psarou Dblpdihxjgha}; Kevin Riehl {Kevin Riehl Dblpcggxhhea}; Matej Jusup {Matej Jusup Dblpddjxihfi}; Anastasios Kouvelas {Anastasios Kouvelas Dblpdhxiegc}; Michail Makridis {Michail Makridis Dblpbixfeii}; Rafal Kucharski {Rafal Kucharski Dblpbghxdhhj}
+LERA: LLM-Enhanced RAG for Ad Auction in Generative Chatbots | Haoran Sun {Haoran Sun Dblpbdixcaff}; Xinrui Song {Xinrui Song Dblpcjhxeaeb}; Xinyu Zhang {Xinyu Zhang Dblpfixeficybh}; Zhaohua Chen {Zhaohua Chen Dblpbcbxhdcfyb}; Xu Chu {Xu Chu Dblpbdbxehgh}; Zhilin Zhang {Zhilin Zhang Dblpjfxbicayd}; Chuan Yu {Chuan Yu Dblpfaxhjayc}; Jian Xu {Jian Xu Dblphdxbbejybf}; Bo Zheng {Bo Zheng Dblpddxbgbayh}; Xiaotie Deng {Xiaotie Deng Dblpdxxiaotiedeng}
+@session Talks and panels |
+@invited Incentivizing Quality AI with Statistical and Adaptive Contracts | Inbal Talgam-Cohen {Inbal Talgam-Cohen Dblpahxidbj}
+@invited Learning in Strategic Queuing Systems -- Éva Tardos | Eva Tardos
+@invited New Results on Real-Time Reasoning in Imperfect-Information Games | Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}
+@invited Learning and Steering Strategic Agents at Scale | Niao He {Niao He Dblpbccxdabe}
+@invited Generative Adversarial Harnesses | Kangwook Lee {Kangwook Lee Dblpiixjicgyb}
+@invited Last-Iterate Convergence of Optimistic Multiplicative Weight Update | Francesco Orabona {Francesco Orabona Dblpiaxdhja}
+@talk Failure Modes in AI Retraining Dynamics -- Banihashem et al | Natalie Collina {Natalie Collina Dblpcgjxfabg}
+@talk Kantian Equilibrium in the Age of Multi-Agent Systems -- Samoylenko | Ivan Samoylenko {Ivan Samoylenko Dblpddexcaia}
+@talk The Price of Over-Delegation: Stackelberg Liability Design for Agentic AI Handoffs | Tomoya Hoshino {Tomoya Hoshino Dblpbefxcebj}
+@talk A Minimal Decision Capacity Threshold Prevents Catastrophic Exploitation in Self-Play RL | Arahan Kujur {Arahan Kujur Dblpedhxhegb}
+@talk Mechanism Design for Multi-Agent Alpha Discovery: Optimizing Agent Distribution in Heterogeneous LLM Markets | Ajitabh Kumar {Ajitabh Kumar Dblpihxfhhc}
+@talk Kantian Equilibrium in the Age of Multi-Agent Systems | Ivan Samoylenko {Ivan Samoylenko Dblpddexcaia}
+@talk Beyond Scalar Rewards: Dense Feedback for LLM Policy Synthesis in Sequential Social Dilemmas | Victor Gallego {Victor Gallego Dblpcchxchjh}
+@talk Talk | Zhaohui Wang {Zhaohui Wang Dblpccxgchc}
+@talk The Clone Game: Strategic Ecology for Monoculture-Resistant AI Agents | Muhammet A Yagiz
+@talk Bridging Game Theory and Transformer Routing: Mean Field Equilibria for Mixture of Experts | Nevroz Sen {Nevroz Sen Dblpigxjdgh}
+@talk Stackelberg Mean-Field Games for Adaptive Cancer Therapy | Arash Mehrjou {Arash Mehrjou Dblpbhexbcjf}
+@talk Sequential Minimax Games as Stacked Martingale Optimal Transport | Ethan Chen {Ethan Chen Dblpjfxbagjf}
+@talk Bellman-Local Lyapunov Barriers for Exact Stationary Nash Learning in Discounted Perfect-Information Stochastic Games | Manoj Saravanan {Manoj Saravanan Dblpecfxcbgh}
+@session Organizers |
+@talk Organizing committee | Nicolò Cesa-Bianchi {Nicolò Cesa-Bianchi Dblpcxnicolocesabianchi} [organizer]; Tatjana Chavdarova {Tatjana Chavdarova Dblpbgaxgadi} [organizer]; Michael Jordan {Michael Jordan Dblpjxmichaelijordan} [organizer]; Celestine Mendler-Dünner {Celestine Mendler-Dünner Dblpbhgxffbb} [organizer]; Rene Vidal {Rene Vidal Dblpvxrenevidal} [organizer]; Emmanouil-Vasileios Vlatakis-Gkaragkounis {Emmanouil-Vasileios Vlatakis-Gkaragkounis Dblpcfbxidhc} [organizer]

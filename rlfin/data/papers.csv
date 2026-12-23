@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Analyzing the Security of Machine Learning for Algorithmic Trading,Avi Schwarzschild; Micah Goldblum; Tom Goldstein,,,rlfin2021.txt
+1,2021,paper,Leveraging Reinforcement Learning to build a Recommendation System for Incognito mode Users,Kishor Datta Gupta; Nafiz Sadman,,,rlfin2021.txt
+1,2021,paper,Dynamic Customer Embedding for Financial Service Applications,Samuel Sharpe; Qianyu Cheng; Dwipam Katariya; Karthik Rajasethupathy,,,rlfin2021.txt
+1,2021,paper,Interpretable Embeddings of Customer Journeys,Simran Lamba; Vamsi Potluru; Prashant Reddy; Manuela Veloso,,,rlfin2021.txt
+1,2021,paper,How Robust are Limit Order Book Representations under Data Perturbation?,Yufei Wu; Mahmoud Mahfouz; Daniele Magazzeni; Manuela Veloso,,,rlfin2021.txt
+1,2021,session,Talks and panels,,,,rlfin2021.txt
+1,2021,invited,"Geometric Deep Learning: Grids, Graphs, Groups, Gauges",Michael Bronstein,Talks and panels,,rlfin2021.txt
+1,2021,invited,Addressing Model Bias and Uncertainty via Evidential Deep Learning,Daniela Rus,Talks and panels,,rlfin2021.txt
+1,2021,invited,Beyond Homophily in Graph Neural Networks,Danai Koutra,Talks and panels,,rlfin2021.txt
+1,2021,invited,Mitigating Algorithmic Discrimination in Machine Learning,Golnoosh Farnadi,Talks and panels,,rlfin2021.txt
+1,2021,invited,"Applications of normalizing flows: semi-supervised learning, anomaly detection, and continual learning",Polina Kirichenko,Talks and panels,,rlfin2021.txt
+1,2021,invited,Towards Understanding Foundations of Robust Learning,Soheil Feizi,Talks and panels,,rlfin2021.txt
+1,2021,invited,Rethinking Product Embedding for E-commerce Machine Learning: the Application and Theoretical Perspectives,Da Xu,Talks and panels,,rlfin2021.txt
+1,2021,invited,Deep Learning on Graphs for Natural Language Processing,Lingfei Wu,Talks and panels,,rlfin2021.txt
+1,2021,session,Organizers,,,,rlfin2021.txt
+1,2021,talk,Organizing committee,Senthil Kumar (organizer); Sameena Shah (organizer); Joan Bruna (organizer); Tom Goldstein (organizer); Erik Mueller (organizer); Oleg Rokhlenko (organizer); Hongxia Yang (organizer); Jianpeng Xu (organizer); Oluwatobi O Olabiyi (organizer); Charese Smiley (organizer); C. Bayan Bruss (organizer); Saurabh H Nagrecha (organizer); Svitlana Vyetrenko (organizer),Organizers,,rlfin2021.txt

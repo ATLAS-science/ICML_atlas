@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexis-roger-dblpddbxdeig, dblp: "331/3486"}
+  - {id: name:ameya-pandurang-prabhu-dblpbibxefbc, dblp: "181/4512"}
+  - {id: name:andrei-mircea-dblpciaxjddd, dblp: "280/9333"}
+  - {id: name:anri-gu-dblpdjaxadbg, dblp: "390/0316"}
+  - {id: name:arvindh-arun-dblpdccxgifb, dblp: "322/6851"}
+  - {id: name:atin-aboutorabi-dblpeddxdhdf, dblp: "433/3735"}
+  - {id: name:carl-doersch-dblpbcxigfe, dblp: "12/8654"}
+  - {id: name:gaetan-de-rassenfosse-dblpbeexhdce, dblp: "144/7324"}
+  - {id: name:gwen-legate-dblpdeexfecc, dblp: "344/5422"}
+  - {id: name:irina-rish-dblprxirinarish, dblp: "r/IrinaRish"}
+  - {id: name:jacob-c-walker-dblpcjfxfbjh, dblp: "295/5197"}
+  - {id: name:jibang-wu-dblpcfixaeib, dblp: "258/0481"}
+  - {id: name:jitendra-malik-dblpfixcjee, dblp: "58/2944"}
+  - {id: name:joao-carreira-dblpgbxfgcbyb, dblp: "61/5621-1"}
+  - {id: name:jonas-geiping-dblpbjaxhccj, dblp: "190/7229"}
+  - {id: name:kevin-murphy-dblpidxig, dblp: "83/86"}
+  - {id: name:maksym-andriushchenko-dblpcaaxiigf, dblp: "200/8865"}
+  - {id: name:moritz-hardt-dblpcgxegid, dblp: "26/4683"}
+  - {id: name:neerja-thakkar-dblpcebxdbbg, dblp: "241/3116"}
+  - {id: name:nicolas-flammarion-dblpbgexhebh, dblp: "164/7417"}
+  - {id: name:nikhil-chandak-dblpdbjxjjga, dblp: "319/9960"}
+  - {id: name:prateek-humane-dblpcicxdhfa, dblp: "282/3750"}
+  - {id: name:shashwat-goel-dblpdaaxiddd, dblp: "300/8333"}
+  - {id: name:shiry-ginosar-dblpjaxfgii, dblp: "90/5688"}
+  - {id: name:steffen-staab-dblpsxsteffenstaab, dblp: "s/SteffenStaab"}
+  - {id: name:vasilii-feofanov-dblpcefxddgb, dblp: "245/3361"}
+  - {id: name:zhenghan-tai-dblpeafxfbeb, dblp: "405/5141"}

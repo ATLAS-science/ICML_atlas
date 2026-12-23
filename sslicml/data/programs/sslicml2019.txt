@@ -1,0 +1,16 @@
+# Self-Supervised Learning 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3527 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Learning Latent Plans from Play | Corey Lynch {Corey Lynch Dblpbffxdbeb}; Mohi Khansari {Mohi Khansari Dblpcafxcfcd}; Ted Xiao {Ted Xiao Dblpbjixafji}; Vikash Kumar {Vikash Kumar Dblpicxhehf}; Jonathan Tompson {Jonathan Tompson Dblpbdjxahgj}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Pierre Sermanet {Pierre Sermanet Dblpcixgefh}
+Using Self-Supervised Learning Can Improve Model Robustness and Uncertainty | Dan Hendrycks {Dan Hendrycks Dblpbicxcfae}; Mantas Mazeika {Mantas Mazeika Dblpcbfxeeeh}; Saurav Kadavath {Saurav Kadavath Dblpcedxhagh}; Dawn Song {Dawn Song Dblpsxdxsong}
+Revisiting Self-Supervised Visual Representation Learning | Alexander Kolesnikov {Alexander Kolesnikov Dblpbdhxgjgdyd}; Xiaohua Zhai {Xiaohua Zhai Dblpggxgdg}; Lucas Beyer {Lucas Beyer Dblpbcgxehca}
+Data-Efficient Image Recognition with Contrastive Predictive Coding | Olivier J. Hénaff {Olivier J. Hénaff Dblpbfgxaadf}; Aravind Srinivas {Aravind Srinivas Dblpcbixfbfh}; Jeffrey De Fauw {Jeffrey De Fauw Dblpbhgxfded}; Ali Razavi {Ali Razavi Dblpbcxeeb}; Carl Doersch {Carl Doersch Dblpbcxigfe}; S. M. Ali Eslami {S. M. Ali Eslami Dblpbbhxeieh}; Aäron van den Oord {Aaron van den Oord Dblpbbixdcaf}
+@session Talks and panels |
+@talk Talk | Jacob Devlin {Jacob Devlin Dblpbbgxafhf}
+@talk Talk | Alison Gopnik {Alison Gopnik Dblpejxcaii}
+@talk Talk | Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+@talk Talk | Yann Lecun {Yann Lecun Dblplxyannlecun}
+@talk Talk | Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+@talk Talk | Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}
+@session Organizers |
+@talk Organizing committee | Aaron van den Oord {Aaron van den Oord Dblpbbixdcaf} [organizer]; Yusuf Aytar {Yusuf Aytar Dblpebxffhh} [organizer]; Carl Doersch {Carl Doersch Dblpbcxigfe} [organizer]; Carl Vondrick {Carl Vondrick Dblpcgxigba} [organizer]; Alec Radford {Alec Radford Dblpbhcxbbfe} [organizer]; Pierre Sermanet {Pierre Sermanet Dblpcixgefh} [organizer]; Amir Zamir {Amir Zamir Dblphgxigba} [organizer]; Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel} [organizer]

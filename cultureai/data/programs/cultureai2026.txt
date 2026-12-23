@@ -1,0 +1,74 @@
+# Culture x AI 2026, held with ICML 2026
+# source: https://icml.cc/virtual/2026/workshop/54085 (read 2026-12-23)
+Evaluating AI as a Cultural Technology | Cody Kommers {Cody Kommers Dblpbffxjjac}; Drew Hemment {Drew Hemment Dblpfexjghe}
+Spoiler Alert: Narrative Forecasting as a Metric for Tension in LLM Storytelling | Peiqi Sui {Peiqi Sui Dblpdfbxfidf}; Yutong Zhu {Yutong Zhu Dblpbiexfeea}; Tianyi Cheng {Tianyi Cheng Dblpcfcxbifj}; Peter West {Peter West Dblpbhjxefih}; Richard J So {Richard J So Dblpbghxdhih}; Hoyt Long {Hoyt Long Dblpeaixihah}; Ari Holtzman {Ari Holtzman Dblpcafxjacj}
+Does Persona Make LLM a K-pop Fan? A Pilot Study of LLM-Based Online Concert Audience Agents | Kirak Kim {Kirak Kim Dblpaexgceb}; Hyojin Kim; Yejin Son {Yejin Son Dblpdfjxahfd}; Sungyoung Kim {Sungyoung Kim Dblpaaxbeea}; Kyung Myun Lee {Kyung Myun Lee Dblpdhexdgbe}
+Where Models Concentrate and Humans Spread: Toward Cultural Reach in Generative AI | Zini Yang {Zini Yang Dblpeeexjfbg}; Richard J So {Richard J So Dblpbghxdhih}; Emily Wenger {Emily Wenger Dblpcfjxbfbi}
+Reading Models’ Self-Defense: Narratology as Legibility Instrument for Cultural AI Evaluation | Seohyon Jung {Seohyon Jung Dblpdjexfcdc}; Songeun Chae {Songeun Chae Dblpebjxfdbj}; Donghoon Jung {Donghoon Jung Dblpebdxbhih}; Jiwoo Choi {Jiwoo Choi Dblpdedxaabb}
+A Charter for Cultural AI Evaluation: Methodological Principles for Long-Tail, Cross-Cultural Tasks | Federico Pianzola {Federico Pianzola Dblpciaxcggc}; Arianna Graciotti {Arianna Graciotti Dblpdghxfbie}
+IndicDB - Benchmarking Multilingual Text-to-SQL Capabilities in Indian Languages | Aviral Dawar {Aviral Dawar Dblpedfxcghf}; Roshan Karanth {Roshan Karanth Dblpedfxdcgc}; Vikram Goyal {Vikram Goyal Dblphaxgeae}; Dhruv Kumar {Dhruv Kumar Dblpbfjxjebjyb}
+What Could Cézanne Have Painted? Geometric Search for Stylistic Gaps in Embedding Spaces | Fernando Javier Aguilar Canto {Fernando Javier Aguilar Canto Dblpchfxichi}; Hiram Calvo {Hiram Calvo Dblpcgxdgji}; Ricardo Menchaca-Mendez {Ricardo Menchaca-Mendez Dblpbbfxedif}
+What Gets Lost When Memory Becomes Media? Evaluating AI-Generated Oral History Visualization | Kwangsuk Park {Kwangsuk Park Dblpcajxdfha}; jaehyun koo {jaehyun koo Dblpdhfxcidf}; Jiyeon Lee {Jiyeon Lee Dblpfhxfeig}; Anjung Tan {Anjung Tan Dblpeedxccaj}; Hyoungchul park {Hyoungchul park Dblpeedxbdif}
+What If Chinese Were Latinized? A Counterfactual Study of Script, Tokenization, and Language Modeling | Zijie Zheng {Zijie Zheng Dblpbeixeefi}; Ej Zhou {Ej Zhou Dblpeafxdjac}
+Korean Culture into LLM Alignment: From Refusal to Cultural Coherence | MIN JAE JUNG {MIN JAE JUNG Dblpdehxgfge}; Minwoo Kim {Minwoo Kim Dblpcdxhjia}
+GlotOCR Bench: OCR Models Still Struggle Beyond a Handful of Unicode Scripts | Amir Hossein Kargaran {Amir Hossein Kargaran Dblpcgbxjcei}; Nafiseh Nikeghbal {Nafiseh Nikeghbal Dblpdecxcgec}; Jana Diesner {Jana Diesner Dblpeaxdijc}; François Yvon {François Yvon Dblpafxchab}; Hinrich Schuetze
+Whose Interpretation Counts? Reading Generative AI as an Interpretive Technology Across UK and Indian Households | Varad Vishwarupe {Varad Vishwarupe Dblpedcxiggg}; Marina Jirotka {Marina Jirotka Dblpeaxbgba}; Samruddhi Saoji; Shwetanshu Shekhar; Gururaj Shinde; Ritu Kuklani; Meshari M Alwazae; Haazique Sayyed
+Detecting and Mitigating Bias by Treating Fairness as a Symmetry Operation | Nishit Singh {Nishit Singh Dblpedjxgiij}
+The Language of Bargaining: Linguistic Effects in LLM Negotiations | Stuti Sinha {Stuti Sinha Dblpbeixjfcb}; Himanshu Kumar {Himanshu Kumar Dblphgxiji}; Aryan R Mandapati {Aryan R Mandapati Dblpecgxibec}; Rakshit Sakhuja {Rakshit Sakhuja Dblpecgxiaeg}; Dhruv Kumar {Dhruv Kumar Dblpbfjxjebjyb}
+LLMs Exhibit Significantly Lower Uncertainty in Creative Writing Than Professional Writers | Peiqi Sui {Peiqi Sui Dblpdfbxfidf}
+AI as Cultural Mediation: Agentic Sanskrit–English Translation with Linguistic Grounding | Jintao Ma {Jintao Ma Dblpiaxhedh}; Junwen SHEN {Junwen SHEN Dblpbiixeffi}; Xinyue WANG {Xinyue WANG Dblpcjxfach}; Leqi LIU {Leqi LIU Dblpbhexadge}; Dengkui Hou; lingxiang hu {lingxiang hu Dblpdcdxejjf}; nicolas turenne {nicolas turenne Dblpdixbfia}; Dun Li {Dun Li Dblpjdxhhhd}
+Fine-Tuning as Repair? Care Ethics and Situated Knowledges in LLM Alignment Cultures | Lara Dal Molin {Lara Dal Molin Dblpcjfxgebb}; Jacqueline Rowe {Jacqueline Rowe Dblpeafxcedb}
+Cultural Fermentation: on Craft, Ecology, Listening, and Safety | Lu Yao {Lu Yao Dblpbcxhcjj}; Luisa Ji
+PAUSE: Editable Strategy Artifacts for Long-Form Cultural Story Adaptation | Taaha Kazi {Taaha Kazi Dblpdjdxcgga}; Vasu Sharma {Vasu Sharma Dblpbgfxahgc}; Mohammad Saifullah {Mohammad Saifullah Dblpeaxhege}; Abdur Rahman {Abdur Rahman Dblpejxbdbf}
+NarrativeWorldBench: A Frontier-Saturated Benchmark and a Latent World Model for Long-Horizon Co-Creative Audio Drama | Logan Mann {Logan Mann Dblpeccxheeb}; Abdur Rahman {Abdur Rahman Dblpejxbdbf}; Mohammad Saifullah {Mohammad Saifullah Dblpeaxhege}; Taaha Kazi {Taaha Kazi Dblpdjdxcgga}; Vasu Sharma {Vasu Sharma Dblpbgfxahgc}
+KG-FairDiff: Knowledge Graph-Guided Prompt Refinement for Demographically Fair Text-to-Image Generation | Farbod Davoodi {Farbod Davoodi Dblpecexicij}; seyedreza tavakoli; Pooriya Safaei {Pooriya Safaei Dblpeeexiccf}; Sana Harighi {Sana Harighi Dblpedjxfjff}; Parsa Gholami {Parsa Gholami Dblpedjxhahg}; Amirali Amini {Amirali Amini Dblpeajxjagc}; Kimia Vanaei {Kimia Vanaei Dblpedjxfgeh}; Emad Firoozi {Emad Firoozi Dblpedjxffig}; Parham Abed Azad {Parham Abed Azad Dblpeeexhbga}; Babak Khalaj {Babak Khalaj Dblpedjxgjee}; Siavash Ahmadi {Siavash Ahmadi Dblpbdexhggc}; Amir Payberah; Mohammad H Rohban {Mohammad H Rohban Dblpedxibai}; Mehdi Noroozi {Mehdi Noroozi Dblpbhhxjade}; Soheil Kolouri {Soheil Kolouri Dblpbedxjgdh}; Ali Diba {Ali Diba Dblpbdfxejcf}
+AI-Assisted Video Montage as Coordination: Design Guidelines for Platforms of Interactive Agent-based Multimodal Synthesis | Luís Arandas {Luís Arandas Dblpdfhxeiij}; Mick Grierson {Mick Grierson Dblphfxjfjj}
+Environmental Slow AI: Design Principles for Generative Systems | Vanessa Utz {Vanessa Utz Dblpcehxjjjg}
+Talk | Ying Tang {Ying Tang Dblpcdexhjag}; Argya Hanisi; Tia D Setiani; Irfani A Salsabila; Inria A Zahra
+Injecting Knowledge from Social Science Journals to Improve Indonesian Cultural Understanding by LLMs | Adimulya Kartiyasa {Adimulya Kartiyasa Dblpechxbagc}; Bao Gia Cao {Bao Gia Cao Dblpecgxjcgh}; Albert Boyang Li {Albert Boyang Li Dblphaxbcbb}
+Interpretive Anchoring for Culturally Situated LLM Evaluation | Cheng Wu; Vishal Anand; Jaya Krishna Mandivarapu {Jaya Krishna Mandivarapu Dblpcaexfdad}; Xiya Liu {Xiya Liu Dblpbiixhigd}; Rui Zhuang {Rui Zhuang Dblpbeixbcjh}
+Repertoires, Not Scores: Instability as Signal in Cultural Evaluation of LLMs | Suchir Salhan {Suchir Salhan Dblpdjbxgjdh}; Filip Trhlík {Filip Trhlík Dblpddgxbhji}; Diana Galvan-Sosa {Diana Galvan-Sosa Dblpcefxigga}; Paula Buttery {Paula Buttery Dblpefxibfg}
+SEA-MU: Cultural Meme Understanding Benchmark for Southeast Asia | Bao Gia Cao {Bao Gia Cao Dblpecgxjcgh}; Adimulya Kartiyasa {Adimulya Kartiyasa Dblpechxbagc}; Ponpavi Sangsuradej; Albert Boyang Li {Albert Boyang Li Dblphaxbcbb}
+AI is (not) the new..”: A Diagnostic Analogy Framework for Generative AI’s Cultural Impacts | Rida Qadri {Rida Qadri Dblpcfhxhijf}; Vinodkumar Prabhakaran {Vinodkumar Prabhakaran Dblpgexjcib}; Remi Denton {Remi Denton Dblpbbhxecce}
+Culturally-Adapted Red-Teaming Across East and Southeast Asian Contexts: A Methodological and Comparative Analysis | Hyeji Choi {Hyeji Choi Dblpecfxieej}; YongTaek Lim {YongTaek Lim Dblpcfxegdg}; Minwoo Kim {Minwoo Kim Dblpcdxhjia}
+Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data | Jessica Dai {Jessica Dai Dblpchixdddd}; Sean Garcia {Sean Garcia Dblpedjxhacj}; Emma Pierson {Emma Pierson Dblpbfjxafhc}; Benjamin Recht {Benjamin Recht Dblprxbenrecht}; Nika Haghtalab {Nika Haghtalab Dblpbejxbcgf}
+Stress-Testing Emotional Support Models: Moving from Homogeneous to Diverse Help Seekers | Chaewon Heo {Chaewon Heo Dblpecgxjbac}; Cheyon Jin {Cheyon Jin Dblpdhixbcjd}; Yohan Jo {Yohan Jo Dblpeaxiihh}
+Operative Contexts: Belief Revision and Memory in Agentic AI | Emma Cabale {Emma Cabale Dblpdjjxecic}; Selina Guter; Philippe Beraud; Philippe Limantour
+Manga109-v2026: Revisiting Manga109 Annotations for Modern Manga Understanding | Jeonghun Baek {Jeonghun Baek Dblpbgbxibbj}; Atsuyuki Miyai {Atsuyuki Miyai Dblpddbxibeb}; Shota Onohara {Shota Onohara Dblpdjbxdbci}; Hikaru Ikuta {Hikaru Ikuta Dblpbggxagii}; Kiyoharu Aizawa {Kiyoharu Aizawa Dblphbxfecg}
+SAFE: Segment-Aware Filtering and Evaluation for Lyric Content Moderation | Peng Zhang; Jiawen Xie {Jiawen Xie Dblpdfbxfffg}; Zihan Su {Zihan Su Dblpcjgxacci}
+When Perspective Becomes Control: Verifying Role-Conditioned Image Generation | HYUNSUK CHUNG {HYUNSUK CHUNG Dblpbbhxiege}; Caren Han {Caren Han Dblpcexbafgh}; Kyungreem Han {Kyungreem Han Dblpcdaxcddc}; Sang-Wook Yi
+Code-Switching Reveals Anchor Bias in Multilingual Large Language Models | Jeonghyun Park {Jeonghyun Park Dblpdidxibge}; Seunghyun Yoon {Seunghyun Yoon Dblpgixdacayc}; Hwanhee Lee {Hwanhee Lee Dblpcbixfeac}
+Plural Voices: A Cultural Contestability Framework for Evaluating AI-Mediated Service Work | Adrian Mak {Adrian Mak Dblpgbxbbfcc}; Supheakmungkol Sarin {Supheakmungkol Sarin Dblpdbxcbbc}; Edward Tsoi; Wing-Yee Lau; Alejandro Reyes
+Toward a 21st Century Turing Test: Games, Authority, and Interpretive Intelligence in AI | Thomas Gaskin {Thomas Gaskin Dblpddaxcgbi}; Richard J So {Richard J So Dblpbghxdhih}; Milena Tsvetkova {Milena Tsvetkova Dblpjdxjefi}
+A Vision for Cultural Alignment: Opportunities and Safety Imperatives for AI in Mental Health Support | Nirupama Sri Ranga Ratna Kandala; Akshata Moharir {Akshata Moharir Dblpdiexebbi}; Niva Manchanda {Niva Manchanda Dblpebjxfgif}; Samantha Adorno {Samantha Adorno Dblpedbxjjcb}
+Robustness of Cultural Norm Reasoning Under Language and Context Perturbations | Ankita Maity {Ankita Maity Dblpdfbxdfii}; Sajag Swami {Sajag Swami Dblpdebxjjid}; Van Ngo {Van Ngo Dblpbhgxihdj}; Akhil Arora {Akhil Arora Dblpbbixdhbf}; Nikita Moghe {Nikita Moghe Dblpcccxcgba}
+Causal Mechanisms of the Gender Pay Gap | Sarah Razack; Brandon Yee {Brandon Yee Dblpecjxgjdj}; Pairie Koh; Jiayi Fu {Jiayi Fu Dblpbijxefai}
+StylisticBias: A Few Human Visual Cues Drive Most Social Bias in MLLMs | Shaghayegh kolli {Shaghayegh kolli Dblpchcxjjfg}; Timo Cavelius {Timo Cavelius Dblpecaxjhcd}; Nafiseh Nikeghbal {Nafiseh Nikeghbal Dblpdecxcgec}; Samantha Dalal {Samantha Dalal Dblpddgxcefh}; Jana Diesner {Jana Diesner Dblpeaxdijc}
+When East Asia Loses Its Names: Interpreting Neighborhood Effect and Cultural Generalization in Vision-Language Models | Youngsik Yun {Youngsik Yun Dblpdcfxdjac}; Yusang Cho; Jihie Kim {Jihie Kim Dblpaixech}
+CuPS: Measuring Cultural Preference Signatures in LLM/VLM Agents and Their Steering by Profile Memories | Kyeongseon Kim {Kyeongseon Kim Dblpefaxhbcg}; GeonU Kim {GeonU Kim Dblpddbxibeg}; Joohyun Chang {Joohyun Chang Dblpeacxfdha}; Hyeyeon Kim; Tae-Hyun Oh {Tae-Hyun Oh Dblpbbjxbefa}
+Cultural Fidelity in English-to-Hindi Translation: A Preservation–Fluency Frontier for Gender Recoverability | Samyak Savi {Samyak Savi Dblpedixaihb}; Chavi Gupta {Chavi Gupta Dblpbiexhfga}; Shreyas Gantayet {Shreyas Gantayet Dblpedhxjjbj}; Tanay Sodha {Tanay Sodha Dblpedixaiij}; Dhruv Kumar {Dhruv Kumar Dblpbfjxjebjyb}
+@session Talks and panels |
+@invited Panel: "What do we want from AI in the cultural dimension? | Cody Kommers {Cody Kommers Dblpbffxjjac}; Lauren Klein {Lauren Klein Dblpcafxhefc}; Ted Underwood {Ted Underwood Dblpbdfxgabg}; Maria Antoniak {Maria Antoniak Dblpbgcxgjbd}; Joel Z Leibo {Joel Z Leibo Dblpddxbbbah}
+@talk Talk | Lauren Klein {Lauren Klein Dblpcafxhefc}
+@talk Talk | Ted Underwood {Ted Underwood Dblpbdfxgabg}
+@talk Talk | Maria Antoniak {Maria Antoniak Dblpbgcxgjbd}
+@talk Talk | Joel Z Leibo {Joel Z Leibo Dblpddxbbbah}
+@talk Caesar Speaks Again: Bringing Historical Characters to Life using AI-Driven Avatars for Immersive Cultural Heritage in AR | Stephen Uzor {Stephen Uzor Dblpebxjafi}
+@talk Beyond Hallucination: Evaluating Cultural and Institutional Misinterpretation in Public-Facing LLMs | Oleh Bohatov
+@talk Agonistic AI: Advancing Interpretive Pluralism in the Cultural AI Value Space | Tessa Haining
+@talk Mise en Place for Taste: Recipes, Connoisseurship, and Cultural Competence in Generative AI | Jun Li
+@talk Tokenization as Cultural Erasure: How Corpus Composition Shapes the Representation of Aymara Morphology in NLP Systems | BRUNO FERNANDO SILVA PLATA
+@talk The Modular Encyclopedia: LLMs and the Assemblage of Cultural Knowledge | Giulia Taurino {Giulia Taurino Dblpebexfhib}
+@talk What Makes AI a Good Cultural Mediator? Evidence from Literary Paratexts | Mengyuan Zhou {Mengyuan Zhou Dblpccdxjgea}
+@talk Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation | Archana Prasad {Archana Prasad Dblpccxege}
+@talk What Do Historical Language Models Model? | Thierry Poibeau {Thierry Poibeau Dblpajxehae}
+@talk Consensus Is Not Enough: Disagreement-Preserving Evaluation for Cultural AI | Robert Sneiderman
+@talk Towards A New Toolkit for Measuring AI-Enabled Influence Operations | Shannon Yang {Shannon Yang Dblpcejxidhg}
+@talk The Homogenization Problem in LLMs: Towards Meaningful Diversity in AI Safety | Ian Rios-Sialer {Ian Rios-Sialer Dblpecgxicfi}
+@talk Care Is Not a Style Transfer Task: Evaluating Culturally Grounded Clinical AI | Priyanshi Garg {Priyanshi Garg Dblpddbxeaig}
+@talk The Time of the Latent: Evaluating Cultural AI Through Human–AI Creative Trajectories | Manuela Violi
+@talk Talk | Jiahang Luo {Jiahang Luo Dblpdbbxegbb}
+@talk What does a surplus of interpretations consume? | Andrew Buzzell {Andrew Buzzell Dblpchaxcbha}
+@talk Evolution of Cooperation in LLM Societies : A Multi-Lingual Examination | Kriti Mahajan {Kriti Mahajan Dblpcibxifgf}
+@session Organizers |
+@talk Organizing committee | Cody Kommers {Cody Kommers Dblpbffxjjac} [organizer]; Drew Hemment {Drew Hemment Dblpfexjghe} [organizer]; Meredith Martin {Meredith Martin Dblpcccxbabh} [organizer]; Canfer Akbulut {Canfer Akbulut Dblpdhgxbade} [organizer]; Matthew Wilkens {Matthew Wilkens Dblpcccxihec} [organizer]; Adam Sobey {Adam Sobey Dblpeaixjccg} [organizer]

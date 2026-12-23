@@ -1,0 +1,27 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:gauri-joshi-dblpbbjxdihc,Gauri Joshi,,1,0,0,0,0,1,0,2019,2019,2019,1,4,high,one spelling of the name
+name:pulkit-grover-dblpfexfgcg,Pulkit Grover,,1,0,0,0,0,1,0,2019,2019,2019,3,1,high,one spelling of the name
+name:rashmi-vinayak-dblpeaxhbbd,Rashmi Vinayak,,1,0,0,0,0,1,0,2019,2019,2019,2,3,high,one spelling of the name
+name:ankit-singh-rawat-dblpgjxihgb,Ankit Singh Rawat,,1,0,0,0,0,0,0,2019,2019,2019,2,2,high,one spelling of the name
+name:arya-mazumdar-dblphhxgafa,Arya Mazumdar,,1,0,0,0,0,0,0,2019,2019,2019,2,2,high,one spelling of the name
+name:jianyu-wang-dblpjixgiaf,Jianyu Wang,,1,0,0,0,0,0,0,2019,2019,2019,1,4,high,one spelling of the name
+name:kannan-ramchandran-dblpfdxfhgf,Kannan Ramchandran,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:michael-mahoney-dblpbecxgefj,Michael Mahoney,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:michael-rudow-dblpbidxegjb,Michael Rudow,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:mohammad-ali-maddah-ali-dblpbixdhcf,Mohammad Ali Maddah-Ali,,1,0,0,0,0,0,0,2019,2019,2019,1,5,high,one spelling of the name
+name:mohammad-reza-aref-dblpjbxeidi,Mohammad Reza Aref,,1,0,0,0,0,0,0,2019,2019,2019,1,5,high,one spelling of the name
+name:sanghamitra-dutta-dblpbfexggfd,Sanghamitra Dutta,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
+name:swanand-kadhe-dblpbhxjhbf,Swanand Kadhe,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:thomas-courtade,Thomas Courtade,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:tze-meng-low-dblpddxgdhi,Tze Meng Low,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
+name:venkat-gandikota,Venkat Gandikota,,1,0,0,0,0,0,0,2019,2019,2019,2,2,high,one spelling of the name
+name:venkat-guruswami,Venkat Guruswami,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:vipul-gupta-dblphhxbidb,Vipul Gupta,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:ziqian-bai-dblpccexjhii,Ziqian Bai,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
+name:alex-dimakis-dblpbjxfaaa,Alex Dimakis,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:dimitris-papailiopoulos-dblphhxdee,Dimitris Papailiopoulos,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:markus-weimer-dblpijxgfac,Markus Weimer,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:salman-avestimehr-dblpgdxbjeg,Salman Avestimehr,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:viveck-cadambe-dblpfdxffad,Viveck Cadambe,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:vivienne-sze-dblpejxdcaj,Vivienne Sze,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:wei-zhang,Wei Zhang,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

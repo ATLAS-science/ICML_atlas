@@ -1,0 +1,5 @@
+# ML4MD 2017, held with ICML 2017
+# source: https://icml.cc/Conferences/2017/Schedule?showEvent=9 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Organizers |
+@talk Organizing committee | Erik Schmidt {Erik Schmidt Dblpcccxcibg} [organizer]; Oriol Nieto {Oriol Nieto Dblpbcaxdied} [organizer]; Fabien Gouyon {Fabien Gouyon Dblpfbxcaig} [organizer]; Gert Lanckriet {Gert Lanckriet Dblpccxcdgi} [organizer]

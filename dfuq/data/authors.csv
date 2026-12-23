@@ -1,0 +1,30 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:sharon-li-dblpbeexgaihyb,Sharon Li,Yixuan Li,1,0,0,0,0,1,0,2021,2021,2021,1,3,high,one spelling of the name
+name:aldo-solari-dblpfixdbdj,Aldo Solari,,1,0,0,0,0,0,0,2021,2021,2021,1,2,high,one spelling of the name
+name:giovanni-cherubin-dblpbgaxjdic,Giovanni Cherubin,,1,0,0,0,0,0,0,2021,2021,2021,2,0,high,one spelling of the name
+name:gregoire-martinon-dblpebdxgjed,Gregoire Martinon,,1,0,0,0,0,0,0,2021,2021,2021,2,1,high,one spelling of the name
+name:konstantinos-chatzikokolakis-dblpdcxifi,Konstantinos Chatzikokolakis,,1,0,0,0,0,0,0,2021,2021,2021,2,0,high,one spelling of the name
+name:martin-jaggi-dblpbhxeeac,Martin Jaggi,,1,0,0,0,0,0,0,2021,2021,2021,2,0,high,one spelling of the name
+name:nicolas-j-b-brunel-dblpcehxbdij,Nicolas J-B Brunel,,1,0,0,0,0,0,0,2021,2021,2021,2,1,high,one spelling of the name
+name:vera-djordjilovic-dblpbjhxibga,Vera Djordjilovic,,1,0,0,0,0,0,0,2021,2021,2021,1,2,high,one spelling of the name
+name:vianney-taquet-dblpdcfxfffe,Vianney Taquet,,1,0,0,0,0,0,0,2021,2021,2021,2,1,high,one spelling of the name
+name:yiyou-sun-dblpcbbxfgda,Yiyou Sun,,1,0,0,0,0,0,0,2021,2021,2021,1,3,high,one spelling of the name
+name:aaditya-ramdas-dblpbbhxdfbi,Aaditya Ramdas,,0,0,0,0,0,2,0,2021,2022,2021 2022,0,-1,medium,"speaker or session chair only, known by name"
+name:anastasios-angelopoulos-dblpcedxfiff,Anastasios Angelopoulos,,0,0,0,0,0,2,0,2021,2022,2021 2022,0,-1,medium,"speaker or session chair only, known by name"
+name:ryan-tibshirani-dblpjfxdach,Ryan Tibshirani,,0,0,0,0,0,2,0,2021,2022,2021 2022,0,-1,medium,"speaker or session chair only, known by name"
+name:stephen-bates-dblpehxghic,Stephen Bates,,0,0,0,0,0,2,0,2021,2022,2021 2022,0,-1,medium,"speaker or session chair only, known by name"
+name:adam-fisch-dblpbicxccbb,Adam Fisch,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:benjamin-kompa-dblpcbixfdac,Benjamin Kompa,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:chirag-gupta-dblpgexehfg,Chirag Gupta,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:christopher-jung-dblpaixighgyb,Christopher Jung,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:emmanuel-j-candes-dblpcixjdc,Emmanuel J Candes,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:eyke-hullermeier-dblphxeykehullermeier,Eyke Hüllermeier,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:kilian-q-weinberger-dblpiixeiab,Kilian Q Weinberger,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:matteo-fontana-dblpcfbxdccb,Matteo Fontana,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:michael-jordan-dblpjxmichaelijordan,Michael Jordan,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:peter-hoff-dblpcbgxedde,Peter Hoff,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:richard-berk-dblpbdhxfdah,Richard Berk,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:shengjia-zhao-dblpbhdxfbcc,Shengjia Zhao,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:suyash-gupta,Suyash Gupta,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:yixuan-li,Yixuan Li,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:yu-bai,Yu Bai,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"

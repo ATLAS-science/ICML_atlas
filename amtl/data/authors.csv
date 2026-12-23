@@ -1,0 +1,19 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:dorsa-sadigh-dblpbbhxdbhe,Dorsa Sadigh,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:minae-kwon-dblpbhhxigjc,Minae Kwon,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:noah-d-goodman-dblpjgxbcbg,Noah D. Goodman,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:robert-x-d-hawkins-dblpbgixihbi,Robert X. D. Hawkins,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:rich-caruana-dblpcxrichcaruana,Rich Caruana,,0,0,0,0,0,3,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ameet-talwalkar-dblpfgxffci,Ameet Talwalkar,,0,0,0,0,0,2,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:alex-ratner-dblpbiaxffbd,Alex Ratner,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:andrej-karpathy-dblpaexjjcf,Andrej Karpathy,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:anthony-platanios,Anthony Platanios,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:chelsea-finn-dblpbdbxbhid,Chelsea Finn,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:eric-xing-dblpdgxdiff,Eric Xing,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:hannaneh-hajishirzi-dblpfcxbcjg,Hannaneh Hajishirzi,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:jacob-andreas-dblpjhxibfe,Jacob Andreas,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:justin-basilico-dblpffxdghd,Justin Basilico,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:maruan-al-shedivat-dblpbejxbchd,Maruan Al-Shedivat,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:massimiliano-pontil-dblpghxffh,Massimiliano Pontil,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:otilia-stretcu-dblpbhjxgbfb,Otilia Stretcu,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:tom-mitchell-dblpibxbega,Tom Mitchell,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

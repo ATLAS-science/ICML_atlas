@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Does Continual Learning Equally Forget All Parameters?,Haiyan Zhao; Tianyi Zhou; Guodong Long; Jing Jiang; Chengqi Zhang,,,dynn2022.txt
+1,2022,paper,PA-GNN: Parameter-Adaptive Graph Neural Networks,Yuxin Yang; Yitao Liang; Muhan Zhang,,,dynn2022.txt
+1,2022,paper,Triangular Dropout: Variable Network Width without Retraining,Ted Staley; Jared Markowitz,,,dynn2022.txt
+1,2022,paper,A Theoretical View on Sparsely Activated Networks,Cenk Baykal; Nishanth Dikkala; Rina Panigrahy; Cyrus Rashtchian; Xin Wang,,,dynn2022.txt
+1,2022,paper,The Spike Gating Flow: A Hierarchical Structure Based Spiking Neural Network for Spatiotemporal Computing,Zihao Zhao; Yanhong Wang; Qiaosha Zou; Xiaoan Wang; C.-J. Richard Shi; Junwen Luo,,,dynn2022.txt
+1,2022,paper,Back to the Source: Test-Time Diffusion-Driven Adaptation,Jin Gao; Jialing Zhang; Xihui Liu; Trevor Darrell; Evan Shelhamer; Dequan Wang,,,dynn2022.txt
+1,2022,paper,Dynamic Split Computing for Efficient Deep Edge Intelligence,Arian Bakhtiarnia; Nemanja Milosevic; Qi Zhang; Dragana Bajovic; Alexandros Iosifidis,,,dynn2022.txt
+1,2022,paper,Learning Modularity for Generalizable Robotic Behaviors,Corban Rivera; Chace Ashcraft; Katie Popek; Edward Staley; Kapil Katyal,,,dynn2022.txt
+1,2022,paper,Inductive Biases for Object-Centric Representations in the Presence of Complex Textures,Samuele Papa; Ole Winther; Andrea Dittadi,,,dynn2022.txt
+1,2022,paper,Noisy Heuristics NAS: A Network Morphism based Neural Architecture Search using Heuristics,Suman Sapkota; Binod Bhattarai,,,dynn2022.txt
+1,2022,paper,FLOWGEN: Fast and slow graph generation,Aman Madaan; Yiming Yang,,,dynn2022.txt
+1,2022,paper,Fault-Tolerant Collaborative Inference through the Edge-PRUNE Framework,Jani Boutellier; Bo Tan; Jari Nurmi,,,dynn2022.txt
+1,2022,paper,Vote for Nearest Neighbors Meta-Pruning of Self-Supervised Networks,Haiyan Zhao; Tianyi Zhou; Guodong Long; Jing Jiang; Chengqi Zhang,,,dynn2022.txt
+1,2022,paper,A Product of Experts Approach to Early-Exit Ensembles,James Allingham; Eric Nalisnick,,,dynn2022.txt
+1,2022,paper,Neural Architecture Search with Loss Flatness-aware Measure,Joonhyun Jeong; Joonsang Yu; Dongyoon Han; YoungJoon Yoo,,,dynn2022.txt
+1,2022,paper,Is a Modular Architecture Enough?,Sarthak Mittal; Yoshua Bengio; Guillaume Lajoie,,,dynn2022.txt
+1,2022,paper,Parameter efficient dendritic-tree neurons outperform perceptrons,Ziwen Han; Evgeniya Gorobets; Pan Chen,,,dynn2022.txt
+1,2022,paper,"Single, Practical and Fast Dynamic Truncation Kernel Multiplication",Lianke Qin; Somdeb Sarkhel; Zhao Song; Danyang Zhuo,,,dynn2022.txt
+1,2022,paper,Confident Adaptive Language Modeling,Tal Schuster; Adam Fisch; Jai Gupta; Mostafa Dehghani; Dara Bahri; Vinh Tran; Yi Tay; Don Metzler,,,dynn2022.txt
+1,2022,paper,Provable Hierarchical Lifelong Learning with a Sketch-based Modular Architecture,ZIHAO DENG; Zee Fryer; Brendan Juba; Rina Panigrahy; Xin Wang,,,dynn2022.txt
+1,2022,paper,SnapStar Algorithm: a new way to ensemble Neural Networks,Sergey Zinchenko; Dmitry Lishudi,,,dynn2022.txt
+1,2022,paper,HARNAS: Neural Architecture Search Jointly Optimizing for Hardware Efficiency and Adversarial Robustness of Convolutional and Capsule Networks,Alberto Marchisio; Vojtech Mrazek; Andrea Massa; Beatrice Bussolino; Maurizio Martina; Muhammad Shafique,,,dynn2022.txt
+1,2022,paper,Just-in-Time Sparsity: Learning Dynamic Sparsity Schedules,Chiratidzo Matowe; Arnu Pretorius; Benjamin Rosman; Sara Hooker,,,dynn2022.txt
+1,2022,paper,FedHeN: Federated Learning in Heterogeneous Networks,Durmus Alp Emre Acar; Venkatesh Saligrama,,,dynn2022.txt
+1,2022,paper,APP: Anytime Progressive Pruning,Diganta Misra; Bharat Runwal; Tianlong Chen; Zhangyang “Atlas” Wang; Irina Rish,,,dynn2022.txt
+1,2022,paper,Deep Policy Generators,Francesco Faccio; Vincent Herrmann; Aditya Ramesh; Louis Kirsch; Jürgen Schmidhuber,,,dynn2022.txt
+1,2022,paper,Connectivity Properties of Neural Networks Under Performance-Resources Trade-off,Aleksandra I. Nowak; Romuald A. Janik,,,dynn2022.txt
+1,2022,paper,Supernet Training for Federated Image Classification,Taehyeon Kim; Se-Young Yun,,,dynn2022.txt
+1,2022,paper,Achieving High TinyML Accuracy through Selective Cloud Interactions,Anil Kag; Igor Fedorov; Aditya Gangrade; Paul Whatmough; Venkatesh Saligrama,,,dynn2022.txt
+1,2022,paper,Slimmable Quantum Federated Learning,Won Joon Yun; Jae Pyoung Kim; Soyi Jung; Jihong Park; Mehdi Bennis; Joongheon Kim,,,dynn2022.txt
+1,2022,paper,Play It Cool: Dynamic Shifting Prevents Thermal Throttling,Yang Zhou; Feng Liang; Ting-Wu Chin; Diana Marculescu,,,dynn2022.txt
+1,2022,paper,Efficient Sparsely Activated Transformers,Salar Latifi; Saurav Muralidharan; Michael Garland,,,dynn2022.txt
+1,2022,session,Talks and panels,,,,dynn2022.txt
+1,2022,talk,Spatially and Temporally Adaptive Neural Networks,Gao Huang,Talks and panels,,dynn2022.txt
+1,2022,talk,Where to look next ? Different strategies for image exploration under partial observability,Tinne Tuytelaars,Talks and panels,,dynn2022.txt
+1,2022,talk,Incorporating Dynamic Structures into Pre-trained Language Models,Xuanjing Huang,Talks and panels,,dynn2022.txt
+1,2022,talk,Dynamic neural networks: Present and Future,Neil Houlsby,Talks and panels,,dynn2022.txt
+1,2022,talk,Organizing memories for generalization in complementary learning systems,Weinan Sun,Talks and panels,,dynn2022.txt
+1,2022,talk,Dynamic Transformer Networks,Amanuel Mersha,Talks and panels,,dynn2022.txt
+1,2022,talk,Deriving modular inductive biases from the principle of independent mechanisms,Francesco Locatello,Talks and panels,,dynn2022.txt
+1,2022,talk,Sparse Relational Reasoning with Object-centric Representations,Alex Spies,Talks and panels,,dynn2022.txt
+1,2022,session,Organizers,,,,dynn2022.txt
+1,2022,talk,Organizing committee,Tomasz Trzcinski (organizer); marco levorato (organizer); Simone Scardapane (organizer); Bradley McDanel (organizer); Andrea Banino (organizer); Carlos Riquelme Ruiz (organizer),Organizers,,dynn2022.txt

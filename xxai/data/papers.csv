@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Logic and Pragmatics in AI Explanation,Chun-Hua Tsai; John M. Carroll,,,xxai2020.txt
+1,2020,paper,"Explainable Artificial Intelligence in Meteorology and Climate Science: Model Fine-Tuning, Calibrating Trust and Learning New Science",Antonios Mamalakis; Imme Ebert-Uphoff; Elizabeth A. Barnes,,,xxai2020.txt
+1,2020,paper,Interpreting Generative Adversarial Networks for Interactive Image Generation,Bolei Zhou,,,xxai2020.txt
+1,2020,paper,Towards Explainability for AI Fairness,Jianlong Zhou; Fang Chen; Andreas Holzinger,,,xxai2020.txt
+1,2020,paper,Beyond the Visual Analysis of Deep Model Saliency,Sarah Adel Bargal; Andrea Zunino; Vitali Petsiuk; Jianming Zhang; Vittorio Murino; Stan Sclaroff; Kate Saenko,,,xxai2020.txt
+1,2020,paper,XAI and Strategy Extraction via Reward Redistribution,Marius-Constantin Dinu; Markus Hofmarcher; Vihang Prakash Patil; Matthias Dorfer; Patrick M. Blies; Johannes Brandstetter; Jose A. Arjona-Medina; Sepp Hochreiter,,,xxai2020.txt
+1,2020,paper,xxAI - Beyond Explainable Artificial Intelligence,Andreas Holzinger; Randy Goebel; Ruth Fong; Taesup Moon; Klaus-Robert Müller; Wojciech Samek,,,xxai2020.txt
+1,2020,paper,A Rate-Distortion Framework for Explaining Black-Box Model Decisions,Stefan Kolek; Duc Anh Nguyen; Ron Levie; Joan Bruna; Gitta Kutyniok,,,xxai2020.txt
+1,2020,paper,"Interpretable, Verifiable, and Robust Reinforcement Learning via Program Synthesis",Osbert Bastani; Jeevana Priya Inala; Armando Solar-Lezama,,,xxai2020.txt
+1,2020,paper,CLEVR-X: A Visual Reasoning Dataset for Natural Language Explanations,Leonard Salewski; A. Sophia Koepke; Hendrik P. A. Lensch; Zeynep Akata,,,xxai2020.txt
+1,2020,paper,General Pitfalls of Model-Agnostic Interpretation Methods for Machine Learning Models,Christoph Molnar; Gunnar König; Julia Herbinger; Timo Freiesleben; Susanne Dandl; Christian A. Scholbeck; Giuseppe Casalicchio; Moritz Grosse-Wentrup; Bernd Bischl,,,xxai2020.txt
+1,2020,paper,Explaining the Predictions of Unsupervised Learning Models,Grégoire Montavon; Jacob R. Kauffmann; Wojciech Samek; Klaus-Robert Müller,,,xxai2020.txt
+1,2020,paper,Towards Causal Algorithmic Recourse,Amir-Hossein Karimi; Julius von Kügelgen; Bernhard Schölkopf; Isabel Valera,,,xxai2020.txt
+1,2020,paper,Explainable AI Methods - A Brief Overview,Andreas Holzinger; Anna Saranti; Christoph Molnar; Przemyslaw Biecek; Wojciech Samek,,,xxai2020.txt
+1,2020,paper,"Varieties of AI Explanations Under the Law. From the GDPR to the AIA, and Beyond",Philipp Hacker; Jan-Hendrik Passoth,,,xxai2020.txt
+1,2020,paper,ECQ x: Explainability-Driven Quantization for Low-Bit and Sparse DNNs,Daniel Becking; Maximilian Dreyer; Wojciech Samek; Karsten Müller; Sebastian Lapuschkin,,,xxai2020.txt
+1,2020,paper,A Whale's Tail - Finding the Right Whale in an Uncertain World,Diego Marcos; Jana Kierdorf; Ted Cheeseman; Devis Tuia; Ribana Roscher,,,xxai2020.txt
+1,2020,paper,Interpreting and Improving Deep-Learning Models with Reality Checks,Chandan Singh; Wooseok Ha; Bin Yu,,,xxai2020.txt
+1,2020,session,Talks and panels,,,,xxai2020.txt
+1,2020,invited,Scott Lundberg - From local explanations to global understanding with trees,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,invited,Bolei Zhou - Interpreting and Leveraging the Latent Semantics in Deep Generative Models,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,invited,"Grégoire Montavon - XAI Beyond Classifiers: Explaining Anomalies, Clustering, and More",Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,invited,Zeynep Akata - Modelling Conceptual Understanding Through Communication,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,invited,Sepp Hochreiter - XAI and Strategy Extraction via Reward Redistribution,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,invited,Ribana Roscher - Use of Explainable Machine Learning in the Sciences,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,invited,Adrian Weller & Umang Bhatt - Challenges in Deploying Explainable Machine Learning,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,invited,"Osbert Bastani - Interpretable, Robust, and Verifiable Reinforcement Learning",Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,talk,Sun et al. - Understanding Image Captioning Models beyond Visualizing Attention,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,talk,Karimi et al. - Algorithmic recourse under imperfect causal knowledge: a probabilistic approach,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,talk,Anders et al. - XAI for Analyzing and Unlearning Spurious Correlations in ImageNet,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,talk,Yau et al. - What did you think would happen? Explaining Agent Behaviour through Intended Outcomes,Wojciech Samek,Talks and panels,,xxai2020.txt
+1,2020,session,Organizers,,,,xxai2020.txt
+1,2020,talk,Organizing committee,Wojciech Samek (organizer); Andreas Holzinger (organizer); Ruth Fong (organizer); Taesup Moon (organizer); Klaus-robert Mueller (organizer),Organizers,,xxai2020.txt

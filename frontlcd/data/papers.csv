@@ -1,0 +1,110 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Two-for-one: diffusion models and force fields for coarse-grained molecular dynamics,Marloes Arts; Victor Garcia Satorras; Chin-Wei Huang; Daniel Zügner; Marco Federici; Cecilia Clementi; Frank Noé; Robert Pinsler; Rianne van den Berg,,,frontlcd2023.txt
+1,2023,paper,"Transport, VI, and Diffusions",Francisco Vargas; Nikolas Nüsken,,,frontlcd2023.txt
+1,2023,paper,Bridging RL Theory and Practice with the Effective Horizon,Cassidy Laidlaw; Stuart Russell; Anca Dragan,,,frontlcd2023.txt
+1,2023,paper,Modeling Accurate Long Rollouts with Temporal Neural PDE Solvers,Phillip Lippe; Bastiaan Veeling; Paris Perdikaris; Richard E Turner; Johannes Brandstetter,,,frontlcd2023.txt
+1,2023,paper,Analyzing the Sample Complexity of Model-Free Opponent Shaping,Kitty Fung; Qizhen Zhang; Christopher Lu; Timon Willi; Jakob Foerster,,,frontlcd2023.txt
+1,2023,paper,A Best Arm Identification Approach for Stochastic Rising Bandits,Alessandro Montenegro; Marco Mussi; Francesco Trovò; Marcello Restelli; Alberto Maria Metelli,,,frontlcd2023.txt
+1,2023,paper,Tendiffpure: Tensorizing Diffusion Models for Purification,Zhou Derun; Mingyuan Bai; Qibin Zhao,,,frontlcd2023.txt
+1,2023,paper,Continuous Vector Quantile Regression,Sanketh Vedula; Irene Tallini; Aviv A. Rosenberg; Marco Pegoraro; Emanuele Rodola; Yaniv Romano; Alexander Bronstein,,,frontlcd2023.txt
+1,2023,paper,Informed POMDP: Leveraging Additional Information in Model-Based RL,Gaspard Lambrechts; Adrien Bolland; Damien Ernst,,,frontlcd2023.txt
+1,2023,paper,Embedding Surfaces by Optimizing Neural Networks with Prescribed Riemannian Metric and Beyond,Yi Feng; Sizhe Li; Ioannis Panageas; Xiao Wang,,,frontlcd2023.txt
+1,2023,paper,Taylor TD-learning,Michele Garibbo; Maxime Robeyns; Laurence Aitchison,,,frontlcd2023.txt
+1,2023,paper,Toward Understanding Latent Model Learning in MuZero: A Case Study in Linear Quadratic Gaussian Control,Yi Tian; Kaiqing Zhang; Russ Tedrake; Suvrit Sra,,,frontlcd2023.txt
+1,2023,paper,Balancing exploration and exploitation in Partially Observed Linear Contextual Bandits via Thompson Sampling,Hongju Park; Mohamad Kazem Shirani Faradonbeh,,,frontlcd2023.txt
+1,2023,paper,Leveraging Factored Action Spaces for Off-Policy Evaluation,Aaman Rebello; Shengpu Tang; Jenna Wiens; Sonali Parbhoo,,,frontlcd2023.txt
+1,2023,paper,Diffusion Model-Augmented Behavioral Cloning,Hsiang-Chun Wang; Shang-Fu Chen; Ming-Hao Hsu; Chun-Mao Lai; Shao-Hua Sun,,,frontlcd2023.txt
+1,2023,paper,Unbalanced Diffusion Schrödinger Bridge,Matteo Pariset; Ya-Ping Hsieh; Charlotte Bunne; Andreas Krause; Valentin De Bortoli,,,frontlcd2023.txt
+1,2023,paper,Aligned Diffusion Schrödinger Bridges,Vignesh Ram Somnath; Matteo Pariset; Ya-Ping Hsieh; Maria Rodriguez Martinez; Andreas Krause; Charlotte Bunne,,,frontlcd2023.txt
+1,2023,paper,Dynamic Feature-based Newsvendor,Zexing Xu; Ziyi Chen; Xin Chen,,,frontlcd2023.txt
+1,2023,paper,Equivalence Class Learning for GENERIC Systems,Baige Xu; Yuhan Chen; Takashi Matsubara; Takaharu Yaguchi,,,frontlcd2023.txt
+1,2023,paper,Variational Principle and Variational Integrators for Neural Symplectic Forms,Yuhan Chen; Baige Xu; Takashi Matsubara; Takaharu Yaguchi,,,frontlcd2023.txt
+1,2023,paper,Action and Trajectory Planning for Urban Autonomous Driving with Hierarchical Reinforcement Learning,Xinyang Lu; Xiaofeng Fan; Tianying Wang,,,frontlcd2023.txt
+1,2023,paper,Accelerated Policy Gradient: On the Nesterov Momentum for Reinforcement Learning,Yen-Ju Chen; Nai-Chieh Huang; Ping-Chun Hsieh,,,frontlcd2023.txt
+1,2023,paper,Exponential weight averaging as damped harmonic motion,Jonathan Patsenker; Henry Li; Yuval Kluger,,,frontlcd2023.txt
+1,2023,paper,Algorithms for Optimal Adaptation of Diffusion Models to Reward Functions,Krishnamurthy Dvijotham; Shayegan Omidshafiei; Kimin Lee; Katie Collins; Deepak Ramachandran; Adrian Weller; Mohammad Ghavamzadeh; Milad Nasresfahani; Ying Fan; Jeremiah Liu,,,frontlcd2023.txt
+1,2023,paper,On learning history-based policies for controlling Markov decision processes,Gandharv Patil; Aditya Mahajan; Doina Precup,,,frontlcd2023.txt
+1,2023,paper,Visual Dexterity: In-hand Dexterous Manipulation from Depth,Tao Chen; Megha Tippur; Siyang Wu; Vikash Kumar; Edward Adelson; Pulkit Agrawal,,,frontlcd2023.txt
+1,2023,paper,Learning from Sparse Offline Datasets via Conservative Density Estimation,Zhepeng Cen; Zuxin Liu; Zitong Wang; Yihang Yao; Henry Lam; Ding Zhao,,,frontlcd2023.txt
+1,2023,paper,Undo Maps: A Tool for Adapting Policies to Perceptual Distortions,Abhi Gupta; Ted Moskovitz; David Alvarez-Melis; Aldo Pacchiano,,,frontlcd2023.txt
+1,2023,paper,When is Agnostic Reinforcement Learning Statistically Tractable?,Gene Li; Zeyu Jia; Alexander Rakhlin; Ayush Sekhari; Nati Srebro,,,frontlcd2023.txt
+1,2023,paper,Improving and Generalizing Flow-Based Generative Models with Minibatch Optimal Transport,Alexander Tong; Nikolay Malkin; Guillaume Huguet; Yanlei Zhang; Jarrid Rector-Brooks; Kilian Fatras; Guy Wolf; Yoshua Bengio,,,frontlcd2023.txt
+1,2023,paper,In-Context Decision-Making from Supervised Pretraining,Jonathan Lee; Annie Xie; Aldo Pacchiano; Yash Chandak; Chelsea Finn; Ofir Nachum; Emma Brunskill,,,frontlcd2023.txt
+1,2023,paper,Statistics estimation in neural network training: a recursive identification approach,Ruth Crasto; Xuchan Bao; Roger Grosse,,,frontlcd2023.txt
+1,2023,paper,Learning to Optimize with Recurrent Hierarchical Transformers,Abhinav Moudgil; Boris Knyazev; Guillaume Lajoie; Eugene Belilovsky,,,frontlcd2023.txt
+1,2023,paper,Fixed-Budget Hypothesis Best Arm Identification: On the Information Loss in Experimental Design,Masahiro Kato; Masaaki Imaizumi; Takuya Ishihara; Toru Kitagawa,,,frontlcd2023.txt
+1,2023,paper,Unbalanced Optimal Transport meets Sliced-Wasserstein,Thibault Sejourne; Clément Bonet; Kilian Fatras; Kimia Nadjahi; Nicolas Courty,,,frontlcd2023.txt
+1,2023,paper,Improved sampling via learned diffusions,Julius Berner; Lorenz Richter; Guan-Horng Liu,,,frontlcd2023.txt
+1,2023,paper,Stability of Multi-Agent Learning: Convergence in Network Games with Many Players,Aamal Hussain; Dan Leonte; Francesco Belardinelli; Georgios Piliouras,,,frontlcd2023.txt
+1,2023,paper,Limited Information Opponent Modeling,Yongliang Lv; Yan Zheng; Jianye Hao,,,frontlcd2023.txt
+1,2023,paper,Game Theoretic Neural ODE Optimizer,Panagiotis Theodoropoulos; Guan-Horng Liu; Tianrong Chen; Evangelos Theodorou,,,frontlcd2023.txt
+1,2023,paper,A neural RDE approach for continuous-time non-Markovian stochastic control problems,Melker Höglund; Emilio Ferrucci; Camilo Hernández; Aitor Muguruza Gonzalez; Cristopher Salvi; Leandro Sánchez-Betancourt; Yufei Zhang,,,frontlcd2023.txt
+1,2023,paper,On First-Order Meta-Reinforcement Learning with Moreau Envelopes,Mohammad Taha Toghani; Sebastian Perez-Salazar; Cesar Uribe,,,frontlcd2023.txt
+1,2023,paper,Vector Quantile Regression on Manifolds,Marco Pegoraro; Sanketh Vedula; Aviv A. Rosenberg; Irene Tallini; Emanuele Rodola; Alexander Bronstein,,,frontlcd2023.txt
+1,2023,paper,Learning with Learning Awareness using Meta-Values,Tim Cooijmans; Milad Aghajohari; Aaron Courville,,,frontlcd2023.txt
+1,2023,paper,Kernel Mirror Prox and RKHS Gradient Flow for Mixed Functional Nash Equilibrium,Pavel Dvurechenskii; Jia-Jie Zhu,,,frontlcd2023.txt
+1,2023,paper,Simulation-Free Schrödinger Bridges via Score and Flow Matching,Alexander Tong; Nikolay Malkin; Kilian Fatras; Lazar Atanackovic; Yanlei Zhang; Guillaume Huguet; Guy Wolf; Yoshua Bengio,,,frontlcd2023.txt
+1,2023,paper,Latent Space Editing in Transformer-Based Flow Matching,Tao Hu; David Zhang; Meng Tang; Pascal Mettes; Deli Zhao; Cees Snoek,,,frontlcd2023.txt
+1,2023,paper,Structured State Space Models for In-Context Reinforcement Learning,Christopher Lu; Yannick Schroecker; Albert Gu; Emilio Parisotto; Jakob Foerster; Satinder Singh; Feryal Behbahani,,,frontlcd2023.txt
+1,2023,paper,Maximum State Entropy Exploration using Predecessor and Successor Representations,Arnav Kumar Jain; Lucas Lehnert; Irina Rish; Glen Berseth,,,frontlcd2023.txt
+1,2023,paper,PAC-Bayesian Bounds for Learning LTI-ss systems with Input from Empirical Loss,Deividas Eringis; john leth; Rafal Wisniewski; Zheng-Hua Tan; Mihaly Petreczky,,,frontlcd2023.txt
+1,2023,paper,Delphic Offline Reinforcement Learning under Nonidentifiable Hidden Confounding,Alizée Pace; Hugo Yèche; Bernhard Schölkopf; Gunnar Ratsch; Guy Tennenholtz,,,frontlcd2023.txt
+1,2023,paper,Preventing Reward Hacking with Occupancy Measure Regularization,Cassidy Laidlaw; Shivam Singhal; Anca Dragan,,,frontlcd2023.txt
+1,2023,paper,Regret Bounds for Risk-sensitive Reinforcement Learning with Lipschitz Dynamic Risk Measures,Hao Liang; Zhi-Quan Luo,,,frontlcd2023.txt
+1,2023,paper,AbODE: Ab initio antibody design using conjoined ODEs,Yogesh Verma; Markus Heinonen; Vikas K Garg,,,frontlcd2023.txt
+1,2023,paper,Randomized methods for computing optimal transport without regularization and their convergence analysis,Yue Xie; Zhongjian Wang; Zhiwen Zhang,,,frontlcd2023.txt
+1,2023,paper,Sub-linear Regret in Adaptive Model Predictive Control,Damianos Tranos; Alexandre Proutiere,,,frontlcd2023.txt
+1,2023,paper,Breaking the Curse of Multiagents in a Large State Space: RL in Markov Games with Independent Linear Function Approximation,Qiwen Cui; Kaiqing Zhang; Simon Du,,,frontlcd2023.txt
+1,2023,paper,Offline Goal-Conditioned RL with Latent States as Actions,Seohong Park; Dibya Ghosh; Benjamin Eysenbach; Sergey Levine,,,frontlcd2023.txt
+1,2023,paper,Variational quantum dynamics of two-dimensional rotor models,Matija Medvidović; Dries Sels,,,frontlcd2023.txt
+1,2023,paper,Sample Complexity of Hierarchical Decompositions in Markov Decision Processes,Arnaud Robert; Ciara Pike-Burke; Aldo Faisal,,,frontlcd2023.txt
+1,2023,paper,Boosting Off-policy RL with Policy Representation and Policy-extended Value Function Approximator,Min Zhang; Jianye Hao; Hongyao Tang; Yan Zheng,,,frontlcd2023.txt
+1,2023,paper,Guide Your Agent with Adaptive Multimodal Rewards,Changyeon Kim; Younggyo Seo; Hao Liu; Lisa Lee; Jinwoo Shin; Honglak Lee; Kimin Lee,,,frontlcd2023.txt
+1,2023,paper,Neural Optimal Transport with Lagrangian Costs,Aram-Alexandre Pooladian; Carles Domingo i Enrich; Ricky T. Q. Chen; Brandon Amos,,,frontlcd2023.txt
+1,2023,paper,Deep Equilibrium Based Neural Operators for Steady-State PDEs,Tanya Marwah; Ashwini Pokle; Zico Kolter; Zachary Lipton; Jianfeng Lu; Andrej Risteski,,,frontlcd2023.txt
+1,2023,paper,Look Beneath the Surface: Exploiting Fundamental Symmetry for Sample-Efficient Offline RL,PENG CHENG; Xianyuan Zhan; Zhihao Wu; Wenjia Zhang; Youfang Lin; Shou cheng Song; Han Wang,,,frontlcd2023.txt
+1,2023,paper,Nonlinear Wasserstein Distributionally Robust Optimal Control,Zhengang Zhong; Jia-Jie Zhu,,,frontlcd2023.txt
+1,2023,paper,"Trajectory Generation, Control, and Safety with Denoising Diffusion Probabilistic Models",Nicolò Botteghi; Federico Califano; Christoph Brune,,,frontlcd2023.txt
+1,2023,paper,Coupled Gradient Flows for Strategic Non-Local Distribution Shift,Lauren Conger; Franca Hoffmann; Eric Mazumdar; Lillian Ratliff,,,frontlcd2023.txt
+1,2023,paper,Efficient RL with Impaired Observability: Learning to Act with Delayed and Missing State Observations,Minshuo Chen; Yu Bai; H. Vincent Poor; Mengdi Wang,,,frontlcd2023.txt
+1,2023,paper,LEAD: Min-Max Optimization from a Physical Perspective,Reyhane Askari Hemmat; Amartya Mitra; Guillaume Lajoie; Ioannis Mitliagkas,,,frontlcd2023.txt
+1,2023,paper,Stochastic Linear Bandits with Unknown Safety Constraints and Local Feedback,Nithin Varma; Sahin Lale; Animashree Anandkumar,,,frontlcd2023.txt
+1,2023,paper,Distributional Distance Classifiers for Goal-Conditioned Reinforcement Learning,Ravi Tej Akella; Benjamin Eysenbach; Jeff Schneider; Ruslan Salakhutdinov,,,frontlcd2023.txt
+1,2023,paper,Taylorformer: Probabalistic Modelling for Random Processes including Time Series,Omer Nivron; Raghul Parthipan; Damon Wischik,,,frontlcd2023.txt
+1,2023,paper,Policy Gradient Algorithms Implicitly Optimize by Continuation,Adrien Bolland; Gilles Louppe; Damien Ernst,,,frontlcd2023.txt
+1,2023,paper,Randomly Coupled Oscillators for Time Series Processing,Andrea Ceni; Andrea Cossu; Jingyue Liu; Maximilian Stölzle; Cosimo Della Santina; Claudio Gallicchio; Davide Bacciu,,,frontlcd2023.txt
+1,2023,paper,"On a Connection between Differential Games, Optimal Control, and Energy-based Models for Multi-Agent Interactions",Christopher Diehl; Tobias Klosek; Martin Krueger; Nils Murzyn; Torsten Bertram,,,frontlcd2023.txt
+1,2023,paper,Importance Weighted Actor-Critic for Optimal Conservative Offline Reinforcement Learning,Hanlin Zhu; Paria Rashidinejad; Jiantao Jiao,,,frontlcd2023.txt
+1,2023,paper,Fit Like You Sample: Sample-Efficient Generalized Score Matching from Fast Mixing Markov Chains,Yilong Qin; Andrej Risteski,,,frontlcd2023.txt
+1,2023,paper,IQL-TD-MPC: Implicit Q-Learning for Hierarchical Model Predictive Control,Yingchen Xu; Rohan Chitnis; Bobak Hashemi; Lucas Lehnert; Urun Dogan; Zheqing Zhu; Olivier Delalleau,,,frontlcd2023.txt
+1,2023,paper,Parallel Sampling of Diffusion Models,Andy Shih; Suneel Belkhale; Stefano Ermon; Dorsa Sadigh; Nima Anari,,,frontlcd2023.txt
+1,2023,paper,Fast Approximation of the Generalized Sliced-Wasserstein Distance,Dung Le; Huy Nguyen; Khai Nguyen; Nhat Ho,,,frontlcd2023.txt
+1,2023,paper,A Policy-Decoupled Method for High-Quality Data Augmentation in Offline Reinforcement Learning,Shixi Lian; Yi Ma; Jinyi Liu; Jianye Hao; Yan Zheng; Zhaopeng Meng,,,frontlcd2023.txt
+1,2023,paper,On the Generalization Capacities of Neural Controlled Differential Equations,Linus Bleistein; Agathe Guilloux,,,frontlcd2023.txt
+1,2023,paper,Factor Learning Portfolio Optimization Informed by Continuous-Time Finance Models,Sinong Geng; houssam nassif; Zhaobin Kuang; A. Max Reppen; Ronnie Sircar,,,frontlcd2023.txt
+1,2023,paper,Modular Hierarchical Reinforcement Learning for Robotics: Improving Scalability and Generalizability,Mihai Anca; Mark Hansen; Matthew Studley,,,frontlcd2023.txt
+1,2023,paper,Parameterized projected Bellman operator,Théo Vincent; Alberto Maria Metelli; Jan Peters; Marcello Restelli; Carlo D& x27 Eramo,,,frontlcd2023.txt
+1,2023,paper,Improving Offline-to-Online Reinforcement Learning with Q-Ensembles,Kai Zhao; Yi Ma; Jinyi Liu; Jianye Hao; Yan Zheng; Zhaopeng Meng,,,frontlcd2023.txt
+1,2023,paper,Model-based Policy Optimization under Approximate Bayesian Inference,Chaoqi Wang; Yuxin Chen; Kevin Murphy,,,frontlcd2023.txt
+1,2023,paper,Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware,Tony Zhao; Vikash Kumar; Sergey Levine; Chelsea Finn,,,frontlcd2023.txt
+1,2023,paper,On the Imitation of Non-Markovian Demonstrations: From Low-Level Stability to High-Level Planning,Adam Block; Daniel Pfrommer; Max Simchowitz,,,frontlcd2023.txt
+1,2023,paper,"On Convergence of Approximate Schr\""{o}dinger Bridge with Bounded Cost",Wei Deng; Yu Chen; Tianjiao N Yang; Hengrong Du; Qi Feng; Ricky T. Q. Chen,,,frontlcd2023.txt
+1,2023,paper,Online Control with Adversarial Disturbance for Continuous-time Linear Systems,Jingwei Li; Jing Dong; Baoxiang Wang; Jingzhao Zhang,,,frontlcd2023.txt
+1,2023,paper,A Flexible Diffusion Model,weitao du; He Zhang; Tao Yang; Yuanqi Du,,,frontlcd2023.txt
+1,2023,paper,Synthetic Experience Replay,Cong Lu; Philip Ball; Yee-Whye Teh; Jack Parker-Holder,,,frontlcd2023.txt
+1,2023,paper,Fairness In a Non-Stationary Environment From an Optimal Control Perspective,Zhuotong Chen; Qianxiao Li; Zheng Zhang,,,frontlcd2023.txt
+1,2023,paper,Physics-informed Localized Learning for Advection-Diffusion-Reaction Systems,Surya Sathujoda; Soham Sheth,,,frontlcd2023.txt
+1,2023,paper,On the effectiveness of neural priors in modeling dynamical systems,Sameera Ramasinghe; Hemanth Saratchandran; Violetta Shevchenko; Simon Lucey,,,frontlcd2023.txt
+1,2023,paper,Bridging Physics-Informed Neural Networks with Reinforcement Learning: Hamilton-Jacobi-Bellman Proximal Policy Optimization (HJBPPO),Amartya Mukherjee; Jun Liu,,,frontlcd2023.txt
+1,2023,paper,Actor-Critic Methods using Physics-Informed Neural Networks: Control of a 1D PDE Model for Fluid-Cooled Battery Packs,Amartya Mukherjee; Jun Liu,,,frontlcd2023.txt
+1,2023,paper,Optimization or Architecture: What Matters in Non-Linear Filtering?,Ido Greenberg; Netanel Yannay; Shie Mannor,,,frontlcd2023.txt
+1,2023,paper,Gradient-free training of neural ODEs for system identification and control using ensemble Kalman inversion,Lucas Böttcher,,,frontlcd2023.txt
+1,2023,paper,What is the Solution for State-Adversarial Multi-Agent Reinforcement Learning?,Songyang Han; Sanbao Su; Sihong He; Shuo Han; Haizhao Yang; Fei Miao,,,frontlcd2023.txt
+1,2023,session,Talks and panels,,,,frontlcd2023.txt
+1,2023,talk,On optimal control and machine learning,Brandon Amos,Talks and panels,,frontlcd2023.txt
+1,2023,talk,Imposing and learning structure in OT displacements through cost engineering,Marco Cuturi,Talks and panels,,frontlcd2023.txt
+1,2023,talk,Designing High-Dimensional Closed-Loop Optimal Control Using Deep Neural Networks,Jiequn Han,Talks and panels,,frontlcd2023.txt
+1,2023,talk,Safe Learning in Control,Claire Tomlin,Talks and panels,,frontlcd2023.txt
+1,2023,talk,Reinforcement Learning and Multi-Agent Reinforcement Learning,Giorgia Ramponi,Talks and panels,,frontlcd2023.txt
+1,2023,session,Organizers,,,,frontlcd2023.txt
+1,2023,talk,Organizing committee,Valentin De Bortoli (organizer); Charlotte Bunne (organizer); Guan-Horng Liu (organizer); Tianrong Chen (organizer); Maxim Raginsky (organizer); Pratik Chaudhari (organizer); Melanie Zeilinger (organizer); Animashree Anandkumar (organizer),Organizers,,frontlcd2023.txt

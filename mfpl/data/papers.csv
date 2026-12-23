@@ -1,0 +1,73 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Pretrained deep models outperform GBDTs in Learning-To-Rank under label scarcity,Charlie Hou; Kiran Thekumparampil; Michael Shavlovsky; Giulia Fanti; Yesh Dattatreya; Sujay Sanghavi,,,mfpl2023.txt
+1,2023,paper,Zeroth-Order Optimization Meets Human Feedback: Provable Learning via Ranking Oracles,Zhiwei Tang; Dmitry Rybin; Tsung-Hui Chang,,,mfpl2023.txt
+1,2023,paper,Preference Proxies: Evaluating Large Language Models in capturing Human Preferences in Human-AI Tasks,Mudit Verma; Siddhant Bhambri; Subbarao Kambhampati,,,mfpl2023.txt
+1,2023,paper,Learning Optimal Advantage from Preferences and Mistaking it for Reward,William Knox; Stephane Hatgis-Kessell; Sigurdur Adalgeirsson; Serena Booth; Anca Dragan; Peter Stone; Scott Niekum,,,mfpl2023.txt
+1,2023,paper,Is RLHF More Difficult than Standard RL?,Yuanhao Wang; Qinghua Liu; Chi Jin,,,mfpl2023.txt
+1,2023,paper,Principled Reinforcement Learning with Human Feedback from Pairwise or $K$-wise Comparisons,Banghua Zhu; Michael Jordan; Jiantao Jiao,,,mfpl2023.txt
+1,2023,paper,How to Query Human Feedback Efficiently in RL?,Wenhao Zhan; Masatoshi Uehara; Wen Sun; Jason Lee,,,mfpl2023.txt
+1,2023,paper,Video-Guided Skill Discovery,Manan Tomar; Dibya Ghosh; Vivek Myers; Anca Dragan; Matthew Taylor; Philip Bachman; Sergey Levine,,,mfpl2023.txt
+1,2023,paper,Learning from Pairwise Comparisons Under Preference Reversals,Abdul Bakey Mir; Arun Rajkumar,,,mfpl2023.txt
+1,2023,paper,Exploiting Action Distances for Reward Learning from Human Preferences,Mudit Verma; Siddhant Bhambri; Subbarao Kambhampati,,,mfpl2023.txt
+1,2023,paper,Reward Collapse in Aligning Large Language Models: A Prompt-Aware Approach to Preference Rankings,Ziang Song; Tianle Cai; Jason Lee; Weijie Su,,,mfpl2023.txt
+1,2023,paper,Direct Preference Optimization: Your Language Model is Secretly a Reward Model,Rafael Rafailov; Archit Sharma; Eric Mitchell; Stefano Ermon; Christopher Manning; Chelsea Finn,,,mfpl2023.txt
+1,2023,paper,Ranking with Abstention,Anqi Mao; Mehryar Mohri; Yutao Zhong,,,mfpl2023.txt
+1,2023,paper,Learning Higher Order Skills that Efficiently Compose,Anthony Liu; Dong Ki Kim; Sungryull Sohn; Honglak Lee,,,mfpl2023.txt
+1,2023,paper,DIP-RL: Demonstration-Inferred Preference Learning in Minecraft,Ellen Novoseller; Vinicius G. Goecks; David Watkins; Josh Miller; Nicholas Waytowich,,,mfpl2023.txt
+1,2023,paper,Differentially Private Reward Estimation from Preference Based Feedback,Sayak Ray Chowdhury; Xingyu Zhou,,,mfpl2023.txt
+1,2023,paper,Intention is what you need to estimate: Attention-driven prediction of goal pose in a human-centric telemanipulation of a robotic hand,MUNEEB AHMED; Rajesh Kumar; Arzad Kherani; Brejesh Lall,,,mfpl2023.txt
+1,2023,paper,Representation Learning in Low-rank Slate-based Recommender Systems,Yijia Dai; Wen Sun,,,mfpl2023.txt
+1,2023,paper,Borda Regret Minimization for Generalized Linear Dueling Bandits,Yue Wu; Tao Jin; Qiwei Di; Hao Lou; Farzad Farnoud; Quanquan Gu,,,mfpl2023.txt
+1,2023,paper,Learning Populations of Preferences via Pairwise Comparison Queries,Gokcan Tatli; Yi Chen; Ramya Vinayak,,,mfpl2023.txt
+1,2023,paper,A Ranking Game for Imitation Learning,Harshit Sikchi; Akanksha Saran; Wonjoon Goo; Scott Niekum,,,mfpl2023.txt
+1,2023,paper,AdaptiveRec: Adaptively Construct Pairs for Contrastive Learning in Sequential Recommendation,Jae Heyoung Jeon; Jung Hyun Ryu; Jewoong Cho; Myungjoo Kang,,,mfpl2023.txt
+1,2023,paper,Perceptual adjustment queries: An inverted measurement paradigm for low-rank metric learning,Austin Xu; Andrew McRae; Jingyan Wang; Mark Davenport; Ashwin Pananjady,,,mfpl2023.txt
+1,2023,paper,Rating-based Reinforcement Learning,Devin White; Mingkang Wu; Ellen Novoseller; Vernon Lawhern; Nicholas Waytowich; Yongcan Cao,,,mfpl2023.txt
+1,2023,paper,HIP-RL: Hallucinated Inputs for Preference-based Reinforcement Learning in Continuous Domains,Chen Bo Calvin Zhang; Giorgia Ramponi,,,mfpl2023.txt
+1,2023,paper,Fairness in Preference-based Reinforcement Learning,Umer Siddique; Abhinav Sinha; Yongcan Cao,,,mfpl2023.txt
+1,2023,paper,Fisher-Weighted Merge of Contrastive Learning Models in Sequential Recommendation,Jung Hyun Ryu; Jae Heyoung Jeon; Jewoong Cho; Myungjoo Kang,,,mfpl2023.txt
+1,2023,paper,Thomas: Learning to Explore Human Preference via Probabilistic Reward Model,Sang Truong; Duc Nguyen; Tho Quan; Sanmi Koyejo,,,mfpl2023.txt
+1,2023,paper,Two-Sided Bandit Learning in Fully-Decentralized Matching Markets,Tejas Pagare; Avishek Ghosh,,,mfpl2023.txt
+1,2023,paper,Cal-QL: Calibrated Offline RL Pre-Training for Efficient Online Fine-Tuning,Mitsuhiko Nakamoto; Yuexiang Zhai; Anikait Singh; Max Sobol Mark; Yi Ma; Chelsea Finn; Aviral Kumar; Sergey Levine,,,mfpl2023.txt
+1,2023,paper,Preferential Multi-Attribute Bayesian Optimization with Application to Exoskeleton Personalization,Raul Astudillo; Amy Li; Maegan Tucker; Chu Xin Cheng; Aaron Ames; Yisong Yue,,,mfpl2023.txt
+1,2023,paper,Uncoupled and Convergent Learning in Two-Player Zero-Sum Markov Games,Yang Cai; Haipeng Luo; Chen-Yu Wei; Weiqiang Zheng,,,mfpl2023.txt
+1,2023,paper,Predict-then-Optimize v/s Probabilistic Approximations: Tackling Uncertainties and Error Propagation,Priya Shanmugasundaram; Saurabh Jha; Kumar Muthuraman,,,mfpl2023.txt
+1,2023,paper,Sample-Efficient Learning of POMDPs with Multiple Observations In Hindsight,Jiacheng Guo; Minshuo Chen; Huan Wang; Caiming Xiong; Mengdi Wang; Yu Bai,,,mfpl2023.txt
+1,2023,paper,Rethinking Incentives in Recommender Systems: Are Monotone Rewards Always Beneficial?,Fan Yao; Chuanhao Li; Karthik Abinav Sankararaman; Yiming Liao; Yan Zhu; Qifan Wang; Hongning Wang; Haifeng Xu,,,mfpl2023.txt
+1,2023,paper,Learning Formal Specifications from Membership and Preference Queries,Ameesh Shah; Marcell Vazquez-Chanlatte; Sebastian Junges; Sanjit Seshia,,,mfpl2023.txt
+1,2023,paper,Kernelized Offline Contextual Dueling Bandits,Viraj Mehta; Ojash Neopane; Vikramjeet Das; Sen Lin; Jeff Schneider; Willie Neiswanger,,,mfpl2023.txt
+1,2023,paper,Preference Elicitation for Music Recommendations,Ofer Meshi; Jon Feldman; Li Yang; Ben Scheetz; Yanli Cai; MohammadHossein Bateni; Corbyn Salisbury; Vikram Aggarwal; Craig Boutilier,,,mfpl2023.txt
+1,2023,paper,SPEED: Experimental Design for Policy Evaluation in Linear Heteroscedastic Bandits,Subhojyoti Mukherjee; Qiaomin Xie; Josiah Hanna; Robert Nowak,,,mfpl2023.txt
+1,2023,paper,Augmenting Bayesian Optimization with Preference-based Expert Feedback,Daolang Huang; Louis Filstroff; Petrus Mikkola; Runkai Zheng; Milica Todorovic; Samuel Kaski,,,mfpl2023.txt
+1,2023,paper,A Head Start Matters: Dynamic-Calibrated Representation Alignment and Uniformity for Recommendations,Zhongyu Ouyang; Shifu Hou; Chunhui Zhang; Chuxu Zhang; Yanfang Ye,,,mfpl2023.txt
+1,2023,paper,Training Diffusion Models with Reinforcement Learning,Kevin Black; Michael Janner; Yilun Du; Ilya Kostrikov; Sergey Levine,,,mfpl2023.txt
+1,2023,paper,Optimistic Thompson Sampling for No-Regret Learning in Unknown Games,Yingru Li; Liangqi LIU; Wenqiang Pu; Zhi-Quan Luo,,,mfpl2023.txt
+1,2023,paper,Extracting Reward Functions from Diffusion Models,Felipe Nuti; Tim Franzmeyer; Joao Henriques,,,mfpl2023.txt
+1,2023,paper,Query-Policy Misalignment in Preference-Based Reinforcement Learning,Xiao Hu; Jianxiong Li; Xianyuan Zhan; Qing-Shan Jia; Ya-Qin Zhang,,,mfpl2023.txt
+1,2023,paper,Distinguishing Feature Model for Learning From Pairwise Comparisons,Elisha Parhi; Arun Rajkumar,,,mfpl2023.txt
+1,2023,paper,Specifying Behavior Preference with Tiered Reward Functions,Zhiyuan Zhou; Henry Sowerby; Michael L. Littman,,,mfpl2023.txt
+1,2023,paper,Who to imitate: Imitating desired behavior from diverse multi-agent datasets,Tim Franzmeyer; Jakob Foerster; Edith Elkind; Phil Torr; Joao Henriques,,,mfpl2023.txt
+1,2023,paper,Competing Bandits in Non-Stationary Matching Markets,Avishek Ghosh; Abishek Sankararaman; Kannan Ramchandran; Tara Javidi; Arya Mazumdar,,,mfpl2023.txt
+1,2023,paper,Strategic Apple Tasting,Keegan Harris; Chara Podimata; Steven Wu,,,mfpl2023.txt
+1,2023,paper,Strategyproof Decision-Making in Panel Data Settings and Beyond,Keegan Harris; Anish Agarwal; Chara Podimata; Steven Wu,,,mfpl2023.txt
+1,2023,paper,Provable Offline Reinforcement Learning with Human Feedback,Wenhao Zhan; Masatoshi Uehara; Nathan Kallus; Jason Lee; Wen Sun,,,mfpl2023.txt
+1,2023,paper,Contextual Bandits and Imitation Learning with Preference-Based Active Queries,Ayush Sekhari; Karthik Sridharan; Wen Sun; Runzhe Wu,,,mfpl2023.txt
+1,2023,paper,Inverse Game Theory for Stackelberg Games: the Blessing of Bounded Rationality,Jibang Wu; Weiran Shen; Fei Fang; Haifeng Xu,,,mfpl2023.txt
+1,2023,paper,Rewarded soups: towards Pareto-optimal alignment by interpolating weights fine-tuned on diverse rewards,Alexandre Rame; Guillaume Couairon; Corentin Dancette; Jean-Baptiste Gaya; Mustafa Shukor; Laure Soulier; Matthieu Cord,,,mfpl2023.txt
+1,2023,paper,Reinforcement Learning with Human Feedback: Learning Dynamic Choices via Pessimism,Zihao Li; Zhuoran Yang; Mengdi Wang,,,mfpl2023.txt
+1,2023,session,Talks and panels,,,,mfpl2023.txt
+1,2023,talk,MNL-Bandit: Sequential Learning Approach to Assortment Selection,Vineet Goyal,Talks and panels,,mfpl2023.txt
+1,2023,talk,Aligning Robots with Human Preferences,Dorsa Sadigh,Talks and panels,,mfpl2023.txt
+1,2023,talk,Learning from Pairwise Preferences: From Search Rankings to ChatBots,Thorsten Joachims,Talks and panels,,mfpl2023.txt
+1,2023,talk,Eliciting Human Judgments for Moral Artificial Intelligence,Vincent Conitzer,Talks and panels,,mfpl2023.txt
+1,2023,talk,Vignettes on Pairwise-Feedback Mechanisms for Learning with Uncertain Preferences,Sanmi Koyejo,Talks and panels,,mfpl2023.txt
+1,2023,talk,Efficient Optimization with Many Objectives,Eytan Bakshy,Talks and panels,,mfpl2023.txt
+1,2023,talk,Dueling Bandits for Online Preference Learning,Yisong Yue,Talks and panels,,mfpl2023.txt
+1,2023,talk,Multi-Objective Agency Requires Non-Markovian Rewards,Silviu Pitis,Talks and panels,,mfpl2023.txt
+1,2023,talk,Failure Modes of Learning Reward Models for LLMs and other Sequence Models,Silviu Pitis,Talks and panels,,mfpl2023.txt
+1,2023,talk,Randomized Smoothing (almost) in Real Time?,Emmanouil Seferis,Talks and panels,,mfpl2023.txt
+1,2023,talk,Optimal Scalarizations for Sublinear Hypervolume Regret,Richard Zhang,Talks and panels,,mfpl2023.txt
+1,2023,talk,Robustness of Inverse Reinforcement Learning,Ezgi Korkmaz,Talks and panels,,mfpl2023.txt
+1,2023,talk,Optimizing Chatbot Fallback Intent Selections with Reinforcement Learning,Jeremy Curuksu,Talks and panels,,mfpl2023.txt
+1,2023,session,Organizers,,,,mfpl2023.txt
+1,2023,talk,Organizing committee,Aadirupa Saha (organizer); Mohammad Ghavamzadeh (organizer); Robert Busa-Fekete (organizer); Branislav Kveton (organizer); Viktor Bengs (organizer),Organizers,,mfpl2023.txt

@@ -1,0 +1,33 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:sjoerd-van-steenkiste-dblpbidxjdcg,Sjoerd van Steenkiste,,1,0,0,0,0,1,0,2020,2020,2020,2,1,high,one spelling of the name
+name:aaron-walsman-dblpbfjxbgfi,Aaron Walsman,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:anand-gopalakrishnan-dblpbjbxbaea,Anand Gopalakrishnan,,1,0,0,0,0,0,0,2020,2020,2020,2,1,high,one spelling of the name
+name:animesh-garg-dblpbcdxfhci,Animesh Garg,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:christopher-xie-dblpbgexiegg,Christopher Xie,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:elliot-creager-dblpbicxcaff,Elliot Creager,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:jurgen-schmidhuber-dblpsxjurgenschmidhuber,Jürgen Schmidhuber,,1,0,0,0,0,0,0,2020,2020,2020,2,1,high,one spelling of the name
+name:octavian-murad-dblpchfxdihi,Octavian Murad,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:pedro-domingos-dblpcfjxjjcc,Pedro Domingos,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:siddhartha-s-srinivasa-dblpigxgcg,Siddhartha S. Srinivasa,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:silviu-pitis-dblpcbcxbceb,Silviu Pitis,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:william-agnew-dblpbhixdcah,William Agnew,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:yubo-wang-dblpffxebge,Yubo Wang,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:adam-kosiorek-dblpcacxbiec,Adam Kosiorek,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:jessica-hamrick-dblpbffxbiif,Jessica Hamrick,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:eric-crawford-dblpbhgxdfbi,Eric Crawford,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:fabien-baradel-dblpbjixbdfc,Fabien Baradel,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:fei-deng-dblpegxbaadhyb,Fei Deng,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:igor-mordatch-dblpcbxbh,Igor Mordatch,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:jody-culham,Jody Culham,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:karl-stelzner-dblpcccxbjed,Karl Stelzner,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:klaus-greff-dblphgxbbeda,Klaus Greff,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:lewis-smith-dblpcbhxddag,Lewis Smith,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:linda-smith,Linda Smith,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:moira-r-dillon-dblpcigxfafc,Moira R Dillon,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:steven-james-dblpbjfxicac,Steven James,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:sungjin-ahn-dblpjbxidc,Sungjin Ahn,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:thomas-kipf-dblpbigxicag,Thomas Kipf,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:vincent-sitzmann-dblpbjcxbjfi,Vincent Sitzmann,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:william-p-mccarthy-dblpcjgxdidg,William P McCarthy,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yizhe-wu-dblpcejxiajg,Yizhe Wu,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yoshua-bengio-dblpfgxjfd,Yoshua Bengio,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

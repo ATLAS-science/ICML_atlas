@@ -1,0 +1,17 @@
+# ML4MD 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5736 (read 2026-12-23)
+Musical Word Embedding: Bridging the Gap between Listening Contexts and Music | Seungheon Doh {Seungheon Doh Dblpchbxhibf}; Jongpil Lee {Jongpil Lee Dblpjfxecbf}; Tae Hong Park {Tae Hong Park Dblpigxjaae}; Juhan Nam {Juhan Nam Dblpbgxidai}
+Character-focused Video Thumbnail Retrieval | Shervin Ardeshir {Shervin Ardeshir Dblpbfaxecdi}; Nagendra Kamath {Nagendra Kamath Dblpcefxjcec}; Hossein Taghavi {Hossein Taghavi Dblpchdxabde}
+@session Talks and panels |
+@talk Graph Neural Networks for Reasoning over Multimodal Content | Jure Leskovec {Jure Leskovec Dblplxjureleskovec}
+@talk Novel Audio Embeddings for Personalized Recommendations on Newly Released Tracks | Beici Liang {Beici Liang Dblpcaixcedh}
+@talk Graphs for music analysis | Delia Fano Yela {Delia Fano Yela Dblpbigxhjca}
+@talk Deep Active Learning Toward Crisis-related Tweets Classification | Shiva Ebrahimi {Shiva Ebrahimi Dblpdgjxigej}
+@talk The Unsung Heroes of Music Recommendation: an Essay | Matthias Mauch {Matthias Mauch Dblpfbxhgef}
+@talk Beyond Being Accurate: Solving Real-World Recommendation Problems with Neural Modeling | Ed Chi {Ed Chi Dblpbdxdba}
+@talk HitPredict: Using Spotify Data to Predict Billboard Hits | Elena Georgieva {Elena Georgieva Dblpdedxifcj}
+@talk Hit Song Prediction | Eva Zangerle {Eva Zangerle Dblpdbxibjj}
+@talk I know why you like this movie: Interpretable Efficient Mulitmodal Recommender | Barbara Rychalska {Barbara Rychalska Dblpbigxhcfh}
+@talk Content-based Music Similarity with Siamese Networks | Joseph O Cleveland
+@session Organizers |
+@talk Organizing committee | Erik Schmidt {Erik Schmidt Dblpcccxcibg} [organizer]; Oriol Nieto {Oriol Nieto Dblpbcaxdied} [organizer]; Fabien Gouyon {Fabien Gouyon Dblpfbxcaig} [organizer]; Yves Raimond {Yves Raimond Dblpidxffda} [organizer]; Katherine Kinnaird [organizer]; Gert Lanckriet {Gert Lanckriet Dblpccxcdgi} [organizer]

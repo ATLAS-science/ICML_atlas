@@ -1,0 +1,6 @@
+# INNF+ 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3521 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Glow: Generative Flow with Invertible 1x1 Convolutions | Diederik P. Kingma {Diederik P. Kingma Dblpcgxbaefc}; Prafulla Dhariwal {Prafulla Dhariwal Dblpbjaxhcdf}
+@session Organizers |
+@talk Organizing committee | Chin-Wei Huang {Chin-Wei Huang Dblpihxhedb} [organizer]; David Krueger {David Krueger Dblpbecxcheb} [organizer]; Rianne Van den Berg {Rianne Van den Berg Dblpbjixbahh} [organizer]; George Papamakarios {George Papamakarios Dblpbgjxjhhb} [organizer]; Aidan Gomez {Aidan Gomez Dblpcacxccgc} [organizer]; Chris Cremer {Chris Cremer Dblpcbdxhfeg} [organizer]; Aaron Courville {Aaron Courville Dblpfgxbgii} [organizer]; Ricky T. Q. Chen {Ricky T. Q. Chen Dblpccixggji} [organizer]; Danilo J. Rezende {Danilo J. Rezende Dblpdbxbbbah} [organizer]

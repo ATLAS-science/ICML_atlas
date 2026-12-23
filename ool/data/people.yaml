@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aaron-walsman-dblpbfjxbgfi, dblp: "159/1658"}
+  - {id: name:adam-kosiorek-dblpcacxbiec, dblp: "202/1842"}
+  - {id: name:anand-gopalakrishnan-dblpbjbxbaea, dblp: "191/1040"}
+  - {id: name:animesh-garg-dblpbcdxfhci, dblp: "123/5728"}
+  - {id: name:christopher-xie-dblpbgexiegg, dblp: "164/8466"}
+  - {id: name:elliot-creager-dblpbicxcaff, dblp: "182/2055"}
+  - {id: name:eric-crawford-dblpbhgxdfbi, dblp: "176/3518"}
+  - {id: name:fabien-baradel-dblpbjixbdfc, dblp: "198/1352"}
+  - {id: name:fei-deng-dblpegxbaadhyb, dblp: "46/10037-1"}
+  - {id: name:igor-mordatch-dblpcbxbh, dblp: "21/17"}
+  - {id: name:jessica-hamrick-dblpbffxbiif, dblp: "155/1885"}
+  - {id: name:jurgen-schmidhuber-dblpsxjurgenschmidhuber, dblp: "s/JurgenSchmidhuber"}
+  - {id: name:karl-stelzner-dblpcccxbjed, dblp: "222/1943"}
+  - {id: name:klaus-greff-dblphgxbbeda, dblp: "76/11430"}
+  - {id: name:lewis-smith-dblpcbhxddag, dblp: "217/3306"}
+  - {id: name:moira-r-dillon-dblpcigxfafc, dblp: "286/5052"}
+  - {id: name:octavian-murad-dblpchfxdihi, dblp: "275/3878"}
+  - {id: name:pedro-domingos-dblpcfjxjjcc, dblp: "259/9922"}
+  - {id: name:siddhartha-s-srinivasa-dblpigxgcg, dblp: "86/626"}
+  - {id: name:silviu-pitis-dblpcbcxbceb, dblp: "212/1241"}
+  - {id: name:sjoerd-van-steenkiste-dblpbidxjdcg, dblp: "183/9326"}
+  - {id: name:steven-james-dblpbjfxicac, dblp: "195/8202"}
+  - {id: name:sungjin-ahn-dblpjbxidc, dblp: "91/832"}
+  - {id: name:thomas-kipf-dblpbigxicag, dblp: "186/8206"}
+  - {id: name:vincent-sitzmann-dblpbjcxbjfi, dblp: "192/1958"}
+  - {id: name:william-agnew-dblpbhixdcah, dblp: "178/3207"}
+  - {id: name:william-p-mccarthy-dblpcjgxdidg, dblp: "296/3836"}
+  - {id: name:yizhe-wu-dblpcejxiajg, dblp: "249/8096"}
+  - {id: name:yoshua-bengio-dblpfgxjfd, dblp: "56/953"}
+  - {id: name:yubo-wang-dblpffxebge, dblp: "55/4164"}

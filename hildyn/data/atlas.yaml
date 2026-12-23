@@ -1,0 +1,23 @@
+# Settings of the HiLD atlas. It has no repository of its own: it lives in
+# the folder hildyn/ of this conference atlas, and its page is docs/hildyn/
+# (build: ATLAS_SUB=hildyn). Made by tools/import_workshops.py.
+id: hildyn
+short: "HiLD"
+name: "High-Dimensional Learning Dynamics Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/hildyn/
+intro: >-
+  Every circle is a person who took part in HiLD (High-Dimensional Learning Dynamics Workshop).
+  It is about how a very large model changes while it learns.
+  It was held together with ICML, the International Conference on Machine Learning (2023-2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

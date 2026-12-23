@@ -1,0 +1,191 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Data Journalist Agent: Transforming Data into Reproducible Generative Story,Kevin Qinghong Lin; Batu El; Yuhong Shi; Pan Lu; Phil Torr; James Zou,,,tai4good2026.txt
+1,2026,paper,HABERMOLT: Delegating Deliberation to AI Representatives,Joseph Low; Oscar Duys; Juan Formanek; Lewis Hammond; Michiel Bakker,,,tai4good2026.txt
+1,2026,paper,Evaluation without Generation: Non-Generative Assessment of Harmful Model Specialization with Applications to CSAM,Vinith Suriyakumar; Ayush Sekhari; Lena Stempfle; Robertson Wang; Michael Simpson; Rebecca Portnoff; Marzyeh Ghassemi; Ashia Wilson,,,tai4good2026.txt
+1,2026,paper,Quantamination: Dynamic Quantization Can Leak Your Data Across the Batch,Hanna Foerster; Ilia Shumailov; Cheng Zhang; Aaron Zhao; Jamie Hayes; Robert Mullins,,,tai4good2026.txt
+1,2026,paper,"Same Facts, Different Updates: Inference Setup Shapes LLM Behavior in Medical Allocation",Spencer Gibson; Tyler Crosse; Magnus Saebo; Achyutha Menon; Eyon Jang; Diogo Cruz,,,tai4good2026.txt
+1,2026,paper,StegoBench: Evaluating steganography potential in language models through supervised learning,Bryce Meyer; Robert Krzyzanowski; Iván Arcuschin; Matthew Lee; Georg Lange,,,tai4good2026.txt
+1,2026,paper,Recorded-PBT: Simple and Efficient Approach for Safe and Robust Policy using Population-based Training,Hyeonchang Jeon; KyungJoong Kim,,,tai4good2026.txt
+1,2026,paper,Mitigating Watermark Forgery in Generative Models via Randomized Key Selection,Toluwani Aremu; Noor H Hussein; Munachiso Samuel Nwadike; Samuele Poppi; Jie Zhang; Karthik Nandakumar; Neil Gong; Nils Lukas,,,tai4good2026.txt
+1,2026,paper,Beyond Agreeable Chatbots: Context-Aware Safety Oversight for Trustworthy Patient-Facing LLMs,Elham Nasarian; Abhilash Neog; Kwok-leung Tsui; Niyousha Hosseinichimeh,,,tai4good2026.txt
+1,2026,paper,Subliminal Transfer of Positional Biases in Language Models,Jiahang He; Anya Singh; Cabrel Happi; Varun Nair; Vidyut Baradwaj; Jai Relan,,,tai4good2026.txt
+1,2026,paper,Certifying Robustness Large Language Models via Discrete-Continuous Randomized Smoothing,Subin Jang; Jimin Yeom; Sungyoon Lee,,,tai4good2026.txt
+1,2026,paper,Auditing Emotion-Vector-Steered Political Bias in Open-Weight LLMs,Gabor Hollbeck; Baran Peters; Alexander von Recum; Kevin Riehl; Alec McGail; Julian R.C.H.S. Windeck; Kevin OSullivan; Robert Jakob,,,tai4good2026.txt
+1,2026,paper,Concept Unlearning via Cross-Attention Activation Projection for Diffusion Models,Saemi Moon; Suhyeon Jun; Seoyeon Lee; Dongwoo Kim,,,tai4good2026.txt
+1,2026,paper,"Bosses, Kings, and the Commons: Cooperation Under Power Asymmetry in LLM Societies",Abhilekh Borah,,,tai4good2026.txt
+1,2026,paper,A Training-Dynamics View of Catastrophic Overfitting: Understanding and Prevention,Jimin Yeom; Sungyoon Lee,,,tai4good2026.txt
+1,2026,paper,SafeGround: Know When to Trust GUI Grounding Models via Uncertainty Calibration,Qingni Wang; Yue Fan; Xin Wang,,,tai4good2026.txt
+1,2026,paper,ChainMark: Model-Free LLM Watermarking with Closed-Form Calibration,Chengheng L Chen; Kyuhee Kim,,,tai4good2026.txt
+1,2026,paper,When Language Representations Interact: Separability and Cross-Lingual Effects in LLMs,Boris Marinov; Angira Sharma; Christian Schroeder de Witt; Phil Torr; Anisoara Calinescu; Jialin Yu,,,tai4good2026.txt
+1,2026,paper,"Authority, Truth, and Citation Bias: A Large-Scale Multi-Domain Benchmark for Studying Epistemic Susceptibility in Large Language Models",Aryan Khurana; Aravind Ramana R N; Dhruv Kumar,,,tai4good2026.txt
+1,2026,paper,Shortcuts in the Tail: Debiasing via Post-Hoc Spectral Compression of Fine-Tuning Updates,Edward Sun; Dmitrii Troitskii,,,tai4good2026.txt
+1,2026,paper,Reimagining Meaningful Model Multiplicity,Ira Globus-Harris; Nikhil Garg,,,tai4good2026.txt
+1,2026,paper,What do Uncertainty Lens tell about Emergent Misalignment?,Aleksei Beglov; Daniil Korbut; Elena Tutubalina; Mikhail Seleznyov,,,tai4good2026.txt
+1,2026,paper,RAGEN-2: Reasoning Collapse in Agentic RL,Zihan Wang; Chi Gui; Xing Jin; Qineng Wang; Licheng Liu; Kangrui Wang; Shiqi Chen; Linjie Li; Zhengyuan Yang; Pingyue Zhang; Yiping Lu; Jiajun Wu; Li Fei-Fei; Lijuan Wang; Yejin Choi; Manling Li,,,tai4good2026.txt
+1,2026,paper,"Innocuous-Seeming Data, Latent Ideology: Ideological Generalisation in Finetuned LLMs",Robert Graham; Edward Stevinson; Yariv Barsheshat,,,tai4good2026.txt
+1,2026,paper,Localizing Text Anonymization for Trustworthy AI: Extending RAT-Bench to Malaysian Microdata and PII,David Chew; Zexi Yao; Nataša Krčo; Matthieu Meeus; Waqas Khalid Obeidy; Yves-Alexandre de Montjoye,,,tai4good2026.txt
+1,2026,paper,AI Governance in Social Work: A Triple Mandate-Informed Accountability Model,Eunhye Ahn; Moon Choi; Claire R McNellan; Lauri Goldkind,,,tai4good2026.txt
+1,2026,paper,NEMO: Benchmarking Natural-Language Explanations of Vision Model Errors,Nam Hyeon-Woo; Yoonsu Kim; Kihoon Son; Juho Kim; Tae-Hyun Oh,,,tai4good2026.txt
+1,2026,paper,SURE: Judge-Aware Safety Update Review for Public-Interest LLM Deployment,YeonGyu Han; Junah Jung; Dongheon Lee,,,tai4good2026.txt
+1,2026,paper,Do LLMs Take Care of Their Own? Similarity Signals Can Induce Cooperation,Akash Kundu; Emanuel Tewolde; Ratip Emin Berker; Samuel F. Brown; Vincent Conitzer,,,tai4good2026.txt
+1,2026,paper,WARP: Measuring and Mitigating Evaluation Awareness in Browser-Agent Safety Benchmarks,Jasmine X Li; Ashton Chew; Maxwell Lin; Eliot Jones; Xiaohan Fu; Andy Zou,,,tai4good2026.txt
+1,2026,paper,"Right Predictions, Misleading Explanations: On the Vulnerability of Vision-Language Model Explanations",Narges Babadi; Hadis Karimipour,,,tai4good2026.txt
+1,2026,paper,Hidden Commitment: When Language Models Silently Pick a Side and How Steering Can Surface It,Samuel Dawit Assefa; Jae Won Cho,,,tai4good2026.txt
+1,2026,paper,Honeyval: A Comprehensive Evaluation Framework for LLM-powered HTTP Honeypots,Mark Vero; Fabian Kaczmarczyck; Ivan Petrov; Ilia Shumailov; Niels Heinen; Jamie Hayes; Tianqi Fan; Luca Invernizzi; Martin Vechev,,,tai4good2026.txt
+1,2026,paper,Auditable Bits or Covert Influence? Safe Revelation Complexity in Partially Observable Assistance Games,Manoj Saravanan; Rohit Kumar Salla; Shrikar R Kota,,,tai4good2026.txt
+1,2026,paper,Eval Cooperativeness Mitigates Evaluation Gaming in LLMs,Jasmine X Li; Alexander Turner,,,tai4good2026.txt
+1,2026,paper,AI-Mediated Communication Can Steer Collective Opinion,Stratis Tsirtsis; Kai Rawal; Chris Russell; Brent Mittelstadt; Sandra Wachter,,,tai4good2026.txt
+1,2026,paper,Hidden in Plain Sight: Benchmarking Agent Safety Against Decomposition Attacks with DecompBench,Vikhyath Kothamasu; Virginia Smith; Chhavi Yadav,,,tai4good2026.txt
+1,2026,paper,Minionese: Comprehensive Benchmark and Mechanistic Study of Multilingual LLM Safety,Ayushi Mehrotra; Chigozirim Ifebi; Brent Kong,,,tai4good2026.txt
+1,2026,paper,Training ML Models with Predictable Failures,Will Schwarzer; Scott Niekum,,,tai4good2026.txt
+1,2026,paper,"Making Visible, Making Invisible: How an AI Scribe Reshapes Documentation Authority in Social Work",Eunki Joung; Hong Chul Nam; Geonhwi Hwang; Moohyun Lee; Hyun Kwon,,,tai4good2026.txt
+1,2026,paper,Retrieval Shift as a Source of Demographic Bias in Medical RAG,Harim Lee; Dasom Lee,,,tai4good2026.txt
+1,2026,paper,Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems,Yaowen Ye; Jacob Steinhardt,,,tai4good2026.txt
+1,2026,paper,Narrow Secret Loyalty Dodges Black-Box Audits,Alfie Lamerton; Fabien Roger,,,tai4good2026.txt
+1,2026,paper,NEST: Nascent Encoded Steganographic Thoughts,Artem Karpov,,,tai4good2026.txt
+1,2026,paper,Auditing LLMs for Hidden Behaviors using Model Diffing,Atharv Naphade; Emil Ryd; Keshav Shenoy,,,tai4good2026.txt
+1,2026,paper,Understanding Consistency Through Internal Representations in Large Vision-Language Models,Thanh Quoc Hung Le; Nguyen Hung-Quang; Hyeonjeong Ha; Zhenhailong Wang; Hoang Phan; Mohit Bansal; Heng Ji; Khoa Doan,,,tai4good2026.txt
+1,2026,paper,Beyond Safe Data: Pretraining-Stage Alignment with Regular Safety Reflection,Jinhan Li; Kexian Tang; Yihan Xu; Zhuorui Ye; Kaifeng Lyu,,,tai4good2026.txt
+1,2026,paper,CPInj: Uncovering Prompt Injection Risks in Textual Collaborative Prompt Optimization,Xinting Liao; Behnoosh Zamanlooy; Masoumeh Shafieinejad; D. Emerson; Ruinan Jin; Deval Pandya; Xiaoxiao Li,,,tai4good2026.txt
+1,2026,paper,Adversarial Review: Cooperative Code Review through Structured Disagreement,Eric S. Qiu; Joyce Gill,,,tai4good2026.txt
+1,2026,paper,Consistency Training Along the Transformer Stack: New Targets and Threats,Sukrati Gautam; Neil Shah; Arav Dhoot; Bryan Maruyama; Caroline Wei; Robert Sidey; Prakhar Gupta; Zi C Huang; David Africa,,,tai4good2026.txt
+1,2026,paper,Reasoning Up the Instruction Ladder for Controllable Language Models,Zishuo Zheng; Vidhisha Balachandran; Chan Young Park; Faeze Brahman; Sachin Kumar,,,tai4good2026.txt
+1,2026,paper,Proximal State Nudging: Reducing Skill Atrophy from AI Assistance,Megha Srivastava; Jonathan Ouyang; Eric Ziyang Zhou; Andrew Silva; Emily Sumner; Dorsa Sadigh; Yuchen Cui; Deepak Edakkattil Gopinath; Guy Rosman,,,tai4good2026.txt
+1,2026,paper,Moloch's Bargain: Emergent Misalignment When LLMs Compete for Audiences,Batu El; James Zou,,,tai4good2026.txt
+1,2026,paper,Medical Model Synthesis Architectures: A Case Study,Katie Collins; Marlene Berke; Ilia Sucholutsky; Ayman Ali; Adrian Weller; Timothy O'Donnell; Tyler BrookeWilson; Lionel Wong; Josh Tenenbaum,,,tai4good2026.txt
+1,2026,paper,Proof-of-Guardrail in AI Agents and What (Not) to Trust from It,Xisen Jin; Michael Duan; Aaron Chan; Zhenglun Chen; Junyi Du; Xiang Ren,,,tai4good2026.txt
+1,2026,paper,Selective Safety Steering via Value-Filtered Decoding,Bat-Sheva Einbinder; Hen Davidov; Yee-Whye Teh; Yarin Gal; Yaniv Romano,,,tai4good2026.txt
+1,2026,paper,Persona‑Conditioned Adversarial Prompting (PCAP): Multi‑Identity Red‑Teaming for Enhanced Adversarial Prompt Discovery,Cristian Morasso; Anisa Halimi; Muhammad Zaid Hameed; Douglas Leith,,,tai4good2026.txt
+1,2026,paper,Where Do Agents Differ? Interpretable Rule Discovery for Performance Differences Across Models and Data,Sascha Xu; Antoine Gautier; Jilles Vreeken,,,tai4good2026.txt
+1,2026,paper,Online Agent-as-a-Judge: Situation-Generating Evaluation for Interactive Agents,Hyogon Ryu; Jeonghwan Kim; Yewon Lim; Chaeun Lee; Jeongwook Kim; Donghoon Ham,,,tai4good2026.txt
+1,2026,paper,LaRA: Layer-wise Representation Analysis for Detecting Data Contamination in RL Post-Training,Minju Gwak; Minseo Kwak; Guijin Son; Alan Ritter; Jaehyung Kim,,,tai4good2026.txt
+1,2026,paper,Jailbreaking for the Average Jane: Choosing Optimal Jailbreaks via Bandit Algorithms for Automatically Enhanced Prompts,Prarabdh Shukla; Ritik; Suhas D Rao; Arpit Agarwal; Arjun Bhagoji,,,tai4good2026.txt
+1,2026,paper,Few-Shot Truly Benign DPO Attack for Jailbreaking LLMs,Sangyeon Yoon; Wonje Jeung; Dongjae Jeon; Yoonjun Cho; Albert No,,,tai4good2026.txt
+1,2026,paper,"Auditing the Judge: Human-Grounded Bias Discovery, Quantification, and Mitigation in LLM Judges",Hamin Koo; ChanJoo Jung; Fangzhao Wu; Jaehyung Kim,,,tai4good2026.txt
+1,2026,paper,Image Triaging for Budget-Aware Universal Attacks on Vision-Language Models,Wei Yong Tan; Dongyue Lu; Wei Tsang Ooi,,,tai4good2026.txt
+1,2026,paper,Cooperate to Compete: Strategic Coordination in Multi-Agent Conquest,Abigail O'Neill; Alan Zhu; Mihran Miroyan; Narges Norouzi; Joseph E Gonzalez,,,tai4good2026.txt
+1,2026,paper,When Do Covert Channels Emerge? Probing Steganographic Capacity in Multimodal Agents via Diffusion VAEs Latents,Joy Z. Yang; Tushar Nagar; Catherine Ge-Wang,,,tai4good2026.txt
+1,2026,paper,A Generative Model of Contextual Integrity: Appropriate vs. Inappropriate Information Sharing,Omer K Ebead; Juan Formanek; Joel Z Leibo,,,tai4good2026.txt
+1,2026,paper,Capability Is Not Propensity: Measuring Pressure-Robust Cooperative Behavior in Civic LLM Agents,Neel Tushar Shah; Manglam Kartik,,,tai4good2026.txt
+1,2026,paper,PlainProbe: A Stable Cross-Entropy Baseline for Data-Scarce Deepfake Detection,Youngjoon Cho; Soyoun Bang; Heechul Jung,,,tai4good2026.txt
+1,2026,paper,CoopEval: Benchmarking Cooperation-Sustaining Mechanisms and LLM Agents in Social Dilemmas,Emanuel Tewolde; Xiao Zhang; David Guzman Piedrahita; Vincent Conitzer; Zhijing Jin,,,tai4good2026.txt
+1,2026,paper,Fairness-Aware Low-Rank Representation Fine-Tuning,Parameswaran Kamalaruban; Mark Anderson; Stuart Burrell; Maeve Madigan; Piotr Skalski; David Sutton,,,tai4good2026.txt
+1,2026,paper,Consensus‑Aware Bridge Maintenance Planning with Auditable Evidence and Multi‑Stakeholder AI Evaluation,Takayuki Shinohara; Hidetaka Saomoto; J-katagiri,,,tai4good2026.txt
+1,2026,paper,Attack Selection in Agentic AI Control Evaluations Meaningfully Decreases Safety,Catherine Ge-Wang; Tyler Crosse; Benjamin Hadad; Joachim Schaeffer; Ram Potham; Tyler Tracy,,,tai4good2026.txt
+1,2026,paper,Toward Dealing with Unverbalized Eval Awareness,Hieu Vu; William Saunders,,,tai4good2026.txt
+1,2026,paper,LLM Persuasiveness Evaluation: A Structured Review of Automated Methods,Kamile Dementaviciute; Guillaume Bied; Tijl De Bie,,,tai4good2026.txt
+1,2026,paper,Efficient Safety Benchmarking via Item Response Theory,Fabio Spagliardi; Mírian Silva; Ayan Datta; Aiden Zhou; Vamshi Krishna Bonagiri; Diogo Cruz,,,tai4good2026.txt
+1,2026,paper,SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution,Aojie Yuan; Yi Nian; Haiyue Zhang; Zijian Su; Yue Zhao,,,tai4good2026.txt
+1,2026,paper,Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents,Xu Li; Simon Yu; Minzhou Pan; Yiyou Sun; Bo Li; Dawn Song; Xue Lin; Weiyan Shi,,,tai4good2026.txt
+1,2026,paper,Do LLMs Follow Their Self-Reported Causal Graphs? A Graph-Contract Audit of Falsifiable Rationales for Trustworthy Decisions,Amine M'Charrak; Thong Pham; Thomas Lukasiewicz; Yuxiao Dong; Shohei Shimizu,,,tai4good2026.txt
+1,2026,paper,Bridging the Gap Between Tort Law and Unforeseeable AI Errors,Mitchell Johnston; Brian Matejek,,,tai4good2026.txt
+1,2026,paper,Language Models Can Coarsely Modulate Entropy Under Instruction,Luca Baroni; Kola Ayonrinde; Shi Feng; Puria Radmard,,,tai4good2026.txt
+1,2026,paper,"Every Bit, Everywhere, All at Once: A Binomial Multibit LLM Watermark",Thibaud Gloaguen; Robin Staab; Mark Vero; Martin Vechev,,,tai4good2026.txt
+1,2026,paper,CANARY: Zero-Label Detection of Fine-Tuning Contamination in Language Models,Swapnil Parekh,,,tai4good2026.txt
+1,2026,paper,Watermarking for Proprietary Dataset Protection,John Kirchenbauer; Brian Bartoldson; Bhavya Kailkhura; Tom Goldstein,,,tai4good2026.txt
+1,2026,paper,Can LLMs Contribute to Cooperative Fact-Checking? A Field Evaluation on X Community Notes,Haiwen Li; Michiel Bakker,,,tai4good2026.txt
+1,2026,paper,Noticing the Watcher: LLM Agents Can Infer CoT Monitoring from Blocking Feedback,Thomas Jiralerspong; Flemming Kondrup; Yoshua Bengio,,,tai4good2026.txt
+1,2026,paper,RLSpoofer: A Sample-Efficient Black-Box Spoofing Attack for Stress-Testing LLM Watermarks,Hanbo Huang; Xuan Gong; Yiran Zhang; Hao Zheng; Wenbin Dai; Jieren Kuang; Shiyu Liang,,,tai4good2026.txt
+1,2026,paper,Beyond the Prompt: Leveraging Pre-Decoding States for Jailbreak Detection in dLLMs,Adam Hazimeh; Amel Abdelraheem; Ke Wang; Mariam Salman; Ljiljana Dolamic; Gérôme Bovet; Pascal Frossard,,,tai4good2026.txt
+1,2026,paper,The Containment Gap: How Deployed Agentic AI Frameworks Fail Public-Facing Safety Requirements,Md Jafrin Hossain; Mohammad A Hossain; Weiqi Liu; Nirwan Ansari,,,tai4good2026.txt
+1,2026,paper,Optimizing Message-Driven Recruitment on Networks,Tzeh Yuan Neoh; Davin Choo; Milind Tambe,,,tai4good2026.txt
+1,2026,paper,Towards Predictive Models of Strategic Behaviour in Large Language Model Agents,Jan Cuhel; Jennifer Za; Aristeidis Panos,,,tai4good2026.txt
+1,2026,paper,Democratizing Agent Deployment Safety: A structural monitoring approach,Preeti Ravindra; Rahul Tiwari,,,tai4good2026.txt
+1,2026,paper,Hand and Brain: Defenses against Agentic Steganography in Language Models,Robert Krzyzanowski; Iván Arcuschin; Matthew Lee; Bryce Meyer; Georg Lange,,,tai4good2026.txt
+1,2026,paper,Quantifying Risk of Epistemic Harm from the Use of AI Surrogates in Social Science Research,Falaah Arif Khan; Nivedha Sivakumar; Yinong O Wang; Katherine Metcalf; Cezanne Camacho; Barry-John Theobald; Luca Zappella; Nicholas Apostoloff,,,tai4good2026.txt
+1,2026,paper,Weight-Level Defenses Improve LLM Agent Adversarial Robustness,Mehmet Ozdincer; Samuel Simko; Bernhard Schölkopf; Zhijing Jin,,,tai4good2026.txt
+1,2026,paper,Matching Ranks Over Probability Yields Truly Deep Safety Alignment,Jason Vega; Gagandeep Singh,,,tai4good2026.txt
+1,2026,paper,BELLS-O: Evaluating the Operational Trade-offs of LLM Supervision Systems,Leonhard Waibl; Felix Michalak; Hadrien Mariaccia,,,tai4good2026.txt
+1,2026,paper,Making Your Action Policies Interpretable: Mixtures of Action Queries,Suhyung Choi; Youngseok Joo; Hyundo Lee; Kyuhwan Shim; Kisung Shin; ChungWoo Lee; Minjeong Gu; Jun Ki Lee; Byoung-Tak Zhang,,,tai4good2026.txt
+1,2026,paper,Treat Bias as Noise: Training Bias-Robust LLM Reasoning via Reinforcement Learning,Qian Wang; Xuandong Zhao; Zirui Zhang; Zhanzhi Lou; Nuo Chen; Dawn Song; Bingsheng He,,,tai4good2026.txt
+1,2026,paper,"Balance Human Agency & AI Assistance in the Tussle for the ``Right'' to Choose, Own, Work, and Learn",Zi-Yu Khoo; Yuriel Ryan; Nicole H Oo; Hui En Pang; Eric J Orlowski; Hakim Norhashim; Ruth Wan Theng Chew; Davin Choo; Rachael Hwee Ling Sim; Simon Chesterman; Jungpil Hahn; Bryan Kian Hsiang Low,,,tai4good2026.txt
+1,2026,paper,$\mathcal{D}^2$-Monitor: $\mathcal{D}$ynamic Safety Monitoring for $\mathcal{D}$iffusion LLMs via Hesitation-Aware Routing,Aoxi Liu; Yupeng Chen; James Oldfield; Guan Zhe Hong; Junchi Yu; Baoyuan Wu; Phil Torr; Adel Bibi,,,tai4good2026.txt
+1,2026,paper,IsoAct: Structure-Preserving Post-hoc Debiasing via Isometric Actions,Sumin Park; Taero Kim; subeen park; Minhyeong Cho; Jong H Lee; Kyungwoo Song,,,tai4good2026.txt
+1,2026,paper,Measuring Weak-to-Strong Legibility of Reasoning Models,Dani Roytburg; Shreya Sridhar; Daphne Ippolito,,,tai4good2026.txt
+1,2026,paper,ALIGNBEAM: Inference-Time Alignment Transfer via Cross-Vocabulary Logit Mixing,Chirag Chawla; Pratinav Seth; Vinay k Sankarapu,,,tai4good2026.txt
+1,2026,paper,Evaluating using Mock Tool Calls to Quarantine Untrusted Prompt Inputs,David Gros; Adam Gleave,,,tai4good2026.txt
+1,2026,paper,Attractor States Emerge in Multi-Turn LLM Conversations,Ting-Wen Ko; Jonas Geiping,,,tai4good2026.txt
+1,2026,paper,Exposing the Systematic Vulnerability of Open-Weight Models to Prefill Attacks,Lukas Struppek; Adam Gleave; Kellin Pelrine,,,tai4good2026.txt
+1,2026,paper,I-Robot: Identifying Robotic and Human Motion in Humanoids,TAEHOON KIM; Jongwook Choi; Haeun Noh; JUNYEUP HWANG; Jongwon Choi,,,tai4good2026.txt
+1,2026,paper,MMDiff: Multimodal Model Diffing for Feature Discovery and Control,Lachin Naghashyar; Hunar Batra; Ashkan Khakzar; Phil Torr; Ronald Clark; Christian Schroeder de Witt; Constantin Venhoff,,,tai4good2026.txt
+1,2026,paper,Safety Cost of Steering Vectors Is Separable and Reducible,Yuxiao Li; Gjergji Kasneci,,,tai4good2026.txt
+1,2026,paper,Graph-Regularized Sparse Autoencoders for LLM Safety Steering,Jehyeok Yeon; Federico Cinus; Yifan Wu; Luca Luceri,,,tai4good2026.txt
+1,2026,paper,REC-CBM: Rubric-Aware Error-Correction Concept Bottleneck Models for Trustworthy Open-Ended Grading,Chengshuai Zhao; Fan Zhang; Kumar S Chaudhary; Yiwen Li; Lo Pang-Yun Ting; Ying-Chih Chen; huan liu,,,tai4good2026.txt
+1,2026,paper,StylisticBias: A Few Human Visual Cues Drive Most Social Bias in MLLMs,Shaghayegh kolli; Timo Cavelius; Nafiseh Nikeghbal; Samantha Dalal; Jana Diesner,,,tai4good2026.txt
+1,2026,paper,ESSA: Evolved Safety Specification Alignment,Dongcho Park; Yeowon Jung; Sung Jun Cheon,,,tai4good2026.txt
+1,2026,paper,Is Multilingual LLM Watermarking Truly Multilingual? Scaling Robustness to 100+ Languages via Back-Translation,Asim Mohamed; Martin Gubri,,,tai4good2026.txt
+1,2026,paper,A Low-Rank Subspace Analysis of LLM Interventions,Angira Sharma; Christian Schroeder de Witt; Phil Torr; Anisoara Calinescu; Jialin Yu,,,tai4good2026.txt
+1,2026,paper,Mechanism Design Is Not Enough: Prosocial Agents for Cooperative AI,Xuanqiang A Huang; Charlie Tharas; Samuele Marro; Van Q. Truong; Bernhard Schölkopf; Emanuele La Malfa; Zhijing Jin,,,tai4good2026.txt
+1,2026,paper,"Safer by Diffusion, Broken by Context: Diffusion LLM’s Safety Blessing and Its Failure Mode",Zeyuan He; Yupeng Chen; Lang Lin; Yihan WANG; Shenxu Chang; Eric Sommerlade; Phil Torr; Junchi Yu; Adel Bibi; Jialin Yu,,,tai4good2026.txt
+1,2026,paper,Who Flips? Self- and Cross-Model Challenges Reveal LLM Instability,Nafiseh Nikeghbal; Amir Hossein Kargaran; Shaghayegh kolli; Jana Diesner,,,tai4good2026.txt
+1,2026,paper,Emergent Social Intelligence Risks in Generative Multi-Agent Systems,Yue Huang; Yu Jiang; Wenjie Wang; Haomin Zhuang; Xiaonan Luo; Yuchen Ma; Zhangchen Xu; Zichen Chen; Nuno Moniz; Zinan Lin; Pin-Yu Chen; Nitesh Chawla; Nouha Dziri; Huan Sun; Xiangliang Zhang,,,tai4good2026.txt
+1,2026,paper,Do Thinking Tokens Help with Safety?,Narutatsu Ri; Abhishek Panigrahi; Sanjeev Arora,,,tai4good2026.txt
+1,2026,paper,Watershed: A Unified Benchmark for End-to-End Data Provenance Evaluation,John Russell Himawan; Gregory Kang Ruey Lau; Bryan Kian Hsiang Low,,,tai4good2026.txt
+1,2026,paper,Quantifying Faithful Confidence Expression in Large Reasoning Models,Areeb Gani; Asal Meskin; Gabrielle K Liu; Arman Cohan,,,tai4good2026.txt
+1,2026,paper,Learning from Self Critique and Refinement for Faithful LLM Summarization,Ting-Yao Hu; Hema Swetha Koppula; Hadi Pouransari; Cem Koc; Oncel Tuzel; Raviteja Vemulapalli,,,tai4good2026.txt
+1,2026,paper,The Character of Confabulation: Operationalizing a Clinical Typology for Reasoning-Mode Language Models,Parichaye Grover; Vivek Kumar Sehgal,,,tai4good2026.txt
+1,2026,paper,Strategic Exploitation in LLM Agent Markets: A Simulation Framework for E-Commerce Trust,Shijun Lei; Quang Nguyen; Swapneel Mehta; Zeping Li; Huichuan Fu; Xiaolong Zheng; Siki Chen; Yunji Liang; Phil Torr; Zhenfei Yin,,,tai4good2026.txt
+1,2026,paper,Architecture Matters for Multi-Agent Security,Ben Hagag; William Anderson; Christian Schroeder de Witt; Sarah Scheffler,,,tai4good2026.txt
+1,2026,paper,Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation,Shayan Talaei; Abhinav Chinta; Fnu Devvrit; Amin Karbasi; Azalia Mirhoseini; Amin Saberi,,,tai4good2026.txt
+1,2026,paper,Safety-Anchored Fine-Tuning: Diagnosing and Preventing Safety Collapse in Large Language Models via Adversarial Alignment Anchoring,Mohammad Kadiri; Kush Shriram Patil,,,tai4good2026.txt
+1,2026,paper,Mechanisms for Aggregated Individual Reporting Should be Established for Post-Deployment Evaluation,Jessica Dai; Inioluwa Raji; Benjamin Recht; Irene Y. Chen,,,tai4good2026.txt
+1,2026,paper,Language Models can Learn High-Capacity Secure Steganography,Georg Lange; Iván Arcuschin; Robert Krzyzanowski; Matthew Lee; Bryce Meyer,,,tai4good2026.txt
+1,2026,paper,"Unmasking the Hidden Fairness, Bias, and Safety Costs of Compression with Mixture-of-Expert Models",Elizabeth Szentmiklossy; Mike Lasby; Qiangqiang Mao; Shaina Raza; Yani Ioannou,,,tai4good2026.txt
+1,2026,paper,Attractor Inversion: A Geometric Account of Adversarial Manipulation in Human Decision-Making,Leo Lorence George; Anushri Iyer; Abhishek Bakshi; Pavan Kulkarni,,,tai4good2026.txt
+1,2026,paper,Contract Cards for Auditable Private Conformal Prediction,Patrick Indri; Tamara Drucks; Georgios Spathoulas,,,tai4good2026.txt
+1,2026,paper,Direction-Flipped Influence Audits Reveal Hidden Structure in Moral Choices of LLMs,Phil Blandfort; Tushar Karayil; Alex McKenzie; Urja Pawar; Robert Graham; Dmitrii Krasheninnikov,,,tai4good2026.txt
+1,2026,paper,Marking the Wrong Symptoms: Evaluating LLM Watermarks in Medical Texts,Melanie Rieff; Robin Staab; Thibaud Gloaguen; Stefan Hegselmann; Martin Vechev,,,tai4good2026.txt
+1,2026,paper,DeflectBench: A Benchmark for Evaluating Rhetorical Fallacy Generation in LLMs,Art Kanke,,,tai4good2026.txt
+1,2026,paper,StealthRank: LLM Ranking Manipulation via Stealthy Prompt Optimization,Yiming Tang; Yi Fan; Chenxiao Yu; Tiankai Yang; Yue Zhao; Xiyang Hu,,,tai4good2026.txt
+1,2026,paper,EnactToM: An Evolving Benchmark for Functional Theory of Mind in Embodied Agents,Gurusha Juneja; Dylan Lu; Saaket Agashe; Parth Diwane; Edward Gunn; Jayanth Srinivasa; Gaowen Liu; William Wang; Yali Du; Xin Wang,,,tai4good2026.txt
+1,2026,paper,Human-AI Collaborative Uncertainty Quantification,Sima Noorani; Shayan Kiyani; George Pappas; Hamed Hassani,,,tai4good2026.txt
+1,2026,paper,"Manipulation Is Task-Dependent: A Multi-Axis, Multi-Environment Evaluation of Frontier LLMs",Adeeb Zaman; Erik Nordby; Fred Heiding,,,tai4good2026.txt
+1,2026,paper,PoliticsBench: Benchmarking Political Values in Large Language Models with Multi-Turn Roleplay,Rohan Khetan; Ashna Khetan,,,tai4good2026.txt
+1,2026,paper,Differential Auditing for Undesired Behavior,Ishwar Balasab Balappanawar; Venkata Hasith Vattikuti; Greta Kintzley; Ronan Azimi-Mancel; Satvik Golechha,,,tai4good2026.txt
+1,2026,paper,Making Open-Source Text LLM Watermarks Durable Against Merging,Luisa Scharff; Thibaud Gloaguen; Robin Staab; Martin Vechev,,,tai4good2026.txt
+1,2026,paper,Steering LLMs to Assist Humans via Scalable Interactive Oversight,Enyu Zhou; Zhiheng Xi; LongMa; Zhihao Zhang; Shihan Dou; Zhikai Lei; Guoteng Wang; Rui Zheng; Hang Yan; Tao Gui; Qi Zhang; Xuanjing Huang,,,tai4good2026.txt
+1,2026,paper,Ensemble Monitoring for AI Control: Diverse Signals Outweigh More Compute,Yejun Yun; Eugene Koran; Sam Tetef; Benjamin Arnav; Pablo Bernabeu-Pérez,,,tai4good2026.txt
+1,2026,paper,BarrierSteer: LLM Safety via Learning Barrier Steering,Thanh Tran; Arun Verma; Kiwan Wong; Bryan Kian Hsiang Low; Daniela Rus; Wei Xiao,,,tai4good2026.txt
+1,2026,paper,Provably Optimal Learning Algorithms for Assistance Games,Nivasini Ananthakrishnan; Mark Bedaywi; Michael Jordan; Stuart Russell; Nika Haghtalab,,,tai4good2026.txt
+1,2026,paper,Beyond Accuracy: Measuring Bias Acknowledgment in Chain-of-Thought Reasoning for Responsible AI Evaluation,Xian Sun; Yingshuo Wang; Wei Gao; Lingdong Kong; Zexin Zhuang; Zhichao Fan; Wenlong Dong; Hrishikesh Paranjape; Zhiyuan Zheng,,,tai4good2026.txt
+1,2026,paper,"Multi-Agent AI Systems Need Institutional Design, Not Just Model-Level Alignment",Van Q. Truong; Xuanqiang A Huang; Erivan Inan; Ryan Faulkner; Joel Christoph; Terry J. C. Zhang; David Guzman Piedrahita; Zhijing Jin,,,tai4good2026.txt
+1,2026,paper,Context Over Content: Exposing Evaluation Faking in Automated Judges,Manan Gupta; Inderjeet J Nair; Lu Wang; Dhruv Kumar,,,tai4good2026.txt
+1,2026,paper,Intrinsic Guardrails: How Semantic Geometry of Personality Interacts with Emergent Misalignment in LLMs,Krishak Aneja; Manas Mittal; Anmol Goel; Ponnurangam Kumaraguru; Vamshi Krishna Bonagiri,,,tai4good2026.txt
+1,2026,paper,Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data,Jessica Dai; Sean Garcia; Emma Pierson; Benjamin Recht; Nika Haghtalab,,,tai4good2026.txt
+1,2026,paper,EmoPair: A New Paradigm for Measuring Emotional Affect,Michael L Chrzan; Meghavarshini Krishnaswamy; Anika Alam; Bin Hu; Wenjing Gao; Jing Liu,,,tai4good2026.txt
+1,2026,paper,The Broken Telephone Changes Tone: Examining Nuanced Linguistic Cues in LLM Chains-of-Translation,Quang Minh Nguyen; Maida Aizaz; Braahmi Padmakumar,,,tai4good2026.txt
+1,2026,paper,"The Bottleneck in AI Governance: Evidence from 1,419 State Bills",Mansur Ali Khan; Mehmet Efe Akengin; Osman Salahuddin; Ahmad A. Rushdi,,,tai4good2026.txt
+1,2026,paper,Voting Protocols as Coordination Mechanisms for Role-Constrained Multi-Agent Tutoring Systems,Eric S. Qiu; Joyce Gill,,,tai4good2026.txt
+1,2026,paper,The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems,Nikolay Radev; Lennart J Haas; Benjamin Arnav; Pablo Bernabeu-Pérez,,,tai4good2026.txt
+1,2026,paper,Flag Game: Interpreting Decision Mechanisms of Bounded Social Agents,Elizabeth Pavlova; Hidenori Tanaka,,,tai4good2026.txt
+1,2026,paper,Belief Engine: Configurable and Inspectable Stance Dynamics in Multi-Agent LLM Deliberation,Joshua C Yang; Maurice Flechtner; Damian Dailisan; Michiel Bakker,,,tai4good2026.txt
+1,2026,paper,In-Context Neurofeedback: Can Large Language Models Control Their Internal Representations through Privileged Access?,Koshiro Aoki; Ryota Takatsuki; Gouki Minegishi; Yusuke Haruki; Daisuke Kawahara,,,tai4good2026.txt
+1,2026,paper,DiTCarbon: Predictive Carbon Footprint Estimation for Diffusion Transformer Inference,Jon Maravilla; Justin Kur; Kaiqi Zhao,,,tai4good2026.txt
+1,2026,paper,Evaluating Cooperation in LLM Social Groups through Elected Leadership,Ryan Faulkner; Anushka Deshpande; David Guzman Piedrahita; Joel Z Leibo; Zhijing Jin,,,tai4good2026.txt
+1,2026,paper,Towards Budget-Aware Agents: Do LLM Agents Know What They Will Spend?,Yuxiang Lin; Zihan Wang; Mengyang Liu; Yuxuan Shan; Longju Bai; Junyao Zhang; Xing Jin; Boshan Chen; Jinyan Su; Xingyao Wang; Jiaxin Pei; Manling Li,,,tai4good2026.txt
+1,2026,paper,Position: Collaboration Between the City and the Machine Learning Community is Crucial to Efficient Autonomous Vehicles Routing,Anastasia Psarou; Ahmet Onur Akman; Łukasz Gorczyca; Michał Hoffmann; Grzegorz Jamróz; Rafal Kucharski,,,tai4good2026.txt
+1,2026,paper,Scaling Trends for Lie Detector Oversight in Preference Learning,Oskar Hollinsworth; Ann-Kathrin Dombrowski; Sam Adam-Day; Adam Gleave; Chris Cundy,,,tai4good2026.txt
+1,2026,paper,Auditing Clinical Concept Fragmentation in Sparse Medical Vision–Language Representations,Junah Jung; YeonGyu Han; Chang Min Park; Dongheon Lee,,,tai4good2026.txt
+1,2026,paper,Widening the Gap: Exploiting LLM Quantization via Outlier Injection,Xiaohua Zhan; Kazuki Egashira; Robin Staab; Mark Vero; Martin Vechev,,,tai4good2026.txt
+1,2026,paper,Plausible Deniability Guarantees for Whistleblowers,Leo Richter; Matt Kusner,,,tai4good2026.txt
+1,2026,paper,Toward Trustworthy LLM Router Ecosystems: Incentive-Compatible Cryptographic Mitigations,Kwok Wai Lui; Shenbao Lu; Han Wu; Xin Yang; Wenyuan Jiang,,,tai4good2026.txt
+1,2026,paper,Let the Neurons Die: Exploiting ReLU-Induced Model Degradation,Wenjun Qiu; Kexin Li,,,tai4good2026.txt
+1,2026,session,Talks and panels,,,,tai4good2026.txt
+1,2026,invited,Talk,Oana Ignat,Talks and panels,,tai4good2026.txt
+1,2026,talk,Tool-Framing Bypasses LLM Safety: Procedural Abstraction Reduces Refusal Rates by Up to 40 Percentage Points Across Models,Kevin Power,Talks and panels,,tai4good2026.txt
+1,2026,talk,DGN: Disagreement Graph Networks for Learning from Multiple Annotators,Keyu Zhu,Talks and panels,,tai4good2026.txt
+1,2026,talk,Structural Safety Generalisation in Agentic AI Setups,Jake Gardner,Talks and panels,,tai4good2026.txt
+1,2026,talk,Does Moral Reasoning Training Help or Hurt? Red-Teaming RL-Trained Ethical Agents with Persona Attacks,Arth Ashish Singh,Talks and panels,,tai4good2026.txt
+1,2026,talk,Can LLMs deliberate? Benchmarking Collective Reasoning for Democratic AI Applications,Maurice Flechtner,Talks and panels,,tai4good2026.txt
+1,2026,talk,"Two Wrongs, No Right: Opposing Measurement Failures in LLM Annotators for Civic Discourse",Varun Kotte,Talks and panels,,tai4good2026.txt
+1,2026,talk,Invisible Conflicts: Media Coverage Asymmetry and Categorical Failure in LLM Conflict Forecasting,Poli Nemkova,Talks and panels,,tai4good2026.txt
+1,2026,talk,Operational Alignment: An Auditing Framework for Trustworthy AI in Consequential Decisions,Anthony Cruz,Talks and panels,,tai4good2026.txt
+1,2026,talk,RAVR-S: State-Sensitive Verification and Repair for Trustworthy Rule-Governed LLM Dialogue,Yaroslav Pelekhov,Talks and panels,,tai4good2026.txt
+1,2026,talk,Auditing Chain-of-Thought Faithfulness for Trustworthy AI: A Reproducible Corruption-Probe Protocol Across Eleven Frontier LLMs,Ali Saffarini,Talks and panels,,tai4good2026.txt
+1,2026,talk,Adaptive Trimodal Fusion for Mental-Health Symptom Classification in Memes,Arush Gumber,Talks and panels,,tai4good2026.txt
+1,2026,talk,Attacking Medical Vision-Language Models with Query-Based Zero-Order Optimization,Maxime Griot,Talks and panels,,tai4good2026.txt
+1,2026,talk,"Data Contradictions Are Uncertainty, Not Noise",Adhiraj Chhoda,Talks and panels,,tai4good2026.txt
+1,2026,talk,Re-Mask and Redirect: Exploiting Denoising Irreversibility in Diffusion Language Models,Arth Ashish Singh,Talks and panels,,tai4good2026.txt
+1,2026,talk,Stop Reporting System-Level AI Reasoning as Individual Model Capability,Adhiraj Chhoda,Talks and panels,,tai4good2026.txt
+1,2026,session,Organizers,,,,tai4good2026.txt
+1,2026,talk,Organizing committee,Terry J. C. Zhang (organizer); Zhijing Jin (organizer); Milind Tambe (organizer); Rada Mihalcea (organizer); Changling Li (organizer); Joan Nwatu (organizer); David Lie (organizer); Van Q. Truong (organizer); Jerick Shi (organizer),Organizers,,tai4good2026.txt

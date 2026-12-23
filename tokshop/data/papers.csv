@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Broken Tokens? Your Language Model can Secretly Handle Non-Canonical Tokenizations,Brian Zheng; Alisa Liu; Orevaoghene M Ahia; Jonathan Hayase; Yejin Choi; Noah Smith,,,tokshop2025.txt
+1,2025,paper,Subword Tokenization Strategies for Kurdish Word Embeddings,Ali Salehi; Cassandra Jacobs,,,tokshop2025.txt
+1,2025,paper,Continuous Chain of Thought Enables Parallel Exploration and Reasoning,Halil Alperen Gozeten; Muhammed Emrullah Ildiz; Xuechen Zhang; Hrayr Harutyunyan; Ankit Singh Rawat; Samet Oymak,,,tokshop2025.txt
+1,2025,paper,Byte-level Tokenizers Unavoidably Enable LLMs to Generate Ill-formed UTF-8,Preston Firestone; Shubham Ugare; Gagandeep Singh; Sasa Misailovic,,,tokshop2025.txt
+1,2025,paper,"Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives",Ander Artola Velasco; Stratis Tsirtsis; Nastaran Okati; Manuel Gomez-Rodriguez,,,tokshop2025.txt
+1,2025,paper,Evaluating Morphological Alignment of Tokenizers in 70 Languages,Catherine Arnett; Marisa Hudspeth; Brendan O'Connor,,,tokshop2025.txt
+1,2025,paper,Byte Latent Transformer: Patches Scale Better Than Tokens,Artidoro Pagnoni; Ramakanth Pasunuru; Pedro Rodriguez; John Nguyen; Benjamin Muller; Margaret Li; Chunting Zhou; LILI YU; JASON WESTON; Luke Zettlemoyer; Gargi Ghosh; Mike Lewis; Ari Holtzman; Srinivasan Iyer,,,tokshop2025.txt
+1,2025,paper,Contextual morphologically-guided tokenization for pretrained Latin BERT models,Marisa Hudspeth; Patrick J. Burns; Brendan O'Connor,,,tokshop2025.txt
+1,2025,paper,SuperBPE: Space Travel for Language Models,Alisa Liu; Jonathan Hayase; Valentin Hofmann; Sewoong Oh; Noah Smith; Yejin Choi,,,tokshop2025.txt
+1,2025,paper,zip2zip: Inference-Time Adaptive Vocabularies for Language Models via Token Compression,Saibo Geng; Nathan Thomas Elian Ranchin; Yunzhen Yao; Maxime Peyrard; Chris Wendler; Michael Gastpar; Robert West,,,tokshop2025.txt
+1,2025,paper,How Much is Enough? The Diminishing Returns of Tokenization Training Data,Varshini Reddy; Craig Schmidt; Yuval Pinter; Chris Tanner,,,tokshop2025.txt
+1,2025,paper,FLEXITOKENS: Flexible Tokenization for Evolving Language Models,Abraham Owodunni; Orevaoghene M Ahia; Sachin Kumar,,,tokshop2025.txt
+1,2025,paper,Sampling from Your Language Model One Byte at a Time,Jonathan Hayase; Alisa Liu; Noah Smith; Sewoong Oh,,,tokshop2025.txt
+1,2025,paper,BPE Stays on SCRIPT: Structured Encoding for Robust Multilingual Pretokenization,Sander Land; Catherine Arnett,,,tokshop2025.txt
+1,2025,paper,ByteSpan: Information-Driven Subword Tokenisation,Zebulon Goriely; Suchir Salhan; Pietro Lesci; Julius Cheng; Paula Buttery,,,tokshop2025.txt
+1,2025,paper,MorphTok: Morphologically Grounded Tokenization for Indic languages,Maharaj Brahma; N J Karthika; Atul Singh; Devaraja Adiga; Smruti Bhate; Ganesh Ramakrishnan; Rohit Saluja; Maunendra Sankar Desarkar,,,tokshop2025.txt
+1,2025,paper,Causal Estimation of Tokenisation Bias,Pietro Lesci; Clara Meister; Thomas Hofmann; Andreas Vlachos; Tiago Pimentel,,,tokshop2025.txt
+1,2025,paper,Adversarial Tokenization,Renato Geh; Zilei Shao; Guy Van den Broeck,,,tokshop2025.txt
+1,2025,paper,InCa and InDia: Inline Casing and Diacritization Preprocessing For Robust-to-Noise Tokenization and Interpretability,Kirill Semenov; Martin Popel,,,tokshop2025.txt
+1,2025,paper,How Tokenization Limits Phonological Knowledge Representation in Language Models and How to Improve Them,Disen Liao; Freda Shi,,,tokshop2025.txt
+1,2025,paper,Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs,Greyson Brothers,,,tokshop2025.txt
+1,2025,paper,Canonical Autoregressive Generation,Ivi Chatzi; Nina Corvelo Benz; Stratis Tsirtsis; Manuel Gomez-Rodriguez,,,tokshop2025.txt
+1,2025,paper,You Only Train Once: Efficient Tokenizer Selection for Arithmetic in Language Models,Mucong Ding; Sean McLeish; Kazem Meidani; Igor Melnyk; Nam Nguyen; C. Bayan Bruss; Furong Huang,,,tokshop2025.txt
+1,2025,paper,Conditional Unigram Tokenization with Parallel Data,Gianluca Vico; Jindřich Libovický,,,tokshop2025.txt
+1,2025,paper,One-D-Piece: Image Tokenizer Meets Quality-Controllable Compression,Keita Miwa; Kento Sasaki; Hidehisa Arai; Tsubasa Takahashi; Yu Yamaguchi,,,tokshop2025.txt
+1,2025,paper,Tokenizing Nonverbal Communication in Salsa Dance,Bermet Burkanova; Payam Jome Yazdian; Chuxuan Zhang; Trinity Evans; Paige Tuttösí; Angelica Lim,,,tokshop2025.txt
+1,2025,paper,Watermarking Autoregressive Image Generation,Nikola Jovanović; Ismail Labiad; Tomas Soucek; Martin Vechev; Pierre Fernandez,,,tokshop2025.txt
+1,2025,paper,QuickMerge++: Token Merging with Autoregressive Prior,Dong Liu; Yanxuan Yu,,,tokshop2025.txt
+1,2025,paper,Overcoming Vocabulary Constraints with Pixel-level Fallback,Jonas F. Lotz; Hendra Setiawan; Stephan Peitz; Yova Kementchedjhieva,,,tokshop2025.txt
+1,2025,paper,Continuous Autoregressive Generation with Mixture of Gaussians,Alex Quach; Johnson Tsun-Hsuan Wang; Ramin Hasani; Mathias Lechner; Alexander Amini,,,tokshop2025.txt
+1,2025,paper,Motion-Focused Tokenization for Source-Free Video Domain Adaptation,Tzu Ling Liu; Ian Stavness; Mrigank Rochan,,,tokshop2025.txt
+1,2025,paper,Discrete JEPA: Learning Discrete Token Representations without Reconstruction,Junyeob Baek; Hosung Lee; Christopher Hoang; Mengye Ren; Sungjin Ahn,,,tokshop2025.txt
+1,2025,paper,CAT: Content-Adaptive Image Tokenization,Junhong Shen; Kushal Tirumala; Michihiro Yasunaga; Ishan Misra; Luke Zettlemoyer; LILI YU; Chunting Zhou,,,tokshop2025.txt
+1,2025,paper,Entropy-Driven Pre-tokenization for Byte Pair Encoding,Yifan Hu; Ningyue Liang; Dachuan Zhao; Jonathan Geuter; Varshini Reddy; Craig Schmidt; Chris Tanner,,,tokshop2025.txt
+1,2025,paper,Tokenisation is NP-Complete,Philip Whittington; Gregor Bachmann; Tiago Pimentel,,,tokshop2025.txt
+1,2025,paper,HH-Codec: High Compression High-fidelity Discrete Neural Codec for Spoken Language Modeling,rongkun xue; Yazhe Niu; Shuai Hu; Zixin Yin; Yongqiang Yao; Jing Yang,,,tokshop2025.txt
+1,2025,paper,GeneticBPE: Motif-Preserving Tokenization for Robust miRNA Modeling,Prabhav Sanga; Jaskaran Singh; ARUN DUBEY,,,tokshop2025.txt
+1,2025,paper,"Pitfalls, Subtleties, and Techniques in Automata-Based Subword-Level Constrained Generation",Marco Cognetta; David Pohl; Junyoung Lee; Naoaki Okazaki,,,tokshop2025.txt
+1,2025,session,Talks and panels,,,,tokshop2025.txt
+1,2025,talk,Beat them? Join them? Fix them? Tokenization Research in a Downstream World,Yuval Pinter,Talks and panels,,tokshop2025.txt
+1,2025,talk,Insights from Pixel Language Modeling,Desmond Elliott,Talks and panels,,tokshop2025.txt
+1,2025,talk,Learning Dynamic Segmentation and Compression of Sequences in Transformer LLMs,Adrian Łańcucki,Talks and panels,,tokshop2025.txt
+1,2025,session,Organizers,,,,tokshop2025.txt
+1,2025,talk,Organizing committee,Tomasz Limisiewicz (organizer); Valentin Hofmann (organizer); Sachin Kumar (organizer); Farhan Samir (organizer); Jindřich Libovický (organizer); Jindřich Helcl (organizer); Orevaoghene M Ahia (organizer); Elizabeth Salesky (organizer),Organizers,,tokshop2025.txt

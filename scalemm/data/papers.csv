@@ -1,0 +1,64 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs,Sangyeon Yoon; Sunkyoung Kim; Hyesoo Hong; Wonje Jeung; Yongil Kim; Wooseok Seo; Heuiyeen Yeen; Albert No,,,scalemm2026.txt
+1,2026,paper,Real-Time Visual Attribution Streaming in Thinking Model,Seil Kang; Woojung Han; Junhyeok Kim; Jinyeong Kim; Youngeun Kim; Seong Jae Hwang,,,scalemm2026.txt
+1,2026,paper,LongMemEval-V2: Benchmarking Agent Memory for Experienced Colleagues,Di Wu; Zixiang Ji; Asmi Kawatkar; Bryan Kwan; Jia-Chen Gu; Nanyun Peng; Kai-Wei Chang,,,scalemm2026.txt
+1,2026,paper,Don’t Blind Your VLA: Aligning Visual Representations for OOD Generalization,Nikita Kachaev; Mikhail Kolosov; Daniil Zelezetsky; Aleksey Kovalev; Aleksandr Panov,,,scalemm2026.txt
+1,2026,paper,F-TIS: Harnessing Diverse Models in Collaborative GRPO,Nikolay Blagoev; Oguzhan Ersoy; Wendelin Boehmer; Lydia Y. Chen,,,scalemm2026.txt
+1,2026,paper,Zero-Shot Utility and Efficient Adaptation in Vision-Language Multi-Agent Control,Daniel Masamba; Christian I Narcia-Macias; Erik Enriquez; Dongchul Kim,,,scalemm2026.txt
+1,2026,paper,Detection-guided Attention Steering for Vision Language Models,Alan W Zhang; Rui Pan; Mike Wong; Ravi Netravali,,,scalemm2026.txt
+1,2026,paper,The Orchestrator Bottleneck: Formal Coordination Strategies for Cost-Optimal Multi-Agent Enterprise Workflows,Rudrendu Kumar Paul; Sourav Nandy,,,scalemm2026.txt
+1,2026,paper,Replication as Learning: Scalable Knowledge Distillation for Multimodal Enterprise Agents,xiaoli zhang; Boyang Jin; Elham Alipour,,,scalemm2026.txt
+1,2026,paper,Dyserve: Dynamic Strategy Generation for Agent Serving,Jiayi Qian; Zishen Wan; Hanchen Yang; Souvik Kundu; Tushar Krishna,,,scalemm2026.txt
+1,2026,paper,ASH: Agents that Self-Hone via Embodied Learning,Benjamin Schneider; Xavier Schneider; Victor Zhong; Sun Sun,,,scalemm2026.txt
+1,2026,paper,ALPS: Adaptive Lineage-Aware Parallel Search for LLM-Driven Optimization,Junlin Chen; Haolong Jia; Daize Dong; Jiawei WU; Hongyi Wang,,,scalemm2026.txt
+1,2026,paper,WISE: Weighted Iterative Society-of-Experts for Multimodal Multi-Agent Debate with Probabilistic Consensus,Anoop Cherian; Suhas Lohit; Kuan-Chuan Peng,,,scalemm2026.txt
+1,2026,paper,LOGIV: Logic-Graph Inference with VAL-Verification for Long-Horizon Robotic Manipulation,LU Enqiao; Zhenglin Wan; Xingrui Yu; Pengfei Zhou; Zhao; Yang You; Ivor Tsang,,,scalemm2026.txt
+1,2026,paper,Gym-Anything: Turn Any Software into an Agent Environment,Pranjal Aggarwal; Sean Welleck,,,scalemm2026.txt
+1,2026,paper,Multi-turn Evaluation of Deep Research Agents Under Process-Level Feedback,Rishabh Sabharwal; Hongru WANG; Amos Storkey; Jeff Pan,,,scalemm2026.txt
+1,2026,paper,Beyond the Moment: Conditioning Frozen VLAs on Memory for Long-Horizon Manipulation Tasks,Aditya Ramesh; Jatin Chauhan; Akshay G Srinivasan; Shivam Bhardwaj; Manohar Kaul,,,scalemm2026.txt
+1,2026,paper,Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections,Lukasz Borchmann; Jordy Van Landeghem; Michał Turski; Shreyansh Padarha; Ryan Kearns; Adam Mahdi; Niels Rogge; Clémentine Fourrier; Siwei Han; Huaxiu Yao; Artemis Llabrés; Yiming Xu; Dimosthenis Karatzas; Hao Zhang; Anupam Datta,,,scalemm2026.txt
+1,2026,paper,"Reasoning Phases Are Continuous, Not Discrete: Evidence from Switching Linear Dynamical Systems Applied to Chain-of-Thought Residual Streams",Manan Gupta; Dhruv Kumar,,,scalemm2026.txt
+1,2026,paper,DPMI: A Principled Index for Neural Polysemanticity via Dirichlet Process Mixture Modeling,Manan Gupta; Dhruv Kumar,,,scalemm2026.txt
+1,2026,paper,Tool-Augmented VLM Agents for Zero-Shot 3D Visual Grounding,Cuong Huynh; Maxim Popov; Denis Gridusov; Sergey Kolyubin,,,scalemm2026.txt
+1,2026,paper,Specialist VLA: Planner-Routed LoRA Specialization for Long-Horizon Robotic Manipulation,Christian I Narcia-Macias; Daniel Masamba; Erik Enriquez; Dongchul Kim,,,scalemm2026.txt
+1,2026,paper,"Calibrate Once, Choose the Beam: A Pre-Deployment Compute-Allocation Rule for Same-LM Multimodal Search",Jiahui Qu; Yifang Qin; BOYANG ZHENG; Ziyi Zhou,,,scalemm2026.txt
+1,2026,paper,"Think in English, Answer in Korean: Efficient Adaptation of Multilingual Tool-Using Agents",Jason Jung; Utsav Garg; Sungjin Hong,,,scalemm2026.txt
+1,2026,paper,Diagnosing LLM Judge Reliability: Conformal Prediction Sets and Transitivity Violations,Manan Gupta; Dhruv Kumar,,,scalemm2026.txt
+1,2026,paper,DEI: Diversity in Evolutionary Inference\\ for Quality-Diversity Search,John Donaghy; Shikhar Rastogi,,,scalemm2026.txt
+1,2026,paper,Exploratory and Assimilating Reflection: Reflective Recall Cycle for Long-term Memory,Ganesh S; Moyuru Yamada; Ishan Jindal; Kiran Purohit,,,scalemm2026.txt
+1,2026,paper,GeoVista: Web-augmented Agentic Visual Reasoning,Yikun Wang; Zuyan Liu; Ziyi Wang; Shijie Xia; Han Hu; Pengfei Liu; Yongming Rao,,,scalemm2026.txt
+1,2026,paper,SeeTraceAct: Grounding Vision-Language-Action Models with One-Shot Video Demonstrations via Visual Latent Planning,Jaehyeon Son; Junhyun Kim; Kyle Kam; Jinhoo Kim; Seok J Kim; Junghwan Yim; Zsolt Kira,,,scalemm2026.txt
+1,2026,paper,SMART: Selective Multimodal Aggregation and Refinement over Time for Video Summarization,Joohyun Chang; Minsung Kim; Kim Sung-Bin; Chenshuang Zhang; Tae-Hyun Oh,,,scalemm2026.txt
+1,2026,paper,MEME: Multi-Entity and Evolving Memory Evaluation,Seokwon Jung; Alexander Rubinstein; Arnas Uselis; Sangdoo Yun; Seong Joon Oh,,,scalemm2026.txt
+1,2026,paper,MentisOculi: Revealing the Limits of Reasoning with Mental Imagery,Jana Zeller; Thaddäus Wiedemer; Fanfei Li; Thomas Klein; Prasanna Mayilvahanan; Matthias Bethge; Felix Wichmann; Ryan Cotterell; Wieland Brendel,,,scalemm2026.txt
+1,2026,paper,PRISM: Prompt-Refined In-Context System Modeling for Financial Retrieval,Chun Chet Ng; Jia Yu Lim; Low W Zeng,,,scalemm2026.txt
+1,2026,paper,"Beyond Static RAG: An Adaptive, Tri-Metric Routing Framework for Efficient Long-Context Inference on Commodity GPUs",Saipraveen Vabbilisetty; Ajay K Boddepalli; Deep Narayan Mishra; Shashank Kapadia; Haoan Wang; Anupriya Sharma,,,scalemm2026.txt
+1,2026,paper,Predictive Routing Replay for MoE-based LLM Reinforcement Learning,Daize Dong; Junlin Chen; Haolong Jia; Jiawei WU; Jiang Liu; Jialian Wu; Zhengzhong Liu; Zicheng Liu; Emad Barsoum; Dimitris Metaxas; Hongyi Wang,,,scalemm2026.txt
+1,2026,paper,Compute-Aware Mixture-of-Agents: Verifier-Gated Adaptive Aggregation under a Fixed Token Budget,Shine Gupta; S Akash,,,scalemm2026.txt
+1,2026,paper,Beyond Generalist LLMs: Specialist Agentic Systems for Structured Code Workflow Execution,Herman Wandabwa; Harris Borman; Sandeepa Kannangara; Fusun Yu; Justin Liu; Anna Leontjeva; Ritchie Ng Zhenghao,,,scalemm2026.txt
+1,2026,paper,Compressed Semantic Retrieval as External Memory for Scalable AI Systems,Jiawei Guan; Yancong Wang; Feng Zhang; Qiang Yin; Wei Wang; Xiaoyong Du,,,scalemm2026.txt
+1,2026,paper,Morphogenetic Harness: What LLM Agents Should and Should Not Borrow from Developmental Biology,Yuhang Xiao; Xinrui Chang,,,scalemm2026.txt
+1,2026,paper,Tool-Existence Hallucination Is Tier-Dependent and Intra-Family Non-Monotonic on BFCL Multi-Turn,S Akash; Shine Gupta,,,scalemm2026.txt
+1,2026,paper,LEGO: Expert Expansion for Continual Learning of Mixture-of-Experts Language Models,Jiawei WU; Junlin Chen; Daize Dong; Haolong Jia; Souvik Kundu; Muhao Chen; Hongyi Wang,,,scalemm2026.txt
+1,2026,paper,DragOn: A Benchmark and Dataset for Drag-Based GUI Interactions,Nathan Bout; Maxime Langevin; Ronan Riochet,,,scalemm2026.txt
+1,2026,paper,Do AI Agents Write Less Maintainable Code Than Human Developers?,Betty L Hou; Shaswat P Patel; Arun Purohit; Kai Xu; Jane Pan; He He; Valerie Chen,,,scalemm2026.txt
+1,2026,paper,Adaptive Termination in Agentic Multimodal RAG via Cross Modal Evidence Grounding,Kshitij Dahiya; Aryan Kaushik; Utkarsh Singh,,,scalemm2026.txt
+1,2026,paper,Learning to Orchestrate Heterogeneous Agents under Uncertainty,Mary Chriselda Antony Oliver; Lan Jiang; Elaf Almahmoud; Francesco Quinzan; Umang Bhatt,,,scalemm2026.txt
+1,2026,paper,Quantized Keys Steal Attention: Bias Correction for KV-Cache Compression in Video Diffusion,Tuna Tuncer; Felix Becker; Thomas Pfeil,,,scalemm2026.txt
+1,2026,paper,Reliability Scaling Laws for Quantized Large Language Models,Sirine Ayadi; Sándor Daróczi; Stephan Günnemann; Bertrand Charpentier,,,scalemm2026.txt
+1,2026,paper,Is the Trust Region Necessary? Robust Entropy Adaptation Suffices for Continuous Control,Manan Gupta; Dhruv Kumar,,,scalemm2026.txt
+1,2026,paper,BeaconChart: Verifier-Guided Corrective Instruction for Chart Understanding,Hoyeon Kim; Seungjin Han; David R Mortensen,,,scalemm2026.txt
+1,2026,paper,Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering,Manan Gupta; Dhruv Kumar,,,scalemm2026.txt
+1,2026,paper,ASPIRE: Asynchronous Batched Self-Speculative Decoding for Long-Context LLM Inference,Amir Ziashahabi; Hossein Entezari Zarch; Lei Gao; Murali Annavaram; Salman Avestimehr,,,scalemm2026.txt
+1,2026,paper,Keep It Simple: Multi-Key Episodic Memory Retrieval for Ultra-Long Video Understanding,Yeeun Choi; Youngbeom Yoo; Joon-Young Lee; Hyolim Kang; Seon Joo Kim,,,scalemm2026.txt
+1,2026,paper,CACHE-ED2: Compiling LLM Reasoning into Reusable Extraction Programs for Document Extraction at Scale,Sudhanshu Bhoi; Anurag Tripathi; Amir Raza; Mayank Jauhari,,,scalemm2026.txt
+1,2026,paper,ZEBRA: Zero-shot Budgeted Resource Allocation for LLM Orchestration,May Hamri; Inbal Talgam-Cohen,,,scalemm2026.txt
+1,2026,paper,On-Demand Multi-Agent Workflow Synthesis for Multimodal Long-Horizon Reasoning,Dmitry Gilemkhanov; Jerzy Kamiński; Vadim Akhmerov; Ivan Dubrovsky; Vadim Potemkin; Alina B Zhidkovskaya; Maria Zaitseva; Artur Khairullin; Nikita Kulin; Sergey Muravyov; Ilia Revin; Anna Kalyuzhnaya; Ravil Mussabayev; Alexander Boukhanovsky; Andrey Savchenko; Nikolay Nikitin,,,scalemm2026.txt
+1,2026,session,Talks and panels,,,,scalemm2026.txt
+1,2026,talk,"Plan, Edit, Refine: Joint RL Training of LLM Agents and Diffusion Editors",Xuan Qi,Talks and panels,,scalemm2026.txt
+1,2026,talk,"Schema Discoverability, Not Locality, Drives MCP Cost Savings: A Controlled Decomposition",LI LIANGJIE,Talks and panels,,scalemm2026.txt
+1,2026,talk,Before It Persists: Write-Time Defense for Multimodal Agent Memory,Agam Pandey,Talks and panels,,scalemm2026.txt
+1,2026,talk,PRISM: Structured Decomposition for Multimodal Physics and Mathematical Reasoning,Purna Chandra Sekhar Vakudavathu,Talks and panels,,scalemm2026.txt
+1,2026,talk,Green Gradients: A Loss-Landscape-Aware Hypergradient Meta-Optimizer for Eco-Friendly Transformer Training,Ashvik Nacham,Talks and panels,,scalemm2026.txt
+1,2026,session,Organizers,,,,scalemm2026.txt
+1,2026,talk,Organizing committee,Souvik Kundu (organizer); Digbalay Bose (organizer); Sayan Nag (organizer); Jaehong Yoon (organizer); Manling Li (organizer); Hongyi Wang (organizer); Lanqing Guo (organizer); Sanjoy Chowdhury (organizer),Organizers,,scalemm2026.txt

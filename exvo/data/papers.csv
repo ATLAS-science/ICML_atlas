@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,"The ICML 2022 Expressive Vocalizations Workshop and Competition: Recognizing, Generating, and Personalizing Vocal Bursts",Alice Baird; Panagiotis Tzirakis; Alan Cowen; Gauthier Gidel; Marco Jiralerspong; Eilif Muller; Kory Mathewson; Bjoern Schuller; Erik Cambria; Dacher Keltner,,,exvo2022.txt
+1,2022,paper,Exploring speaker enrolment for few-shot personalisation in emotional vocalisation prediction,Andreas Triantafyllopoulos; Meishu Song; Zijiang Yang; Xin Jing; Björn Schuller,,,exvo2022.txt
+1,2022,paper,Redundancy Reduction Twins Network: A Training framework for Multi-output Emotion Regression,Xin Jing; Andreas Triantafyllopoulos; Zijiang Yang; Björn Schuller; Meishu Song,,,exvo2022.txt
+1,2022,paper,Synthesizing Personalized Non-speech Vocalization from Discrete Speech Representations,Chin-Cheng Hsu,,,exvo2022.txt
+1,2022,paper,Generating Diverse Vocal Bursts with StyleGAN2 and MEL-Spectrograms,Marco Jiralerspong; Gauthier Gidel,,,exvo2022.txt
+1,2022,paper,Dynamic Restrained Uncertainty Weighting Loss for Multitask Learning of Vocal Expression,Meishu Song; Zijiang Yang; Andreas Triantafyllopoulos; Xin Jing; Vincent Karas; Jiangjian Xie; Zixing Zhang; Yamamoto Yoshiharu; Björn Schuller,,,exvo2022.txt
+1,2022,paper,Multitask vocal burst modeling with ResNets and pre-trained paralinguistic Conformers,Josh Belanich; Krishna Somandepalli; Brian Eoff; Brendan Jou,,,exvo2022.txt
+1,2022,paper,Exploring the Effectiveness of Self-supervised Learning and Classifier Chains in Emotion Recognition of Nonverbal Vocalizations,Detai Xin; Shinnosuke Takamichi; Hiroshi Saruwatari,,,exvo2022.txt
+1,2022,paper,"Self-supervision and Learnable STRFs for Age, Emotion and Country Prediction",Roshan Sharma; Tyler Vuong; Mark Lindsey; Hira Dhamyal; Bhiksha Raj; Rita Singh,,,exvo2022.txt
+1,2022,paper,Comparing supervised and self-supervised embedding for ExVo Multi-Task learning track,Tilak Purohit; Imen Ben Mahmoud; Bogdan Vlasenko; Mathew Magimai.-Doss,,,exvo2022.txt
+1,2022,paper,"Burst2Vec: An Adversarial Multi-Task Approach for Predicting Emotion, Age, and Origin from Vocal Bursts",Atijit Anuchitanukul; Lucia Specia,,,exvo2022.txt
+1,2022,session,Talks and panels,,,,exvo2022.txt
+1,2022,invited,Using WaveNet to reunite speech-impaired users with their original voices,Yutian Chen,Talks and panels,,exvo2022.txt
+1,2022,invited,Fundamental advances in understanding nonverbal behavior,Alan Cowen,Talks and panels,,exvo2022.txt
+1,2022,invited,Neurosymbolic AI for Sentiment Analysis,Erik Cambria,Talks and panels,,exvo2022.txt
+1,2022,session,Organizers,,,,exvo2022.txt
+1,2022,talk,Organizing committee,Alice Baird (organizer); Panagiotis Tzirakis (organizer); Kory Mathewson (organizer); Gauthier Gidel (organizer); Eilif Muller (organizer); Bjoern Schuller (organizer); Erik Cambria (organizer); Dacher Keltner (organizer); Alan Cowen (organizer),Organizers,,exvo2022.txt

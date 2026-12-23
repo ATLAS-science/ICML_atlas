@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Interventional and Counterfactual Inference with Diffusion Models,Patrick Chao; Patrick Bloebaum; Shiva Kasiviswanathan,,,counterfact2023.txt
+1,2023,paper,Causal Proxy Models for Concept-Based Model Explanations,Zhengxuan Wu; Karel D'Oosterlinck; Atticus Geiger; Amir Zur; Christopher Potts,,,counterfact2023.txt
+1,2023,paper,Counterfactual Explanations for Misclassified Images: How Human and Machine Explanations Differ,Eoin Delaney; Arjun Pakrashi; Derek Greene; Mark Keane,,,counterfact2023.txt
+1,2023,paper,Natural Counterfactuals With Necessary Backtracking,Guangyuan Hao; Jiji Zhang; Hao Wang; Kun Zhang,,,counterfact2023.txt
+1,2023,paper,Counterfactually Comparing Abstaining Classifiers,Yo Joong Choe; Aditya Gangrade; Aaditya Ramdas,,,counterfact2023.txt
+1,2023,paper,Counterfactual Memorization in Neural Language Models,Chiyuan Zhang; Daphne Ippolito; Katherine Lee; Matthew Jagielski; Florian Tramer; Nicholas Carlini,,,counterfact2023.txt
+1,2023,paper,Semantic Meaningfulness: Evaluating Counterfactual Approaches for Real-World Plausibility and Feasibility,Jacqueline Hoellig; Aniek Markus; Jef de Slegte; Prachi Bagave,,,counterfact2023.txt
+1,2023,paper,In the Eye of the Beholder: Robust Prediction with Causal User Modeling,Amir Feder; Nir Rosenfeld,,,counterfact2023.txt
+1,2023,paper,Time-uniform confidence bands for the CDF under nonstationarity,Paul Mineiro; Steve Howard,,,counterfact2023.txt
+1,2023,paper,Rethinking Counterfactual Explanations as Local and Regional Counterfactual Policies,Salim I. Amoukou; Nicolas J-B Brunel,,,counterfact2023.txt
+1,2023,paper,Counterfactual Generation with Identifiability Guarantees,Hanqi Yan; Lingjing Kong; Lin Gui; Yuejie Chi; Eric Xing; Yulan He; Kun Zhang,,,counterfact2023.txt
+1,2023,paper,Bayesian Predictive Synthetic Control Methods,Akira Fukuda; Masahiro Kato; Kenichiro McAlinn; Kosaku Takanashi,,,counterfact2023.txt
+1,2023,paper,Causal Inference with Synthetic Control Methods by Density Matching under Implicit Endogeneitiy,Masahiro Kato; Akari Ohda; Masaaki Imaizumi; Kenichiro McAlinn,,,counterfact2023.txt
+1,2023,paper,"Why Don’t We Focus on Episodic Future Reasoning, Not Only Counterfactual?",Dongsu Lee; Minhae Kwon,,,counterfact2023.txt
+1,2023,paper,Identification of Nonlinear Latent Hierarchical Causal Models,Lingjing Kong; Biwei Huang; Feng Xie; Eric Xing; Yuejie Chi; Kun Zhang,,,counterfact2023.txt
+1,2023,paper,Counterfactuals for the Future,Lucius Bynum; Joshua Loftus; Julia Stoyanovich,,,counterfact2023.txt
+1,2023,paper,Causal Dependence Plots,Joshua Loftus; Lucius Bynum; Sakina Hansen,,,counterfact2023.txt
+1,2023,paper,Finding Counterfactually Optimal Action Sequences in Continuous State Spaces,Stratis Tsirtsis; Manuel Gomez-Rodriguez,,,counterfact2023.txt
+1,2023,paper,Empowering Counterfactual Reasoning for Graph Neural Networks via Inductivity,Samidha Verma; Burouj Armgaan; Sourav Medya; Sayan Ranu,,,counterfact2023.txt
+1,2023,paper,Counterfactual Fairness Without Modularity,Lucius Bynum; Joshua Loftus; Julia Stoyanovich,,,counterfact2023.txt
+1,2023,paper,Advancing Counterfactual Inference through Quantile Regression,Shaoan Xie; Biwei Huang; Bin Gu; Tongliang Liu; Kun Zhang,,,counterfact2023.txt
+1,2023,paper,Closed-loop Reasoning about Counterfactuals to Improve Policy Transparency,Michael S Lee; Henny Admoni; Reid Simmons,,,counterfact2023.txt
+1,2023,paper,Delphic Offline Reinforcement Learning under Nonidentifiable Hidden Confounding,Alizée Pace; Hugo Yèche; Bernhard Schölkopf; Gunnar Ratsch; Guy Tennenholtz,,,counterfact2023.txt
+1,2023,paper,Adaptive Principal Component Regression with Applications to Panel Data,Anish Agarwal; Keegan Harris; Justin Whitehouse; Steven Wu,,,counterfact2023.txt
+1,2023,paper,Strategyproof Decision-Making in Panel Data Settings and Beyond,Keegan Harris; Anish Agarwal; Chara Podimata; Steven Wu,,,counterfact2023.txt
+1,2023,paper,Counterfactuals for Subjective Wellbeing Panel Data: Integrated Application of Statistical Ensemble and Machine Learning Methods,Jerry Chen; Li Wan,,,counterfact2023.txt
+1,2023,paper,Learning Linear Causal Representations from Interventions under General Nonlinear Mixing,Simon Buchholz; Goutham Rajendran; Elan Rosenfeld; Bryon Aragam; Bernhard Schölkopf; Pradeep Ravikumar,,,counterfact2023.txt
+1,2023,paper,Counterfactual Explanation Policies in RL,Shripad Deshmukh; Srivatsan R; Supriti Vijay; Jayakumar Subramanian; Chirag Agarwal,,,counterfact2023.txt
+1,2023,paper,Leveraging Contextual Counterfactuals Toward Belief Calibration,Richard Zhang; Mike Lee; Sherol Chen,,,counterfact2023.txt
+1,2023,paper,Extending counterfactual reasoning models to capture unconstrained social explanations,Stephanie Droop; Neil Bramley,,,counterfact2023.txt
+1,2023,paper,Budgeting Counterfactual for Offline RL,Yao Liu; Pratik Chaudhari; Rasool Fakoor,,,counterfact2023.txt
+1,2023,paper,Counterfactual Learning to Rank via Knowledge Distillation,Ehsan Ebrahimzadeh; Alex Cozzi; Abraham Bagherjeiran,,,counterfact2023.txt
+1,2023,paper,Unveiling the Betrayal of Counterfactual Explanations within Recommender Systems,Ziheng Chen; Jin Huang; Ping Chang Lee; Fabrizio Silvestri; Hongshik Ahn; Jia Wang; Yongfeng Zhang; Gabriele Tolomei,,,counterfact2023.txt
+1,2023,paper,Forward-INF : Efficient Data Influence Estimation with Duality-based Counterfactual Analysis,Myeongseob Ko; Feiyang Kang; Weiyan Shi; Ming Jin; Zhou Yu; Ruoxi Jia,,,counterfact2023.txt
+1,2023,paper,Inverse Transition Learning for Characterizing Near-Optimal Dynamics in Offline Reinforcement Learning,Leo Benac; Sonali Parbhoo; Finale Doshi-Velez,,,counterfact2023.txt
+1,2023,paper,Leveraging Factored Action Spaces for Off-Policy Evaluation,Aaman Rebello; Shengpu Tang; Jenna Wiens; Sonali Parbhoo,,,counterfact2023.txt
+1,2023,paper,Neuro-Symbolic Models of Human Moral Judgment: LLMs as Automatic Feature Extractors,joseph kwon; Sydney Levine; Josh Tenenbaum,,,counterfact2023.txt
+1,2023,paper,Navigating Explanatory Multiverse Through Counterfactual Path Geometry,Edward Small; Yueqing Xuan; Kacper Sokol,,,counterfact2023.txt
+1,2023,session,Talks and panels,,,,counterfact2023.txt
+1,2023,talk,Causal Deep Learning,Mihaela van der Schaar,Talks and panels,,counterfact2023.txt
+1,2023,talk,Himabindu Lakkaraju - Regulating Explainable AI: Technical Challenges and Opportunities,Hima Lakkaraju,Talks and panels,,counterfact2023.txt
+1,2023,talk,"Counterfactuals, play and causal inference in young children and machines",Alison Gopnik,Talks and panels,,counterfact2023.txt
+1,2023,talk,Observational Counterfactual Explanations in Sequential Decision Making,Abdirisak Mohamed,Talks and panels,,counterfact2023.txt
+1,2023,session,Organizers,,,,counterfact2023.txt
+1,2023,talk,Organizing committee,Nina Corvelo Benz (organizer); Ricardo Dominguez-Olmedo (organizer); Manuel Gomez-Rodriguez (organizer); Thorsten Joachims (organizer); Amir-Hossein Karimi (organizer); Stratis Tsirtsis (organizer); Isabel Valera (organizer); Sarah A Wu (organizer),Organizers,,counterfact2023.txt

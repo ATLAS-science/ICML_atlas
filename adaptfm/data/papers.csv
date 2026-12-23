@@ -1,0 +1,130 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM,Omin Kwon; Yeonjae Kim; Doyeon Kim; Minseo Kim; Yeonhong Park; Jae W. Lee,,,adaptfm2026.txt
+1,2026,paper,Block-Level Recursion: Adaptive Test-Time Routing in Large Language Models,Kristiyan Sakalyan; Sanghwan Kim; Leo Schwinn; Quentin Bouniot; Zeynep Akata,,,adaptfm2026.txt
+1,2026,paper,BASTION: Budget-Aware Speculative Decoding with Tree-structured Block Diffusion Drafting,Nam Cao; Soowon Oh; Yujin Kim; Hojung Jung; Huzama Ahmad; Sangmin Bae; Se-Young Yun,,,adaptfm2026.txt
+1,2026,paper,On State Reduction in Linear Attention,Philipp Nazari; T. Konstantin Rusch,,,adaptfm2026.txt
+1,2026,paper,EfficientRollout: System-Aware Self-Speculative Decoding for RL Rollouts,Minseo Kim; Minjae Lee; Seunghyuk Oh; Kevin Galim; Donghoon Kim; Coleman Hooper; Harman Singh; Amir Gholaminejad; HYUNG IL KOO; Wonjun Kang,,,adaptfm2026.txt
+1,2026,paper,On the Optimal Reasoning Length for RL-Trained Language Models,Daisuke Nohara; Taishi Nakamura; Rio Yokota,,,adaptfm2026.txt
+1,2026,paper,Fully Nested Transformers,Avi Trost; Alexander Yun; John Cooper; Gabriel Orlanski; Frederic Sala,,,adaptfm2026.txt
+1,2026,paper,Layout and Fusion Trade-offs for Mixture-of-Experts Inference under Single-Node Tensor Parallelism,June Yong Yang; Inhyuk Cho; Taehyeon Kim; Yu Jin Kim; Moontae Lee,,,adaptfm2026.txt
+1,2026,paper,FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment,Riccardo Zaccone; Stefanos Laskaridis; Marco Ciccone; Samuel Horváth,,,adaptfm2026.txt
+1,2026,paper,Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping,Hsun-Yu Kuo; El Mahdi Chayti; Patrik Reizinger; Wieland Brendel; Martin Jaggi,,,adaptfm2026.txt
+1,2026,paper,Jacobian-guided Noise Injection for Quantization Robustness in Large Language Models,Deepanshu Pandey; Nahush Lele; Arnav Chavan; Sankalp Dayal; Deepak Gupta,,,adaptfm2026.txt
+1,2026,paper,Characterizing self-speculative decoding approaches for accelerating LLMs,Jungmin Ha; Karthik Ganesan; Anh Nguyen; Tanvir Ahmed; Andreas Moshovos,,,adaptfm2026.txt
+1,2026,paper,Dropping the Anchor: Statistical Context Summarization for Distributed Systems via Pulsar Attention,Aryan Sood; Shantanu Acharya,,,adaptfm2026.txt
+1,2026,paper,LEAP: Learnable End-to-End Adaptive Pruning of Large Language Models,Mohammad Mozaffari; Younes Hourri; Mohammad Rastegari; Mahyar Najibi,,,adaptfm2026.txt
+1,2026,paper,Fault Robustness of Custom Floating-Point and Integer Formats: Datatype Selection as a Reliability-Aware Compression Decision,Ramamoorthi Sreenivasan Haripriya; Jaynarayan T Tudu,,,adaptfm2026.txt
+1,2026,paper,Resource-Adaptive Foundation Model Reasoning via Semantic Coverage,Max Ruiz Luyten; Thomas Pouplin; Mihaela van der Schaar,,,adaptfm2026.txt
+1,2026,paper,ShadowSpec: Towards Zero Speculation Overhead for Substitute Speculative Decoding,Brian J Chan; Kuan-Cheng Lin; Pei-Shuo Wang; Jian-Jia Chen; Chun-Che Yang; Chi-Chih Chang; Ning-Chi Huang; Kai-Chiang Wu,,,adaptfm2026.txt
+1,2026,paper,HYBRIDKV: Exploiting Head-Dominant Reconstruction for Efficient Query-Agnostic KV Cache Compression,Changwoo Baek; Kyeongbo Kong,,,adaptfm2026.txt
+1,2026,paper,Recovering Selectivity with LTI State Space Operators for Portable Long-Context Inference,Minseon Gwak; N. Benjamin Erichson; PooGyeon Park,,,adaptfm2026.txt
+1,2026,paper,Weight Concentration Regularization for Improving Pruning Robustness Under High Sparsity,Vincent-Daniel Yun; Junhyuk Jo; Sunwoo Lee,,,adaptfm2026.txt
+1,2026,paper,LongAttnComp: Cross-Family Context Compression for Long-Context Reasoning,Mengmeng Ji; Ravi S Raju; Jonathan L Li; Chen Wu,,,adaptfm2026.txt
+1,2026,paper,Understanding Layer Patching in Model Size Interpolation,Sara Kangaslahti; Jonathan Geuter; Nihal Nayak; Marco Fumero; Francesco Locatello; David Alvarez-Melis,,,adaptfm2026.txt
+1,2026,paper,AgentKV: Phase-Aware KV Eviction for Agentic LLMs,Taowen Liu; Jeffrey T. H. Wong; Can Xiao; Bowen Yang; Hao M Chen; Aaron Zhao,,,adaptfm2026.txt
+1,2026,paper,Fixed-Point Reasoning: Stable and Adaptive Deep Looped Models,Sajad Movahedi; Shlomo L Feigin; Vera Milovanović; Alexander Theus; Thomas Hofmann; Valentina Boeva; T. Konstantin Rusch; Antonio Orvieto,,,adaptfm2026.txt
+1,2026,paper,NOSA: Native and Offloadable Sparse Attention,Yuxiang Huang; Pengjie Wang; Jicheng Han; Weilin Zhao; Zhou su; Sun Ao; Lyu Hongya; Hengyu Zhao; Yudong Wang; Chaojun Xiao; Xu Han; Zhiyuan Liu,,,adaptfm2026.txt
+1,2026,paper,You Had One Job: Per-Task Quantization Using LLMs’ Hidden Representations,Amit LeVi; Raz Lapid; Rom Himelstein; Chaim Baskin; Ravid Shwartz-Ziv; Avi Mendelson,,,adaptfm2026.txt
+1,2026,paper,Convergence-Gated Distillation for Resource-Adaptive Reinforcement Learning Agents,Bruce C Xu; Jay J Park; Vivek Buch,,,adaptfm2026.txt
+1,2026,paper,Selective Sinkhorn Routing for Improved Sparse Mixture of Experts,Duc Anh Nguyen; Huu B Ta; Duc-Nhuan Le; Tan Nguyen; Toan Tran,,,adaptfm2026.txt
+1,2026,paper,IR3DE: A Linear Router for Large Language Models,Eros Fanì; Oguzhan Ersoy,,,adaptfm2026.txt
+1,2026,paper,Activation Quantization of Vision Encoders Needs Prefixing Registers,Seunghyeon Kim; Taesun Yeom; Jinho Kim; Wonpyo Park; Kyuyeun Kim; Jaeho Lee,,,adaptfm2026.txt
+1,2026,paper,Structural Outlier-Aware Post-Training Quantization for Monocular Depth Estimation,Yunseong Jeong; Jincheol Yang; NaHyun Lim; Jaemin Choi; Matti A Zinke; Sungwook Choi; Sung-Sik Cho; Suk-Ju Kang,,,adaptfm2026.txt
+1,2026,paper,Training Continuous Chain of Thought Models: A Tale of Two Regimes,Varun Yerram; He He; Eunsol Choi,,,adaptfm2026.txt
+1,2026,paper,LExI: Layer-Adaptive Active Experts for Efficient MoE Inference,Krishna Teja Chitty-Venkata; Murali Emani,,,adaptfm2026.txt
+1,2026,paper,AgentRouter: Heterogeneous Model Routing for Cost-Optimal Multi-Step Agentic Workflows,Rudrendu Kumar Paul; Sourav Nandy,,,adaptfm2026.txt
+1,2026,paper,SubspacePath Pruner: Inference-time Pruning via Probe-based Representation–Parameter Coupling,Zhiren Gong; Yikun Hou; Fan Wu; CHE WANG; Fuyao Zhang; Tiantong Wu; Yurong Hao; Jiaming Zhang; Yiyang Duan; Tiantong Wang; Fei Huang; Chau Yuen; Wei Yang Bryan Lim,,,adaptfm2026.txt
+1,2026,paper,Accelerating LLM Inference via Vector Index Based Output Embeddings,Martin Loretz; Sepp Hochreiter,,,adaptfm2026.txt
+1,2026,paper,Neural Weight Compression for Language Models,Jegwang Ryu; Minkyu Kim; Seungjun Shin; HEE MIN CHOI; Dokwan Oh; Jaeho Lee,,,adaptfm2026.txt
+1,2026,paper,Reducing Attention Distribution Error with Unified Tail Aggregation for Sparse Attention,Hyunwoo Yu; Jongbeom Lee; Jaemin Choi; Jincheol Yang; Yubin Cho; NAM JOONSIK; Seunghun Moon; Jung-Woo Chang; Bongjoon Hyun; Kyomin Sohn; Kyeongbo Kong; Suk-Ju Kang,,,adaptfm2026.txt
+1,2026,paper,Hybrid Linear Attention Done Right: Efficient Distillation and Effective Architectures for Extremely Long Contexts,Yingfa Chen; Zhen Leng Thai; Zihan Zhou; Zhu Zhang; Xingyu Shen; Shuo Wang; Chaojun Xiao; Xu Han; Zhiyuan Liu,,,adaptfm2026.txt
+1,2026,paper,CLAWS: Calibration-Aware Activation Sparsity for Instruction-Tuned LLMs,Noah Cylich; Karen Mosoyan; Henry Ndubuaku,,,adaptfm2026.txt
+1,2026,paper,What Matters for NVFP4 Training? A Scaling Study of Low-Precision Pre-Training Recipes,Anjulie Agrusa; Andrei Panferov; Elizabeth Wei; Keith Wyss; Paul Gibbons; Erik Schultheis; Tijmen Blankevoort; Dan Alistarh,,,adaptfm2026.txt
+1,2026,paper,"Distill, Suppress, and Fuse: Cross-Modal Knowledge Integration for Optical Flow-Free Temporal Action Segmentation",Seungjin Han; Gyeong-Hyeon Kim; Eunwoo Kim,,,adaptfm2026.txt
+1,2026,paper,Fast Inference via Hierarchical Speculative Decoding,Clara Mohri; Amir Globerson; Haim Kaplan; Yishay Mansour; Tal Schuster,,,adaptfm2026.txt
+1,2026,paper,Efficient Encoder-Only Context Compression via Marginal Contribution Scoring,Thao Do; Dinh P Tran; An Vo; Seon K Kim; Daeyoung Kim,,,adaptfm2026.txt
+1,2026,paper,AAAC: Activation-Aware Adaptive Codebooks for 4-bit LLM Weight Quantization,Beshr Islam Bouli; David Jin,,,adaptfm2026.txt
+1,2026,paper,Beyond Imitation: A Resource Adaptive Embedder that Outperforms its 14×Larger Teacher on Financial Retrieval,Ailar Mahdizadeh; Aria Salari; Sohail Rajabi; Shahriar Mirabbasi; Panos Nasiopoulos; Alireza Morsali,,,adaptfm2026.txt
+1,2026,paper,SFPruner: Single-Forward Visual Token Subset Selection for Resource-Efficient Multimodal Foundation Model Inference,Jouwon Song; Woohyeong Kim; Seungjae Baek; Kyeongbo Kong,,,adaptfm2026.txt
+1,2026,paper,KVgrad: Query-Agnostic KV Cache Eviction via Gradient-based Global Importance Scoring,Jihwan Kwak; Sunghwan Joo; Jung Yoon Hwang; Jaeseok Byun; Taesup Moon,,,adaptfm2026.txt
+1,2026,paper,Adaptive Generate-Rank-Verify: Inference-Time Search with Costly Verification,Shaddin Dughmi; Mahdi Haghifam; Yusuf Kalayci,,,adaptfm2026.txt
+1,2026,paper,Step-Tagging Early-Stopping: Toward controlling the generation of Language Reasoning Models through black-box step monitoring,Yannis Belkhiter; Seshu Tirupathi; Giulio Zizzo; John Kelleher,,,adaptfm2026.txt
+1,2026,paper,Pruning and Distilling Mixture-of-Experts into Dense Language Models,Junhyuck Kim; Jihun Yun; Haechan Kim; Gyeongman Kim; Joonghyun Bae; Jaewoong Cho,,,adaptfm2026.txt
+1,2026,paper,VEDJE: Video-Efficient Discriminative Joint Encoder for Scalable Video-Text Retrieval,Shahaf Wagner; Gabriele Serussi; Dan Ben Ami; Tomer Galanti; Chaim Baskin,,,adaptfm2026.txt
+1,2026,paper,TEAM: Temporal–Spatial Consistency Guided Expert Activation for MoE Diffusion Language Model Acceleration,LINYE WEI; Zixiang Luo; Pingzhi Tang; Meng Li,,,adaptfm2026.txt
+1,2026,paper,OriCache: Orientation-Guided Feature Caching for DiT Acceleration,NAM JOONSIK; Hyunwoo Yu; Suk-Ju Kang,,,adaptfm2026.txt
+1,2026,paper,DECO: Sparse Mixture-of-Experts with Dense-Comparable Performance on End-Side Devices,Chenyang Song; Weilin Zhao; Xu Han; Chaojun Xiao; Yingfa Chen; Zhiyuan Liu,,,adaptfm2026.txt
+1,2026,paper,Block-Based Double Decoders,Asher Labovich; Vanessa Alexander; Chaitanya Harsha; Benjamin Bradley,,,adaptfm2026.txt
+1,2026,paper,Layer Verification Accelerates Speculative Tree Decoding,Jaeyoung Cha; Hanseul Cho; Chulhee Yun,,,adaptfm2026.txt
+1,2026,paper,DREAM-MoE: Downstream Routing Error-Aware Margin-Preserving Quantization for Mixture-of-Experts Large Language Models,Hancheol Park; Geonho Lee; Tae-Ho Kim,,,adaptfm2026.txt
+1,2026,paper,Recency/Frequency Adaptive KV Caching for Large Language Model Serving,Yang Shen; Meghana Madhyastha; Robert Underwood; Bogdan Nicolae; Randal Burns,,,adaptfm2026.txt
+1,2026,paper,Improving Cascade Routing for Structured Attribute Generation with Heterogeneous Confidence,Fatemeh Mansoori; Andrea Scarinci; Aditya Aggarwal; Suleiman Khan; Ashwin Chandramouli,,,adaptfm2026.txt
+1,2026,paper,PRESTO: Prefix-Aligned Tree Drafting for Diffusion Speculative Decoding,Zheng Wang; Zhifan Ye; Yonggan Fu; Qi Cheng; Ziyan Wang; Feng Zhu; Haozhe Zhao; Humphrey Shi; Pavlo Molchanov; Minjia Zhang,,,adaptfm2026.txt
+1,2026,paper,MineDraft: A Framework for Batch Parallel Speculative Decoding,Zhenwei Tang; Arun Verma; Zijian Zhou; Zhaoxuan Wu; Alok Prakash; Daniela Rus; Bryan Kian Hsiang Low,,,adaptfm2026.txt
+1,2026,paper,Vision Token Pruning via Query--Vision Interaction Decomposition,Harshithanjani Athi; Sravan Kumar Ankireddy; Jianzhong Zhang; Hyeji Kim,,,adaptfm2026.txt
+1,2026,paper,SlimQwen: Exploring the Pruning and Distillation in Large MoE Model Pre-training,Shengkun Tang; Zekun Wang; Bo Zheng; Liangyu Wang; Rui Men; Siqi Zhang; Xiulong Yuan; Zihan Qiu; Zhiqiang Shen; Dayiheng Liu,,,adaptfm2026.txt
+1,2026,paper,Prelude: Execution-Class Aware Serving for Decision-Style LLM Inference,Minzhou Pan; Yuzhou Nie; Ruilin Zhou; Yuheng Tang; Jingyang Zhang; Dawn Song; Bo Li; Wenbo Guo,,,adaptfm2026.txt
+1,2026,paper,Ghosted Layers: Unconstrained Activation Alignment for Recovering Layer-Pruned LLMs,Vincent-Daniel Yun; Junhyuk Jo; Sai Praneeth Reddy Karimireddy; Sunwoo Lee,,,adaptfm2026.txt
+1,2026,paper,MatMLA: Matryoshka Multi-Head Latent Attention,Kevin Li; Berlin Chen; Caitlin Wang; Aakash Lahoti; Albert Gu; Tri Dao,,,adaptfm2026.txt
+1,2026,paper,GreenMoE: Exploiting Dynamic Load Imbalance for Energy-Efficient Long-Context MoE Training,Lilaiyi; Zhenheng Tang; Peijie Dong; Qiang Wang,,,adaptfm2026.txt
+1,2026,paper,Multi-Token Prediction via Self-Distillation,John Kirchenbauer; Abhimanyu Hans; Brian Bartoldson; Micah Goldblum; Ashwinee Panda; Tom Goldstein,,,adaptfm2026.txt
+1,2026,paper,StreamAttention: Energy-Efficient and High-Utilization Attention on Systolic Hardware,Olav Førland; H. T. Kung,,,adaptfm2026.txt
+1,2026,paper,SparseSAM: Structured Sparsification of Activations in Segment Anything Models,Hoai-Chau Tran; Chi H Nguyen; Duy Nguyen; Mathias Niepert; Fan Lai; Khoa Doan,,,adaptfm2026.txt
+1,2026,paper,When Good Enough Is Optimal: Multiplication-Only Matrix Inversion Approximation for Quantized Gated DeltaNet,Luoming Zhang; Yuwei Ren; Kui zhang; Tian Liu; Lingjuan Ge; Denghao Li; M. Harper Langston; Yin Huang; Weiliang W Zeng; liang zhang,,,adaptfm2026.txt
+1,2026,paper,Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers,Jaeah Lee; Hyunjin Kim; Jaewoong Cho; Gihyun Kwon,,,adaptfm2026.txt
+1,2026,paper,Rethinking Layer Redundancy in Large Language Models: Calibration Objectives and Search for Depth Pruning,Minkyu Kim; Vincent-Daniel Yun; Youngrae Kim; YoungJin Heo; Suin Cho; Seong-hun Kim; Woosang Lim; Gaeul Kwon,,,adaptfm2026.txt
+1,2026,paper,One Simple Trick for Improving the Performance of Energy-Limited Local Inference and Training,Erik Schultheis; Maximilian Kleinegger; Dan Alistarh,,,adaptfm2026.txt
+1,2026,paper,Structure-Preserving Adaptive Post-Training Quantization for Monocular Depth Estimation,Jaemin Choi; Jincheol Yang; NaHyun Lim; Yunseong Jeong; Matti A Zinke; Hyunwoo Yu; Suk-Ju Kang,,,adaptfm2026.txt
+1,2026,paper,Latent Cache Flow: Model-to-Model Communication Without Text,Maximillian Rossi; Prajwal Raghunath; Eugene Wu,,,adaptfm2026.txt
+1,2026,paper,EntropyCache: Decoded Token Entropy Guided KV Caching for Diffusion Language Models,Minsoo Cheong; Donghyun Son; Woosang Lim; Sungjoo Yoo,,,adaptfm2026.txt
+1,2026,paper,Sigmoid Attention as a Better Substrate for Learned KV Cache Eviction,Isaac Li,,,adaptfm2026.txt
+1,2026,paper,Relaxed On-Policy Distillation: Selective Credit Allocation for Scaling Reasoning Efficiently,Jongwoo Ko; Sara Abdali; Young Jin Kim; Tianyi Chen; Pashmina Cameron,,,adaptfm2026.txt
+1,2026,paper,Multi-Mixer Models: Flexible Sequence Modeling with Shared Representations,Kevin Li; Asher Trockman; Ananda Suresh; Ziteng Sun,,,adaptfm2026.txt
+1,2026,paper,DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction,Aozhong Zhang; Selcuk Gurses; Yanxia Deng; Naigang Wang; Chi-Chun Liu; Davis Wertheimer; Derrick Liu; Xin Li; Zi Yang; Felix X.-F. Ye; Penghang Yin,,,adaptfm2026.txt
+1,2026,paper,Is Escalation Worth It? A Decision-Theoretic Characterization of LLM Cascades,Dylan Bouchard,,,adaptfm2026.txt
+1,2026,paper,Cache You Later: Post-Compression KV Repair for Long-Context Agentic LLM Inference,Andrew Rusli; Shreyan Paliwal; Henry Zhang; Michael Jiao,,,adaptfm2026.txt
+1,2026,paper,WildCat: Near-Linear Attention in Theory and Practice,Tobias Schröder; Lester Mackey,,,adaptfm2026.txt
+1,2026,paper,Adaptive Safety Probing for Resource-Efficient Vision-Language-Action Models,Seongbin Park; Fan Zhang; Hossein Khalili; Nader Sehatbakhsh,,,adaptfm2026.txt
+1,2026,paper,Cross-Tokenizer LLM Distillation through a Byte-Level Interface,Avyav K Singh; Yen-Chen Wu; Alexandru Cioba; Alberto Bernacchia; Davide Buffelli,,,adaptfm2026.txt
+1,2026,paper,XShare: Collaborative in-Batch Expert Sharing for Faster MoE Inference,Daniil Vankov; Nikita Ivkin; Jaime C Salas; Kyle R Ulrich; Xiang song; Ashish Khetan; George Karypis,,,adaptfm2026.txt
+1,2026,paper,StructSAM: Structure- and Spectrum-Preserving Token Merging for Segment Anything Models,Duy Nguyen; Tuan Tran; Thuy-Duong K Nguyen; Siwei Xie; Trung Q Nguyen; Mai Thanh Nhat Truong; Daniel Palenicek; An Thai Le; Michael Barz; Eric Hannus; TrungTin Nguyen; Tuan Dam; Tran Nguyen Le; Ngan Le; Minh VU; Khoa Doan; Vien Ngo; Pengtao Xie; James Zou; Daniel Sonntag; Jan Peters; Mathias Niepert,,,adaptfm2026.txt
+1,2026,paper,Referring Video Object Segmentation via Language-aligned Track Selection,Seongchan Kim; Woojeong Jin; Sangbeom Lim; Heeji Yoon; Hyunwook Choi; Seungryong Kim,,,adaptfm2026.txt
+1,2026,paper,CARES: Context-Aware Resolution Selector for VLMs,Moshe Kimhi; Nimrod Shabtay; Raja Giryes; Chaim Baskin; Eli Schwartz,,,adaptfm2026.txt
+1,2026,paper,Leech Lattice Vector Quantization for Efficient LLM Compression,Tycho F van der Ouderaa; Marinus van Baalen; Paul Whatmough; Markus Nagel,,,adaptfm2026.txt
+1,2026,paper,SRA-MoE: Output-Aware Selective Router Alignment for MoE Quantization,Geonho Lee; Hancheol Park; Seunghyun Lee; Jungwook Choi; Tae-Ho Kim,,,adaptfm2026.txt
+1,2026,paper,Speedrunning GPT3: Training an (Almost-) GPT3-175B-Quality Model in Under 10K USD,Georgios Vlassis; Erik Schultheis; Matin Ansaripour; Andrei Panferov; Dan Alistarh,,,adaptfm2026.txt
+1,2026,paper,TERMINATOR: Learning Optimal Exit Points for Early Stopping in Chain-of-Thought Reasoning,Alliot Nagle; Jakhongir Saydaliev; Dhia Garbaya; Michael Gastpar; Ashok Vardhan Makkuva; Hyeji Kim,,,adaptfm2026.txt
+1,2026,paper,LLM Family Expansion via Distillation and Quantization,Andrei Panferov; Davit Melikidze; Dan Alistarh,,,adaptfm2026.txt
+1,2026,paper,CoDistill-GRPO: A Co-Distillation Recipe for Efficient Group Relative Policy Optimization,Soo Min Kwon; Ziteng Sun; Ananda Suresh; Himanshu Jain; Sanjiv Kumar,,,adaptfm2026.txt
+1,2026,paper,Activation- and Influence-Aware Ranks (AIR): Function-Preserving SVD Compression for LLMs,Nico Harder; Daniel Becking; Karsten Müller; Wojciech Samek,,,adaptfm2026.txt
+1,2026,paper,Resource-Adaptivity Beyond the Model: Sensor Control for Quantized On-Device Vision,Hongjun Suh; Woojin Jang; Hyung-Sin Kim,,,adaptfm2026.txt
+1,2026,paper,CoupledNorm: Efficient Normalization via Shared RMS Statistics,Martin Loretz; Sepp Hochreiter,,,adaptfm2026.txt
+1,2026,paper,MoNe: Modular Neural Memory for Efficient Long Context Inference,Wonguk Cho; kyubyung chae; Tribhuvanesh Orekondy; Sunghyun Park; HYOUNGWOO PARK; Jeongho Kim; Arash Behboodi; Kyu Woong Hwang; Sungrack Yun,,,adaptfm2026.txt
+1,2026,paper,CafeQ: Calibration-free Quantization via Learned Transformations and Adaptive Rounding,Ziteng Sun; Adrian Benton; Sadik Y Yetim; Samuel Kushnir; Asher Trockman; Vikas Singh; Suhas Diggavi; Ananda Suresh,,,adaptfm2026.txt
+1,2026,paper,A3: an Analytical Low-Rank Approximation Framework for Attention,Jeffrey T. H. Wong; Cheng Zhang; Xinye Cao; Pedro Gimenes; Christos-Savvas Bouganis; George Constantinides; Wayne Luk; Aaron Zhao,,,adaptfm2026.txt
+1,2026,paper,Alignment Collapse Under KV Cache Quantization: A 35-Minute Audit for Quantized LLM Deployments,Bruce C Xu; Adarsh Kumarappan; Mu Zhou,,,adaptfm2026.txt
+1,2026,paper,Re-evaluating Confidence Remasking in Masked Diffusion Language Models,Stipe Frković; Metod Jazbec; Dan Zhang; Christian Andersson Naesseth; Ilija Bogunovic; Eric Nalisnick,,,adaptfm2026.txt
+1,2026,paper,Implicit Off-Diagonal Curvature Modeling via Gradient Projection for Post-Training Quantization of Vision Transformers,Jincheol Yang; Jaemin Choi; NaHyun Lim; Yunseong Jeong; Matti A Zinke; Hyunwoo Yu; Bongjoon Hyun; Kyomin Sohn; Suk-Ju Kang,,,adaptfm2026.txt
+1,2026,paper,Empirical Analysis of Layer Redundancy in Diffusion Language Models,Yuto Karashima; Hiroaki Ito; Hikari Otsuka; Guanxi Lu; Tatsuya Kaneko; Masato Motomura; Daichi Fujiki,,,adaptfm2026.txt
+1,2026,paper,Staircase Streaming for Low-Latency Multi-Agent Inference,Junlin Wang; Jue Wang; Zach Xu; Ben Athiwaratkun; Bhuwan Dhingra; Ce Zhang; James Zou,,,adaptfm2026.txt
+1,2026,paper,Zero-Shot Quantization for Vision-Language-Action Models via Trajectory Curvature and Attention Guidance,Sung-hwan Han; Youngmin Yi,,,adaptfm2026.txt
+1,2026,paper,DIPA: Difficulty-Informed Probabilistic Allocation of Test-Time Compute via Training-Free Proxies,Wenyang Hu; Yao Shu; See-Kiong Ng; Bryan Kian Hsiang Low,,,adaptfm2026.txt
+1,2026,paper,HyPER: Bridging Exploration and Exploitation for Scalable LLM Reasoning with Hypothesis Path Expansion and Reduction,Shengxuan Qiu; Haochen Huang; Shuzhang Zhong; Pengfei Zuo; Meng Li,,,adaptfm2026.txt
+1,2026,paper,Learning When to Attend: Conditional Memory Access for Long-Context LLMs,Sakshi Choudhary; Aditya Chattopadhyay; Luca Zancato; Elvis Nunez; Matthew Trager; Wei Xia; Stefano Soatto,,,adaptfm2026.txt
+1,2026,paper,COAT: COrrelation-Aware Orthogonal Transform for LLM Quantization,Indranil Patra; AZHAR YOUSUF; Manu Mathew; Chandra Sekhar Seelamantula,,,adaptfm2026.txt
+1,2026,paper,"A Tale of Two Temperatures: Simple, Efficient, and Diverse Sampling from Diffusion Language Models",Theo X. Olausson; Metod Jazbec; Xi Wang; Armando Solar-Lezama; Christian Andersson Naesseth; Stephan Mandt; Eric Nalisnick,,,adaptfm2026.txt
+1,2026,paper,Decoupling Spatial and Semantic Token Compression for Vision-Language Model Acceleration,Seunghun Moon; JAEHYUN PYUN; Hyunwoo Yu; Suk-Ju Kang,,,adaptfm2026.txt
+1,2026,paper,"Think Deep, Think Fast: Investigating Inference-Time Scaling And The Reasoning Floor",Junlin Wang; Shang Zhu; Jon Saad-Falcon; Ben Athiwaratkun; Qingyang Wu; Jue Wang; Shuaiwen Song; Ce Zhang; Bhuwan Dhingra; James Zou,,,adaptfm2026.txt
+1,2026,paper,Learning Adaptive Reasoning Budgets via Constraint-Rectified Training,Qinhang Wu; Sen Lin; Ming Zhang; Yingbin LIANG; Ness Shroff,,,adaptfm2026.txt
+1,2026,paper,Why Limit the Residual Stream to Layers and Not Tokens? Persistent Memory for Continuous Latent Reasoning,Mujtaba farhan; Ashwinee Panda; Maheep Chaudhary; Sean Wu,,,adaptfm2026.txt
+1,2026,paper,Learning Adaptive LLM Decoding,Huangyuan Su; Zhe Ye; Sam Tenka; Aidan Yang; Soonho Kong; Udaya Ghai,,,adaptfm2026.txt
+1,2026,paper,MoSE: Mixture of Slimmable Experts for Efficient and Adaptive Language Models,Nurbek Tastan; Stefanos Laskaridis; Karthik Nandakumar; Samuel Horváth,,,adaptfm2026.txt
+1,2026,paper,SpiralFovea: Input-Adaptive Foveated Tokenization as a Third Lever of Resource-Adaptive Inference,Kyan Mahajan; Mohammad Saqlain,,,adaptfm2026.txt
+1,2026,paper,Low Dimensional Embeddings for Model Capability Understanding,Shivam Alpesh Patel; William Cocke; Gauri Joshi,,,adaptfm2026.txt
+1,2026,paper,Modality-Aware Block Rotation for Vision-Language-Action Model Quantization,U-Yeong Kim; Suk-Ju Kang,,,adaptfm2026.txt
+1,2026,session,Talks and panels,,,,adaptfm2026.txt
+1,2026,talk,QJL is 1-bit Compressive Sensing: An Equivalence and Its Consequences for KV Cache Compression in LLMs,Mohammad Babakmehr,Talks and panels,,adaptfm2026.txt
+1,2026,talk,A Recipe for an Elastic Mixture: One Mixture-of-Experts for Every Resource Budget,Chloe Chia,Talks and panels,,adaptfm2026.txt
+1,2026,panel,Panel discussion,Stefanos Laskaridis; Yingyan Lin; Sangdoo Yun; Hongxu Yin,Talks and panels,,adaptfm2026.txt
+1,2026,session,Organizers,,,,adaptfm2026.txt
+1,2026,talk,Organizing committee,Stefanos Laskaridis (organizer); Deepak Gupta (organizer); Samuel Horváth (organizer); Zechun Liu (organizer); Christina Giannoula (organizer); Arnav Chavan (organizer); Sankalp Dayal (organizer),Organizers,,adaptfm2026.txt

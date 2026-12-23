@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,The NetHack Learning Environment,Heinrich Küttler; Nantas Nardelli; Alexander H. Miller; Roberta Raileanu; Marco Selvatici; Edward Grefenstette; Tim Rocktäschel,,,artopen2020.txt
+1,2020,session,Talks and panels,,,,artopen2020.txt
+1,2020,talk,Open-ended environments for advancing RL,Max Jaderberg,Talks and panels,,artopen2020.txt
+1,2020,talk,Collaborative Construction and Communication in Minecraft,Julia Hockenmaier,Talks and panels,,artopen2020.txt
+1,2020,talk,Collaboration in Situated Instruction Following,Yoav Artzi,Talks and panels,,artopen2020.txt
+1,2020,talk,What an Agent Knows: Evaluation in Open Worlds,Alex Kearney,Talks and panels,,artopen2020.txt
+1,2020,talk,Endless Frontiers?,Julian Togelius,Talks and panels,,artopen2020.txt
+1,2020,panel,Panel discussion,Kavya Srinet; Katja Hofmann; Yoav Artzi; Alex Kearney; Julia Hockenmaier,Talks and panels,,artopen2020.txt
+1,2020,session,Organizers,,,,artopen2020.txt
+1,2020,talk,Organizing committee,Arthur Szlam (organizer); Katja Hofmann (organizer); Ruslan Salakhutdinov (organizer); Noboru Kuno (organizer); William Guss (organizer); Kavya Srinet (organizer); Brandon Houghton (organizer),Organizers,,artopen2020.txt

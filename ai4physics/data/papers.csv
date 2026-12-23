@@ -1,0 +1,103 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Efficient Surrogate Modeling for Fast Hydrodynamic Evolution of the Quark-Gluon Plasma,Seungjun Lee; Yeonju Go; Bjoern Schenke; Yihui Ren; Jin Huang; Maria Chamizo-Llatas,,,ai4physics2026.txt
+1,2026,paper,What Do Lorentz-Equivariant Jet Taggers Learn?,Jay Agarwal; Siddharth Khare; Dhruv Kumar,,,ai4physics2026.txt
+1,2026,paper,Learning to Trigger: Reinforcement Learning at Large Hadron Collider,Zixin Ding; Shaghayegh Emami; Giovanna Salvi; Cecilia Tosciri; Abhijith Gandrakota; Ngadiuba Jennifer; Nhan Tran; Christian Herwig; David Miller; Yuxin Chen,,,ai4physics2026.txt
+1,2026,paper,Ion-Pot and Ion-Curr: Ion-Aware Benchmarks for Electrostatic Field and Observable Prediction in Complex Geometries,Jingqian Liu; Pinhao Gu; Aleksei Aksimentiev,,,ai4physics2026.txt
+1,2026,paper,"Amortized Simulation-Based Inference of Colliding-Wind Binaries from Short, Noisy Image Time Series",Niklas Knöll; Tobias Buck; Lorenzo Branca; Giuseppe Viterbo,,,ai4physics2026.txt
+1,2026,paper,FlowForge: A Staged Local Rollout Engine for Flow Field Prediction,Xiaowen Zhang; Ziming Zhou; Fengnian Zhao; David L Hung,,,ai4physics2026.txt
+1,2026,paper,Amortized Neural-Symbolic Inverse Dynamics: Robust and Invariant Parameter Inference via Latent Dynamics,Matteo Rufolo; Dario Piga; Marco Forgione,,,ai4physics2026.txt
+1,2026,paper,Learning Pore-scale Multiphase Flow from 4D Velocimetry,Chunyang Wang; Zhu; Yuxuan Gu; Xin Ju; Catherine Spurin; ZHITAO YING; Tobias Pfaff; Gege Wen,,,ai4physics2026.txt
+1,2026,paper,Beyond Equality: Inequality-Constrained Flow Matching for Physically Admissible Solutions,Alfred Leong; Yatao Bian; Bryan Kian Hsiang Low,,,ai4physics2026.txt
+1,2026,paper,The Encoding-Learning Tradeoff in Scientific Machine Learning: A Risk-Asymmetric Study of Brusselator Reaction-Diffusion Forecasting,Sampath Kumar Vejandla; Prathamesh Dinesh Joshi; Raj Dandekar; Rajat Dandekar; Sreedath Panat,,,ai4physics2026.txt
+1,2026,paper,How Much Memory Do We Need? Adaptive Memory Gate for Neural Operators,Jihyeon Hur; Yongseok Kwon; Min-Gi Jo; Jeongwhan Choi; Noseong Park,,,ai4physics2026.txt
+1,2026,paper,"Geometry, Not Energy Surface, Drives the Neutral MLIP–DFT Gap in Atomistic Interaction Surrogates",Rui Ding; Zixin Ding; Rodrigo P Ferreira; Yuxin Chen; Junhong Chen,,,ai4physics2026.txt
+1,2026,paper,Strong Gravitational Lensing Posterior Sampling in Pixel-Space Using Diffusion Models and Recurrent Inference Machines,Guillaume Payeur; Laurence Perreault-Levasseur; Gabriel Missael Barco; Yashar Hezaveh,,,ai4physics2026.txt
+1,2026,paper,LLMs with in-context learning for Algorithmic Theoretical Physics,Anamaria Hell; Leander Thiele,,,ai4physics2026.txt
+1,2026,paper,When Does Critique Improve AI-Assisted Theoretical Physics? SCALAR: Structured Critic--Actor Loop for Agentic Reasoning,Vasilis Niarchos; Constantinos Papageorgakis; Alexander Stapleton; Sokratis Trifinopoulos,,,ai4physics2026.txt
+1,2026,paper,IKNO: Infinite-order Kernel Neural Operators,Pengyuan Zhu; Ivor Tsang; Yueming LYU,,,ai4physics2026.txt
+1,2026,paper,Microlensing Detection and Inference via Learned Bayes Factors,Nolan Smyth; Laurence Perreault-Levasseur; Yashar Hezaveh,,,ai4physics2026.txt
+1,2026,paper,Interpreting the Synchronization Gap: The Hidden Mechanism Inside Diffusion Transformers,Zixin Zhao; Emil Albrychiewicz; Andrés F Valiente; Li-Ching Chen,,,ai4physics2026.txt
+1,2026,paper,Fluid-Gen-Zero: Grounding Pretrained Video Generators in Physics without Training,Hong Huang; Yuqiu Liu; Chenyu You; Daniel F Martin; Chuhang Zou; Wuyang Chen,,,ai4physics2026.txt
+1,2026,paper,Bifurcation Preservation as a Physics Diagnostic for Neural Phase-Field Surrogates,Alejandro Salinas; Anisleidy Gonzalez-Mitjans; Xue Liu,,,ai4physics2026.txt
+1,2026,paper,SciKernelBench: Evaluating LLM Kernels for Higher-Order Autodiff and Scientific Residuals,Maria Ivanova; Pavel Zadorozhny; Rodion Levichev; Konstantin Sozykin; Redko Dmitry; Albert Fazlyev; Dmitry Abulkhanov; Evgeny Burnaev; Dmitrii Babaev; Egor Shvetsov,,,ai4physics2026.txt
+1,2026,paper,Stargazer: A Scalable Model-fitting Benchmark Environment for AI Agents under Astrophysical Constraints,Xinge Liu; Terry Zhang; Bernhard Schölkopf; Zhijing Jin; Kristen Menou,,,ai4physics2026.txt
+1,2026,paper,Mat-Pref: Verifiable-Reward Training Improves Compositional Reasoning in Inorganic Materials,Sarrah M Leung; Taehan Kim; Jeongbin Park,,,ai4physics2026.txt
+1,2026,paper,Bounds on Extrapolation across Phase Transitions with Generalized Regression,Jeffrey Wei; Manolis Zampetakis; John Sous,,,ai4physics2026.txt
+1,2026,paper,MPINeuralODE: Multiple-Initial-Condition Physics-Informed Neural ODEs for Globally Consistent Dynamical System Learning,Lake Yang; Serafim Kalliadasis,,,ai4physics2026.txt
+1,2026,paper,QUIVER: Quantum-Informed Views for Enhanced Representations in Large ML Models,Aritra Bal; Michael Binder; Markus Klute; Benedikt Maier; Michael Spannowsky,,,ai4physics2026.txt
+1,2026,paper,Hybrid Neural-MPM for Accelerated and Controllable Fluid Simulations,Hong Huang; Jingxuan Xu; Chuhang Zou; Manolis Savva; Yunchao Wei; Wuyang Chen,,,ai4physics2026.txt
+1,2026,paper,Weight-Space Physics: Interpretable Hypernetworks for Lattice Quantum Field Theories,Tobias Göbel; Julian R Ebelt; Zier Mensch; Mathis Gerdes; Miranda C. N. Cheng,,,ai4physics2026.txt
+1,2026,paper,Accelerating Posterior Inference from Pulsar Light Curves via Learned Latent Representations and Local Simulator-Guided Optimization,Farhana Taiyebah; Abu B Siddik; Indronil Bhattacharjee; Diane Oyen; Soumi De; Greg Olmschenk; Konstantinos Kalapotharakos,,,ai4physics2026.txt
+1,2026,paper,Training Neural PDE Solvers with Partial Observations,Harris Abdul Majid; Giannis Daras; Francesco Tudisco; Steven McDonagh,,,ai4physics2026.txt
+1,2026,paper,Trading off Controllability and Realism in Generative Physics Emulators,Francesco Immorlano; Elijah Tavares; Felix Draxler; Juan Nathaniel; Violette Launeau; Padhraic Smyth; Pierre Gentine; Stephan Mandt,,,ai4physics2026.txt
+1,2026,paper,PAINT: Parallel-in-time Neural Twins for Dynamical System Reconstruction,Andreas Radler; Vincent Seyfried; Johannes Brandstetter; Thomas Lichtenegger,,,ai4physics2026.txt
+1,2026,paper,Spectral Bias in Variational Quantum Machine Learning,Callum Duffy; Marcin Jastrzebski; Sarah Malik,,,ai4physics2026.txt
+1,2026,paper,One More Time: Revisiting Neural Quantum States from a Reinforcement Learning Perspective,Juan Duque; Sergio García Heredia; Vinicius Hernandes; Eliska Greplova; Thomas Spriggs; Aaron Courville; Anna Dawid,,,ai4physics2026.txt
+1,2026,paper,Text-Guided Diffusion Model for Adaptive Reconstruction through Scattering Media,Fakhriyya Mammadova; Chanseok Lee; Mooseok Jang,,,ai4physics2026.txt
+1,2026,paper,Physics-Informed Neural PDE Solvers via Spatio-Temporal MeanFlow,Hanru Bai; Yuncheng Zhou; Difan Zou,,,ai4physics2026.txt
+1,2026,paper,Equivariant Graph Neural Networks Improve Optical Spectra Prediction for Materials Screening,Kasper H Petersen; François Cornet; Martin Ovesen; Mikkel Jordahn; Kristian S Thygesen; Mikkel Schmidt,,,ai4physics2026.txt
+1,2026,paper,GEMS: Molecular Structure Identification via Geodesic Navigation of the Isomer Manifold,Utku U ACIKALIN; Yingheng Wang; Goncalo J Gouveia; Tyler Schwertfeger; Frank C Schroeder; Carla Gomes,,,ai4physics2026.txt
+1,2026,paper,Learning Interface Breakup: A Geometry-Conditioned Latent Surrogate for Spray Formation,Julius Henry Ramlau; Friedrich Hastedt; Tolga Birdal; Antonio Del rio chanona; Nausheen Basha,,,ai4physics2026.txt
+1,2026,paper,REACT: Physically and Chemically Consistent Reconstruction of Marine Active Tracers,Wenbin Dai; Hao Zheng; Shiyu Liang; Chaofan Sun; Xueying Zhang; Hanbo Huang; Xuan Gong; Yiran Zhang; Enhui Liao,,,ai4physics2026.txt
+1,2026,paper,Revisiting the Form of Attention with Positional Encoding for Molecular Structures,Yusei Ito; Aidar Alimbayev; Klea Ziu; Deepak Kumar; Kanta Ono; Martin Takac,,,ai4physics2026.txt
+1,2026,paper,Coupling-Robust Accuracy in Multiphysics PINNs via Kronecker-Preconditioned Optimization,Youngjae Park; Jaemin Kim; Junghwa Hong,,,ai4physics2026.txt
+1,2026,paper,LieSolver: PDE-Constrained Learning for IBVPs via Lie Symmetries,René P. Klausen; Ivan Timofeev; Jonas Naujoks; Johannes Frank; Thomas Wiegand; Sebastian Lapuschkin; Wojciech Samek,,,ai4physics2026.txt
+1,2026,paper,PRISM: Position-encoded Regressive Inverse Spectral Model for Multilayer Thin-Film Design,Runtian Wang; Renhao Xue; Baige Chen; Hao Wu,,,ai4physics2026.txt
+1,2026,paper,PIEFS: Physics-Informed Eigenfunction Features with Learnable Scaling,Alexander Tarakanov; Varvara Nazarenko; Timur Lidzhiev,,,ai4physics2026.txt
+1,2026,paper,Learning Design Skills as Memory Policies for Agentic Photonic Inverse Design,Shengchao Chen; Ting Shu; Sufen Ren,,,ai4physics2026.txt
+1,2026,paper,StarEmbed: Benchmarking Time Series Foundation Models on Astronomical Observations of Variable Stars,Weijian Li; Hong-Yu Chen; Nabeel Rehemtulla; Ved Shah; Dongho Kim; Dennis Wu; Qinjie Lin; Adam Miller; Han Liu,,,ai4physics2026.txt
+1,2026,paper,"MōLe-Λ: Learning the Coupled-Cluster Response State for Energies, Gradients, and Properties",Andreas Burger; Luca Anthony Thiede; Abdulrahman Aldossary; Jorge Campos-Gonzalez-Angulo; Alex Zook; Jérôme F. Gonthier; Alan Aspuru-Guzik,,,ai4physics2026.txt
+1,2026,paper,Semigroup Consistency as a Diagnostic for Learned Physics Simulators,Lennon J. Shikhman,,,ai4physics2026.txt
+1,2026,paper,Spectrally Regularized Latent Flow Matching for Turbulence Generation,Khalid Rafiq; Aditya G. Nair,,,ai4physics2026.txt
+1,2026,paper,Harmonic Sampling: Zero-Parameter Flows on Compact Manifolds,Isay Katsman; Anna C. Gilbert,,,ai4physics2026.txt
+1,2026,paper,Alpha-RF: Automated RF-Filter-Circuit Design with Neural Simulator and Reinforcement Learning,Nhat Tran; Chenjie Hao; Alexander Stameroff; Anh-Vu Pham; Yubei Chen,,,ai4physics2026.txt
+1,2026,paper,GC-500K: A Physics-Consistent Large-Scale Benchmark Dataset for Grating Coupler Design,Rahul D Ray; Ravikiran Yeleswarapu; Anuvansh Gera,,,ai4physics2026.txt
+1,2026,paper,LM-PIELM: A Lagrange-Multiplier Framework for Hard Constraint Enforcement in Physics-Informed Extreme Learning Machines for PDE-Governed Forward and Inverse Problems,Eshan Kulkarni; Rishi Mishra; Balaji Srinivasan,,,ai4physics2026.txt
+1,2026,paper,ChemHyperMag: Physics-informed magnetic hypergraph learning improves molecular ADMET prediction,Hexiao DING; Hongzhao Chen; Jing Lan; Yufeng Jiang; Zihong Luo; Zehua Xiong; Tianlong Ruan; Yunlin Mao; Nga C Ng; Gwing Kei Yip; Gerald W Cheng; Kate Inyoung OH; Jing Cai; Liang-Ting Lin; Jung Sun Yoo,,,ai4physics2026.txt
+1,2026,paper,Signal-Preserving Cosmic Microwave Background Cleaning with Multi-Scale Learning,Helen Shao; Fiona McCarthy; Miles Cranmer; Blake D Sherwin,,,ai4physics2026.txt
+1,2026,paper,QuantumLean-Bench: A Unified Benchmark for Informal and Formal Quantum Reasoning,Isha Goswami; Anushka Paulchoudhury; Robert Joseph George; Anima Anandkumar,,,ai4physics2026.txt
+1,2026,paper,PINNfluence: Interpreting PINNs through Influence Functions,Aleksander Krasowski; Jonas Naujoks; Moritz Weckbecker; Galip Yolcu; Thomas Wiegand; Sebastian Lapuschkin; Wojciech Samek; René P. Klausen,,,ai4physics2026.txt
+1,2026,paper,Adaptive Interaction Graphs for Particle Simulation,Aiden Zhou,,,ai4physics2026.txt
+1,2026,paper,Predicting Precision: Equivariant Delta-learning and Uncertainty Quantification for High-Throughput DFT,Daniel T. Speckhard; Claudia Draxl; Matthias Scheffler,,,ai4physics2026.txt
+1,2026,paper,Deep Ritz Neural Operator for Dendritic Growth via Energy Splitting,Chih-Kang Huang; Miha Založnik; Ludovick Gagnon; Benoît Appolaire,,,ai4physics2026.txt
+1,2026,paper,Plausible but Wrong: A Case Study on Agentic Failures in Astrophysical Workflows,Shivam Rawat; Lucie Flek,,,ai4physics2026.txt
+1,2026,paper,Probabilistic Data-Driven Modelling of Astrophysical Transients: The Neural Process Family for Ultrafast and Class-Agnostic Light Curve Reconstruction,Siddharth Chaini; federica bianco; Ashish Mahabal,,,ai4physics2026.txt
+1,2026,paper,"Generalization vs. Memorization in Partial Differential Equation Emulators: Or, Training Dynamics of Cross-Time and Cross-Class Gradient Alignment",James Amarel; Nicolas Hengartner; Robyn Miller; Kamaljeet Singh; Siddharth Mansingh; Arvind Mohan; Benjamin Migliori; Emily Taylor; Alexei Skurikhin; Earl Lawrence; Gerd J Kunde,,,ai4physics2026.txt
+1,2026,paper,PLAID: A Unified Data Model for Machine Learning on Heterogeneous Physics Simulations,Fabien Casenave; Xavier Roynard; Brian Staber; Alexandre Devaux-Rivière; William PIAT; Michele Alessandro Bucci; Nissrine Akkari; Abbas Kabalan; Xuan Minh Vuong Nguyen; Luca Saverio; Raphael C Perez; Anthony Kalaydjian; Samy Fouché; Thierry Gonon; Ghassan Najjar; Thomas Daniel; Emmanuel Menier; Matthieu Nastorg; Giovanni Catalani; Christian Rey,,,ai4physics2026.txt
+1,2026,paper,Interpretable Equivariant Marks for Contrastive Cosmological Inference,Federico Semenzato; Liguori M; Benjamin D Wandelt; Alvise Raccanelli,,,ai4physics2026.txt
+1,2026,paper,"SOLENO: One Scalar Potential, Zero Divergence — Overcoming the Accuracy–Solenoidality Trade‑off",Rahul D Ray; Charles Gretton; Matthew Hole,,,ai4physics2026.txt
+1,2026,paper,Conservation-Constrained Fourier Neural Operators for Physically Consistent PDE Simulation,Kabir Jain; Aayam Bansal; Ishaan Gangwani; Ziming Qiu; Raghav Agarwal,,,ai4physics2026.txt
+1,2026,paper,Advancing and Evaluating AI Agent for Frontier Physics Research,Tingjia Miao; Wenkai Jin; Muhua Zhang; Xianghe Pang; Zexi Liu; Yuwen Du; Tian Jin; Tu Guo; Yuelin Hu; Zhengliang Zhang; Jingkun Liu; Jiejun Zhang; Yunjie Huang; Yinuo Gao; Yuhan Wang; Wenbo Li; Shuo Chen; Bingyang Zheng; Fengyang Li; Rui Ye; Yuzhi Zhang; Linfeng Zhang; Kun Chen; Wei Wang; Weinan E; Siheng Chen,,,ai4physics2026.txt
+1,2026,paper,Self-Monitoring Warmup: Data-Driven Confidence Rectification for PINN Optimizers,Giangiacomo Mercatali; Jie Chen; Alexandros Kalousis,,,ai4physics2026.txt
+1,2026,paper,QMP-Bench: A Research-Level Benchmark for Autonomous End-to-End Quantum Many-Body Simulations,Ken Deng; Xiangfei Wang; Guijing Duan; Chen Mo; Junkun Huang; Runqing Zhang; Ling Qian; Zhiguo Huang; Jize Han; Di Luo,,,ai4physics2026.txt
+1,2026,paper,Taming Gradient Perturbations: Probabilistic Reparameterization for Robust Physics-Informed MRI Protocol Optimization,Beomgu Kang; Hye Y Heo; Hyunseok Seo,,,ai4physics2026.txt
+1,2026,paper,LLM-Guided Neural Architecture Search for Robust Co-Design of Physical Neural Networks,Tyler King; Timothee Leleu,,,ai4physics2026.txt
+1,2026,paper,FactoryNet: A Large-Scale Dataset toward Industrial Time-Series Foundation Models,Karim Othman; Jonas Petersen; Matei C Ignuta-Ciuncanu; Gian-Alessandro Lombardi; Camilla Mazzoleni; Federico Martelli; Riccardo Maggioni; Philipp C Petersen,,,ai4physics2026.txt
+1,2026,paper,Contrastive Image-Metadata Pre-Training for Materials Transmission Electron Microscopy,Georgia Channing; Debora Keller; Marta D Rossell; Phil Torr; Henrik Eliasson,,,ai4physics2026.txt
+1,2026,paper,Quality-Weighted Determinantal Point Processes for Sample Efficient DFT Surrogate Models,Shirley X Yu; Adji Bousso Dieng,,,ai4physics2026.txt
+1,2026,paper,Simulation-to-Real Learning for VLBI Jet Morphology Classification,Dmitrii Zagorulia; Mikhail Lisakov,,,ai4physics2026.txt
+1,2026,paper,Crystalite: A Lightweight Transformer for Efficient Crystal Modeling,Tin Hadži Veljković; Joshua Rosenthal; Ivor Lončarić; Jan-Willem van de Meent,,,ai4physics2026.txt
+1,2026,paper,SNAP-FM: Sparse Nonlinear Accelerated Projection for Physics-Constrained Generative Modeling,Alaina Kolli; Theodoros Xenakis; Utkarsh Utkarsh; Pengfei Cai; Rafael Gomez-Bombarelli; Alan Edelman; Christopher Rackauckas,,,ai4physics2026.txt
+1,2026,paper,torch-sla: Differentiable Sparse Linear Algebra with Adjoint Solvers and Sparse Tensor Parallelism for PyTorch,Mingyuan chi; Shizheng Wen,,,ai4physics2026.txt
+1,2026,paper,Data-Driven Transport Geometry for Rare Events in Metastable Systems,Victor Kawasaki-Borruat; Pierre Vandergheynst,,,ai4physics2026.txt
+1,2026,paper,QMaxCal: Path-Space Regularization for Open Quantum Control via Girsanov's Theorem,Merijn Moody; Zier Mensch; Miranda C. N. Cheng; Peter G Bolhuis; Max Welling,,,ai4physics2026.txt
+1,2026,paper,Wavelet Variance Equipartition as a Threshold for World-Model Quality and Quantum Kernel TN-Simulability,Chon Fai Kam; Xavier Cadet; BESSAFI MILOUD; Frederic CADET,,,ai4physics2026.txt
+1,2026,paper,"Generative Priors Accelerate Inverse Design for Regularized, High Performance Integrated Photonics",Taehan Kim; Junho Park; Mohammad Ali; SooHyuk Cho; Di Liang,,,ai4physics2026.txt
+1,2026,paper,Towards a Physics Foundation Model,Florian Wiesner; Zoë J Gray; Matthias Wessling; Stephen Baek,,,ai4physics2026.txt
+1,2026,paper,FlowPDE: Understanding and Justifying Flow Matching in PDE Solving,Tianxiao Li; Tianyu Huang; Hang Zhou; Yuezhou Ma; Minghao Guo; Haixu Wu; Chuang Gan; Mingsheng Long; Wojciech Matusik,,,ai4physics2026.txt
+1,2026,paper,NIGO: Lyapunov-Stable Continuous-Time Neural Operators for Long-Horizon PDE Dynamics,Ashish Musale; ajay waghumbare; VINDUJA T,,,ai4physics2026.txt
+1,2026,paper,Deriving an Analytical Expression for the Rise of Type Ia Supernovae with Symbolic Regression and High Cadence data,Mark Kanex; Qinan Wang,,,ai4physics2026.txt
+1,2026,session,Talks and panels,,,,ai4physics2026.txt
+1,2026,talk,Koopman Operator Enhanced 3D Voxcel Auto-Encoder to Predict 3D Seismic Waves Propagation,Takayuki Shinohara,Talks and panels,,ai4physics2026.txt
+1,2026,talk,Bayesian Cosmic Void Finding with Graph Flows,Leander Thiele,Talks and panels,,ai4physics2026.txt
+1,2026,talk,"Template Matching, Not Time Learning: A Diagnostic for Self-Supervised Light Curve Encoders",Emma Chickles,Talks and panels,,ai4physics2026.txt
+1,2026,talk,21cmEMUv3: a Hybrid Diffusion-LSTM Emulator for Joint Inference of Cosmic Dawn and Reionisation,Daniela Breitman,Talks and panels,,ai4physics2026.txt
+1,2026,talk,Neural Schur Complement Operators for Coarse-to-Fine Neural Operator Transfer,Ansh Tiwari,Talks and panels,,ai4physics2026.txt
+1,2026,talk,GUINEAGRAD: A Differentiable Beam-Beam Interaction Simulator for Gradient-Based Collider Optimization,Dimitrios Ntounis,Talks and panels,,ai4physics2026.txt
+1,2026,talk,Talk,Haonan Huang,Talks and panels,,ai4physics2026.txt
+1,2026,talk,Hierarchical Discovery of Adiabatic Hamiltonian Paths and RL Schedules for Quantum Linear System Solvers,Chenglong Wang,Talks and panels,,ai4physics2026.txt
+1,2026,talk,Loss Landscape Diagnostics for Gradient-Based Inversion of the Gray-Scott System: Geometric Implications for PINN Design,Yan Yang,Talks and panels,,ai4physics2026.txt
+1,2026,talk,Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models,Swastik R,Talks and panels,,ai4physics2026.txt
+1,2026,talk,Quantum Mean-Field Games: Numerical Nash Equilibria via PDE-form HJB Learning,Nevroz Sen,Talks and panels,,ai4physics2026.txt
+1,2026,session,Organizers,,,,ai4physics2026.txt
+1,2026,talk,Organizing committee,John Sous (organizer); Arman Cohan (organizer); Yilun Zhao (organizer),Organizers,,ai4physics2026.txt

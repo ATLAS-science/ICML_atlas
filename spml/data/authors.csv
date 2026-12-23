@@ -1,0 +1,36 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:adam-gleave-dblpbijxaaai,Adam Gleave,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
+name:ahmed-abdou-dblpbefxefca,Ahmed Abdou,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
+name:alexandros-g-dimakis-dblpbjxfaaa,Alexandros G. Dimakis,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:cody-wild-dblpcbixgcfj,Cody Wild,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
+name:eric-p-xing-dblpdgxdiff,Eric P. Xing,,1,0,0,0,0,0,0,2019,2019,2019,5,1,high,one spelling of the name
+name:hongyang-zhang-dblpcdxbafdhyb,Hongyang Zhang,,1,0,0,0,0,0,0,2019,2019,2019,5,1,high,one spelling of the name
+name:jiantao-jiao-dblpedxijbj,Jiantao Jiao,,1,0,0,0,0,0,0,2019,2019,2019,5,1,high,one spelling of the name
+name:justin-lewis-dblpacxjdib,Justin Lewis,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:laurent-el-ghaoui-dblpeaxbhig,Laurent El Ghaoui,,1,0,0,0,0,0,0,2019,2019,2019,5,1,high,one spelling of the name
+name:matt-jordan-dblpcdgxfhci,Matt Jordan,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:matthew-mcateer-dblpcffxgcab,Matthew McAteer,,1,0,0,0,0,0,0,2019,2019,2019,2,4,high,one spelling of the name
+name:michael-dennis-dblpbijxajfdyb,Michael Dennis,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
+name:michael-i-jordan-dblpjxmichaelijordan,Michael I. Jordan,,1,0,0,0,0,0,0,2019,2019,2019,5,1,high,one spelling of the name
+name:neel-kant-dblpcbfxdjbg,Neel Kant,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
+name:nicholas-roberts-dblpcajxfdic,Nicholas Roberts,,1,0,0,0,0,0,0,2019,2019,2019,2,4,high,one spelling of the name
+name:sergey-levine-dblpiaxhfje,Sergey Levine,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
+name:shiqi-wang-dblpfixjbefyc,Shiqi Wang,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
+name:stuart-russell-dblprxsjrussell,Stuart Russell,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
+name:suman-jana-dblphexci,Suman Jana,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
+name:vinay-uday-prabhu-dblpjbxibjg,Vinay Uday Prabhu,,1,0,0,0,0,0,0,2019,2019,2019,2,4,high,one spelling of the name
+name:yaodong-yu-dblpcaixebdd,Yaodong Yu,,1,0,0,0,0,0,0,2019,2019,2019,5,1,high,one spelling of the name
+name:yizheng-chen-dblpajxheihyb,Yizheng Chen,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
+name:been-kim-dblphhxidgf,Been Kim,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:bo-li,Bo Li,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:dan-boneh-dblpbxdanboneh,Dan Boneh,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:david-evans-dblpexdavidevans,David Evans,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:dawn-song-dblpsxdxsong,Dawn Song,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:florian-tramer-dblpbfixhcce,Florian Tramer,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:jacob-steinhardt-dblpdfxbagcf,Jacob Steinhardt,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:le-song-dblpjexdeib,Le Song,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:nicolas-papernot-dblpbgcxbeaf,Nicolas Papernot,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:patrick-mcdaniel,Patrick McDaniel,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:percy-liang-dblpaexbhab,Percy Liang,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:somesh-jha-dblpjxsomeshjha,Somesh Jha,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:una-may-o-reilly-dblpoxunamayoreilly,Una-May O'Reilly,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

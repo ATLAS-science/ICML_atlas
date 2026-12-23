@@ -1,0 +1,14 @@
+# SPML 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3526 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Enhancing Gradient-based Attacks with Symbolic Intervals | Shiqi Wang {Shiqi Wang Dblpfixjbefyc}; Yizheng Chen {Yizheng Chen Dblpajxheihyb}; Ahmed Abdou {Ahmed Abdou Dblpbefxefca}; Suman Jana {Suman Jana Dblphexci}
+Adversarial Policies: Attacking Deep Reinforcement Learning | Adam Gleave {Adam Gleave Dblpbijxaaai}; Michael Dennis {Michael Dennis Dblpbijxajfdyb}; Neel Kant {Neel Kant Dblpcbfxdjbg}; Cody Wild {Cody Wild Dblpcbixgcfj}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+Provable Certificates for Adversarial Examples:Fitting a Ball in the Union of Polytopes | Matt Jordan {Matt Jordan Dblpcdgxfhci}; Justin Lewis {Justin Lewis Dblpacxjdib}; Alexandros G. Dimakis {Alexandros G. Dimakis Dblpbjxfaaa}
+Theoretically Principled Trade-off between Robustness and Accuracy | Hongyang Zhang {Hongyang Zhang Dblpcdxbafdhyb}; Yaodong Yu {Yaodong Yu Dblpcaixebdd}; Jiantao Jiao {Jiantao Jiao Dblpedxijbj}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}; Laurent El Ghaoui {Laurent El Ghaoui Dblpeaxbhig}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+Model weight theft with just noise inputs: The curious case of the petulant attacker | Nicholas Roberts {Nicholas Roberts Dblpcajxfdic}; Vinay Uday Prabhu {Vinay Uday Prabhu Dblpjbxibjg}; Matthew McAteer {Matthew McAteer Dblpcffxgcab}
+@session Talks and panels |
+@talk Talk | Una-May O'Reilly {Una-May O'Reilly Dblpoxunamayoreilly}
+@talk Talk | Le Song {Le Song Dblpjexdeib}
+@talk Talk | Been Kim {Been Kim Dblphhxidgf}
+@session Organizers |
+@talk Organizing committee | Nicolas Papernot {Nicolas Papernot Dblpbgcxbeaf} [organizer]; Florian Tramer {Florian Tramer Dblpbfixhcce} [organizer]; Bo Li [organizer]; Dan Boneh {Dan Boneh Dblpbxdanboneh} [organizer]; David Evans {David Evans Dblpexdavidevans} [organizer]; Somesh Jha {Somesh Jha Dblpjxsomeshjha} [organizer]; Percy Liang {Percy Liang Dblpaexbhab} [organizer]; Patrick McDaniel [organizer]; Jacob Steinhardt {Jacob Steinhardt Dblpdfxbagcf} [organizer]; Dawn Song {Dawn Song Dblpsxdxsong} [organizer]

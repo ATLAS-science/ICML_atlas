@@ -1,0 +1,29 @@
+# Human-AI Decisions 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8367 (read 2026-12-23)
+Poster spotlight presentations 1 | Sebastian Tschiatschek {Sebastian Tschiatschek Dblpddxbaiba}; Adish Singla {Adish Singla Dblpfixgfh}; Besmira Nushi {Besmira Nushi Dblpbbhxejch}
+Poster spotlight presentations 2 | Sebastian Tschiatschek {Sebastian Tschiatschek Dblpddxbaiba}; Adish Singla {Adish Singla Dblpfixgfh}; Besmira Nushi {Besmira Nushi Dblpbbhxejch}
+Using Logical Specifications of Objectives in Multi-Objective Reinforcement Learning | Kolby Nottingham {Kolby Nottingham Dblpcfaxdbdd}; Anand Balakrishnan {Anand Balakrishnan Dblpbdcxijai}; Jyotirmoy V. Deshmukh {Jyotirmoy V. Deshmukh Dblpecxbga}; Connor Christopherson {Connor Christopherson Dblpcfaxcjde}; David Wingate {David Wingate Dblpbexfhdh}
+Convergence of a Human-in-the-Loop Policy-Gradient Algorithm With Eligibility Trace Under Reward, Policy, and Advantage Feedback | Ishaan Shah {Ishaan Shah Dblpdacxajfd}; David Halpern {David Halpern Dblpbfixjhai}; Kavosh Asadi {Kavosh Asadi Dblpbjcxbeae}; Michael L. Littman {Michael L. Littman Dblplxmllittman}
+Learning to Switch Among Agents in a Team | Manuel Gomez-Rodriguez {Manuel Gomez-Rodriguez Dblphdxicga}; Vahid Balazadeh Meresht {Vahid Balazadeh Meresht Dblpcfixddgj}
+K-level Reasoning for Zero-Shot Coordination in Hanabi | Brandon Cui {Brandon Cui Dblpcghxccii}; Hengyuan Hu {Hengyuan Hu Dblpbidxgcjf}; Luis Pineda {Luis Pineda Dblpcdjxfbjg}; Jakob N. Foerster {Jakob N. Foerster Dblpbhgxfajf}
+Improving Human Decision-Making with Machine Learning | Hamsa Bastani {Hamsa Bastani Dblpbjjxbhhh}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Wichinpong Park Sinchaisri {Wichinpong Park Sinchaisri Dblpcjjxjcfj}
+Safe Human-Interactive Control via Shielding | Jeevana Priya Inala {Jeevana Priya Inala Dblpbggxbdec}; Yecheng Jason Ma {Yecheng Jason Ma Dblpchjxgedgyb}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Xin Zhang {Xin Zhang Dblphgxbfieydf}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+Explaining Algorithm Aversion with Metacognitive Bandits | Aakriti Kumar {Aakriti Kumar Dblpddaxifee}; Trisha Patel {Trisha Patel Dblpdhdxhdca}; Aaron S. Benjamin {Aaron S. Benjamin Dblpcjcxihch}; Mark Steyvers {Mark Steyvers Dblpehxeefg}
+Offline Preference-Based Apprenticeship Learning | Daniel Shin {Daniel Shin Dblpbhgxgbjd}; Daniel S. Brown {Daniel S. Brown Dblpbebxhhgj}
+Learning from an Exploring Demonstrator: Optimal Reward Estimation for Bandits | Wenshuo Guo {Wenshuo Guo Dblpbjixbfji}; Kumar Krishna Agrawal {Kumar Krishna Agrawal Dblpbjaxhbbb}; Aditya Grover {Aditya Grover Dblpbgcxfafc}; Vidya K. Muthukumar {Vidya K. Muthukumar Dblpbejxaabj}; Ashwin Pananjady {Ashwin Pananjady Dblpbdcxjadh}
+@session Talks and panels |
+@talk Scaling up Probabilistic Safe Learning | Scott Niekum {Scott Niekum Dblpgcxidjj}
+@talk Detecting and Influencing the Social Dynamics of a Human-Robot Team | Sarah Sebo {Sarah Sebo Dblpbhaxecgg}
+@talk The Role of Conventions in Adaptive Human-AI Collaboration | Dorsa Sadigh {Dorsa Sadigh Dblpbbhxdbhe}
+@talk Towards Human-like and Collaborative AI in Video Games | Katja Hofmann {Katja Hofmann Dblpjhxdfaa}
+@talk Robust Robot Learning via Human-Guided Intermediate Representations | Andreea Bobu {Andreea Bobu Dblpbihxciga}
+@talk Personalized Preference Learning - from Spinal Cord Stimulation to Exoskeletons | Yisong Yue {Yisong Yue Dblpcixbcee}
+@talk Intervention Aware Shared Autonomy | Weihao Tan {Weihao Tan Dblpcdixabfb}
+@talk Off Belief Learning | Hengyuan Hu {Hengyuan Hu Dblpbidxgcjf}
+@talk Reasoning about Human Behavior in Ad Hoc Teamwork | Reuth Mirsky {Reuth Mirsky Dblpbiaxbeab}
+@talk Cogment: Open Source Framework For Distributed Multi-actor Training, Deployment And Operations | Sai Krishna Gottipati {Sai Krishna Gottipati Dblpcfbxhhhd}
+@talk Identifying Missing Features in State Representation for Safe Decision-Making | Minori Narita {Minori Narita Dblpccixgidh}
+@talk Self-Explaining Deviations for Zero-Shot Coordination | Hengyuan Hu {Hengyuan Hu Dblpbidxgcjf}
+@talk Interactive Grounded Language Understanding in a Collaborative Environment | Julia Kiseleva {Julia Kiseleva Dblpjjxdeeg}
+@session Organizers |
+@talk Organizing committee | Besmira Nushi {Besmira Nushi Dblpbbhxejch} [organizer]; Adish Singla {Adish Singla Dblpfixgfh} [organizer]; Sebastian Tschiatschek {Sebastian Tschiatschek Dblpddxbaiba} [organizer]

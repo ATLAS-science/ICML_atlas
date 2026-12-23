@@ -1,0 +1,8 @@
+# WCB 2017, held with ICML 2017
+# source: https://icml.cc/Conferences/2017/Schedule?showEvent=19 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Contrastive Principal Component Analysis | Abubakar Abid {Abubakar Abid Dblpbhbxidea}; Vivek Kumar Bagaria {Vivek Kumar Bagaria Dblpbdcxjdfj}; Martin J. Zhang {Martin J. Zhang Dblpbiexjchi}; James Y. Zou {James Y. Zou Dblphcxidjj}
+@session Talks and panels |
+@invited Reasoning from "Messy" Clinical Time Series for Individualizing Care | Suchi Saria {Suchi Saria Dblphcxcedd}
+@session Organizers |
+@talk Organizing committee | Dana Pe'er {Dana Pe'er Dblpdhxgjgg} [organizer]; Christina Leslie {Christina Leslie Dblpbexdgeb} [organizer]; Barbara Engelhardt {Barbara Engelhardt Dblpfdxdci} [organizer]; Elham Azizi {Elham Azizi Dblpbegxaeje} [organizer]; Sandhya Prabhakaran {Sandhya Prabhakaran Dblpjexiebb} [organizer]; Meghana Kshirsagar {Meghana Kshirsagar Dblpcfxcfddyb} [organizer]; Ambrose Carr {Ambrose Carr Dblpcjhxbgfb} [organizer]

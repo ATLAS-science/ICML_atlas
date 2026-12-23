@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Video models are zero-shot learners and reasoners,Thaddäus Wiedemer; Yuxuan Li; Paul Vicol; Shixiang Gu; Nick Matarese; Kevin Swersky; Been Kim; Priyank Jaini; Robert Geirhos,,,f2s2026.txt
+1,2026,paper,Temporal State Transport in Video Generation: Diagnosing and Correcting Spectral Imbalance,Luyao Tang; Bingjun Luo; DONG Yi; Jialin Guo; Haoning Xi; Cheng Chen; Yizhou Yu; Chaoqi Chen,,,f2s2026.txt
+1,2026,paper,Seoul World Model: Grounding World Simulation Models in a Real-World Metropolis,Junyoung Seo; Hyunwook Choi; Minkyung Kwon; Jinhyeok Choi; Siyoon Jin; Gayoung Lee; Junho Kim; JoungBin Lee; Geonmo Gu; Dongyoon Han; Sangdoo Yun; Seungryong Kim; Jin-Hwa Kim,,,f2s2026.txt
+1,2026,paper,Addressable Memory for Video World Models,Xindi Wu; Sven Elflein; James Lucas; Olga Russakovsky; Laura Leal-Taixé; Despoina Paschalidou; Jonathan Lorraine; Aljosa Osep,,,f2s2026.txt
+1,2026,paper,Making Time Editable in Video Diffusion Transformers,Konstantin Kuklev; Viacheslav Vasilev; Alexander Kunitsyn; Andrei Ivaniuta; Denis Dimitrov,,,f2s2026.txt
+1,2026,paper,Time-Correlated Video Bridge Matching,Arseny Ivanov; Viacheslav Vasilev; Nikita Gushchin; Maria Kovaleva; Aleksandr Korotin,,,f2s2026.txt
+1,2026,paper,Because Flat Retrieval Is Not Enough: VideoGraph for Long Video Question Answering,Dany Chahine; Ali Chehab; Ammar Mohanna,,,f2s2026.txt
+1,2026,paper,Expressively Controllable Talking Face Generation via Identity-Aware AU Conditioning and Neutral-Reference Debiasing,Tri Ton; Chang D. Yoo,,,f2s2026.txt
+1,2026,paper,BankCodec: Compact Memory Banks for Multi-Turn Novel View Synthesis,Gabriele Serussi; Chaim Baskin,,,f2s2026.txt
+1,2026,paper,VideoDiffCR: Content-Aware Adaptive Token Pruning for Autoregressive Video Diffusion Transformers,Ayush Shrivastava; Connelly Barnes; Haoran You; Yifan Gong; Yan Kang; Andrew Owens; Eli Shechtman,,,f2s2026.txt
+1,2026,paper,HeroWorld: Long-Horizon Action-Conditioned World Models for Third-Person Games,Mingjia Huo; Kaiqin Kong; Minshen Zhang; Shaoxiong Duan; Junda Su; Will Lin; Hao Zhang,,,f2s2026.txt
+1,2026,paper,Inference-Time On-Manifold Steering for Autoregressive Long Video Generation,Taesung Kwon; Taehoon Lee; Jong Chul YE,,,f2s2026.txt
+1,2026,paper,Scalable Robot Policy Evaluation via Autoregressive Video World Models,Byeongguk Jeon; Seonghyeon Ye; JaeHyeok Doo; Sungdong Kim; Minjoon Seo; Hyungmok Son; Kimin Lee,,,f2s2026.txt
+1,2026,paper,EventBank-G: Compact Event Memory for Controllable Multi-Shot Video Generation,Asad Khan; Anoop Rehman; Rohan Kanti; Arpan Bhattacharya; Mahbod Sabbaghi,,,f2s2026.txt
+1,2026,paper,AQUA: Aligned Query Fusion for Reference-Unbiased and Temporally Consistent Video Motion Transfer,Jiwoo Park; Sunyoung Jung; Yeonkyung Lee; Tae Eun Choi; Seong Jae Hwang,,,f2s2026.txt
+1,2026,paper,On the Resilience of Text-to-Video Diffusion Models to Hardware Faults,Zachary Coalson; A M Aahad; Stella Doehring; Zane Ma; Sanghyun Hong,,,f2s2026.txt
+1,2026,paper,Quantized Keys Steal Attention: Bias Correction for KV-Cache Compression in Video Diffusion,Tuna Tuncer; Felix Becker; Thomas Pfeil,,,f2s2026.txt
+1,2026,paper,What Matters in Clean-Context Autoregressive Video Diffusion,Jeffrey Wei; Steven Zhou,,,f2s2026.txt
+1,2026,paper,V2V-Bench: A Comprehensive Benchmark for Video-to-Video Generation Evaluation,Tao Liu; Leela Krishna; Gouti P Kumar; K Sreeja; Vishav Garg,,,f2s2026.txt
+1,2026,paper,"Blind Frames, Broken Stories: the Verification Bottleneck in Scientific Video Generation",Egor Gromov; Mikhael Kreslavskii; Boris Malashenko; Roman Gromov; Viacheslav Shalamov; Valeriia Efimova,,,f2s2026.txt
+1,2026,paper,EduStory: A Unified Framework for Pedagogically-Consistent Multi-Shot STEM Instructional Video Generation,Xinyi Wu; Jayant Teotia; Shuai Zhao; Erik Cambria,,,f2s2026.txt
+1,2026,paper,Dual-PAG: Bidirectional Perturbed-Attention Guidance for Residue-Free Video Editing,JeongSeon Oh; Swuoong Yeom; ChangHee Yang; Suk-Ju Kang,,,f2s2026.txt
+1,2026,paper,AllocMV: Optimal Resource Allocation for Music Video Generation,Wang Huimin; Leilei Ouyang; Chang Xia; Yongqi Kang; Yu Fu; Yuqi Ouyang,,,f2s2026.txt
+1,2026,paper,Accelerating Video Inverse Problem Solvers with Autoregressive Diffusion Models,Taesung Kwon; Jonghyun Park; Jong Chul YE,,,f2s2026.txt
+1,2026,session,Talks and panels,,,,f2s2026.txt
+1,2026,talk,Imagined Memorisation: Training-Data Leakage in Model-Based RL World Models,Wang Ngai Ng,Talks and panels,,f2s2026.txt
+1,2026,session,Organizers,,,,f2s2026.txt
+1,2026,talk,Organizing committee,Yu Lu (organizer); Junhao Dong (organizer); Enis Simsar (organizer); Hila Chefer (organizer); Ismini Lourentzou (organizer); Piotr Koniusz (organizer); Yi Yang (organizer),Organizers,,f2s2026.txt

@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,ICML ML4MHD Workshop,Julia Schnabel; Andreas Maier; Pallavi Tiwari; Oliver Stegle,,,ml4mhd2023.txt
+1,2023,paper,Learning and using a multimodal single cell atlas,Julia Schnabel; Fabian Theis,,,ml4mhd2023.txt
+1,2023,paper,Semi-supervised Cooperative Learning for Multiomics Data Fusion,Daisy Yi Ding; Xiaotao Shen; Michael Snyder; Rob Tibshirani,,,ml4mhd2023.txt
+1,2023,paper,Speed-of-Sound Mapping for Pulse-Echo Ultrasound Raw Data using Linked-Autoencoders,Farnaz Khun Jush; Peter M. Dueppenbecker; Andreas Maier,,,ml4mhd2023.txt
+1,2023,paper,HOOREX: Higher Order Optimizers for 3D Recovery from X-Ray Images,Karthik Shetty; Annette Birkhold; Bernhard Egger; Srikrishna Jaganathan; Norbert Strobel; Markus Kowarschik; Andreas Maier,,,ml4mhd2023.txt
+1,2023,paper,Neural Graph Revealers,Harsh Shrivastava; Urszula Chajewska,,,ml4mhd2023.txt
+1,2023,paper,SIM-CNN: Self-Supervised Individualized Multimodal Learning for Stress Prediction on Nurses Using Biosignals,Sunmin Eom; Sunwoo Eom; Peter Washington,,,ml4mhd2023.txt
+1,2023,paper,Death Prediction by Race in Colorectal Cancer Patients Using Machine Learning Approaches,Abiel Roche-Lima; Frances Aponte; Frances Heredia Negron; Brenda Nieves-Rodriguez,,,ml4mhd2023.txt
+1,2023,paper,InterSynth: a semi-synthetic framework for benchmarking prescriptive inference from observational data,Dominic Giles; Robert Gray; Chris Foulon; Guilherme Pombo; Tianbo Xu; James K Ruffle; Rolf Jäger; Jorge Cardoso; Sebastien Ourselin; Geraint Rees; Ashwani Jha; Parashkev Nachev,,,ml4mhd2023.txt
+1,2023,paper,Multimodal Representation Learning of Cardiovascular Magnetic Resonance Imaging,Jielin Qiu; Peide Huang; Makiya Nakashima; Jaehyun Lee; Jiacheng Zhu; Wilson Tang; Pohao Chen; Christopher Nguyen; Byung-Hak Kim; Debbie Kwon; Douglas Weber; Ding Zhao; David Chen,,,ml4mhd2023.txt
+1,2023,paper,Prompt-based Generative Replay: A Text-to-Image Approach for Continual Learning in Medical Settings,Yewon Byun; Saurabh Garg; Sanket Vaibhav Mehta; Jayashree Kalpathy-Cramer; Praveer Singh; Bryan Wilder; Zachary Lipton,,,ml4mhd2023.txt
+1,2023,paper,Exploiting Partial Common Information Microstructure for Multi-Modal Brain Tumor Segmentation,Yongsheng Mei; Tian Lan; Guru Venkataramani,,,ml4mhd2023.txt
+1,2023,paper,RobustSsF: Robust Missing Modality Brain Tumor Segmentation with Self-supervised Learning-based Scenario-specific Fusion,Jeongwon Lee; Daeshik Kim,,,ml4mhd2023.txt
+1,2023,paper,Interpretable and Intervenable Ultrasonography-based Machine Learning Models for Pediatric Appendicitis,Julia Vogt; Ricards Marcinkevics; Patricia Reis Wolfertstetter; Ugne Klimiene; Kieran Chin-Cheong; Alyssia Paschke; Julia Zerres; Markus Denzinger; David Niederberger; Sven Wellmann; Ece Ozkan; Christian Knorr,,,ml4mhd2023.txt
+1,2023,paper,GastroVision: A Multi-class Endoscopy Image Dataset for Computer Aided Gastrointestinal Disease Detection,Ulas Bagci; Debesh Jha; Vanshali Sharma; Neethi Dasu; Nikhil Tomar; Steven Hicks; Pradip Das; M Bhuyan; Michael Riegler; Pål Halvorsen; Thomas de Lange,,,ml4mhd2023.txt
+1,2023,paper,Can Brain Signals Reveal Inner Alignment with Human Languages?,Jielin Qiu; William Han; Jiacheng Zhu; Mengdi Xu; Douglas Weber; Bo Li; Ding Zhao,,,ml4mhd2023.txt
+1,2023,paper,Latent Masking for Multimodal Self-supervised Learning in Health Timeseries,Shohreh Deldari; Dimitrios Spathis; Mohammad Malekzadeh; Fahim Kawsar; Flora Salim; Akhil Mathur,,,ml4mhd2023.txt
+1,2023,paper,Multi-Modal Biomarker Extraction Framework for Therapy Monitoring of Social Anxiety and Depression Using Audio and Video,Paula Andrea Pérez-Toro; Tobias Weise; Andrea Deitermann; Bettina Hoffmann; Kubilay Demir; Theresa Straetz; Elmar Noeth; Andreas Maier; Thomas Kallert; Seung Hee Yang,,,ml4mhd2023.txt
+1,2023,paper,Multimodal LLMs for health grounded in individual-specific data,Justin Cosentino; Anastasiya Belyaeva; Farhad Hormozdiari; Cory McLean; nicholas furlotte,,,ml4mhd2023.txt
+1,2023,paper,MaxCorrMGNN: A Multi-Graph Neural Framework for Generalized Multimodal Fusion of Medical Data for Outcome Prediction,Niharika D'Souza; Hongzhi Wang; Andrea Giovannini; Antonio Foncubierta-Rodríguez; Kristen Beck; Orest Boyko; Tanveer Syeda-Mahmood,,,ml4mhd2023.txt
+1,2023,session,Talks and panels,,,,ml4mhd2023.txt
+1,2023,talk,The pulse of ethical machine learning and health,Marzyeh Ghassemi,Talks and panels,,ml4mhd2023.txt
+1,2023,talk,Charting the Course: A Deep Dive into the Evolution and Future Trajectory of Multimodal AI in Radiology,Judy Wawira,Talks and panels,,ml4mhd2023.txt
+1,2023,panel,Panel and Closing,Julia Schnabel; Andreas Maier; Pallavi Tiwari; Oliver Stegle; Daniel Rueckert; Ulas Bagci; Xiaoxiao Li,Talks and panels,,ml4mhd2023.txt
+1,2023,session,Organizers,,,,ml4mhd2023.txt
+1,2023,talk,Organizing committee,Julia Schnabel (organizer); Andreas Maier (organizer); Pallavi Tiwari (organizer); Oliver Stegle (organizer),Organizers,,ml4mhd2023.txt

@@ -1,0 +1,172 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Towards Better Understanding of Self-Supervised Representations,Neha Mukund Kalibhat; Kanika Narang; Hamed Firooz; Maziar Sanjabi; Soheil Feizi,,,scis2022.txt
+1,2022,paper,Causal Balancing for Domain Generalization,Xinyi Wang; Michael Saxon; Jiachen Li; Hongyang Zhang; Kun Zhang; William Wang,,,scis2022.txt
+1,2022,paper,In the Eye of the Beholder: Robust Prediction with Causal User Modeling,Amir Feder; Guy Horowitz; Yoav Wald; Roi Reichart; Nir Rosenfeld,,,scis2022.txt
+1,2022,paper,Evaluating and Improving Robustness of Self-Supervised Representations to Spurious Correlations,Kimia Hamidieh; Haoran Zhang; Marzyeh Ghassemi,,,scis2022.txt
+1,2022,paper,Domain Adaptation under Open Set Label Shift,Saurabh Garg; Sivaraman Balakrishnan; Zachary Lipton,,,scis2022.txt
+1,2022,paper,Towards Domain Adversarial Methods to Mitigate Texture Bias,Dhruva Kashyap; Sumukh K Aithal; Rakshith C; Natarajan Subramanyam,,,scis2022.txt
+1,2022,paper,Modeling the Data-Generating Process is Necessary for Out-of-Distribution Generalization,JIVAT NEET KAUR; Emre Kiciman; Amit Sharma,,,scis2022.txt
+1,2022,paper,Invariance Discovery for Systematic Generalization in Reinforcement Learning,Mirco Mutti; Riccardo De Santi; Emanuele Rossi; Juan Calderon; Michael Bronstein; Marcello Restelli,,,scis2022.txt
+1,2022,paper,Probing Classifiers are Unreliable for Concept Removal and Detection,Abhinav Kumar; Chenhao Tan; Amit Sharma,,,scis2022.txt
+1,2022,paper,Are We Viewing the Problem of Robust Generalisation through the Appropriate Lens?,Mohamed Omran; Bernt Schiele,,,scis2022.txt
+1,2022,paper,Detecting Shortcut Learning using Mutual Information,Mohammed Adnan; Yani Ioannou; Chuan-Yung Tsai; Angus Galloway; Hamid Tizhoosh; Graham Taylor,,,scis2022.txt
+1,2022,paper,Selection Bias Induced Spurious Correlations in Large Language Models,Emily McMilin,,,scis2022.txt
+1,2022,paper,Invariance Principle Meets Out-of-Distribution Generalization on Graphs,Yongqiang Chen; Yonggang Zhang; Yatao Bian; Han Yang; Kaili MA; Binghui Xie; Tongliang Liu; Bo Han; James Cheng,,,scis2022.txt
+1,2022,paper,Latent Variable Models for Bayesian Causal Discovery,Jithendaraa Subramanian; Yashas Annadani; Ivaxi Sheth; Stefan Bauer; Derek Nowrouzezahrai; Samira Ebrahimi Kahou,,,scis2022.txt
+1,2022,paper,Understanding Generalization and Robustess of Learned Representations of Chaotic Dynamical Systems,Luã Streit; Vikram Voleti; Tegan Maharaj,,,scis2022.txt
+1,2022,paper,Policy Architectures for Compositional Generalization in Control,Allan Zhou; Vikash Kumar; Chelsea Finn; Aravind Rajeswaran,,,scis2022.txt
+1,2022,paper,Representation Learning as Finding Necessary and Sufficient Causes,Yixin Wang; Michael Jordan,,,scis2022.txt
+1,2022,paper,Unsupervised Learning under Latent Label Shift,Pranav Mani; Manley Roberts; Saurabh Garg; Zachary Lipton,,,scis2022.txt
+1,2022,paper,A Study of Causal Confusion in Preference-Based Reward Learning,Jeremy Tien; Zhiyang He; Zackory Erickson; Anca Dragan; Daniel S Brown,,,scis2022.txt
+1,2022,paper,Learning to induce causal structure,Rosemary Nan Ke; Silvia Chiappa; Jane Wang; Jorg Bornschein; Anirudh Goyal; Melanie Rey; Matthew Botvinick; Theophane Weber; Michael Mozer; Danilo J. Rezende,,,scis2022.txt
+1,2022,paper,Repeated Environment Inference for Invariant Learning,Aayush Mishra; Anqi Liu,,,scis2022.txt
+1,2022,paper,Finding Spuriously Correlated Visual Attributes,Revant Teotia; Chengzhi Mao; Carl Vondrick,,,scis2022.txt
+1,2022,paper,BARACK: Partially Supervised Group Robustness With Guarantees,Nimit Sohoni; Maziar Sanjabi; Nicolas Ballas; Aditya Grover; Shaoliang Nie; Hamed Firooz; Christopher Re,,,scis2022.txt
+1,2022,paper,Towards Environment-Invariant Representation Learning for Robust Task Transfer,Benjamin Eyre; Richard Zemel; Elliot Creager,,,scis2022.txt
+1,2022,paper,Doubly Right Object Recognition,Revant Teotia; Chengzhi Mao; Carl Vondrick,,,scis2022.txt
+1,2022,paper,SimpleSpot and Evaluating Systemic Errors using Synthetic Image Datasets,Gregory Plumb; Nari Johnson; Ángel Alexander Cabrera; Marco Ribeiro; Ameet Talwalkar,,,scis2022.txt
+1,2022,paper,"Why did the Model Fail?"": Attributing Model Performance Changes to Distribution Shifts",Haoran Zhang; Harvineet Singh; Shalmali Joshi,,,scis2022.txt
+1,2022,paper,Characterizing Datapoints via Second-Split Forgetting,Pratyush Maini; Saurabh Garg; Zachary Lipton; Zico Kolter,,,scis2022.txt
+1,2022,paper,Invariant and Transportable Representations for Anti-Causal Domain Shifts,Yibo Jiang; Victor Veitch,,,scis2022.txt
+1,2022,paper,Contrastive Adapters for Foundation Model Group Robustness,Michael Zhang; Christopher Re,,,scis2022.txt
+1,2022,paper,HyperInvariances: Amortizing Invariance Learning,Ruchika Chavhan; Henry Gouk; Jan Stuehmer; Timothy Hospedales,,,scis2022.txt
+1,2022,paper,Enhancing Unit-tests for Invariance Discovery,Piersilvio De Bartolomeis; Antonio Orvieto; Giambattista Parascandolo,,,scis2022.txt
+1,2022,paper,Diversify and Disambiguate: Learning from Underspecified Data,Yoonho Lee; Huaxiu Yao; Chelsea Finn,,,scis2022.txt
+1,2022,paper,Unsupervised Causal Generative Understanding of Images,Titas Anciukevičius; Patrick Fox-Roberts; Edward Rosten; Paul Henderson,,,scis2022.txt
+1,2022,paper,Causal Discovery using Model Invariance through Knockoff Interventions,Wasim Ahmad; Maha Shadaydeh; Joachim Denzler,,,scis2022.txt
+1,2022,paper,Using causal modeling to analyze generalization of biomarkers in high-dimensional domains: a case study of adaptive immune repertoires,Milena Pavlović; Ghadi S. Al Hajj; Victor Greiff; Johan Pensar; Geir Kjetil Sandve,,,scis2022.txt
+1,2022,paper,The Importance of Background Information for Out of Distribution Generalization,Jupinder Parmar; Khaled Saab; Brian Pogatchnik; Daniel Rubin; Christopher Re,,,scis2022.txt
+1,2022,paper,Self-Supervision on Images and Text Reduces Reliance on Visual Shortcut Features,Anil Palepu; Andrew Beam,,,scis2022.txt
+1,2022,paper,Out-of-Distribution Failure through the Lens of Labeling Mechanisms: An Information Theoretic Approach,Soroosh Shahtalebi; Zining Zhu; Frank Rudzicz,,,scis2022.txt
+1,2022,paper,How much Data is Augmentation Worth?,Jonas Geiping; Gowthami Somepalli; Ravid Shwartz-Ziv; Andrew Wilson; Tom Goldstein; Micah Goldblum,,,scis2022.txt
+1,2022,paper,On the Generalization and Adaption Performance of Causal Models,Nino Scherrer; Anirudh Goyal; Stefan Bauer; Yoshua Bengio; Rosemary Nan Ke,,,scis2022.txt
+1,2022,paper,Learning Switchable Representation with Masked Decoding and Sparse Encoding,Kohei Hayashi; Masanori Koyama,,,scis2022.txt
+1,2022,paper,Improving Group-based Robustness and Calibration via Ordered Risk and Confidence Regularization,Seungjae Shin; Byeonghu Na; HeeSun Bae; JoonHo Jang; Hyemi Kim; Kyungwoo Song; Youngjae Cho; IL CHUL MOON,,,scis2022.txt
+1,2022,paper,Towards Group Robustness in the Presence of Partial Group Labels,Vishnu Lokhande; Kihyuk Sohn; Jinsung Yoon; Madeleine Udell; Chen-Yu Lee; Tomas Pfister,,,scis2022.txt
+1,2022,paper,Towards Multi-level Fairness and Robustness on Federated Learning,Fengda Zhang; Kun Kuang; Yuxuan Liu; Long Chen; Jiaxun Lu; Yunfeng Shao; Fei Wu; Chao Wu; Jun Xiao,,,scis2022.txt
+1,2022,paper,Learning Debiased Classifier with Biased Committee,Nayeong Kim; SEHYUN HWANG; Sungsoo Ahn; Jaesik Park; Suha Kwak,,,scis2022.txt
+1,2022,paper,Causal Omnivore: Fusing Noisy Estimates of Spurious Correlations,Dyah Adila; Sonia Cromp; SICHENG MO; Frederic Sala,,,scis2022.txt
+1,2022,paper,Robust Calibration with Multi-domain Temperature Scaling,Yaodong Yu; Stephen Bates; Yi Ma; Michael Jordan,,,scis2022.txt
+1,2022,paper,A Unified Causal View of Domain Invariant Representation Learning,Zihao Wang; Victor Veitch,,,scis2022.txt
+1,2022,paper,Last Layer Re-Training is Sufficient for Robustness to Spurious Correlations,Polina Kirichenko; Pavel Izmailov; Andrew Wilson,,,scis2022.txt
+1,2022,paper,Evaluating Robustness to Dataset Shift via Parametric Robustness Sets,Michael Oberst; Nikolaj Thams; David Sontag,,,scis2022.txt
+1,2022,paper,Causally motivated multi-shortcut identification and removal,Jiayun Zheng; Maggie Makar,,,scis2022.txt
+1,2022,paper,How robust are pre-trained models to distribution shift?,Yuge Shi; Imant Daunhawer; Julia Vogt; Phil Torr; Amartya Sanyal,,,scis2022.txt
+1,2022,paper,Understanding Rare Spurious Correlations in Neural Networks,Yao-Yuan Yang; Chi-Ning Chou; Kamalika Chaudhuri,,,scis2022.txt
+1,2022,paper,Optimization-based Causal Estimation from Heterogenous Environments,Mingzhang Yin; Yixin Wang; David Blei,,,scis2022.txt
+1,2022,paper,Automated Invariance Testing for Machine Learning Models Using Sparse Linear Layers,Zukang Liao; Michael Cheung,,,scis2022.txt
+1,2022,paper,Fairness and robustness in anti-causal prediction,Maggie Makar; Alexander D'Amour,,,scis2022.txt
+1,2022,paper,Are Vision Transformers Robust to Spurious Correlations ?,Soumya Suvra Ghosal; Yifei Ming; Sharon Li,,,scis2022.txt
+1,2022,paper,DAFT: Distilling Adversarially Fine-tuned teachers for OOD Robustness,Anshul Nasery; Sravanti Addepalli; Praneeth Netrapalli; Prateek Jain,,,scis2022.txt
+1,2022,paper,On the nonlinear correlation of ML performance across data subpopulations,Weixin Liang; Yining Mao; Yongchan Kwon; Xinyu Yang; James Zou,,,scis2022.txt
+1,2022,paper,OOD-Probe: A Neural Interpretation of Out-of-Domain Generalization,Zining Zhu; Soroosh Shahtalebi; Frank Rudzicz,,,scis2022.txt
+1,2022,paper,Linear Connectivity Reveals Generalization Strategies,Jeevesh Juneja; Rachit Bansal; Kyunghyun Cho; João Sedoc; Naomi Saphra,,,scis2022.txt
+1,2022,paper,SelecMix: Debiased Learning by Mixing up Contradicting Pairs,Inwoo Hwang; Sangjun Lee; Yunhyeok Kwak; Seong Joon Oh; Damien Teney; Jin-Hwa Kim; Byoung-Tak Zhang,,,scis2022.txt
+1,2022,paper,Optimizing maintenance by learning individual treatment effects,Toon Vanderschueren; Robert Boute; Tim Verdonck; Bart Baesens; Wouter Verbeke,,,scis2022.txt
+1,2022,session,Talks and panels,,,,scis2022.txt
+1,2022,invited,Talk,Bernhard Schölkopf; David Lopez-Paz,Talks and panels,,scis2022.txt
+1,2022,invited,Talk,Christina Heinze-Deml; Marzyeh Ghassemi,Talks and panels,,scis2022.txt
+1,2022,invited,Rich Zemel and,Amy Zhang; Richard Zemel; Liting Sun,Talks and panels,,scis2022.txt
+1,2022,talk,Causal Prediction Can Induce Performative Stability,Bogdan Kulynych,Talks and panels,,scis2022.txt
+1,2022,talk,Conditional Distributional Invariance through Implicit Regularization,Tanmay Gupta,Talks and panels,,scis2022.txt
+1,2022,session,Organizers,,,,scis2022.txt
+1,2022,talk,Organizing committee,Aahlad Puli (organizer); Maggie Makar (organizer); Victor Veitch (organizer); Yoav Wald (organizer); Mark Goldstein (organizer); Limor Gultchin (organizer); Angela Zhou (organizer); Uri Shalit (organizer); Suchi Saria (organizer),Organizers,,scis2022.txt
+2,2023,paper,Using Causality to Improve Safety Throughout the AI Lifecycle,Suchi Saria; Adarsh Subbaswamy,,,scis2023.txt
+2,2023,paper,"SCIS 2023 Panel, The Future of Generalization: Scale, Safety and Beyond",Maggie Makar; Samuel Bowman; Zachary Lipton; Adam Gleave,,,scis2023.txt
+2,2023,paper,Fairness-Preserving Regularizer: Balancing Core and Spurious Features,Jiawei Feng; Ancong Wu; YuHan Yao; Wei-Shi Zheng,,,scis2023.txt
+2,2023,paper,Identifying and Disentangling Spurious Features in Pretrained Image Representations,Rafayel Darbinyan; Hrayr Harutyunyan; Aram Markosyan; Hrant Khachatrian,,,scis2023.txt
+2,2023,paper,Pruning for Better Domain Generalizability,Xinglong Sun,,,scis2023.txt
+2,2023,paper,Temporal Consistency based Test Time Adaptation: Towards Fair and Personalized AI,Mohammadmahdi Honarmand; Onur Cezmi Mutlu; Saimourya Surabhi; Dennis Wall,,,scis2023.txt
+2,2023,paper,Regularizing Model Gradients with Concepts to Improve Robustness to Spurious Correlations,Yiwei Yang; Anthony Liu; Robert Wolfe; Aylin Caliskan; Bill Howe,,,scis2023.txt
+2,2023,paper,Regularizing Adversarial Imitation Learning Using Causal Invariance,Ivan Ovinnikov; Joachim Buhmann,,,scis2023.txt
+2,2023,paper,Spuriosity Didn’t Kill the Classifier: Using Invariant Predictions to Harness Spurious Features,Cian Eastwood; Shashank Singh; Andrei Nicolicioiu; Marin Vlastelica; Julius von Kügelgen; Bernhard Schölkopf,,,scis2023.txt
+2,2023,paper,Complementary Benefits of Contrastive Learning and Self-Training Under Distribution Shift,Saurabh Garg; Amrith Setlur; Zachary Lipton; Sivaraman Balakrishnan; Virginia Smith; Aditi Raghunathan,,,scis2023.txt
+2,2023,paper,Spurious Correlations and Where to Find Them,Gautam Sreekumar; Vishnu Boddeti,,,scis2023.txt
+2,2023,paper,Why is SAM Robust to Label Noise?,Christina Baek; Zico Kolter; Aditi Raghunathan,,,scis2023.txt
+2,2023,paper,Confident feature ranking,Bitya Neuhof; Yuval Benjamini,,,scis2023.txt
+2,2023,paper,Calibrated Propensities for Causal Effect Estimation,Shachi Deshpande; Volodymyr Kuleshov,,,scis2023.txt
+2,2023,paper,Understanding the Detrimental Class-level Effects of Data Augmentation,Polina Kirichenko; Mark Ibrahim; Randall Balestriero; Diane Bouchacourt; Ramakrishna Vedantam; Hamed Firooz; Andrew Wilson,,,scis2023.txt
+2,2023,paper,Transportable Representations for Out-of-distribution Generalization,Amirkasra Jalaldoust; Elias Bareinboim,,,scis2023.txt
+2,2023,paper,Feature Selection in the Presence of Monotone Batch Effects,Peng Dai; Sina Baharlouei; Meisam Razaviyayn; Sze-Chuan Suen,,,scis2023.txt
+2,2023,paper,Exploring new ways: Enforcing representational dissimilarity to learn new features and reduce error consistency,Tassilo Wald; Constantin Ulrich; Fabian Isensee; David Zimmerer; Gregor Koehler; Michael Baumgartner; Klaus Maier-Hein,,,scis2023.txt
+2,2023,paper,Where Does My Model Underperform?: A Human Evaluation of Slice Discovery Algorithms,Nari Johnson; Ángel Alexander Cabrera; Gregory Plumb; Ameet Talwalkar,,,scis2023.txt
+2,2023,paper,Complementing a Policy with a Different Observation Space,Gokul Swamy; Sanjiban Choudhury; J. Bagnell; Steven Wu,,,scis2023.txt
+2,2023,paper,Last-Layer Fairness Fine-tuning is Simple and Effective for Neural Networks,Yuzhen Mao; Zhun Deng; Huaxiu Yao; Ting Ye; Kenji Kawaguchi; James Zou,,,scis2023.txt
+2,2023,paper,Separating multimodal modeling from multidimensional modeling for multimodal learning,Divyam Madaan; Taro Makino; Sumit Chopra; Kyunghyun Cho,,,scis2023.txt
+2,2023,paper,Do as your neighbors: Invariant learning through non-parametric neighbourhood matching,Andrei Nicolicioiu; Jerry Huang; Dhanya Sridhar; Aaron Courville,,,scis2023.txt
+2,2023,paper,Leveraging sparse and shared feature activations for disentangled representation learning,Marco Fumero; Florian Wenzel; Luca Zancato; Alessandro Achille; Emanuele Rodola; Stefano Soatto; Bernhard Schölkopf; Francesco Locatello,,,scis2023.txt
+2,2023,paper,Implications of Gaussian process kernel mismatch for out-of-distribution data,Beau Coker; Finale Doshi-Velez,,,scis2023.txt
+2,2023,paper,Which Features are Learned by Contrastive Learning? On the Role of Simplicity Bias in Class Collapse and Feature Suppression,Yihao Xue; Siddharth Joshi; Eric Gan; Pin-Yu Chen; Baharan Mirzasoleiman,,,scis2023.txt
+2,2023,paper,Cross-Risk Minimization: Inferring Groups Information for Improved Generalization,Mohammad Pezeshki; Diane Bouchacourt; Mark Ibrahim; Nicolas Ballas; Pascal Vincent; David Lopez-Paz,,,scis2023.txt
+2,2023,paper,Robustness through Loss Consistency Regularization,Tianjian Huang; Shaunak Halbe; Chinnadhurai Sankar; Pooyan Amini; Satwik Kottur; Alborz Geramifard; Meisam Razaviyayn; Ahmad Beirami,,,scis2023.txt
+2,2023,paper,Learning Diverse Features in Vision Transformers for Improved Generalization,Armand Nicolicioiu; Andrei Nicolicioiu; Bogdan Alexe; Damien Teney,,,scis2023.txt
+2,2023,paper,Saving a Split for Last-layer Retraining can Improve Group Robustness without Group Annotations,Tyler LaBonte; Vidya Muthukumar; Abhishek Kumar,,,scis2023.txt
+2,2023,paper,Sharpness-Aware Minimization Enhances Feature Diversity,Jacob Mitchell Springer; Vaishnavh Nagarajan; Aditi Raghunathan,,,scis2023.txt
+2,2023,paper,ERM++: An Improved Baseline for Domain Generalization,Piotr Teterwak; Kuniaki Saito; Theodoros Tsiligkaridis; Kate Saenko; Bryan Plummer,,,scis2023.txt
+2,2023,paper,Front-door Adjustment Beyond Markov Equivalence with Limited Graph Knowledge,Abhin Shah; Karthikeyan Shanmugam; Murat Kocaoglu,,,scis2023.txt
+2,2023,paper,Group Fairness with Uncertainty in Sensitive Attributes,Abhin Shah; Maohao Shen; Jongha Ryu; Subhro Das; Prasanna Sattigeri; Yuheng Bu; Gregory Wornell,,,scis2023.txt
+2,2023,paper,Data Models for Dataset Drift Controls in Machine Learning With Optical Images,Luis Oala; Marco Aversa; Gabriel Nobis; Kurt Willis; Yoan Neuenschwander; Michèle Buck; Christian Matek; Jerome Extermann; Enrico Pomarico; Wojciech Samek; Roderick Murray-Smith; Christoph Clausen; Bruno Sanguinetti,,,scis2023.txt
+2,2023,paper,Arbitrary Decisions are a Hidden Cost of Differentially Private Training,Bogdan Kulynych; Hsiang Hsu; Carmela Troncoso; Flavio Calmon,,,scis2023.txt
+2,2023,paper,Out of the Ordinary: Spectrally Adapting Regression for Covariate Shift,Benjamin Eyre; Elliot Creager; David Madras; Vardan Papyan; Richard Zemel,,,scis2023.txt
+2,2023,paper,Prediction without Preclusion: Recourse Verification with Reachable Sets,Avni Kothari; Bogdan Kulynych; Lily Weng; Berk Ustun,,,scis2023.txt
+2,2023,paper,Removing Multiple Biases through the Lens of Multi-task Learning,Nayeong Kim; Juwon Kang; Sungsoo Ahn; Jungseul Ok; Suha Kwak,,,scis2023.txt
+2,2023,paper,Antibody DomainBed: Towards robust predictions using invariant representations of biological sequences carrying complex distribution shifts,Natasa Tagasovska; Ji Won Park; Stephen Ra; Kyunghyun Cho,,,scis2023.txt
+2,2023,paper,Learning Independent Causal Mechanisms,Sarah Mameche; David Kaltenpoth; Jilles Vreeken,,,scis2023.txt
+2,2023,paper,Towards Fair Knowledge Distillation using Student Feedback,Abhinav Java; Surgan Jandial; Chirag Agarwal,,,scis2023.txt
+2,2023,paper,Provable domain adaptation using privileged information,Adam Breitholtz; Anton Matsson; Fredrik Johansson,,,scis2023.txt
+2,2023,paper,A Cosine Similarity-based Method for Out-of-Distribution Detection,Ngoc Hieu Nguyen; Nguyen Hung-Quang; The-Anh Ta; Thanh Nguyen-Tang; Khoa Doan; Hoang Thanh-Tung,,,scis2023.txt
+2,2023,paper,Reviving Shift Equivariance in Vision Transformers,Peijian Ding; Davit Soselia; Thomas Armstrong; Jiahao Su; Furong Huang,,,scis2023.txt
+2,2023,paper,Identifiability Guarantees for Causal Disentanglement from Soft Interventions,Jiaqi Zhang; Chandler Squires; Kristjan Greenewald; Akash Srivastava; Karthikeyan Shanmugam; Caroline Uhler,,,scis2023.txt
+2,2023,paper,Towards A Scalable Solution for Compositional Multi-Group Fair Classification,James Atwood; Tina Tian; Ben Packer; Meghana Deodhar; Jilin Chen; Alex Beutel; Flavien Prost; Ahmad Beirami,,,scis2023.txt
+2,2023,paper,Towards Modular Learning of Deep Causal Generative Models,Md Musfiqur Rahman; Murat Kocaoglu,,,scis2023.txt
+2,2023,paper,Delphic Offline Reinforcement Learning under Nonidentifiable Hidden Confounding,Alizée Pace; Hugo Yèche; Bernhard Schölkopf; Gunnar Ratsch; Guy Tennenholtz,,,scis2023.txt
+2,2023,paper,C-Disentanglement: Discovering Causally-Independent Generative Factors under an Inductive Bias of Confounder,Xiaoyu Liu; Jiaxin Yuan; Bang An; Yuancheng Xu; Yifan Yang; Furong Huang,,,scis2023.txt
+2,2023,paper,Mitigating Spurious Correlations in Multi-modal Models during Fine-tuning,Yu Yang; Besmira Nushi; Hamid Palangi; Baharan Mirzasoleiman,,,scis2023.txt
+2,2023,paper,Adversarial Data Augmentations for Out-of-Distribution Generalization,Simon Zhang; Ryan DeMilt; Kun Jin; Cathy Honghui Xia,,,scis2023.txt
+2,2023,paper,Identifying Causal Mechanism Shifts among Nonlinear Additive Noise Models,Tianyu Chen; Kevin Bello; Bryon Aragam; Pradeep Ravikumar,,,scis2023.txt
+2,2023,paper,Mitigating Simplicity Bias in Deep Learning for Improved OOD Generalization and Robustness,Bhavya Vasudeva; Kameron Shahabi; Vatsal Sharan,,,scis2023.txt
+2,2023,paper,Look Beneath the Surface: Exploiting Fundamental Symmetry for Sample-Efficient Offline Reinforcement Learning,PENG CHENG; Xianyuan Zhan; Zhihao Wu; Wenjia Zhang; Youfang Lin; Shou cheng Song; Han Wang,,,scis2023.txt
+2,2023,paper,Learning Linear Causal Representations from Interventions under General Nonlinear Mixing,Simon Buchholz; Goutham Rajendran; Elan Rosenfeld; Bryon Aragam; Bernhard Schölkopf; Pradeep Ravikumar,,,scis2023.txt
+2,2023,paper,Identifiability of Discretized Latent Coordinate Systems via Density Landmarks Detection,Vitória Barin-Pacela; Kartik Ahuja; Simon Lacoste-Julien; Pascal Vincent,,,scis2023.txt
+2,2023,paper,Neuro-Causal Factor Analysis,Alex Markham; Mingyu Liu; Bryon Aragam; Liam Solus,,,scis2023.txt
+2,2023,paper,Deep Neural Networks Extrapolate Cautiously (Most of the Time),Katie Kang; Amrith Setlur; Claire Tomlin; Sergey Levine,,,scis2023.txt
+2,2023,paper,Approximate Causal Effect Identification under Weak Confounding,Ziwei Jiang; Lai Wei; Murat Kocaoglu,,,scis2023.txt
+2,2023,paper,Large Dimensional Change Point Detection with FWER Control as Automatic Stopping,Jiacheng Zou; Yang Fan; Markus Pelger,,,scis2023.txt
+2,2023,paper,Robust Learning with Progressive Data Expansion Against Spurious Correlation,Yihe Deng; Yu Yang; Baharan Mirzasoleiman; Quanquan Gu,,,scis2023.txt
+2,2023,paper,Towards Understanding Feature Learning in Out-of-Distribution Generalization,Yongqiang Chen; Wei Huang; Kaiwen Zhou; Yatao Bian; Bo Han; James Cheng,,,scis2023.txt
+2,2023,paper,Spuriosity Rankings for Free: A Simple Framework for Last Layer Retraining Based on Object Detection,Mohammad Azizmalayeri; reza abbasi; Amir Hosein Haji Mohammad rezaie; Reihaneh Zohrabi; Mahdi Amiri; Mohammad Manzuri; Mohammad H Rohban,,,scis2023.txt
+2,2023,paper,Uncertainty-Guided Online Test-Time Adaptation via Meta-Learning,kyubyung chae; Taesup Kim,,,scis2023.txt
+2,2023,paper,Stabilizing GNN for Fairness via Lipschitz Bounds,Yaning Jia; Chunhui Zhang,,,scis2023.txt
+2,2023,paper,SAFE: Stable Feature Extraction without Environment Labels,Aayush Mishra; Anqi Liu,,,scis2023.txt
+2,2023,paper,Leveraging Task Structures for Improved Identifiability in Neural Network Representations,Wenlin Chen; Julien Horwood; Juyeon Heo; Jose Miguel Hernandez-Lobato,,,scis2023.txt
+2,2023,paper,Contextual Vision Transformers for Robust Representation Learning,Yujia Bao; Theofanis Karaletsos,,,scis2023.txt
+2,2023,paper,Learning Counterfactually Invariant Predictors,Francesco Quinzan; Cecilia Casolo; Krikamol Muandet; Yucen Luo; Niki Kilbertus,,,scis2023.txt
+2,2023,paper,Concept Algebra for Score-based Conditional Model,Zihao Wang; Lin Gui; Jeffrey Negrea; Victor Veitch,,,scis2023.txt
+2,2023,paper,Tackling Shortcut Learning in Deep Neural Networks: An Iterative Approach with Interpretable Models,Shantanu Ghosh; Ke Yu; Forough Arabshahi; Kayhan Batmanghelich,,,scis2023.txt
+2,2023,paper,Invariant Causal Set Covering Machines,Thibaud Godon; Baptiste Bauvin; Pascal Germain; Jacques Corbeil; Alexandre Drouin,,,scis2023.txt
+2,2023,paper,Replicable Reinforcement Learning,ERIC EATON; Marcel Hussing; Michael Kearns; Jessica Sorrell,,,scis2023.txt
+2,2023,paper,(Almost) Provable Error Bounds Under Distribution Shift via Disagreement Discrepancy,Elan Rosenfeld; Saurabh Garg,,,scis2023.txt
+2,2023,paper,Seeing is not Believing: Robust Reinforcement Learning against Spurious Correlation,Wenhao Ding; Laixi Shi; Yuejie Chi; Ding Zhao,,,scis2023.txt
+2,2023,paper,Shortcut Detection with Variational Autoencoders,Nicolas Müller; Simon Roschmann; Shahbaz Khan; Philip Sperl; Konstantin Böttinger,,,scis2023.txt
+2,2023,paper,Results on Counterfactual Invariance,Jake Fawkes; Robin Evans,,,scis2023.txt
+2,2023,paper,The Role of Linguistic Priors in Measuring Compositional Generalization of Vision-language Models,Chenwei Wu; Li Li; Stefano Ermon; Patrick Haffner; Rong Ge; Zaiwei Zhang,,,scis2023.txt
+2,2023,paper,Bridging the Domain Gap by Clustering-based Image-Text Graph Matching,Nokyung Park; Daewon Chae; Jeong Yong Shim; Sangpil Kim; Eun-Sol Kim; Jinkyu Kim,,,scis2023.txt
+2,2023,paper,Group Robustness via Adaptive Class-Specific Scaling,Seonguk Seo; Bohyung Han,,,scis2023.txt
+2,2023,paper,ModelDiff: A Framework for Comparing Learning Algorithms,Harshay Shah; Sung Min Park; Andrew Ilyas; Aleksander Madry,,,scis2023.txt
+2,2023,paper,Improve Identity-Robustness for Face Models,Qi Qi; Shervin Ardeshir,,,scis2023.txt
+2,2023,paper,Impact of Noise on Calibration and Generalisation of Neural Networks,Martin Ferianc; Ondrej Bohdal; Timothy Hospedales; Miguel Rodrigues,,,scis2023.txt
+2,2023,paper,Bias-to-Text: Debiasing Unknown Visual Biases by Language Interpretation,Younghyun Kim; Sangwoo Mo; Minkyu Kim; Kyungmin Lee; Jaeho Lee; Jinwoo Shin,,,scis2023.txt
+2,2023,paper,Studying Generalization on Memory-Based Methods in Continual Learning,Felipe del Rio; Julio Hurtado; Cristian Calderon; Alvaro Soto; Vincenzo Lomonaco,,,scis2023.txt
+2,2023,paper,Causal Dynamics Learning with Quantized Local Independence Discovery,Inwoo Hwang; Yunhyeok Kwak; Suhyung Choi; Byoung-Tak Zhang; Sanghack Lee,,,scis2023.txt
+2,2023,paper,Shortcut Learning Through the Lens of Training Dynamics,Nihal Murali; Aahlad Puli; Ke Yu; Rajesh Ranganath; Kayhan Batmanghelich,,,scis2023.txt
+2,2023,paper,Optimization or Architecture: What Matters in Non-Linear Filtering?,Ido Greenberg; Netanel Yannay; Shie Mannor,,,scis2023.txt
+2,2023,paper,Breaking the Spurious Causality of Conditional Generation via Fairness Intervention with Corrective Sampling,Jun Hyun Nam; Sangwoo Mo; Jaeho Lee; Jinwoo Shin,,,scis2023.txt
+2,2023,paper,Causal-structure Driven Augmentations for Text OOD Generalization,Amir Feder; Yoav Wald; Claudia Shi; Suchi Saria; David Blei,,,scis2023.txt
+2,2023,paper,Weighted Risk Invariance for Density-Aware Domain Generalization,Gina Wong; Joshua Gleason; Rama Chellappa; Yoav Wald; Anqi Liu,,,scis2023.txt
+2,2023,session,Talks and panels,,,,scis2023.txt
+2,2023,talk,Distribution Shifts in Generalist and Causal Models,Francesco Locatello,Talks and panels,,scis2023.txt
+2,2023,talk,On learning domain general predictors,Sanmi Koyejo,Talks and panels,,scis2023.txt
+2,2023,talk,A data-centric view on reliable generalization: From ImageNet to LAION-5B,Ludwig Schmidt,Talks and panels,,scis2023.txt
+2,2023,talk,Causal vs Causality-inspired representation learning,Sara Magliacane,Talks and panels,,scis2023.txt
+2,2023,session,Organizers,,,,scis2023.txt
+2,2023,talk,Organizing committee,Yoav Wald (organizer); Claudia Shi (organizer); Aahlad Puli (organizer); Amir Feder (organizer); Limor Gultchin (organizer); Mark Goldstein (organizer); Maggie Makar (organizer); Victor Veitch (organizer); Uri Shalit (organizer),Organizers,,scis2023.txt

@@ -1,0 +1,48 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Preference Leakage: A Contamination Problem in LLM-as-a-judge,Dawei Li; Renliang Sun; Yue Huang; Ming Zhong; Bohan Jiang; Jiawei Han; Xiangliang Zhang; Wei Wang; huan liu,,,digbugs2025.txt
+1,2025,paper,Why LLM Safety Guardrails Collapse After Fine-tuning: A Similarity Analysis Between Alignment and Fine-tuning Datasets,Lei Hsiung; Tianyu Pang; Yung-Chen Tang; Linyue Song; Tsung-Yi Ho; Pin-Yu Chen; Yaoqing Yang,,,digbugs2025.txt
+1,2025,paper,Both Text and Images Leaked! A Systematic Analysis of Data Contamination in Multimodal LLMs,Dingjie Song; Sicheng Lai; Mingxuan Wang; Shunian Chen; Lichao Sun; Benyou Wang,,,digbugs2025.txt
+1,2025,paper,Training Diffusion Models with Noisy Data via SFBD Flow,Haoye Lu; Darren Lo; Yaoliang Yu,,,digbugs2025.txt
+1,2025,paper,Unlocking Post-hoc Dataset Inference with Synthetic Data,Bihe Zhao; Pratyush Maini; Franziska Boenisch; Adam Dziedzic,,,digbugs2025.txt
+1,2025,paper,Watermarking Image Autoregressive Models,Michel Meintz; Jan Dubiński; Franziska Boenisch; Adam Dziedzic,,,digbugs2025.txt
+1,2025,paper,A Data-Centric Safety Framework for Generative Models: Adversarial Fingerprint Detection and Attribution,Dong Liu; Yanxuan Yu,,,digbugs2025.txt
+1,2025,paper,Generalizing Trust: Weak-to-Strong Trustworthiness in Language Models,Lillian Sun; Martin Pawelczyk; Zhenting Qi; Aounon Kumar; Himabindu Lakkaraju,,,digbugs2025.txt
+1,2025,paper,COREVQA: A Crowd Observation and Reasoning Entailment Visual Question Answering Benchmark,Charles Duong; Naaisha Agarwal; Ishant Chintapatla; Kazuma Choji; Andrew Lwin; Hannah You; Kevin Zhu; Sean O'Brien; Vasu Sharma,,,digbugs2025.txt
+1,2025,paper,Risks of AI Scientists: Prioritizing Safeguarding Over Autonomy,Robert Tang; Kunlun Zhu; Tongxin Yuan; Yichi Zhang; Wangchunshu Zhou; Zhuosheng Zhang,,,digbugs2025.txt
+1,2025,paper,SOSBENCH: Benchmarking Safety Alignment on Scientific Knowledge,Fengqing Jiang; Fengbo Ma; Zhangchen Xu; Yuetai Li; Bhaskar Ramasubramanian; Luyao Niu; Bo Li; Xianyan Chen; Zhen Xiang; Radha Poovendran,,,digbugs2025.txt
+1,2025,paper,FaceSafe: An Inpainting Pipeline for Privacy-Compliant Scalable Image Datasets,Sydney Su; Lening Cui; Ananya Salian; Roger You; Hao Cui; Charles Duong; Kevin Zhu; Sean O'Brien; Vasu Sharma,,,digbugs2025.txt
+1,2025,paper,MAD-MAX: Modular And Diverse Malicious Attack MiXtures for Automated LLM Red Teaming,Stefan Schoepf; Muhammad Zaid Hameed; Ambrish Rawat; Kieran Fraser; Giulio Zizzo; Giandomenico Cornacchia; Mark Purcell,,,digbugs2025.txt
+1,2025,paper,R&B: Breaking the Data Mixing Bottleneck with Just 0.01% Overhead,Albert Ge; Tzu-Heng Huang; John Cooper; Avi Trost; Ziyi Chu; Satya Sai Srinath Namburi GNVV; Jack Cai; Kendall Park; Nicholas Roberts; Frederic Sala,,,digbugs2025.txt
+1,2025,paper,Model-based Large Language Model Customization as Service,Zhaomin Wu; Jizhou Guo; Junyi Hou; Bingsheng He; Lixin Fan; Qiang Yang,,,digbugs2025.txt
+1,2025,paper,Firm Foundations for Membership Inference Attacks Against Large Language Models,Jeffrey Wang; Jason Wang; Marvin Li; Seth Neel,,,digbugs2025.txt
+1,2025,paper,Weak-to-strong Generalization via Formative Learning from Student Demonstrations & Teacher Evaluation,Nguyen Phuc; Chinh La; Heng Ji; Khoa Doan,,,digbugs2025.txt
+1,2025,paper,Optimization and Robustness-Informed Membership Inference Attacks for LLMs,Zichen Song; Qixin Zhang; Ming Li; Yao Shu,,,digbugs2025.txt
+1,2025,paper,Lookahead Bias in Pretrained Language Models,Suproteem Sarkar; Keyon Vafa,,,digbugs2025.txt
+1,2025,paper,In-Context Bias Propagation in LLM-Based Tabular Data Generation,Pol G. Recasens; Alberto Gutierrez-Torre; Jordi Torres; Josep Lluís Berral; Anisa Halimi; Kieran Fraser,,,digbugs2025.txt
+1,2025,paper,Cascading Adversarial Bias from Injection to Distillation in Language Models,Harsh Chaudhari; Jamie Hayes; Matthew Jagielski; Ilia Shumailov; Milad Nasr; Alina Oprea,,,digbugs2025.txt
+1,2025,paper,Ghost in the Cloud: Your Geo-Distributed Large Language Models Training is Easily Manipulated,Zichen TANG; Zhenheng Tang; Gaoning Pan; Buhua Liu; Kunfeng Lai; Xiaowen Chu; Bo Li,,,digbugs2025.txt
+1,2025,paper,Improvement-Guided Iterative DPO for Diffusion Models,Ying Fan; Fei Deng; Yang Zhao; Sahil Singla; Rahul Jain; Tingbo Hou; Kangwook Lee; Feng Yang; Deepak Ramachandran; Qifei Wang,,,digbugs2025.txt
+1,2025,paper,Implementing Adaptations for Vision AutoRegressive Model,Kaif Shaikh; Antoni Kowalczuk; Franziska Boenisch; Adam Dziedzic,,,digbugs2025.txt
+1,2025,paper,RN-F: A Novel Approach for Mitigating Contaminated Data in Large Language Models,Vu Anh Le; Dinh Nguyen; Phi Nguyen; Keshav Sood,,,digbugs2025.txt
+1,2025,paper,DP-AdamW: Investigating Decoupled Weight Decay and Bias Correction in Private Deep Learning,Lillian Sun; Kevin Cong; Jay Chooi; Russell Li,,,digbugs2025.txt
+1,2025,paper,Backdooring VLMs via Concept-Driven Triggers,Yufan Feng; Weimin Lyu; Yuxin Wang; Benjamin Tan; Yani Ioannou,,,digbugs2025.txt
+1,2025,paper,JailbreakLoRA: Your Downloaded LoRA from Sharing Platforms might be Unsafe,Fanjunduo Wei; Zhenheng Tang; Rongfei Zeng; Tongliang Liu; Chengqi Zhang; Xiaowen Chu; Bo Han,,,digbugs2025.txt
+1,2025,paper,Diversity Boosts AI-Generated Text Detection,Advik Basani; Pin-Yu Chen,,,digbugs2025.txt
+1,2025,paper,OVERT: A Benchmark for Over-Refusal Evaluation on Text-to-Image Models,Ziheng Cheng; Yixiao Huang; Hui Xu; Somayeh Sojoudi; Xuandong Zhao; Dawn Song; Song Mei,,,digbugs2025.txt
+1,2025,paper,Data Cartography for Detecting Memorization Hotspots and Guiding Data Interventions in Generative Models,Laksh Patel; Neel Shanbhag,,,digbugs2025.txt
+1,2025,paper,Detective SAM: Adapting SAM to Localize Diffusion-based Forgeries via Embedding Artifacts,Gert Lek; Chaoyi Zhu; Pin-Yu Chen; Robert Birke; Lydia Y. Chen,,,digbugs2025.txt
+1,2025,paper,TruthLens: Training-Free Data Verification for Deepfake Images via VQA-style Probing,Ritabrata Chakraborty; Rajatsubhra Chakraborty; Ali K. Rahimian,,,digbugs2025.txt
+1,2025,paper,A Representation Engineering Perspective on the Effectiveness of Multi-Turn Jailbreaks,Blake Bullwinkel; Mark Russinovich; Ahmed Salem; Santiago Zanella-Beguelin; Dan Jones; Giorgio Severi; Eugenia Kim; Keegan Hines; Amanda Minnich; Yonatan Zunger; Ram Shankar Siva Kumar,,,digbugs2025.txt
+1,2025,paper,Optimal Defenses Against Data Reconstruction Attacks,Yuxiao Chen; Gamze Gursoy; Qi Lei,,,digbugs2025.txt
+1,2025,session,Talks and panels,,,,digbugs2025.txt
+1,2025,talk,Dynamic & Stateful Evals of Safety on the Frontier: What can Academics do?,Eric Wong,Talks and panels,,digbugs2025.txt
+1,2025,talk,There's No Free Lunch in Safety in Fine-tuning Large Language Models,Pin-Yu Chen,Talks and panels,,digbugs2025.txt
+1,2025,talk,Building Trustworthy LLMs: How Data Quality Shapes Performance and Where It Falls Short?,Nouha Dziri,Talks and panels,,digbugs2025.txt
+1,2025,talk,Data-centric LM research on an academic budget,Tatsunori Hashimoto,Talks and panels,,digbugs2025.txt
+1,2025,talk,How (not) to hack AI?,Ivan Evtimov,Talks and panels,,digbugs2025.txt
+1,2025,talk,Spectral Manifold Harmonization for Graph Imbalanced Regression,Brenda Cruz Nogueira,Talks and panels,,digbugs2025.txt
+1,2025,talk,Layer-wise Influence Tracing: Data-Centric Mitigation of Memorization in Diffusion Models,Thomas Chen,Talks and panels,,digbugs2025.txt
+1,2025,talk,On Specification Data,Serena Booth,Talks and panels,,digbugs2025.txt
+1,2025,panel,Panel discussion,Eric Wong; Pin-Yu Chen; Ivan Evtimov; Nouha Dziri; Serena Booth,Talks and panels,,digbugs2025.txt
+1,2025,session,Organizers,,,,digbugs2025.txt
+1,2025,talk,Organizing committee,Khoa Doan (organizer); Franziska Boenisch (organizer); Adam Dziedzic (organizer); Aniruddha Saha (organizer); Viet Anh Nguyen (organizer); Zhenting Wang (organizer); Bo Li (organizer); Heather Zheng (organizer),Organizers,,digbugs2025.txt

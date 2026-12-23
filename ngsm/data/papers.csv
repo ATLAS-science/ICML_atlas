@@ -1,0 +1,62 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Hierarchical State Space Models for Continuous Sequence-to-Sequence Modeling,Raunaq Bhirangi; Chenyu Wang; Venkatesh Pattabiraman; Carmel Majidi; Abhinav Gupta; Tess Hellebrekers; Lerrel Pinto,,,ngsm2024.txt
+1,2024,paper,Fleet of Agents: Coordinated Problem Solving with Large Language Models using Genetic Particle Filtering,Akhil Arora; Lars Klein; Nearchos Potamitis; Roland Aydin; Caglar Gulcehre; Robert West,,,ngsm2024.txt
+1,2024,paper,Delay Embedding Theory of Neural Sequence Models,Mitchell Ostrow; Adam Eisen; Ila R. Fiete,,,ngsm2024.txt
+1,2024,paper,Pretrained Hybrids with MAD Skills,Nicholas Roberts; Samuel Guo; Zhiqi Gao; Satya Sai Srinath Namburi GNVV; Sonia Cromp; Chengjun Wu; Chengyu Duan; Frederic Sala,,,ngsm2024.txt
+1,2024,paper,When can transformers compositionally generalize in-context?,Seijin Kobayashi; Simon Schug; Yassir Akram; Florian Redhardt; Johannes Von Oswald; Razvan Pascanu; Guillaume Lajoie; Joao Sacramento,,,ngsm2024.txt
+1,2024,paper,Multi-Task Instruction Training of Text Diffusion Models,Changyou Chen; Gargi Balasubramaniam; Rui Meng; Han Zhao; Bunyamin Sisman; qingjun cui,,,ngsm2024.txt
+1,2024,paper,HiPPO-Prophecy: State-Space Models can Provably Learn Dynamical Systems in Context,Federico Arangath Joseph; Noah Liniger; Kilian Haefeli,,,ngsm2024.txt
+1,2024,paper,MoE-Mamba: Efficient Selective State Space Models with Mixture of Experts,Maciej Pióro; Kamil Ciebiera; Krystian Król; Jan Ludziejewski; Michał Krutul; Jakub Krajewski; Szymon Antoniak; Piotr Milos; Marek Cygan; Sebastian Jaszczur,,,ngsm2024.txt
+1,2024,paper,Needle in the Haystack for Memory Based Large Language Models,Elliot Nelson; Soham Dan; Georgios Kollias; Payel Das; Subhajit Chaudhury,,,ngsm2024.txt
+1,2024,paper,QSMixer: Connecting SSMs with Mixer Models via Quasi-Separable Matrices,Ali Behrouz; Michele Santacatterina; Ramin Zabih,,,ngsm2024.txt
+1,2024,paper,Parallelizing Autoregressive Generation with Variational State-Space Models,Gaspard Lambrechts; Yann Claes; Pierre Geurts; Damien Ernst,,,ngsm2024.txt
+1,2024,paper,ECG Signal Denoising Using Multi-scale Patch Embedding and Transformers,Ding Zhu; Vishnu Chhabra; Mohammad Mahdi Khalili,,,ngsm2024.txt
+1,2024,paper,The Role of State Matrix Initialization in SSMs: A Perspective on the Approximation-Estimation Tradeoff,Fusheng Liu; Qianxiao Li,,,ngsm2024.txt
+1,2024,paper,"State soup: in-context skill learning, retrieval and mixing",Maciej Pióro; Maciej Wołczyk; Razvan Pascanu; Johannes Von Oswald; Joao Sacramento,,,ngsm2024.txt
+1,2024,paper,RotRNN: Modelling Long Sequences with Rotations,Rares Dolga; Kai Biegun; Jake Cunningham; David Barber,,,ngsm2024.txt
+1,2024,paper,Towards a theory of learning dynamics in deep state space models,Jakub Smekal; Jimmy Smith; Michael Kleinman; Dan Biderman; Scott Linderman,,,ngsm2024.txt
+1,2024,paper,Recurrent VAE with Gaussian Process Decoders for De novo Molecular Generation,Vidhi Lalchand; David Lines; Neil Lawrence,,,ngsm2024.txt
+1,2024,paper,DynaGraph: Dynamic Contrastive Graph for Interpretable Multi-label Prediction using Time-Series EHR Data,Munib Mesinovic; Soheila Molaei; Peter Watkinson; Tingting Zhu,,,ngsm2024.txt
+1,2024,paper,Repurposing Language Models into Embedding Models: Finding the Compute-Optimal Recipe,Albert Jiang; Alicja Ziarko; Bartosz Piotrowski; Wenda Li; Mateja Jamnik; Piotr Milos,,,ngsm2024.txt
+1,2024,paper,Enhancing Transformer RNNs with Multiple Temporal Perspectives,Razvan Dumitru; Darius Peteleaza; Mihai Surdeanu,,,ngsm2024.txt
+1,2024,paper,State Space Models for Brain Computer Interfaces?,Pablo Soëtard; Miran Özdogan; Oiwi Parker Jones,,,ngsm2024.txt
+1,2024,paper,Reparameterized Multi-Resolution Convolutions for Long Sequence Modelling,Jake Cunningham; Giorgio Giannone; Mingtian Zhang; Marc Deisenroth,,,ngsm2024.txt
+1,2024,paper,On the Power of Convolution-Augmented Transformer,Mingchen Li; Xuechen Zhang; Yixiao HUANG; Samet Oymak,,,ngsm2024.txt
+1,2024,paper,Vision-LSTM: xLSTM as Generic Vision Backbone,Benedikt Alkin; Maximilian Beck; Korbinian Pöppel; Sepp Hochreiter; Johannes Brandstetter,,,ngsm2024.txt
+1,2024,paper,EBBS: An Ensemble with Bi-Level Beam Search for Zero-Shot Machine Translation,Yuqiao Wen; Behzad Shayegh; Chenyang Huang; Yanshuai Cao; Lili Mou,,,ngsm2024.txt
+1,2024,paper,Towards Dynamic Feature Acquisition on Medical Time Series by Maximizing Conditional Mutual Information,Fedor Sergeev; Paola Malsot; Gunnar Ratsch; Vincent Fortuin,,,ngsm2024.txt
+1,2024,paper,Unlocking the Secrets of Linear Complexity Sequence Model from A Unified Perspective,Zhen Qin; Xuyang Shen; Dong Li; Weigao Sun; Stan Birchfield; Richard I Hartley; Yiran Zhong,,,ngsm2024.txt
+1,2024,paper,OmniJARVIS: Unified Vision-Language-Action Tokenization Enables Open-World Instruction Following Agents,Zihao Wang; Shaofei Cai; Zhancun Mu; Haowei Lin; Ceyao Zhang; Xuejie Liu; Qing Li; Anji Liu; Xiaojian Ma; Yitao Liang,,,ngsm2024.txt
+1,2024,paper,Reservoir Structured State Space Models,Giuseppe Lombardi; Claudio Gallicchio; Andrea Ceni,,,ngsm2024.txt
+1,2024,paper,Recurrent Action Transformer with Memory,Egor Cherepanov; Aleksei Staroverov; Dmitry Yudin; Alexey Kovalev; Aleksandr Panov,,,ngsm2024.txt
+1,2024,paper,Rough Transformers: Lightweight Continuous-Time Sequence Modelling with Path Signatures,Fernando Moreno-Pino; Alvaro Arroyo; Harrison Waldon; Xiaowen Dong; Alvaro Cartea,,,ngsm2024.txt
+1,2024,paper,Viewing Attention as a Recurrent Neural Network,Leo Feng; Frederick Tung; Hossein Hajimirsadeghi; Mohamed Osama Ahmed; Yoshua Bengio; Greg Mori,,,ngsm2024.txt
+1,2024,paper,Latte: Latent Attention for Linear Time Transformers,Rares Dolga; Marius Cobzarenco; Ahmed Shahin; David Barber,,,ngsm2024.txt
+1,2024,paper,An All-MLP Sequence Modeling Architecture That Excels at Copying,Chenwei Cui; Zehao Yan; Gedeon Muhawenayo; Hannah Kerner,,,ngsm2024.txt
+1,2024,paper,Randomized Signatures for processing long-range Sequences on Graphs,Lukas Gruber; Bernhard Schäfl; Johannes Brandstetter; Sepp Hochreiter,,,ngsm2024.txt
+1,2024,paper,Selective Attention: Enhancing Transformer through Principled Context Control,Xuechen Zhang; Xiangyu Chang; Mingchen Li; Amit Roy-Chowdhury; Jiasi Chen; Samet Oymak,,,ngsm2024.txt
+1,2024,paper,FutureTST: When Transformers Meet Future Exogenous Drivers,Kshitij Tayal; Arvind Renganathan; Vipin Kumar; Dan Lu,,,ngsm2024.txt
+1,2024,paper,On Feature Learning in Structured State Space Models,Leena Chennuru Vankadara; Jin Xu; Moritz Haas; Volkan Cevher,,,ngsm2024.txt
+1,2024,paper,xLSTM: Extended Long Short-Term Memory,Maximilian Beck; Korbinian Pöppel; Markus Spanring; Andreas Auer; Oleksandra Prudnikova; Michael Kopp; Günter Klambauer; Johannes Brandstetter; Sepp Hochreiter,,,ngsm2024.txt
+1,2024,paper,Investigating Low-Rank Training in Transformer Language Models: Efficiency and Scaling Analysis,Xiuying Wei; Skander Moalla; Razvan Pascanu; Caglar Gulcehre,,,ngsm2024.txt
+1,2024,paper,MSAMamba: Adapting Subquadratic Models To Long-Context DNA MSA Analysis,Vishrut Thoutam; Dina Ellsworth,,,ngsm2024.txt
+1,2024,paper,BAM! Just Like That: Simple and Efficient Parameter Upcycling for Mixture of Experts,Qizhen Zhang; Nikolas Gritsch; Dwaraknath Gnaneshwar; Simon Guo; David Cairuz; Bharat Venkitesh; Jakob Foerster; Phil Blunsom; Sebastian Ruder; Ahmet Üstün; Acyr Locatelli,,,ngsm2024.txt
+1,2024,paper,Reservoir Memory Networks: Long-range temporal dependencies with untrained RNNs,Claudio Gallicchio; Andrea Ceni,,,ngsm2024.txt
+1,2024,paper,On the Bottleneck of State Space Models: Locality and Oversmoothing,Pragya Srivastava; Peihao Wang; Ruisi Cai; Jiajun Zhu; Pan Li; Zhangyang “Atlas” Wang,,,ngsm2024.txt
+1,2024,paper,LongSSM: On the Length Extension of State-space Models in Language Modelling,Shida Wang,,,ngsm2024.txt
+1,2024,paper,KalMamba: Towards Efficient Probabilistic State Space Models for RL under Uncertainty,Philipp Becker; Niklas Freymuth; Gerhard Neumann,,,ngsm2024.txt
+1,2024,paper,Associative Recurrent Memory Transformer,Ivan Rodkin; Yuri Kuratov; Aidar Bulatov; Mikhail Burtsev,,,ngsm2024.txt
+1,2024,paper,Orthogonal residual connections for long-term memory retention in recurrent neural networks,Andrea Ceni; Claudio Gallicchio,,,ngsm2024.txt
+1,2024,paper,Enhancing Sequence Modeling with Multi-Resolution State Space Models,Mahdi Karami; Ali Behrouz,,,ngsm2024.txt
+1,2024,paper,SeRpEnt: Selective Resampling for Expressive State Space Models,Stefano Rando; Luca Romani; Matteo Migliarini; Denis Gudovskiy; Luca Franco; Luca Rigazio; Fabio Galasso,,,ngsm2024.txt
+1,2024,paper,Chimera: Effectively Modeling Multivariate Time Series with 2-Dimensional State Space Models,Ali Behrouz; Michele Santacatterina; Ramin Zabih,,,ngsm2024.txt
+1,2024,paper,Q-S5 Towards Quantized State Space Models,Steven Abreu; Jens Egholm Pedersen; Kade Heckel; Alessandro Pierro,,,ngsm2024.txt
+1,2024,paper,Serpent: Scalable and Efficient Image Restoration via Multi-scale Structured State Space Models,Mohammad Shahab Sepehri; Zalan Fabian; Mahdi Soltanolkotabi,,,ngsm2024.txt
+1,2024,paper,Probing the Decision Boundaries of In-context Learning in Large Language Models,Siyan Zhao; Tung Nguyen; Aditya Grover,,,ngsm2024.txt
+1,2024,paper,Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations,Alexander Hägele; Elie Bakouch; Atli Kosson; Loubna Ben allal; Leandro Von Werra; Martin Jaggi,,,ngsm2024.txt
+1,2024,paper,Length independent generalization bounds for deep SSM architectures,Dániel Rácz; Mihaly Petreczky; Balint Daroczy,,,ngsm2024.txt
+1,2024,session,Talks and panels,,,,ngsm2024.txt
+1,2024,talk,Talk,Sepp Hochreiter,Talks and panels,,ngsm2024.txt
+1,2024,talk,Talk,Joao Sacramento,Talks and panels,,ngsm2024.txt
+1,2024,session,Organizers,,,,ngsm2024.txt
+1,2024,talk,Organizing committee,Caglar Gulcehre (organizer); Razvan Pascanu (organizer); Antonio Orvieto (organizer); Carmen Amo Alonso (organizer); Maciej Wołczyk (organizer),Organizers,,ngsm2024.txt

@@ -1,0 +1,18 @@
+# Prior Knowledge for Language 2008, held with ICML 2008
+# source: https://icml.cc/Conferences/2008/workshops.shtml.html (read 2026-12-23)
+Constraints as Prior Knowledge | Ming-Wei Chang {Ming-Wei Chang Dblpgjxegbi}; Lev-Arie Ratinov {Lev-Arie Ratinov Dblpafxddcf}; Dan Roth {Dan Roth Dblprxdanroth}
+Using Participant Role in Multiparty Meetings as Prior Knowledge for Nonparametric Topic Modeling | Songfang Huang {Songfang Huang Dblpafxejbj}; Steve Renals {Steve Renals Dblpddxdhjc}
+Exponential family sparse coding with application to self-taught learning with text documents | Honglak Lee {Honglak Lee Dblpfixcfgc}; Rajat Raina {Rajat Raina Dblpgexecfe}; Alex Teichman {Alex Teichman Dblpfaxhdjf}; Andrew Y. Ng {Andrew Y. Ng Dblpnxandrewyng}
+Using Prior Domain Knowledge to Build HMM-Based Semantic Tagger Trained on Completely Unannotated Data | Kinfe Tadesse Mengistu {Kinfe Tadesse Mengistu Dblphcxedgi}; Mirko Hannemann {Mirko Hannemann Dblpiixhicd}; Tobias Baum {Tobias Baum Dblpjcxbbeci}; Andreas Wendemuth {Andreas Wendemuth Dblpijxdidg}
+Knowledge as a Constraint on Uncertainty for Unsupervised Classification: A Study in Part-of-Speech Tagging | Thomas J. Murray; Panayiotis G. Georgiou {Panayiotis G. Georgiou Dblpiaxhaeg}; Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+Dirichlet Process Mixture Models for Verb Clustering | Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}; Anna Korhonen {Anna Korhonen Dblpbexgfdc}
+Expanding a Gazetteer-Based Approach for Geo-Parsing Disease Alerts | Mikaela Keller {Mikaela Keller Dblpbexeheg}; John S. Brownstein {John S. Brownstein Dblpjhxiceh}; Clark C. Freifeld {Clark C. Freifeld Dblpcixiceh}
+Bayesian Modeling of Dependency Trees Using Hierarchical Pitman-Yor Priors | Hanna M. Wallach {Hanna M. Wallach Dblpiexdjje}; Charles Sutton {Charles Sutton Dblpfjxfihj}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+DRASO: Declaratively Regularized Alternating Structural Optimization | Partha Pratim Talukdar {Partha Pratim Talukdar Dblpigxgih}; Ted Sandler {Ted Sandler Dblpsxtedsandler}; Mark Dredze {Mark Dredze Dblpdbxfegi}; Koby Crammer {Koby Crammer Dblphexgjgb}; John Blitzer {John Blitzer Dblpeixcbgd}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}
+@session Talks and panels |
+@invited Learning Rules: From PCFGs to Adaptor Grammars | Mark Johnson
+@invited Some thoughts on prior knowledge, deep architectures and NLP | Jason Weston {Jason Weston Dblpcjxgjhh}
+@invited Incorporating Prior Knowledge into NLP with Markov Logic | Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+@panel Panel discussion | David M. Blei {David M. Blei Dblpigxbjba}; Fabrizio Costa {Fabrizio Costa Dblpdaxfhef}; Peter Grünwald {Peter Grünwald Dblpgxpgrunwald}; Mark Johnson; Jason Weston {Jason Weston Dblpcjxgjhh}
+@session Organizers |
+@talk Organizing committee | Guillaume Bouchard {Guillaume Bouchard Dblpiexbdig} [organizer]; Hal Daumé III {Hal Daumé III Dblphhxcifg} [organizer]; Marc Dymetman {Marc Dymetman Dblphexbccb} [organizer]; Yee Whye Teh {Yee Whye Teh Dblpiixceid} [organizer]

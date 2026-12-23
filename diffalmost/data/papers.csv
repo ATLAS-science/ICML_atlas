@@ -1,0 +1,108 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,End-to-end Differentiable Clustering with Associative Memories,Bishwajit Saha; Dmitry Krotov; Mohammed Zaki; Parikshit Ram,,,diffalmost2023.txt
+1,2023,paper,Optimizing probability of barrier crossing with differentiable simulators,Martin Šípka; Johannes Dietschreit; Michal Pavelka; Lukáš Grajciar; Rafael Gomez-Bombarelli,,,diffalmost2023.txt
+1,2023,paper,Talk,Hao Tang; Kevin Ellis,,,diffalmost2023.txt
+1,2023,paper,Efficient Surrogate Gradients for Training Spiking Neural Networks,Hao Lin; Shikuang Deng; Shi Gu,,,diffalmost2023.txt
+1,2023,paper,Differentiable Tree Operations Promote Compositional Generalization,Paul Soulos; Edward Hu; Kate McCurdy; Yunmo Chen; Roland Fernandez; Paul Smolensky; Jianfeng Gao,,,diffalmost2023.txt
+1,2023,paper,Plateau-Reduced Differentiable Path Tracing,Michael Fischer; Tobias Ritschel,,,diffalmost2023.txt
+1,2023,paper,Differentiable Clustering and Partial Fenchel-Young Losses,Lawrence Stewart; Francis Bach; Felipe Llinares-Lopez; Quentin Berthet,,,diffalmost2023.txt
+1,2023,paper,GeoPhy: Differentiable Phylogenetic Inference via Geometric Gradients of Tree Topologies,Takahiro Mimori; Michiaki Hamada,,,diffalmost2023.txt
+1,2023,paper,Differentiable sorting for censored time-to-event data,Andre Vauvelle; Benjamin Wild; Roland Eils; Spiros Denaxas,,,diffalmost2023.txt
+1,2023,paper,"Latent Random Steps as Relaxations of Max-Cut, Min-Cut, and More",Sudhanshu Chanpuriya; Cameron Musco,,,diffalmost2023.txt
+1,2023,paper,Distributions for Compositionally Differentiating Parametric Discontinuities,Jesse Michel; Kevin Mu; Xuanda Yang; Sai Praveen Bangaru; Elias Rojas Collins; Gilbert Bernstein; Jonathan Ragan-Kelley; Michael Carbin; Tzu-Mao Li,,,diffalmost2023.txt
+1,2023,paper,Stochastic Gradient Bayesian Optimal Experimental Designs for Simulation Based Inference,Vincent Zaballa; Elliot Hui,,,diffalmost2023.txt
+1,2023,paper,PDP: Parameter-free Differentiable Pruning is All You Need,Minsik Cho; Saurabh Adya; Devang Naik,,,diffalmost2023.txt
+1,2023,paper,EH-DNAS: End-to-End Hardware-aware Differentiable Neural Architecture Search,Qian Jiang; Xiaofan Zhang; Deming Chen; Minh Do; Raymond A. Yeh,,,diffalmost2023.txt
+1,2023,paper,Differentiable Forward Projector for X-ray Computed Tomography,Hyojin Kim; Kyle Champley,,,diffalmost2023.txt
+1,2023,paper,Differentiable Search of Evolutionary Trees from Leaves,Ramith Hettiarachchi; Sergey Ovchinnikov,,,diffalmost2023.txt
+1,2023,paper,Koopman Constrained Policy Optimization: A Koopman operator theoretic method for differentiable optimal control in robotics,Matthew Retchin; Brandon Amos; Steven Brunton; Shuran Song,,,diffalmost2023.txt
+1,2023,paper,Sample-efficient learning of auditory object representations using differentiable impulse response synthesis,Vinayak Agarwal; James Traer; Josh Mcdermott,,,diffalmost2023.txt
+1,2023,paper,TaskMet: Task-Driven Metric Learning for Model Learning,Dishank Bansal; Ricky T. Q. Chen; Mustafa Mukadam; Brandon Amos,,,diffalmost2023.txt
+1,2023,paper,Lagrangian Proximal Gradient Descent for Learning Convex Optimization Models,Anselm Paulus; Vit Musil; Georg Martius,,,diffalmost2023.txt
+1,2023,paper,Some challenges of calibrating differentiable agent-based models,Arnau Quera Bofarull; Joel Dyer; Anisoara Calinescu; Michael Wooldridge,,,diffalmost2023.txt
+1,2023,paper,Differentiable MaxSAT Message Passing,Francesco Alesiani; Cristóbal Corvalán Morbiducci; Markus Zopf,,,diffalmost2023.txt
+1,2023,paper,SIMPLE: A Gradient Estimator for $k$-subset Sampling,Kareem Ahmed; Zhe Zeng; Mathias Niepert; Guy Van den Broeck,,,diffalmost2023.txt
+1,2023,paper,Interpretable Neural-Symbolic Concept Reasoning,Pietro Barbiero; Gabriele Ciravegna; Francesco Giannini; Mateo Espinosa Zarlenga; Lucie Charlotte Magister; Alberto Tonda; Pietro Lió; Frederic Precioso; Mateja Jamnik; Giuseppe Marra,,,diffalmost2023.txt
+1,2023,paper,Dilated Convolution with Learnable Spacings: beyond bilinear interpolation,Ismail Khalfaoui Hassani; Thomas Pellegrini; Timothée Masquelier,,,diffalmost2023.txt
+1,2023,paper,Score Function Gradient Estimation to Widen the Applicability of Decision-Focused Learning,Mattia Silvestri; Senne Berden; Jayanta Mandi; Ali Mahmutoğulları; Maxime Mulamba Ke Tchomba; Allegra De Filippo; Tias Guns; Michele Lombardi,,,diffalmost2023.txt
+1,2023,paper,Probabilistic Task-Adaptive Graph Rewiring,Chendi Qian; Andrei Manolache; Kareem Ahmed; Zhe Zeng; Guy Van den Broeck; Mathias Niepert; Christopher Morris,,,diffalmost2023.txt
+1,2023,paper,Differentiable Sampling of Categorical Distributions Using the CatLog-Derivative Trick,Lennert De Smet; EMANUELE SANSONE; Pedro Zuidberg Dos Martires,,,diffalmost2023.txt
+1,2023,paper,SelMix: Selective Mixup Fine Tuning for Optimizing Non-Decomposable Metrics,shrinivas ramasubramanian; Harsh Rangwani; Sho Takemori; Kunal Samanta; Yuhei Umeda; Venkatesh Babu Radhakrishnan,,,diffalmost2023.txt
+1,2023,paper,Dynamic Control of Queuing Networks via Differentiable Discrete-Event Simulation,Ethan Che; Hongseok Namkoong; Jing Dong,,,diffalmost2023.txt
+1,2023,paper,A Unified Approach to Count-Based Weakly-Supervised Learning,Vinay Shukla; Zhe Zeng; Kareem Ahmed; Guy Van den Broeck,,,diffalmost2023.txt
+1,2023,paper,Data Models for Dataset Drift Controls in Machine Learning With Optical Images,Luis Oala; Marco Aversa; Gabriel Nobis; Kurt Willis; Yoan Neuenschwander; Michèle Buck; Christian Matek; Jerome Extermann; Enrico Pomarico; Wojciech Samek; Roderick Murray-Smith; Christoph Clausen; Bruno Sanguinetti,,,diffalmost2023.txt
+1,2023,paper,A Gradient Flow Modification to Improve Learning from Differentiable Quantum Simulators,Patrick Schnell; Nils Thuerey,,,diffalmost2023.txt
+1,2023,paper,Differentiating Metropolis-Hastings to Optimize Intractable Densities,Gaurav Arya; Ruben Seyer; Frank Schäfer; Kartik Chandra; Alexander Lew; Mathieu Huot; Vikash Mansinghka; Jonathan Ragan-Kelley; Christopher Rackauckas; Moritz Schauer,,,diffalmost2023.txt
+1,2023,paper,A Short Review of Automatic Differentiation Pitfalls in Scientific Computing,Jan Hueckelheim; Harshitha Menon; William Moses; Bruce Christianson; Paul Hovland; Laurent Hascoet,,,diffalmost2023.txt
+1,2023,paper,Learning Observation Models with Incremental Non-Differentiable Graph Optimizers in the Loop for Robotics State Estimation,Mohamad Qadri; Michael Kaess,,,diffalmost2023.txt
+1,2023,paper,Differentiable Set Partitioning,Thomas Sutter; Alain Ryser; Joram Liebeskind; Julia Vogt,,,diffalmost2023.txt
+1,2023,paper,Landscape Surrogate: Learning Decision Losses for Mathematical Optimization Under Partial Information,Arman Zharmagambetov; Brandon Amos; Aaron Ferber; Taoan Huang; Bistra Dilkina; Yuandong Tian,,,diffalmost2023.txt
+1,2023,paper,Investigating Axis-Aligned Differentiable Trees through Neural Tangent Kernels,Ryuichi Kanoh; Mahito Sugiyama,,,diffalmost2023.txt
+1,2023,paper,PMaF: Deep Declarative Layers for Principal Matrix Features,Zhiwei Xu; Hao Wang; Yanbin Liu; Stephen Gould,,,diffalmost2023.txt
+1,2023,paper,JAX FDM: A differentiable solver for inverse form-finding,Rafael Pastrana; Deniz Oktay; Ryan P. Adams; Sigrid Adriaenssens,,,diffalmost2023.txt
+1,2023,paper,Fine-Tuning Language Models with Just Forward Passes,Sadhika Malladi; Tianyu Gao; Eshaan Nichani; Jason Lee; Danqi Chen; Sanjeev Arora,,,diffalmost2023.txt
+1,2023,paper,Differentiable Causal Discovery with Smooth Acyclic Orientations,Riccardo Massidda; Francesco Landolfi; Martina Cinquini; Davide Bacciu,,,diffalmost2023.txt
+1,2023,paper,DNArch: Learning Convolutional Neural Architectures by Backpropagation,David Romero; Neil Zeghidour,,,diffalmost2023.txt
+1,2023,paper,Towards Understanding Gradient Approximation in Equality Constrained Deep Declarative Networks,Stephen Gould; Ming Xu; Zhiwei Xu; Yanbin Liu,,,diffalmost2023.txt
+1,2023,session,Talks and panels,,,,diffalmost2023.txt
+1,2023,invited,Perturbed Optimizers for Learning,Quentin Berthet,Talks and panels,,diffalmost2023.txt
+1,2023,invited,Generalizing the Gumbel-Softmax with Stochastic Softmax Tricks,Dami Choi,Talks and panels,,diffalmost2023.txt
+1,2023,invited,Differentiable Learning modulo Formal Verification,Swarat Chaudhuri,Talks and panels,,diffalmost2023.txt
+1,2023,invited,Blackbox Differentiation: the story so far,Marin Vlastelica,Talks and panels,,diffalmost2023.txt
+1,2023,invited,On Differentiable Top-k Operators,Mathieu Blondel,Talks and panels,,diffalmost2023.txt
+1,2023,invited,Differentiable Rendering and Beyond,Tzu-Mao Li,Talks and panels,,diffalmost2023.txt
+1,2023,talk,Lossless hardening with $\partial\mathbb{B}$ nets,Ian Wright,Talks and panels,,diffalmost2023.txt
+1,2023,session,Organizers,,,,diffalmost2023.txt
+1,2023,talk,Organizing committee,Felix Petersen (organizer); Marco Cuturi (organizer); Mathias Niepert (organizer); Hilde Kuehne (organizer); Michael Kagan (organizer); Willie Neiswanger (organizer); Stefano Ermon (organizer),Organizers,,diffalmost2023.txt
+2,2024,paper,Differentiable Soft Min-Max Loss to Restrict Weight Range for Model Quantization,Arnav Kundu; Chungkuk Yoo; Minsik Cho; Saurabh Adya,,,diffalmost2024.txt
+2,2024,paper,Learning to Design Data-structures: A Case Study of Nearest Neighbor Search,Omar Salemohamed; Vatsal Sharan; Shivam Garg; Laurent Charlin; Greg Valiant,,,diffalmost2024.txt
+2,2024,paper,Transforming a Non-Differentiable Rasterizer into a Differentiable One with Stochastic Gradient Estimation,Thomas Deliot; Eric Heitz; Laurent Belcour,,,diffalmost2024.txt
+2,2024,paper,Relaxing Graph Transformers for Adversarial Attacks,Philipp Foth; Lukas Gosch; Simon Geisler; Leo Schwinn; Stephan Günnemann,,,diffalmost2024.txt
+2,2024,paper,You Shall Pass: Dealing with the Zero-Gradient Problem in Predict and Optimize for Convex Optimization,Grigorii Veviurko; Wendelin Boehmer; Mathijs de Weerdt,,,diffalmost2024.txt
+2,2024,paper,PICT: Adaptive GPU Accelerated Differentiable Fluid Simulation for Machine Learning,Erik Franz; Nils Thuerey,,,diffalmost2024.txt
+2,2024,paper,Revisiting Score Function Estimators for $k$-Subset Sampling,Klas Wijk; Ricardo Vinuesa; Hossein Azizpour,,,diffalmost2024.txt
+2,2024,paper,Differentiable Mapper for Topological Optimization of Data Representation,Ziyad Oulhaj; Mathieu Carrière; Bertrand Michel,,,diffalmost2024.txt
+2,2024,paper,Differentiable Weighted Automata,Anand Balakrishnan; Jyotirmoy Deshmukh,,,diffalmost2024.txt
+2,2024,paper,Learning Set Functions with Implicit Differentiation,Gözde Özcan; Chengzhi Shi; Stratis Ioannidis,,,diffalmost2024.txt
+2,2024,paper,SA-DQAS: Self-attention Enhanced Differentiable Quantum Architecture Search,Yize Sun; Jiarui Liu; Zixin Wu; Zifeng Ding; Yunpu Ma; Thomas Seidl; Volker Tresp,,,diffalmost2024.txt
+2,2024,paper,Differentiable Local Intrinsic Dimension Estimation with Diffusion Models,Hamidreza Kamkari; Brendan Ross; Rasa Hosseinzadeh; Jesse Cresswell; Gabriel Loaiza-Ganem,,,diffalmost2024.txt
+2,2024,paper,Using gradients to check sensitivity of MCMC-based analyses to removing data,Tin Nguyen; Ryan Giordano; Rachael Meager; Tamara Broderick,,,diffalmost2024.txt
+2,2024,paper,A Differentiable Approach to Multi-scale Brain Modeling,Chaoming Wang; Muyang Lyu; Tianqiu Zhang; Sichao He; Si Wu,,,diffalmost2024.txt
+2,2024,paper,End-to-end Differentiable Model of Robot-terrain Interactions,Ruslan Agishev; Vladimír Kubelka; Martin Pecka; Tomas Svoboda; Karel Zimmermann,,,diffalmost2024.txt
+2,2024,paper,Differentiable Cost-Parameterized Monge Map Estimators,Samuel Howard; George Deligiannidis; Patrick Rebeschini; James Thornton,,,diffalmost2024.txt
+2,2024,paper,Symbolic Autoencoding for Self-Supervised Sequence Learning,Mohammad Hossein Amani; Nicolas Baldwin; Amin Mansouri; Martin Josifoski; Maxime Peyrard; Robert West,,,diffalmost2024.txt
+2,2024,paper,Generalizing Convolution to Point Clouds,Davide Bacciu; Francesco Landolfi,,,diffalmost2024.txt
+2,2024,paper,Differentiable Cluster Graph Neural Network,Yanfei Dong; Mohammed Haroon Dupty; Lambert Deng; Zhuanghua Liu; Yong Liang Goh; Wee Sun Lee,,,diffalmost2024.txt
+2,2024,paper,CGMTorch: A Framework for Gradient-based Design of Computational Granular Metamaterials,Atoosa Parsa; Corey OHern; Rebecca Kramer-Bottiglio; Josh Bongard,,,diffalmost2024.txt
+2,2024,paper,(Almost) Smooth Sailing: Steering Towards Differentiable Regularization for Stability,Rossen Nenov; Daniel Haider; Peter Balazs,,,diffalmost2024.txt
+2,2024,paper,Differentiable Approximations of Fair OWA Optimization,My Dinh; James Kotary; Ferdinando Fioretto,,,diffalmost2024.txt
+2,2024,paper,Implicit Diffusion: Efficient Optimization through Stochastic Sampling,Pierre Marion; Anna Korba; Peter Bartlett; Mathieu Blondel; Valentin De Bortoli; Arnaud Doucet; Felipe Llinares-Lopez; Courtney Paquette; Quentin Berthet,,,diffalmost2024.txt
+2,2024,paper,BMapEst: Estimation of Brain Tissue Probability Maps using a Differentiable MRI Simulator,Utkarsh Gupta; Emmanouil Nikolakakis; Moritz Zaiss; Razvan Marinescu,,,diffalmost2024.txt
+2,2024,paper,Stable Differentiable Causal Discovery,Achille Nazaret; Justin Hong; Elham Azizi; David Blei,,,diffalmost2024.txt
+2,2024,paper,Differentiable Wireless Simulation with Geometric Transformers,Thomas Hehn; Markus Peschl; Tribhuvanesh Orekondy; Arash Behboodi; Johann Brehmer,,,diffalmost2024.txt
+2,2024,paper,MAGNOLIA: Matching Algorithms via GNNs for Online Value-to-go Approximation,Alexandre Hayderi; Amin Saberi; Ellen Vitercik; Anders Wikum,,,diffalmost2024.txt
+2,2024,paper,Enhancing Concept-based Learning with Logic,Deepika Vemuri; Gautham Bellamkonda; Vineeth N Balasubramanian,,,diffalmost2024.txt
+2,2024,paper,Graph Neural Networks for Binary Programming,Moshe Eliasof; Eldad Haber,,,diffalmost2024.txt
+2,2024,paper,How Consensus-Based Optimization can be Interpreted as a Stochastic Relaxation of Gradient Descent,Konstantin Riedl; Timo Klock; Carina Geldhauser; Massimo Fornasier,,,diffalmost2024.txt
+2,2024,paper,DiffFit: Differentiable Fitting of Molecule Structures to Cryo-EM Map,Deng Luo; Zainab Alsuwaykit; Dawar Khan; Ondrej Strnad; Tobias Isenberg; Ivan Viola,,,diffalmost2024.txt
+2,2024,paper,$\bf{\Phi}_\textrm{Flow}$: Differentiable Simulations for Machine Learning,Philipp Holl; Nils Thuerey,,,diffalmost2024.txt
+2,2024,paper,Heterogeneous Federated Zeroth-Order Optimization using Gradient Surrogates,Yao Shu; Xiaoqiang Lin; Zhongxiang Dai; Bryan Kian Hsiang Low,,,diffalmost2024.txt
+2,2024,paper,A framework for differentiable Supervised Graph Prediction,Paul KRZAKALA; Junjie Yang; Rémi Flamary; Florence d'Alché-Buc; Charlotte Laclau; Matthieu Labeau,,,diffalmost2024.txt
+2,2024,paper,A Differentiable Topological Notion of Local Maxima for Keypoint Detection,Giovanni Barbarani; Francesco Vaccarino; Gabriele Trivigno; Marco Guerra; Gabriele Berton; Carlo Masone,,,diffalmost2024.txt
+2,2024,paper,Parallelising Differentiable Algorithms Removes the Scalar Bottleneck: A Case Study,Euan Ong; Ferenc Huszár; Petar Veličković,,,diffalmost2024.txt
+2,2024,paper,BPNAS: Bayesian Progressive Neural Architecture Search,Hyunwoong Chang; Anirban Samaddar; Sandeep Madireddy,,,diffalmost2024.txt
+2,2024,paper,Analyzing and Improving Surrogate Gradient Training in Discrete Neural Networks Using Dynamical Systems Theory,Rainer Engelken; Larry Abbott,,,diffalmost2024.txt
+2,2024,paper,Better Structure- and Function-Aware Substitution Matrices via Differentiable Graph Matching,Paolo Pellizzoni; Carlos Oliver; Karsten Borgwardt,,,diffalmost2024.txt
+2,2024,paper,Differentiable Short-Time Fourier Transform: A Time-Frequency Layer with Learnable Parameters,Maxime Leiber; Yosra MARNISSI; Axel Barrau,,,diffalmost2024.txt
+2,2024,paper,Energy-based Hopfield Boosting for Out-of-Distribution Detection,Claus Hofmann; Simon Schmid; Bernhard Lehner; Daniel Klotz; Sepp Hochreiter,,,diffalmost2024.txt
+2,2024,paper,BiPer: Binary Neural Networks using a Periodic Function,Edwin Vargas; Claudia Correa; Carlos Hinojosa; Henry Arguello,,,diffalmost2024.txt
+2,2024,session,Talks and panels,,,,diffalmost2024.txt
+2,2024,invited,The Challenges of Differentiating through Logic,Emile van Krieken,Talks and panels,,diffalmost2024.txt
+2,2024,invited,Diffusion Models powered by Differentiable Simulations,Nils Thuerey,Talks and panels,,diffalmost2024.txt
+2,2024,invited,Differentiable Control Flows and Data Structures,Vincent Roulet,Talks and panels,,diffalmost2024.txt
+2,2024,invited,Is Differentiating Almost Everything Really the Only Solution?,Francis Bach,Talks and panels,,diffalmost2024.txt
+2,2024,invited,Progress and Prospects in Differentiable Simulation for Robotics,Justin Carpentier,Talks and panels,,diffalmost2024.txt
+2,2024,talk,Differentiable Iterated Function Systems,Cory Scott,Talks and panels,,diffalmost2024.txt
+2,2024,talk,Decoupled Differentiable Neural Architecture Search: Memory-Efficient Differentiable NAS via Disentangled Search Space,Libin Hou,Talks and panels,,diffalmost2024.txt
+2,2024,session,Organizers,,,,diffalmost2024.txt
+2,2024,talk,Organizing committee,Felix Petersen (organizer); Marco Cuturi (organizer); Hilde Kuehne (organizer); Christian Borgelt (organizer); Lawrence Stewart (organizer); Michael Kagan (organizer); Stefano Ermon (organizer),Organizers,,diffalmost2024.txt

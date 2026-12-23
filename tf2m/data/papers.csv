@@ -1,0 +1,67 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Mission Impossible: A Statistical Perspective on Jailbreaking LLMs,Jingtong Su; Julia Kempe; Karen Ullrich,,,tf2m2024.txt
+1,2024,paper,The Geometry of Categorical and Hierarchical Concepts in Large Language Models,Kiho Park; Yo Joong Choe; Yibo Jiang; Victor Veitch,,,tf2m2024.txt
+1,2024,paper,Understanding the Role of Equivariance in Self-supervised Learning,Yifei Wang; Kaiwen Hu; Sharut Gupta; Ziyu Ye; Yisen Wang; Stefanie Jegelka,,,tf2m2024.txt
+1,2024,paper,Models That Prove Their Own Correctness,Noga Amit; Shafi Goldwasser; Orr Paradise; Guy Rothblum,,,tf2m2024.txt
+1,2024,paper,On Provable Length and Compositional Generalization,Kartik Ahuja; Amin Mansouri,,,tf2m2024.txt
+1,2024,paper,Getting More Juice Out of the SFT Data: Reward Learning from Human Demonstration Improves SFT for LLM Alignment,Jiaxiang Li; Siliang Zeng; Hoi To Wai; Chenliang Li; Alfredo Garcia; Mingyi Hong,,,tf2m2024.txt
+1,2024,paper,Rethinking Invariance in In-context Learning,Lizhe Fang; Yifei Wang; Khashayar Gatmiry; Lei Fang; Yisen Wang,,,tf2m2024.txt
+1,2024,paper,How Transformers Learn Diverse Attention Correlations in Masked Vision Pretraining,Yu Huang; Zixin Wen; Yuejie Chi; Yingbin LIANG,,,tf2m2024.txt
+1,2024,paper,Active Preference Optimization for Sample Efficient RLHF,Nirjhar Das; Souradip Chakraborty; Aldo Pacchiano; Sayak Ray Chowdhury,,,tf2m2024.txt
+1,2024,paper,State Space Models are Comparable to Transformers in Estimating Functions with Dynamic Smoothness,Naoki Nishikawa; Taiji Suzuki,,,tf2m2024.txt
+1,2024,paper,Efficient Document Ranking with Learnable Late Interactions,Himanshu Jain; Ziwei Ji; Sashank J. Reddi; Ankit Singh Rawat; Felix Xinnan Yu; Aditya Menon; Sadeep Jayasumana,,,tf2m2024.txt
+1,2024,paper,Modeling the Plurality of Human Preferences via Ideal Points,Daiwei Chen; Yi Chen; Aniket Rege; Ramya Vinayak,,,tf2m2024.txt
+1,2024,paper,Transformers need glasses! Information over-squashing in language tasks,Federico Barbero; Andrea Banino; Steven Kapturowski; Dharshan Kumaran; João Madeira Araujo; Alex Vitvitskyi; Razvan Pascanu; Petar Veličković,,,tf2m2024.txt
+1,2024,paper,Meta-optimization for Deep Learning via Nonstochastic Control,Xinyi Chen; Evan Dogariu; Zhou Lu; Elad Hazan,,,tf2m2024.txt
+1,2024,paper,Towards understanding the mechanisms of associative memory in transformers,Yibo Jiang; Goutham Rajendran; Pradeep Ravikumar; Bryon Aragam,,,tf2m2024.txt
+1,2024,paper,How Do Transformers Fill in the Blanks? A Case Study on Matrix Completion,Pulkit Gopalani; Ekdeep Singh Lubana; Wei Hu,,,tf2m2024.txt
+1,2024,paper,Detrimental Memories in Transfer Learning,Amal Alnouri; Timothy Wroge; Bilal Alsallakh,,,tf2m2024.txt
+1,2024,paper,How Transformers Utilize Multi-Head Attention in In-Context Learning? A Case Study on Sparse Linear Regression,Xingwu Chen; Lei Zhao; Difan Zou,,,tf2m2024.txt
+1,2024,paper,Beyond Model Collapse: Scaling Up with Synthesized Data Requires Reinforcement,Yunzhen Feng; Elvis Dohmatob; Pu Yang; Francois Charton; Julia Kempe,,,tf2m2024.txt
+1,2024,paper,Fast Machine Unlearning via Robust Training,Youssef Allouah; Joshua Kazdan; Rachid Guerraoui; Sanmi Koyejo,,,tf2m2024.txt
+1,2024,paper,Transformer Efficiently Learns Low-dimensional Target Functions In-context,Yujin Song; Denny Wu; Kazusato Oko; Taiji Suzuki,,,tf2m2024.txt
+1,2024,paper,In-Context Learning with Representations: Contextual Generalization of Trained Transformers,Tong Yang; Yu Huang; Yingbin LIANG; Yuejie Chi,,,tf2m2024.txt
+1,2024,paper,Understanding and Minimising Outlier Features in Neural Network Training,Bobby He; Lorenzo Noci; Daniele Paliotta; Imanol Schlag; Thomas Hofmann,,,tf2m2024.txt
+1,2024,paper,Fundamental Limits of Prompt Compression: A Rate-Distortion Framework for Black-Box Language Models,Adway Girish; Alliot Nagle; Ashok Vardhan Makkuva; Marco Bondaschi; Michael Gastpar; Hyeji Kim,,,tf2m2024.txt
+1,2024,paper,Implicit Regularization of Sharpness-Aware Minimization for Scale-Invariant Problems,Bingcong Li; Liang Zhang; Niao He,,,tf2m2024.txt
+1,2024,paper,Self-Play Preference Optimization for Language Model Alignment,Yue Wu; Zhiqing Sun; Huizhuo Yuan; Kaixuan Ji; Yiming Yang; Quanquan Gu,,,tf2m2024.txt
+1,2024,paper,Unlocking Tokens as Data Points for Generalization Bounds on Larger Language Models,Sanae Lotfi; Yilun Kuang; Marc Finzi; Brandon Amos; Micah Goldblum; Andrew Wilson,,,tf2m2024.txt
+1,2024,paper,Transformer Designs for In-Context Learning in Foundation Models for Time Series Forecasting with Covariates,Afrin Dange; Raj; Praneeth Kumar Netrapalli; Sunita Sarawagi,,,tf2m2024.txt
+1,2024,paper,Implicit Optimization Bias of Next-token Prediction in Linear Models,Christos Thrampoulidis,,,tf2m2024.txt
+1,2024,paper,A Theoretical Understanding of Self-Correction through In-context Alignment,Yifei Wang; Yuyang Wu; Zeming Wei; Stefanie Jegelka; Yisen Wang,,,tf2m2024.txt
+1,2024,paper,Transformers are Minimax Optimal Nonparametric In-Context Learners,Juno Kim; Tai Nakamaki; Taiji Suzuki,,,tf2m2024.txt
+1,2024,paper,"Unified Taxonomy in AI Safety: Watermarks, Adversarial Defenses, and Transferable Attacks",Grzegorz Gluch; Sai Ganesh Nagarajan; Berkant Turan,,,tf2m2024.txt
+1,2024,paper,Zero-Shot Generalization of GNNs over Distinct Attribute Domains,Yangyi Shen; Beatrice Bevilacqua; Joshua Robinson; Charilaos Kanatsoulis; Jure Leskovec; Bruno Ribeiro,,,tf2m2024.txt
+1,2024,paper,Hallmarks of Optimization Trajectories in Neural Networks and LLMs: Directional Exploration and Redundancy,Sidak Pal Singh; Bobby He; Thomas Hofmann; Bernhard Schölkopf,,,tf2m2024.txt
+1,2024,paper,Decoding-Time Language Model Alignment with Multiple Objectives,Ruizhe Shi; Yifang Chen; Yushi Hu; Alisa Liu; Hannaneh Hajishirzi; Noah Smith; Simon Du,,,tf2m2024.txt
+1,2024,paper,Implementability of Information Elicitation Mechanisms with Pre-Trained Language Models,Zach Robertson; Hannah Cha; Andrew Sheha; Sanmi Koyejo,,,tf2m2024.txt
+1,2024,paper,Attention Is All You Need But You Don’t Need All Of It For Inference of Large Language Models,Georgy Tyukin; Gbetondji Dovonon; Jean Kaddour; Pasquale Minervini,,,tf2m2024.txt
+1,2024,paper,Setting the Record Straight on Transformer Oversmoothing,Gbetondji Dovonon; Michael Bronstein; Matt Kusner,,,tf2m2024.txt
+1,2024,paper,MSAMamba: Adapting Subquadratic Models To Long-Context DNA MSA Analysis,Vishrut Thoutam; Dina Ellsworth,,,tf2m2024.txt
+1,2024,paper,Fine-Tuning Large Language Models with User-Level Differential Privacy,Zachary Charles; Arun Ganesh; Ryan McKenna; Hugh B McMahan; Nicole Mitchell; Krishna Pillutla; J K Rush,,,tf2m2024.txt
+1,2024,paper,Unveiling Induction Heads: Provable Training Dynamics and Feature Learning in Transformers,Siyu Chen; Heejune Sheen; Tianhao Wang; Zhuoran Yang,,,tf2m2024.txt
+1,2024,paper,Understanding and Mitigating Tokenization Bias in Language Models,Buu Phan; Marton Havasi; Matthew Muckley; Karen Ullrich,,,tf2m2024.txt
+1,2024,paper,Preference Learning Algorithms Do Not Learn Preference Rankings,Angelica Chen; Sadhika Malladi; Lily Zhang; Xinyi Chen; Richard Zhang; Rajesh Ranganath; Kyunghyun Cho,,,tf2m2024.txt
+1,2024,paper,Local to Global: Learning Dynamics and Effect of Initialization for Transformers,Ashok Vardhan Makkuva; Marco Bondaschi; Chanakya Ekbote; Adway Girish; Alliot Nagle; Hyeji Kim; Michael Gastpar,,,tf2m2024.txt
+1,2024,paper,On the Power of Convolution Augmented Transformer,Mingchen Li; Xuechen Zhang; Yixiao HUANG; Samet Oymak,,,tf2m2024.txt
+1,2024,paper,Sparse Neural Architectures and Deterministic Ramanujan Graphs,Arindam Biswas; Suryam Arnav Kalra; Pabitra Mitra; Biswajit Basu,,,tf2m2024.txt
+1,2024,paper,Multilingual Compression Parity: How Efficiently Large Language Models Represent Information Across Languages?,Alexander Tsvetkov; Alon Kipnis,,,tf2m2024.txt
+1,2024,paper,How Do Nonlinear Transformers Acquire Generalization-Guaranteed CoT Ability?,Hongkang Li; Meng Wang; Songtao Lu; Xiaodong Cui; Pin-Yu Chen,,,tf2m2024.txt
+1,2024,paper,Do LLM Agents Have Regret? A Case Study in Online Learning and Games,Chanwoo Park; Xiangyu Liu; Asuman Ozdaglar; Kaiqing Zhang,,,tf2m2024.txt
+1,2024,paper,PIXART-δ: Fast and Controllable Image Generation with Latent Consistency Models,Junsong Chen; Yue Wu; Simian Luo; Enze Xie,,,tf2m2024.txt
+1,2024,paper,ImportanceWeighted Multi-Draft Speculative Sampling,Ashish Khisti; Arash Behravesh; Hassan Dbouk; Arash Behboodi; Roland Memisevic; Christos Louizos,,,tf2m2024.txt
+1,2024,paper,SAIL: Self-improving Efficient Online Alignment of Large Language Models,Mucong Ding; Souradip Chakraborty; Vibhu Agrawal; Zora Che; Alec Koppel; Mengdi Wang; Amrit Singh Bedi; Furong Huang,,,tf2m2024.txt
+1,2024,paper,A deeper look at depth pruning of LLMs,Shoaib Ahmed Siddiqui; Xin Dong; Greg Heinrich; Thomas Breuel; Jan Kautz; David Krueger; Pavlo Molchanov,,,tf2m2024.txt
+1,2024,paper,RLHF from Heterogeneous Feedback via Personalization and Preference Aggregation,Chanwoo Park; Mingyang Liu; Dingwen Kong; Kaiqing Zhang; Asuman Ozdaglar,,,tf2m2024.txt
+1,2024,paper,One-Shot Safety Alignment for Large Language Models via Optimal Dualization,Xinmeng Huang; Shuo Li; Edgar Dobriban; Osbert Bastani; Hamed Hassani; Dongsheng Ding,,,tf2m2024.txt
+1,2024,paper,Progressive distillation improves feature learning via implicit curriculum,Abhishek Panigrahi; Bingbin Liu; Sadhika Malladi; Andrej Risteski; Surbhi Goel,,,tf2m2024.txt
+1,2024,paper,"How In-Context Learning Emerges from Training on Unstructured Data: The Role of Co-Occurrence, Positional Information, and Noise Structures",Kevin Christian Wibisono; Yixin Wang,,,tf2m2024.txt
+1,2024,session,Talks and panels,,,,tf2m2024.txt
+1,2024,talk,Understanding Foundation Models via the Lens of Training Dynamics,Yuandong Tian,Talks and panels,,tf2m2024.txt
+1,2024,talk,Learning Representations and Associations with Gradient Descent,Jason Lee,Talks and panels,,tf2m2024.txt
+1,2024,talk,Model Compression at GPT Scale by Estimating Second-Order Information,Dan Alistarh,Talks and panels,,tf2m2024.txt
+1,2024,talk,Ananda Theertha Suresh (Google Research): Accelerating language model inference using optimal transport: Theory and algorithms,Ananda Suresh,Talks and panels,,tf2m2024.txt
+1,2024,talk,Theoretical Foundations of Memorization in Foundation Models,Kamalika Chaudhuri,Talks and panels,,tf2m2024.txt
+1,2024,talk,Unavoidable Learning Constraints Alter the Foundations of Direct Preference Optimization,David Wipf,Talks and panels,,tf2m2024.txt
+1,2024,session,Organizers,,,,tf2m2024.txt
+1,2024,talk,Organizing committee,Berivan Isik (organizer); Ziteng Sun (organizer); Banghua Zhu (organizer); Enric Boix-Adserà (organizer); Nezihe Merve Gürel (organizer); Bo Li (organizer); Ahmad Beirami (organizer); Sanmi Koyejo (organizer),Organizers,,tf2m2024.txt

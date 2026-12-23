@@ -1,0 +1,18 @@
+# WHI 2017, held with ICML 2017
+# source: https://icml.cc/Conferences/2017/Schedule?showEvent=20 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Consistent Feature Attribution for Tree Ensembles | Scott M. Lundberg {Scott M. Lundberg Dblpadxfjff}; Su-In Lee {Su-In Lee Dblpbhxbhie}
+A Formal Framework to Characterize Interpretability of Procedures | Amit Dhurandhar {Amit Dhurandhar Dblpggxdcij}; Vijay S. Iyengar {Vijay S. Iyengar Dblpgaxggfh}; Ronny Luss {Ronny Luss Dblpiaxhf}; Karthikeyan Shanmugam {Karthikeyan Shanmugam Dblpgfxgcheyb}
+Interpreting Classifiers through Attribute Interactions in Datasets | Andreas Henelius {Andreas Henelius Dblpbddxhgeb}; Kai Puolamäki {Kai Puolamäki Dblphbxdade}; Antti Ukkonen {Antti Ukkonen Dblpcjxbffe}
+Program Induction to Interpret Transition Systems | Svetlin Penkov {Svetlin Penkov Dblpcaaxihce}; Subramanian Ramamoorthy {Subramanian Ramamoorthy Dblpjhxffji}
+Interpretable Active Learning | Richard L. Phillips {Richard L. Phillips Dblpgaxfhhh}; Kyu Hyun Chang {Kyu Hyun Chang Dblpcafxcdfh}; Sorelle A. Friedler {Sorelle A. Friedler Dblpfjxhcac}
+e-QRAQ: A Multi-turn Reasoning Dataset and Simulator with Explanations | Clemens Rosenbaum {Clemens Rosenbaum Dblpbicxcfje}; Tian Gao {Tian Gao Dblpjgxbaacg}; Tim Klinger {Tim Klinger Dblpdfxgccd}
+Interpretable Low-Dimensional Regression via Data-Adaptive Smoothing | Wesley Tansey {Wesley Tansey Dblpcdxgcje}; Jesse Thomason {Jesse Thomason Dblpbdaxcigd}; James G. Scott {James G. Scott Dblpicxjdia}
+General Latent Feature Modeling for Data Exploration Tasks | Isabel Valera {Isabel Valera Dblpbcgxbhgi}; Melanie F. Pradier {Melanie F. Pradier Dblpbjdxhaae}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}
+Challenges for Transparency | Adrian Weller {Adrian Weller Dblphdxidce}
+@session Talks and panels |
+@invited Talk | David A. Sontag {David A. Sontag Dblpbcxghd}
+@invited Interpretability Through Causality | Tony Jebara {Tony Jebara Dblpedxehde}
+@invited Talk | Pang Wei Koh {Pang Wei Koh Dblpbaxbaefd}
+@session Organizers |
+@talk Organizing committee | Kush Varshney {Kush Varshney Dblpacxdagj} [organizer]; Adrian Weller {Adrian Weller Dblphdxidce} [organizer]; Been Kim {Been Kim Dblphhxidgf} [organizer]; Dmitry Malioutov {Dmitry Malioutov Dblpbebxedfj} [organizer]

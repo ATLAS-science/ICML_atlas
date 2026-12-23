@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Leveraging Base Language Models for Few-Shot Synthetic Data Generation,Alan Zhu; Parth Asawa; Jared Davis; Lingjiao Chen; Boris Hanin; Ion Stoica; Joseph E Gonzalez; Matei Zaharia,,,dataworld2025.txt
+1,2025,paper,DataDecide: How to Predict Best Pretraining Data with Small Experiments,Ian Magnusson; Tai Nguyen; Ben Bogin; David Heineman; Jena Hwang; Luca Soldaini; Akshita Bhagia; Jiacheng Liu; Dirk Groeneveld; Oyvind Tafjord; Noah Smith; Pang Wei Koh; Jesse Dodge,,,dataworld2025.txt
+1,2025,paper,Evaluating Sample Utility for Efficient Data Selection by Mimicking Model Weights,Tzu-Heng Huang; Manjot Bilkhu; Frederic Sala,,,dataworld2025.txt
+1,2025,paper,"KodCode: A Diverse, Challenging, and Verifiable Synthetic Dataset for Coding",Zhangchen Xu; Yang Liu; Yueqin Yin; Mingyuan Zhou; Radha Poovendran,,,dataworld2025.txt
+1,2025,paper,HiLWS: A Human-in-the-Loop Weak Supervision Framework for Curating Clinical and Home Video Data for Neurological Assessment,Atefeh Irani; Maryam Mirian; Alexander Lassooij; Reshad Hosseini; Hadi Moradi; Martin McKeown,,,dataworld2025.txt
+1,2025,paper,FAIM: Fair Imputation with Adversarial Training for Mitigating Bias in Missing Data,Rasta Tadayon; Haewon Jeong; Ramtin Pedarsani,,,dataworld2025.txt
+1,2025,paper,How to Get Your LLM to Generate Challenging Problems for Evaluation,Arkil Patel; Siva Reddy; Dzmitry Bahdanau,,,dataworld2025.txt
+1,2025,paper,DCA-Bench: A Benchmark for Dataset Curation Agents,Benhao Huang; Yingzhuo Yu; JIN HUANG; Xingjian Zhang; Jiaqi Ma,,,dataworld2025.txt
+1,2025,paper,FSPO: Few-Shot Preference Optimization of Synthetic Preference Data Elicits LLM Personalization to Real Users,Anikait Singh; Sheryl Hsu; Kyle Hsu; Eric Mitchell; Stefano Ermon; Tatsunori Hashimoto; Archit Sharma; Chelsea Finn,,,dataworld2025.txt
+1,2025,paper,SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors,Tiancheng Hu; Joachim Baumann; Lorenzo Lupo; Nigel Collier; Dirk Hovy; Paul Röttger,,,dataworld2025.txt
+1,2025,paper,"Filter, Augment, Forecast: Online Data Selection for Robust Time Series Forecasting",Ege Onur Taga; Halil Alperen Gozeten; Kutay Tire; Rahul Dalvi; Reinhard Heckel; Samet Oymak,,,dataworld2025.txt
+1,2025,paper,DEETS: Detailed Evaluation of Image Text Specificity,Yasumasa Onoe; Hailey Joren; Cyrus Rashtchian; Su Wang; Olivia Wiles; Yonatan Bitton; Brian Gordon; Keran Rong; Austin Waters; Jason Baldridge; Roopal Garg; Radu Soricut; Jordi Pont-Tuset,,,dataworld2025.txt
+1,2025,paper,UNREAL:Unlabeled Nodes Retrieval and Labeling for Heavily-imbalanced Node Classification,Divin Yan; Shengzhong Zhang; Bisheng Li; Menglin Yang; Chen Yang; Min Zhou; Weiyang Ding; Zengfeng Huang,,,dataworld2025.txt
+1,2025,paper,Diversify and Conquer: Diversity-Centric Data Selection with Iterative Refinement,Simon Yu; Liangyu Chen; Sara Ahmadian; Marzieh Fadaee,,,dataworld2025.txt
+1,2025,paper,Lookahead Bias in Pretrained Language Models,Suproteem Sarkar; Keyon Vafa,,,dataworld2025.txt
+1,2025,paper,Aquilon: Towards Building Multimodal Weather LLMs,Sumanth Varambally; Veeramakali Vignesh Manivannan; Yasaman Jafari; Luyu Han; Zachary Novack; Zhirui Xia; Salva Ruhling Cachay; Srikar Eranky; Brooks Niu; Taylor Berg-Kirkpatrick; Duncan Watson-Parris; Yian Ma; Rose Yu,,,dataworld2025.txt
+1,2025,paper,Recycling the Web: A Method to Enhance Pre-training Data Quality and Quantity for Language Models,Thao Nguyen; Yang Li; Olga Golovneva; Luke Zettlemoyer; Sewoong Oh; Ludwig Schmidt; Xian Li,,,dataworld2025.txt
+1,2025,paper,Daunce: Data Attribution through Uncertainty Estimation,xingyuan pan; Chenlu Ye; Joseph Melkonian; Jiaqi Ma; Tong Zhang,,,dataworld2025.txt
+1,2025,paper,SynthRL: Scaling Visual Reasoning with Verifiable Data Synthesis,Zijian Wu; Jinjie Ni; Xiangyan Liu; Zichen Liu; Hang Yan; Michael Shieh,,,dataworld2025.txt
+1,2025,paper,Multimodal-Guided Dynamic Dataset Pruning for Robust and Generalizable Data-Centric Learning,Suorong Yang; Peijia Li; Yujie Liu; Xu Zhiming; Peng Ye; Wanli Ouyang; Furao Shen; Dongzhan Zhou,,,dataworld2025.txt
+1,2025,paper,What Variables Affect Out-of-Distribution Generalization in Pretrained Models?,Md Yousuf Harun; Kyungbok Lee; Jhair Gallardo; Giri Krishnan; Christopher Kanan,,,dataworld2025.txt
+1,2025,paper,R&B: Breaking the Data Mixing Bottleneck with Just 0.01% Overhead,Albert Ge; Tzu-Heng Huang; John Cooper; Avi Trost; Ziyi Chu; Satya Sai Srinath Namburi GNVV; Jack Cai; Kendall Park; Nicholas Roberts; Frederic Sala,,,dataworld2025.txt
+1,2025,paper,EditBench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits,Wayne Chi; Valerie Chen; Ryan Shar; Aditya Mittal; Jenny Liang; Wei-Lin Chiang; Anastasios Angelopoulos; Ion Stoica; Graham Neubig; Ameet Talwalkar; Chris Donahue,,,dataworld2025.txt
+1,2025,paper,Inferring the Invisible: Neuro-Symbolic Rule Discovery for Missing Value Imputation,Wendi Ren; Ke Wan; Junyu Leng; Shuang Li,,,dataworld2025.txt
+1,2025,paper,Core Knowledge Deficits in Multi-Modal Language Models,Yijiang Li; Qingying Gao; Tianwei Zhao; Bingyang Wang; Haiyun Lyu; Haoran Sun; Robert Hawkins; Nuno Vasconcelos; Tal Golan; Dezhi Luo; Hokin Deng,,,dataworld2025.txt
+1,2025,paper,Less is More? Data Specialization for Self-Supervised Remote Sensing Models,Alvard Barseghyan; Ani Vanyan; Hakob Tamazyan; Evan Shelhamer; Hrant Khachatrian,,,dataworld2025.txt
+1,2025,paper,IntellAgent: A Multi-Agent Framework for Evaluating Conversational AI Systems,Elad Levi; Ilan Kadar,,,dataworld2025.txt
+1,2025,paper,Pearls from Pebbles: Improved Confidence Functions for Auto-labeling,Harit Vishwakarma; Yi Chen; Sui Jiet Tay; Satya Sai Srinath Namburi GNVV; Frederic Sala; Ramya Vinayak,,,dataworld2025.txt
+1,2025,paper,Faithful Group Shapley Value,Kiljae Lee; Ziqi Liu; Weijing Tang; Yuan Zhang,,,dataworld2025.txt
+1,2025,paper,VISUALSPHINX: Large-Scale Synthetic Vision Logic Puzzles for RL,Yichen Feng; Zhangchen Xu; Fengqing Jiang; Yuetai Li; Bhaskar Ramasubramanian; Luyao Niu; Yuchen Lin; Radha Poovendran,,,dataworld2025.txt
+1,2025,paper,ZIP-FIT: Embedding-Free Data Selection via Compression-Based Alignment for Code,Elyas Obbad; Brando Miranda; Iddah Mlauzi; Rylan Schaeffer; Kamal Obbad; Suhana Bedi; Sanmi Koyejo,,,dataworld2025.txt
+1,2025,paper,Learning from the Best: Smoothness-Driven Metrics for Data Quality in Imitation Learning,Soham Kulkarni; Raayan Dhar; Yuchen Cui,,,dataworld2025.txt
+1,2025,paper,General and Estimable Learning Bound Unifying Covariate and Concept Shifts,Hongbo Chen; Li Xia,,,dataworld2025.txt
+1,2025,paper,How to Recommend a Dataset for Model Training Team? Rethinking Proxy-Model-based Technique,Jiachen Wang; Tong Wu; Kaifeng Lyu; Dawn Song; Ruoxi Jia; Prateek Mittal,,,dataworld2025.txt
+1,2025,paper,The BrainApp Study: Engineering a New Frontier in Brain Tumor Speech Research,N. Aizaan Anwar; Elias Allara; Lucia Specia; Matt Williams,,,dataworld2025.txt
+1,2025,paper,Beyond Atomic Geometry Representations in Materials Science: A Human-in-the-Loop Multimodal Framework,Can Polat; HASAN KURBAN; Erchin Serpedin; Mustafa Kurban,,,dataworld2025.txt
+1,2025,paper,Embrace the Diversity: Avoiding Mode Collapse with Polarized Curation in Generative Retraining,Ali Falahati; Mohammad Mohammadi Amiri; Kate Larson; Lukasz Golab,,,dataworld2025.txt
+1,2025,paper,Evaluating Deepfake Detectors in the Wild,Viacheslav Pirogov; Maksim Artemev,,,dataworld2025.txt
+1,2025,paper,LARP: Learner-Agnostic Robust Data Prefiltering,Kristian Minchev; Dimitar I. Dimitrov; Nikola Konstantinov,,,dataworld2025.txt
+1,2025,paper,Towards Cross-Modal Error Detection with Tables and Images,Olga Ovcharenko; Sebastian Schelter,,,dataworld2025.txt
+1,2025,paper,A Snapshot of Influence: A Local Data Attribution Framework for Online Reinforcement Learning,Yuzheng Hu; Fan Wu; Haotian Ye; David Forsyth; James Zou; Nan Jiang; Jiaqi Ma; Han Zhao,,,dataworld2025.txt
+1,2025,paper,Data Curation Matters: Model Collapse and Spurious Shift Performance Prediction from Training on Uncurated Text Embeddings,Lucas Mattioli; Youness Ait Hadichou; Sabrina Chaouche; Martin Gonzalez,,,dataworld2025.txt
+1,2025,paper,SIEVE: A Scalable and General Purpose Data Filtering System for Large Language Models,Jifan Zhang; Ziyue Luo; Jia Liu; Ness Shroff; Robert Nowak,,,dataworld2025.txt
+1,2025,paper,Domain-Constrained Diffusion Models to Synthesize Tabular Data: A Case Study in Power Systems,Milad Hoseinpour; Vladimir Dvorkin,,,dataworld2025.txt
+1,2025,paper,No Metric to Rule Them All: Toward Principled Evaluations of Graph-Learning Datasets,Corinna Coupette; Jeremy Wayland; Emily Simons; Bastian Rieck,,,dataworld2025.txt
+1,2025,paper,DataS3: Dataset Subset Selection for Specialization,Neha Hulkund; Alaa Maalouf; Levi Cai; Daniel Yang; Abigail O'Neill; Timm Haucke; Sandeep Mukherjee; Vikram V Ramaswamy; Judy Hanwen Shen; Gabriel Tseng; Mike Walmsley; Johnson Tsun-Hsuan Wang; Hannah Kerner; Irene Y. Chen; Yogesh Girdhar; Daniela Rus; Ken Goldberg; Sara Beery,,,dataworld2025.txt
+1,2025,paper,SNAC-DB: The Hitchhiker’s Guide to Building Better Predictive Models of Antibody & NANOBODY® VHH–Antigen Complexes,Abhinav Gupta; Bryan Munoz Rivero; Jorge Roel-Touris; Ruijiang Li; Norbert Furtmann; Yves Nanfack; Maria Wendt; Yu Qiu,,,dataworld2025.txt
+1,2025,paper,Robust Reward Modeling via Causal Rubrics and Synthetic Data Curation,Pragya Srivastava; Harman Singh; Rahul Madhavan; Gandharv Patil; Sravanti Addepalli; Arun Sai Suggala; Rengarajan Aravamudhan; Soumya Sharma; Anirban Laha; Aravindan Raghuveer; Karthikeyan Shanmugam; Doina Precup,,,dataworld2025.txt
+1,2025,paper,AutoDavis: Automatic and Dynamic Evaluation Protocol of Large Vision-Language Models on Visual Question-Answerin,Han Bao; Yue Huang; Yanbo Wang; Jiayi Ye; Xiangqi Wang; Xiuying Chen; Yue Zhao; Tianyi Zhou; Mohamed Elhoseiny; Xiangliang Zhang,,,dataworld2025.txt
+1,2025,paper,Quantifying the Importance of Data Alignment in Downstream Model Performance,Krrish Chawla; Aryan Sahai; Mario DePavia; Sudharsan Sundar; Brando Miranda; Elyas Obbad; Sanmi Koyejo,,,dataworld2025.txt
+1,2025,paper,f-INE: Influence Estimation using Hypothesis Testing,Subhodip Panda; Shashwat Sourav; Prathosh AP; Sai Praneeth Reddy Karimireddy,,,dataworld2025.txt
+1,2025,paper,Can Performant LLMs Be Ethical? Quantifying the Impact of Web Crawling Opt-Outs,Dongyang Fan; Vinko Sabolčec; Matin Ansaripour; Ayush Tarun; Martin Jaggi; Antoine Bosselut; Imanol Schlag,,,dataworld2025.txt
+1,2025,paper,EvalX: A Platform for Code LLM Evaluation in the Wild,Wayne Chi; Valerie Chen; Anastasios Angelopoulos; Wei-Lin Chiang; Aditya Mittal; Naman Jain; Tianjun Zhang; Ion Stoica; Chris Donahue; Ameet Talwalkar,,,dataworld2025.txt
+1,2025,paper,Do Data Valuations Make Good Data Prices?,Dongyang Fan; Tyler Rotello; Sai Praneeth Reddy Karimireddy,,,dataworld2025.txt
+1,2025,session,Talks and panels,,,,dataworld2025.txt
+1,2025,talk,Active sample selection with stable reversible graph convolutional networks,Hichem Sahbi,Talks and panels,,dataworld2025.txt
+1,2025,session,Organizers,,,,dataworld2025.txt
+1,2025,talk,Organizing committee,Neha Hulkund (organizer); Sara Beery (organizer); Benjamin Feuer (organizer); Niv Cohen (organizer); Thao Nguyen (organizer); Ludwig Schmidt (organizer); Serena Yeung (organizer); Yuhui Zhang (organizer),Organizers,,dataworld2025.txt

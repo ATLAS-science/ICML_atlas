@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Towards Understanding Regularization in Batch Normalization,Ping Luo; Xinjiang Wang; Wenqi Shao; Zhanglin Peng,,,tpdl2019.txt
+1,2019,paper,Asymptotics of Wide Networks from Feynman Diagrams,Ethan Dyer; Guy Gur-Ari,,,tpdl2019.txt
+1,2019,paper,A Mean Field Theory of Quantized Deep Networks: The Quantization-Depth Trade-Off,Yaniv Blumenfeld; Dar Gilboa; Daniel Soudry,,,tpdl2019.txt
+1,2019,paper,Learning the Arrow of Time,Nasim Rahaman; Steffen Wolf; Anirudh Goyal; Roman Remme; Yoshua Bengio,,,tpdl2019.txt
+1,2019,session,Organizers,,,,tpdl2019.txt
+1,2019,talk,Organizing committee,Jaehoon Lee (organizer); Jeffrey Pennington (organizer); Yasaman Bahri (organizer); Max Welling (organizer); Surya Ganguli (organizer); Joan Bruna (organizer),Organizers,,tpdl2019.txt

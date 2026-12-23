@@ -1,0 +1,102 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Feature Space Translation Framework for Cross-Device Alignment and Derivation of Clinically Relevant Retinal Biomarkers from Foundation Model Embeddings,Sparsh Rastogi; Akshat Bakshi; Sriharisesh Jidugu; Jatin Bedi,,,sd4h2026.txt
+1,2026,paper,ST-JEPA: Joint-Embedding Predictive Architecture for Spatial Transcriptomics,Sebastian Birk; Amirhossein Vahidi; Mohammad V Sanian; Arpit Merchant; Mohammad Lotfollahi,,,sd4h2026.txt
+1,2026,paper,ViTaL-Diff: Video-Token Latent Diffusion for Contactless Respiratory Monitoring,Shadman Sakib; Nirmalya Roy,,,sd4h2026.txt
+1,2026,paper,MotionAge: A Deep Learning Framework for Biological Age Prediction from Wearable Activity,Yilin Song; Jiaqi Yin; Yirou Hu; Tian Gu,,,sd4h2026.txt
+1,2026,paper,BrainDistill: Implantable ECoG-based Motor Decoding with Task-Specific Knowledge Distillation,Yuhan Xie; Jinhan Liu; Xiaoyong Ni; Fei Tan; Icare Sakr; Thibault Collin; Shiqi Sun; Alejandro R Guajardo; Demon Fanny; Charles-francois v latchoumane; Henri Lorach; Gregoire Courtine; Mahsa Shoaran,,,sd4h2026.txt
+1,2026,paper,Learning Extremely Sparse Signals in High-Dimensional Cell-Free DNA Data Using Modern Hopfield Attention for Colorectal Cancer Detection,Michael Widrich; Anooj Patel; Elisabeth Rumetshofer; Peter Ulz; Kaitlyn Coil; Thomas Royce; Cheng-Ho J Lin; Richard Bourgon; Anindita Dutta,,,sd4h2026.txt
+1,2026,paper,SIGMMA: Hierarchical Graph-Based Multi-Scale Multi-modal Contrastive Alignment of Histopathology Image and Spatial Transcriptome,Dabin Jeong; Amirhossein Vahidi; Ciro Ramírez-Suástegui; Marie Moullet; Kevin Ly; Mohammad V Sanian; Sebastian Birk; Yinshui Chang; Adam Boxall; Daniyal Jafree; Lloyd Steele; Vijaya Baskar; Muzlifah Haniffa,,,sd4h2026.txt
+1,2026,paper,A Fairness Audit of Medical Imaging Foundation Models on a Multimodal Structured Clinical Benchmark,Milan Mohan; Saketh Lingisetty; Umar Ahmad; Avi Kumar; Shankar Harikrishnan; Sanjana Chamarty; Kevin Zhu,,,sd4h2026.txt
+1,2026,paper,Shared-Benchmark Regime Decomposition for Nonstationary Clinical Decisions,Yuting Yan; Haozhou Gao; Xinye Chen; Yinghao Fu; Shuang Li,,,sd4h2026.txt
+1,2026,paper,End-to-End Diffusion Modeling for Clinical EEG Abnormality Detection with Spatial Filtering and Attention,Jae-Pil Lee; Jin-Young Chung; Wiha Choi; Jaeho Jang; Hyang-Sook Hoe; Hyun-Chul Kim,,,sd4h2026.txt
+1,2026,paper,Knowledge-Informed Kernel State Reconstruction from Heterogeneous Partial Observations,Luca Muscarnera; Silas Ruhrberg Estevez; Samuel Holt; Evgeny S. Saveliev; Mihaela van der Schaar,,,sd4h2026.txt
+1,2026,paper,Reinforcement Learning for Adaptive Tacrolimus Dosing with Multi-Drug Interaction Management,Apoorva Srinivasan; Jake Patock; Jacob Berkowitz; Nicholas P Tatonetti,,,sd4h2026.txt
+1,2026,paper,FHIR-Hopper: A Neuro-Symbolic Agent for Reasoning over EHRs,Chanwoo Kim; Gunjan Jalori; Justin A Chen; Dimitrios Antos; Xin Liu; A. Ali Heydari,,,sd4h2026.txt
+1,2026,paper,CareTransition-Audit: A Benchmark to Audit Discharge Summaries for Efficient Care Transitions,Akshat Dasula; Prasanna Desikan; Jaideep Srivastava; Shivali Dalmia; Abhishek Mukherji,,,sd4h2026.txt
+1,2026,paper,Learning from Bilateral PPG via Cross-Site Attention and Knowledge Distillation,Thamilezai Ananthakumar; Hung Manh Pham; Dong Ma; Archan Misra; Thivya Kandappu,,,sd4h2026.txt
+1,2026,paper,Accelerometry-Derived Digital Biomarkers for Cardiometabolic Risk: A Population-Representative Tabular Benchmark with Uncertainty Quantification,Federico Felizzi,,,sd4h2026.txt
+1,2026,paper,Unearth-AI: Human-in-the-Loop Cohort Extraction from Natural Language for Health AI,Arya Rao; Aryan Shaik; Justin Xu; Ibrahim Mohammad; Gabriel A Brat; Matthew McDermott,,,sd4h2026.txt
+1,2026,paper,Resp-GRASP: Clinically-Grounded Reasoning for Respiratory Signal Interpretation via Guardrailed RAG with Personalized Baselines,Excel Widjaja; Celina Li; Arshia Sharda; Josh Chatterjee; Kiran Nijjer,,,sd4h2026.txt
+1,2026,paper,A foundation model for electrodermal activity data,Leonardo Alchieri; Matteo Garzon; Lidia Alecci; Francesco B De Bona; Martin Gjoreski; Giovanni De Felice; Silvia Santini,,,sd4h2026.txt
+1,2026,paper,Uncovering the Latent Relationships in Food Inspection Records via Unsupervised Clustering,Ziting Shen; Nauman Shakeel; Helen Chen,,,sd4h2026.txt
+1,2026,paper,Evaluating Long-Range Temporal Structure in Foundation Model-Based Forecasts of Heartbeat Dynamics,Adrian Serapio; Bharath Ramsundar; Sandya Subramanian,,,sd4h2026.txt
+1,2026,paper,LaMbDA: Diffusion-Step Alignment for Learning Robust Cross-Modal Representations in Time Series,Sharmita Dey; Sarath Ravindran Nair,,,sd4h2026.txt
+1,2026,paper,DCDM-ECG: Demographic-Conditional Diffusion Model for 12-Lead ECG Generation,Benedikt Kolbeinsson; Arinbjörn Kolbeinsson,,,sd4h2026.txt
+1,2026,paper,Transcriptomics-Conditioned Virtual Tissue Synthesis via Diffusion Transformers,Pantelis Vlachas; Kalin Nonchev; Viktor H Koelzer; Gunnar Ratsch,,,sd4h2026.txt
+1,2026,paper,MESH-HR: Multimodal Fusion of Histopathology and Structured Somatic Genomics for Continuous Breast Cancer Receptor Subtyping,Shaye Carver; Kodi Taraszka; Intae Moon; Alexander Gusev,,,sd4h2026.txt
+1,2026,paper,EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation,Nguyen Dang; Nhi N Nguyen; Hieu Pham,,,sd4h2026.txt
+1,2026,paper,Missingness-Aware Conformal Prediction Under Cross-Hospital Distribution Shift,Liang You; Dongwen Ou; Hengyu Shi,,,sd4h2026.txt
+1,2026,paper,Beyond Accuracy: Robustness Analysis of Encoders and Fusion in Medical Visual Question Answering,Mansi Dhamne; Vivek Gangwani; Swapnali Kurhade,,,sd4h2026.txt
+1,2026,paper,Structure Discovery in fMRI Time-Series via Dynamic Graph Representation Learning,Luigi Rosati; Matteo Ciferri; Muhammad Kashif; Dionisia Naddeo; Nicola Toschi,,,sd4h2026.txt
+1,2026,paper,"Adapt the Data, Not the Model: Input-Space Adaptation for Frozen Time-Series Predictors",Omer Gotfrid; Dvir Aran; Barak Gahtan; Alex Bronstein,,,sd4h2026.txt
+1,2026,paper,When Cases Get Rare: A Retrieval Benchmark for Off-Guideline Clinical Question Answering,Doeun Lee; Muge Zhang; Yi Yu; Ashish Manne; Stephen Koesters; Frank Wen; Brady Buchanan; Lynda Villagomez; Oluwatoba Moninuola; James Lim; Kathryn Tobin; Andrew Srisuwananukorn; Ping Zhang; Sachin Kumar,,,sd4h2026.txt
+1,2026,paper,Stabilizing PPG-based Blood Pressure Estimation through Global-to-Personalized Learning,Gahyeon Kim; Daeun Gwon; Minkyu Ahn,,,sd4h2026.txt
+1,2026,paper,Tabular Population Priors as Structured Retrieval for EHR Medication Set Prediction,Animesh Agarwal; Meysam Ghaffari; Nina Fatehi; Carlos Morato,,,sd4h2026.txt
+1,2026,paper,EveryQuery: Zero-Shot Clinical Prediction via Task-Conditioned Pretraining,Payal Chandak; Gregory Kondas; Isaac S Kohane; Matthew McDermott,,,sd4h2026.txt
+1,2026,paper,Brain-State-Dependent Biomarker Discovery from Multi-Condition EEG: A Structured Signal Framework for Schizophrenia with Interpretable Graph Neural Analysis,Suryansh Malhotra; Khyati Gupta; Neeru Rathee; Ram P Beniwal; jyoti yadav,,,sd4h2026.txt
+1,2026,paper,Interpreting Sepsis Prediction through Positional Explanation,Chaehyeon Kim; Gary E Weissman; Eric Wong,,,sd4h2026.txt
+1,2026,paper,NEAR-SSB: Noisy ECG Artifact Removal via Spectral Schrodinger Bridge,Beom Kim; Jooney Han,,,sd4h2026.txt
+1,2026,paper,Mediator-Based Reward Design in Online Contextual Bandit,Lutong Zou; Ziping Xu; Daiqi Gao; Susan Murphy,,,sd4h2026.txt
+1,2026,paper,KinEMbed: Decoding Kinematics from Electromyography via Cross-Modal Contrastive Learning,Sofia Gilardini; Chenfei Ma; Kianoush Nazarpour,,,sd4h2026.txt
+1,2026,paper,"Time is continuous, why chunk it? Token-Free State-Space Models for ECG",Sukwon Kim; William Han; Ding Zhao,,,sd4h2026.txt
+1,2026,paper,Inferring Individualized Color-Vision Distortions from fMRI Hue-Representation Geometry,Jinil Kim; Albert Cho; Jungwoo Seo; Jiook Cha,,,sd4h2026.txt
+1,2026,paper,One Loss to Rule Them All: Marked Time-to-Event for Structured EHR Foundation Models,Zilin Jing; Vincent Jeanselme; Yuta Kobayashi; Simon Lee; Chao Pang; Aparajita Kashyap; Yanwei Li; Xinzhuo Jiang; Shalmali Joshi,,,sd4h2026.txt
+1,2026,paper,NOF1-BCD - a framework for causal estimates with N-of-1 Bayesian Digital Twins,Juliana Schneider; Johannes E Vedder; İbrahim Özkan; Babajide A Owoyele; Stefan Konigorski,,,sd4h2026.txt
+1,2026,paper,Distilling Expert-level Planning for Real-world Diabetes Prescribing,Yein Park; Sihyeon Park; Taeyun Roh; Mujeen Sung; Jaehoon Yun; Sooyeon Lee; Sanghoon lee; Jaewoo Kang,,,sd4h2026.txt
+1,2026,paper,Discovering Subgroups with Exceptional Survival Characteristics,Mhd Jawad Al Rahwanji; Sascha Xu; Nils Philipp Walter; Jilles Vreeken,,,sd4h2026.txt
+1,2026,paper,Transferable Lesion-Supervised Speech Representations for Post-Stroke Modelling,Giulia Sanguedolce; Niamh Parkinson; Fatemeh Geranmayeh; Patrick Naylor,,,sd4h2026.txt
+1,2026,paper,Multimodal PSG foundation model integrating second to full-night scale,Keondo Park; Younghoon Na; Yourim Choi; Hyunwoo Ryu; Heonjun Lee; Hyun-Woo Shin; Hyung-Sin Kim,,,sd4h2026.txt
+1,2026,paper,Improving RAG for LLM-based Mental Health Risk Detection through Contrastive Embeddings,ZHIHAO YANG; Jingyu Hu; Hongbo Bo; Weiru Liu,,,sd4h2026.txt
+1,2026,paper,Device Passport: Enabling Spatio-Temporal Pretrained Models to Generalize Across Input Layouts,Geeling Chau; Ran Liu; Juri Minxha; Wenhui Cui; Erdrin Azemi; Ellen L Zippi; Behrooz Mahasseni; Christopher M Sandino,,,sd4h2026.txt
+1,2026,paper,Understanding Structured Health Data through Interaction-Aware Mixture-of-Experts,Ji H Park; Ding; Tianjian Guo,,,sd4h2026.txt
+1,2026,paper,"INFER: A Multi-Agent Framework for Detecting Fraud, Waste, and Abuse in Medicare Claims",Srinidhi Bharatesha Moodalagiri; Amber Nigam; Arpan Saxena; Shen Wang; Dan Roth,,,sd4h2026.txt
+1,2026,paper,Mutual Information-Guided Corruption for Improved Self-Supervised Representation Learning in Tabular Data,Michael Lawson; Emerald Sy; Kehui Zhang; Raymond H Chan; Kannie W Chan; Rosa Chan,,,sd4h2026.txt
+1,2026,paper,Predicting Progression from Mild Cognitive Impairment to Alzheimer’s Disease using Survival Analysis,Stephanie Chen; Randall J Ellis; Chirag Patel,,,sd4h2026.txt
+1,2026,paper,Stage Prototypes for Transition-Aware Temporal Modeling in Single-Channel Sleep Staging,Hankil Oh; Jinyoung Choi; Charmgil Hong; Minkyu Ahn,,,sd4h2026.txt
+1,2026,paper,All Quiet on the Frontal Lobe: Physiological Noise \\ Augmentation for Non-Invasive Brain-to-Speech,Ben Ballyk; Teyun Kwon; Miran Özdogan; ʻŌiwi Parker Jones,,,sd4h2026.txt
+1,2026,paper,A Controlled Study of Fairness Interventions for Temporal Graph Transformers on ICU Mortality Prediction,Jet Locati; Thomas Bezza; Dhruv Bhandari; Vanita Venkatesh; Daaniyaal Uddin; Kevin Zhu,,,sd4h2026.txt
+1,2026,paper,MedDocBench: Benchmarking Vision-Language Models for Reliable Structured Extraction from Real-World Clinical Forms,Qijia Tian; Yushi Feng; shuangyu Yang; Weifa Yang; Lequan Yu,,,sd4h2026.txt
+1,2026,paper,PA-CoT: Profile-Adaptive Chain-of-Thought for Personalized Nutritional Consulting,Evgenii Garmashov; Artur Khairullin; Nikita Kulin; Zhuravlev Viktor; Sergey Muravyov; Daniil Sukhorukov; Mikhail Mozikov; Ilya Makarov,,,sd4h2026.txt
+1,2026,paper,MedMIX: Modality-Internal Expert Fusion for Multimodal Medical Diagnosis,Seungik Cho; Anqi Li; Wei Qiu,,,sd4h2026.txt
+1,2026,paper,WIPSNet: Deep Learning for Paediatric Wheeze Detection from Impedance Pneumography,Felix Oury; Harley Day; Karina Mayoral; Ville-Pekka Seppä; Sejal Saglani; Reiko J Tanaka,,,sd4h2026.txt
+1,2026,paper,Talk,Amir Mohammad Karimi Mamaghan; Yuyang Tao; M. Umar B. Niazi; Stefan Bauer; Karl Johansson,,,sd4h2026.txt
+1,2026,paper,"Think Fast, Talk Smart: Partitioning Deterministic and Neural Computation for Structured Health Text Generation",Kevin Cheng; Haejun Han; Qiwei Sun,,,sd4h2026.txt
+1,2026,paper,Structured Evidence Routing for Incident Risk Prediction from Multimodal Longitudinal EHRs,Animesh Agarwal; Meysam Ghaffari; Nina Fatehi; Carlos Morato,,,sd4h2026.txt
+1,2026,paper,Beyond Classification: A Cough Regression Benchmark for Respiratory Acoustic Foundation Models,Mayur Sanap; Prasanna Desikan; Edgar Lobaton,,,sd4h2026.txt
+1,2026,paper,MultiAbRank: Benchmarking De Novo Antibody Design Under Multi-Objective Constraints,Abdula Maher; Anand Shanker; Mikayla M Young; Sydney Eze; Adnan Ahmed; Kiran Nijjer,,,sd4h2026.txt
+1,2026,paper,JI-ADF: Joint–Individual Learning with Adaptive Decision Fusion for Multimodal Skin Lesion Classification,Phan Nguyen; Dat Cao; Hien Q Kha; Hien Chu; Minh H Le; Pham Q Trang; Nguyen Quoc Khanh Le,,,sd4h2026.txt
+1,2026,paper,Linear-LLM-SCM: Benchmarking LLMs for Coefficient Elicitation in Linear-Gaussian Causal Models,Kanta Yamaoka; Sumantrak Mukherjee; Thomas Gärtner; David A Selby; Stefan Konigorski; Eyke Hüllermeier; Viktor Bengs; Sebastian Vollmer,,,sd4h2026.txt
+1,2026,paper,A supervised ontology-aware cell annotation method for single-cell transcriptomic data,Nimish Magre; Ebtisam Alshehri; Fedor Grab; Yerdos Ordabayev; Mehrtash Babadi; Stephen J Fleming,,,sd4h2026.txt
+1,2026,paper,SparseEHR: Scalable Foundation Modeling for Structured EHR via Conditional Computation,Meysam Ghaffari; Animesh Agarwal; Nina Fatehi; Lambert Leong; Thomas Linden; Reihaneh Hassanzadeh; Carlos Morato,,,sd4h2026.txt
+1,2026,paper,The Semantic Bottleneck: Leveraging Semantic Representations for Non-Invasive Speech Decoding,Gilad Landau; Dulhan Jayalath; ʻŌiwi Parker Jones,,,sd4h2026.txt
+1,2026,paper,Longitudinal Dense-to-Sparse Forecasting: Individual Variability Predicts Conversion Better than Mean Change,Georgi Hrusanov; Ivan Stoyanov; Duy-Cat Can; Duy-Thanh VU; Carsten Magnus; Giovanni d'Ario; Oliver Y Chén,,,sd4h2026.txt
+1,2026,paper,Reasoning Across Space: Tiny Recursive Models for Spatial Omics,Dhruva Abhijit Rajwade; Marianna Rapsomaniki,,,sd4h2026.txt
+1,2026,paper,Beyond Thresholds: Learning Perioperative Risk from Intraoperative Physiological Trajectories,Sadaf Sohrabi; Shehan Hettiaratchy; Aldo Faisal,,,sd4h2026.txt
+1,2026,paper,MedCase-Structured: A Text-to-FHIR Dataset for Benchmarking Diagnostic Reasoning in Clinically Realistic EHR Setting,Valentina Muti; Eugenie Dulout; Frank Fu,,,sd4h2026.txt
+1,2026,paper,Batch Effects In Brain Foundation Model Embeddings,Ye Tao; Bradley T Baker; Yu Wu; Anand Sarwate; Sandeep panta; Sergey Plis; Vince Calhoun,,,sd4h2026.txt
+1,2026,paper,Wearable Missingness as a Behavioral Signal: Detecting Wear Pattern Anomalies Around Cardiovascular Visits,Hongzhou Luan; Leeor Hershkovich; Ida Sim; Jessilyn Dunn,,,sd4h2026.txt
+1,2026,paper,Empirical-Distribution Matching for Synthetic ECG Classification,Benedikt Kolbeinsson; Arinbjörn Kolbeinsson,,,sd4h2026.txt
+1,2026,paper,Robust ECG Classification under Patient-Wise Evaluation: A Study of Dynamical and Deep Representations,Sucheta Ghosh; Zahra Monfared,,,sd4h2026.txt
+1,2026,paper,Informative Irregularity as a Diagnostic for Model Robustness,Tamara Krafft; Bernhard Bauer,,,sd4h2026.txt
+1,2026,paper,Probing Clinical Concepts in an EHR Foundation Model via Sparse Autoencoders,Shashank Yadav; David M Routman; Andrew Y. K. Foong,,,sd4h2026.txt
+1,2026,paper,Does Temporal Encoding Matter? Evidence from GRU-based Clinical Foundation Models,Marco Reed; Thomas Jodrell; Payam Barnaghi,,,sd4h2026.txt
+1,2026,paper,Test-Time Adaptation for EEG Foundation Models: A Systematic Study under Real-World Distribution Shifts,Gabriel Jason Lee; Jathurshan Pradeepkumar; Jimeng Sun,,,sd4h2026.txt
+1,2026,paper,Towards Error-Free EHRs: Reasoning-Intensive Consistency Verification Between Clinical Notes and Structured Tables in Electronic Health Records,Yeonsu Kwon; Jiho Kim; Junseong Choi; Paloma Rabaey; Minseo Kim; Sujeong Im; Jeewon Yang; Jun-Min Lee; Sangji Lee; Jiwon Kim; Hangyul Yoon; Hyunwook Kwon; Edward Choi,,,sd4h2026.txt
+1,2026,paper,Autoregressive EHR Foundation Models with Multimodal Inputs,Yuxuan Liu; Joshua Placidi; Jinpei Han; Alfred J Balston; Marek Rei; Aldo Faisal,,,sd4h2026.txt
+1,2026,paper,Distilling Tabular Foundation Models for Structured Health Data,Aditya Tanna; Nassim Bouarour; Mohamed Bouadi; Vinay k Sankarapu; Pratinav Seth,,,sd4h2026.txt
+1,2026,paper,Formally Verified Code Synthesis for Structured Data Translation in a Medical Internet of Things,Colin Samplawski; Adam Cobb,,,sd4h2026.txt
+1,2026,paper,Can Symptom Search Trends Forecast Respiratory Virus Patient Counts? A Rhinovirus Case Study in Korean Syndromic Surveillance,Jungwon Choi; Hyun Do Jung; Soyeoun Kim,,,sd4h2026.txt
+1,2026,paper,Pretraining EHR Foundation Models with Patient-Aware Sampling,Joshua Placidi; Yuxuan Liu; Jinpei Han; Marek Rei; Aldo Faisal,,,sd4h2026.txt
+1,2026,paper,Act or Defer: Error-Controlled Decision Policies for EHR Foundation Models,Intae Moon; Ying Jin; Marinka Zitnik,,,sd4h2026.txt
+1,2026,paper,Block Redundancy in Tabular Foundation Models for Clinical Applications,Irene Cannistraci; Julia Vogt,,,sd4h2026.txt
+1,2026,paper,The Verbose Context Problem in Medical Records,Shiva Kaul; Min-Gyu Kim; Anjum Khurshid; Sriram Vishwanath,,,sd4h2026.txt
+1,2026,session,Talks and panels,,,,sd4h2026.txt
+1,2026,talk,Scaling ECG-Language Models: A Comparative Study of PEFT-Based Adaptation Across Backbone Architectures,Ajitabh Kumar,Talks and panels,,sd4h2026.txt
+1,2026,talk,Savitar: Pharmacology-Aware CP-Tensor Kernel Beats Domain-Specific Baselines in Drug-Combination Bayesian Optimization,Ishan Gonehal,Talks and panels,,sd4h2026.txt
+1,2026,talk,Clinical Reasoning Graphs: Structured Evaluation of LLM Diagnostic Reasoning Reveals Competence Without Consistency,Nisarg Patel,Talks and panels,,sd4h2026.txt
+1,2026,talk,An Agentic LLM Pipeline for Structured Adaptation of Clinical AI Literature: Construction and Validation of HOps,Bold Bayarbaatar,Talks and panels,,sd4h2026.txt
+1,2026,talk,Active Learning as Decision Support for EHR Cohort Construction,Eloise Berson,Talks and panels,,sd4h2026.txt
+1,2026,talk,From 805 ms to 23 ms: Accelerating State-Space Models for Real-Time ICU Monitoring with Fused Triton Kernels,Manpreet Singh,Talks and panels,,sd4h2026.txt
+1,2026,talk,Augmented Equivariant Mesh Networks for Anatomical Mesh Segmentation,Daniel Saragih,Talks and panels,,sd4h2026.txt
+1,2026,session,Organizers,,,,sd4h2026.txt
+1,2026,talk,Organizing committee,Hyewon Jeong (organizer); Maxwell Xu (organizer); Wanting Mao (organizer); Dongxia Wu (organizer); Juncheng Liu (organizer); Girish Narayanswamy (organizer); Sana Tonekaboni (organizer); Patrick Langer (organizer); James Rehg (organizer),Organizers,,sd4h2026.txt

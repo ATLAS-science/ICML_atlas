@@ -1,0 +1,198 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Interdomain Attention: Beyond Token-Level Key-Value Memory,Naoki Kiyohara; Harrison B Zhu; Riccardo El Hassanin; Zhuo Sun; Wenlong Chen; Samir Bhatt; Yingzhen Li,,,fdgm2026.txt
+1,2026,paper,Time-Correlated Video Bridge Matching,Viacheslav Vasilev; Arseny Ivanov; Nikita Gushchin; Maria Kovaleva; Aleksandr Korotin,,,fdgm2026.txt
+1,2026,paper,LLM Generation Novelty Through the Lens of Semantic Similarity,Philipp Davydov; Ameya Pandurang Prabhu; Matthias Bethge; Elisa Nguyen; Seong Joon Oh,,,fdgm2026.txt
+1,2026,paper,Retrieval Dwelling: A Principled Sampling Strategy for Exploiting Spurious State Exploration,Rohit Sinha; saroj Kumar,,,fdgm2026.txt
+1,2026,paper,Reinforcement Learning with Promising Tokens for Large Language Models,Jing-Cheng Pang; Liang Lu; Xian Tang; KUN JIANG; Sijie Wu; Kai Zhang; Xubin Li,,,fdgm2026.txt
+1,2026,paper,SALSA: State Augmentation via Learned Selective Attention,Joel Manu; Frederick Hoffman; Krithik Ramesh,,,fdgm2026.txt
+1,2026,paper,DPRM: A Plug-in Token-Ordering Module for Diffusion Language Models,Dake Bu; Wei Huang; Andi Han; Hau-San Wong; Qingfu Zhang; Taiji Suzuki; Atsushi Nitanda,,,fdgm2026.txt
+1,2026,paper,Why Alignment Must Precede Distillation: A Minimal Working Explanation,Sungmin Cha; Kyunghyun Cho,,,fdgm2026.txt
+1,2026,paper,Evolutionary System Prompt Learning for Reinforcement Learning in LLMs,Lunjun Zhang; Ryan Chen; Bradly Stadie,,,fdgm2026.txt
+1,2026,paper,"On the Policy Gradient Foundations of Group Relative Policy Optimization: Credit Assignment, Gradient Sparsity, and Rank Collapse",Amritansh Mishra; Supriyo Chakraborty; Berkcan Kapusuzoglu,,,fdgm2026.txt
+1,2026,paper,Chain-of-Generation: Progressive Latent Diffusion for Text-Guided Molecular Design,Lingxiao Li; Haobo Zhang; Bin Chen; Jiayu Zhou,,,fdgm2026.txt
+1,2026,paper,Reasoning Across Space: Tiny Recursive Models for Spatial Omics,Dhruva Abhijit Rajwade; Marianna Rapsomaniki,,,fdgm2026.txt
+1,2026,paper,Reducing Diffusion Model Memorization with Higher Order Langevin Dynamics,Benjamin Sterling; Monica Bugallo; Tom Tirer,,,fdgm2026.txt
+1,2026,paper,Transformers Learn the Optimal DDPM Denoiser for Multi-Token GMMs,Hongkang Li; Hancheng Min; Rene Vidal,,,fdgm2026.txt
+1,2026,paper,Why Are Distribution-Matching Distilled Students Lazy? Understanding the Copying Behavior in Few-Step Distillation,Shucheng Li; Iolo Jones; Alexander Tong; Michael Bronstein,,,fdgm2026.txt
+1,2026,paper,MCLR: Improving Conditional Modeling via Inter-Class Likelihood-Ratio Maximization and Unifying Classifier-Free Guidance with Alignment Objectives,Xiang Li; Yixuan Jia; Xiao Li; Jeffrey Fessler; Rongrong Wang; Qing Qu,,,fdgm2026.txt
+1,2026,paper,Temporal Task Diversity: Inductive Biases Under Non-Stationarity in Synthetic Sequence Modelling,Afiq A Aswadi; Oliver Britton; Ross Baker; Matthew Farrugia-Roberts,,,fdgm2026.txt
+1,2026,paper,Velocity Adaptation for Flow-Matching Models,Sai Praneeth; Gouri Shanker; Harshit Dubey; Chandra Sekhar Seelamantula,,,fdgm2026.txt
+1,2026,paper,Frontier Language Models Struggle to Copy: Text Can Be Better Viewed in 2D,Haodong Wen; Yiran Zhang; Yingfa Chen; Kaifeng Lyu,,,fdgm2026.txt
+1,2026,paper,Revisiting Spectral Representations in Generative Diffusion Models,Yuehao Wang; Peihao Wang; Hanwen Jiang; Ziyi Yang; Qixing Huang; Zhangyang “Atlas” Wang,,,fdgm2026.txt
+1,2026,paper,Context Over Content: Exposing Evaluation Faking in Automated Judges,Manan Gupta; Inderjeet J Nair; Lu Wang; Dhruv Kumar,,,fdgm2026.txt
+1,2026,paper,Enhancing Knowledge Injection with Surrounding Backgrounds in Continual Training LLMs,Zichen TANG; Zhenheng Tang; Yifan Hou; Peijie Dong; Xiang Liu; Shaohuai Shi; Xiaowen Chu; Bo Li,,,fdgm2026.txt
+1,2026,paper,Probe Choice Changes Canary-Memorization Verdicts: Three Post-Hoc Disagreement Case Studies in a Text-Dominant LoRA-Tuned Autoregressive Testbed,Zhichao Fan; Zexin Zhuang; Yanhang Li,,,fdgm2026.txt
+1,2026,paper,ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners?,Haonan Han; Jiancheng Huang; Xiaopeng Sun; Jun-Yan He; Rui Yang; Jie Hu; Xiaojiang Peng; Lin Ma; Xiaoming Wei; Xiu Li,,,fdgm2026.txt
+1,2026,paper,What to Forget in Unlearning? Forget Set Curation for Language Models,Animesh Jha; Arpandeep Khatua; Youssef Allouah; Sanmi Koyejo,,,fdgm2026.txt
+1,2026,paper,Intrinsic Wasserstein Rates for Score-Based Generative Models on Smooth Manifolds,Guoji Fu; Taiji Suzuki; Wee Sun Lee; Atsushi Nitanda,,,fdgm2026.txt
+1,2026,paper,Accelerating Discrete Diffusion Models with Parallel-In-Time Sampling,Yu Yao; Huanjian Zhou; Andi Han; Wei Huang; Masashi Sugiyama,,,fdgm2026.txt
+1,2026,paper,A Unified Perspective on Task Retrieval and Learning in In-Context Learning on Markov Data,Peng Wang; Huikang Liu; Zhiyuan Huang; Wendong Li; Po Chen; Rujun Jiang,,,fdgm2026.txt
+1,2026,paper,Prior Dominance in Audio-Visual LLMs: When Generative Models Memorize Over Reasoning Under Cross-modal Conflict,Adarsh Sudheer; David Li; Omar El-Banna; Ishaan Kodarapu; Arjun Bahuguna; Vasu Sharma,,,fdgm2026.txt
+1,2026,paper,Steering Dynamical Regimes of Diffusion Models by Breaking Detailed Balance,Haiqi Lu; Ying Tang,,,fdgm2026.txt
+1,2026,paper,Memorization Detection in Diffusion Models via Text Embedding Interpolation,Changsu Shin; Jinseong Park; Sungyoon Lee,,,fdgm2026.txt
+1,2026,paper,Towards \textit{Effective Theory} of LLMs: A Representation Learning Approach,Muhammed Ustaomeroglu; Guannan Qu,,,fdgm2026.txt
+1,2026,paper,"Rethinking ""RL Generalizes, SFT Memorizes"": The Role of SFT Data",Yunlong Hou; Fengzhuo Zhang; Yuan Cheng; Jiachun Pan; Xingyao Li; Zhuoran Yang,,,fdgm2026.txt
+1,2026,paper,Unlocking the Duality between Flow and Field Matching,Daniil Shlenskii; Alexander Varlamov; Nazar Buzun; Aleksandr Korotin,,,fdgm2026.txt
+1,2026,paper,On the Memorization of Consistency Distillation for Diffusion Models,Bingqing Jiang; Difan Zou,,,fdgm2026.txt
+1,2026,paper,Synthesizability-Aware Materials Generation with Target Properties via Reinforcement Learning,Duc D Dang; Junwu Chen; Philippe Schwaller,,,fdgm2026.txt
+1,2026,paper,Tight PAC-Bayes Generalisation Guarantees for Large Language Model Safety Monitoring,Tom A. Lamb; Phil Torr; Tim G. J. Rudner,,,fdgm2026.txt
+1,2026,paper,Temporal Backtracking Search for Test-time Generative Video Reasoning,Sejoon Jun; Zheng Ding; Huangyuan Su; Weirui Ye; Yilun Du,,,fdgm2026.txt
+1,2026,paper,Is your Flow Matching Model Really Generalising? A Path-Length Diagnostic,Eshant English; Wei Huang; Taiji Suzuki,,,fdgm2026.txt
+1,2026,paper,Local Manifold Identification with Latent Linear Models and OT Flows,Sherman Khoo; Song Liu; Mark Beaumont,,,fdgm2026.txt
+1,2026,paper,ForcingDAS: Unified and Robust Data Assimilation via Diffusion Forcing,Yixuan Jia; Siyi Chen; Yida Pan; Xiao Li; Lianghe Shi; Chanyong Jung; Haijie Yuan; Ismail Alkhouri; Yue C Wu; Saiprasad Ravishankar; Jeffrey Fessler; Qing Qu,,,fdgm2026.txt
+1,2026,paper,Internal Data Repetition Destroys Language Models,Jessica Chudnovsky; Joshua Kazdan; Noam Levi; Rylan Schaeffer; Yegor Denisov-Blanch; Sanmi Koyejo; David Donoho,,,fdgm2026.txt
+1,2026,paper,Physics-Informed Distillation of Diffusion Models for PDE-Constrained Generation,Yi Zhang; Peng Wang; Difan Zou,,,fdgm2026.txt
+1,2026,paper,Characterizing Memorization in Diffusion Language Models: Generalized Extraction and Sampling Effects,Xiaoyu Luo; Wenrui Yu; Qiongxiu Li; Johannes Bjerva,,,fdgm2026.txt
+1,2026,paper,What You Predict Shapes How You Memorize: Target-Parameterization and Memorization Dynamics in Flow Matching,Mohammed Al-Jaff; Amir Mehrpanah; Gustav Eje Henter; Hossein Azizpour; Danica Kragic,,,fdgm2026.txt
+1,2026,paper,Why Does Pruning during Training Work? A Signal-to-Noise Analysis of Sparse Neural Network Training,Shiyuan Ren; Jiarui Jiang; Miao Zhang; Xiang Deng; Min zhang; Liqiang Nie,,,fdgm2026.txt
+1,2026,paper,Manifold-Guided Attention Steering,Ian Li; Kapilesh Guruprasad; Raunak Sengupta; Ninad Satish; Loris D'Antoni; Rose Yu,,,fdgm2026.txt
+1,2026,paper,A Theoretical Analysis of Why Masked Diffusion Models Mitigate the Reversal Curse,Moongyu Jeon; Sangwoo Shin; Bumjun Kim; Kyelim Lee; Albert No,,,fdgm2026.txt
+1,2026,paper,Understanding Solver-Induced Variance Distortion in Conditional Diffusion Regression,Jaemin Song; Jaegi Jeon,,,fdgm2026.txt
+1,2026,paper,Test of Time: Rethinking Temporal Signal of Benchmark Contamination,Terry Zhang; Gopal Dev; Ning Wang; Max Obreiter; Wenyuan Jiang; Punya Pandey; Keenan Samway; Yinya Huang; Bernhard Schölkopf; Mrinmaya Sachan; Zhijing Jin,,,fdgm2026.txt
+1,2026,paper,"Reasoning Phases Are Continuous, Not Discrete: Evidence from Switching Linear Dynamical Systems Applied to Chain-of-Thought Residual Streams",Manan Gupta; Dhruv Kumar,,,fdgm2026.txt
+1,2026,paper,Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation,Yu-Du Feng; Niels Mündler; Mark Vero; Martin Vechev,,,fdgm2026.txt
+1,2026,paper,"Where Rollouts Begin: Low-Load, High-Leverage First-Token Diversification for RLVR",Soeun Kim; Albert No,,,fdgm2026.txt
+1,2026,paper,Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers,Hyoseok Lee; Sohwi Lim; Eunju Cha; Tae-Hyun Oh,,,fdgm2026.txt
+1,2026,paper,Demystifying the Slash Pattern in Attention: The Role of RoPE,Yuan Cheng; Fengzhuo Zhang; Yunlong Hou; Cunxiao Du; Chao Du; Tianyu Pang; Aixin Sun; Zhuoran Yang,,,fdgm2026.txt
+1,2026,paper,Attention as In-Context Empirical Bayes: A Two-Stage View via Particle Dynamics,Matthew Smart; Soumya Ganguly; Nilava Metya; Alexandre V Morozov; Anirvan Sengupta,,,fdgm2026.txt
+1,2026,paper,"Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability",Qihan Ren; Wang Peng; Ruikun Cai; Shuai Shao; Dadi Guo; Yuejin Xie; Yafu Li; Quanshi Zhang; Xia Hu; Jing Shao; Dongrui Liu,,,fdgm2026.txt
+1,2026,paper,Neural Network-Based Diffusion Models Adapt to Low-Dimensional Multi-Modal Data Structure,Jingda Wu; Changxiao Cai,,,fdgm2026.txt
+1,2026,paper,Autoregressive Ranking: Bridging the Gap Between Dual and Cross Encoders,Benjamin Rozonoyer; Chong You; Michael Boratko; Himanshu Jain; Nilesh Gupta; Srinadh Bhojanapalli; Andrew McCallum; Felix X Yu,,,fdgm2026.txt
+1,2026,paper,Understanding Flatness in Generative Models: Its Role and Benefits,Taehwan Lee; Kyeongkook Seo; Jaejun Yoo; Sung Whan Yoon,,,fdgm2026.txt
+1,2026,paper,Language Diffusion Models are Associative Memories Capable of Retrieving Unseen Data,Bao Pham; Mohammed Zaki; Luca Ambrogioni; Dmitry Krotov; Matteo Negri,,,fdgm2026.txt
+1,2026,paper,Diffusion Models for Inverse Problems on Riemannian Manifolds,Ivan Lee; Xingyu Xu; Yuejie Chi,,,fdgm2026.txt
+1,2026,paper,Training In-Context and In-Weights Mixtures Via Contrastive Context Sampling,Deevyanshu Malu; Deeptanshu Malu; Sunita Sarawagi; Aditya Nemiwal,,,fdgm2026.txt
+1,2026,paper,Extracting the Data Manifold from Diffusion Models via a Score-Based Non-Conformal Riemannian Metric,Shinnosuke Saito; Takashi Matsubara,,,fdgm2026.txt
+1,2026,paper,Blind denoising diffusion models and adaptive sampling algorithms,Zahra Kadkhodaie; Aram-Alexandre Pooladian; Sinho Chewi; Eero Simoncelli,,,fdgm2026.txt
+1,2026,paper,Benchmarking Multimodal Personalized Reasoning of Vision-Language Models in the Wild,Dohyun Kim; Junyong Lhim; Kwanyong Park,,,fdgm2026.txt
+1,2026,paper,Beyond Pixel Space: Frequency-Domain Uncertainty for Structure Aware Diffusion Guidance,Tianqi Zhao; Xixi Liu; Yingzhen Li; Zhengrui Xiang; Liangrui Peng,,,fdgm2026.txt
+1,2026,paper,"Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",Yaxuan Li; Yuxin Zuo; Bingxiang He; Jinqian Zhang; Chaojun Xiao; Cheng Qian; Tianyu Yu; Huan-ang Gao; Wenkai Yang; Zhiyuan Liu; Ning Ding,,,fdgm2026.txt
+1,2026,paper,Hazard Compression: Catastrophic Forgetting in Diffusion-Based Generative Replay under Distribution Shift,Wei Gao; Ellie Du; Akeel Majeed,,,fdgm2026.txt
+1,2026,paper,Complexity-Stratified Evaluation Reveals Shortcut Regimes in Rotational Novel View Synthesis,Rohan K Dalal; Han Lee; Irene Tang,,,fdgm2026.txt
+1,2026,paper,Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles,Xiao Li; Yixuan Jia; Zekai Zhang; Xiang Li; Lianghe Shi; Jinxin Zhou; Zhihui Zhu; Liyue Shen; Qing Qu,,,fdgm2026.txt
+1,2026,paper,Masked Distillation: Internalizing Chain-of-Thought in Small Language Models,Durgesh Kalwar; Vardhan Palod; Subbarao Kambhampati,,,fdgm2026.txt
+1,2026,paper,Registers Matter for Pixel-space Diffusion Transformers,Nikita Starodubcev; Ilia Sudakov; Ilya Drobyshevskiy; Artem Babenko; Dmitry Baranchuk,,,fdgm2026.txt
+1,2026,paper,Why Limit the Residual Stream to Layers and Not Tokens? Persistent Memory for Continuous Latent Reasoning,Mujtaba farhan; Ashwinee Panda; Maheep Chaudhary; Sean Wu,,,fdgm2026.txt
+1,2026,paper,Interpreting Latent CoT Reasoning as Dynamical Systems,Shreya Sanjay Boyane; Sabari I Duraipandian; Manju Nagesh; Jerome Francis; Archana Vaidheeswaran; Kevin Zhu,,,fdgm2026.txt
+1,2026,paper,Amortising Bayesian Experimental Design for Sequential Information Gathering in LLMs,Jakob Hartmann; James Harvey; Jhonathan Navott; Erik Wang; Luckeciano C. Melo; Flaviu Cipcigan; Cheng Zhang; Alessandro Abate,,,fdgm2026.txt
+1,2026,paper,Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models,Victor Conchello Vendrell; Arnau Padres Masdemont; Niccolò Grillo; Jordi Ros-Giralt; Arash Behboodi; Fabio Valerio Massoli,,,fdgm2026.txt
+1,2026,paper,RLVR Training of LLMs Does Not Improve Thinking Ability for General QA: Evaluation Method and a Simple Solution,Kaiyuan Li; Jing-Cheng Pang; Yang Yu,,,fdgm2026.txt
+1,2026,paper,FERMI: Feature-Mapping for Relational Membership Inference on Tabular Diffusion Models,Abtin Mahyar; Masoumeh Shafieinejad; Yuhan Liu; Xi He,,,fdgm2026.txt
+1,2026,paper,Setting-Matched and Semantics-Scaled Benchmarking of One-Step Generative Models Against Multistep Diffusion and Flow Models,Advaith Ravishankar; Serena Liu; Mingyang Wang; Todd Zhou; Jeffrey Zhou; Arnav Sharma; Ziling Hu; Léopold Das; Abdulaziz Sobirov; Faizaan Siddique; Freddy Yu; Julia S Baek; Yan Luo; Mengyu Wang,,,fdgm2026.txt
+1,2026,paper,Structure Over Scale: Rethinking Adaptation for Reinforcement Learning with Verifiable Rewards,Allan Kazakov; Abdurrahman Javat,,,fdgm2026.txt
+1,2026,paper,Learned Relay Representations for Forward-Thinking Discrete Diffusion Models,Benjamin Rozonoyer; Jacopo Minniti; Dhruvesh Patel; Neil Band; Joey Bose; Tim G. J. Rudner; Andrew McCallum,,,fdgm2026.txt
+1,2026,paper,Rethinking On-Policy Self-Distillation for Thinking Models,Simran Kaur; Narutatsu Ri; Yinghui He; Liam Fowl; Sanjeev Arora,,,fdgm2026.txt
+1,2026,paper,Just Add More Capacitors: Eliminating Flux Leakage in Electrostatic Field Matching,Daniil Shlenskii; S. I Manukhov; Alexander Kolesov; Alexander Varlamov; Nazar Buzun; V.V. Palyulin; Aleksandr Korotin,,,fdgm2026.txt
+1,2026,paper,Learn from Your Mistakes: Self-Correcting Masked Diffusion Models,Yair Schiff; Omer Belhasin; Roy Uziel; Guanghan Wang; Marianne Arriola; Gilad Turok; Ran Zilberstein; Michael Elad; Volodymyr Kuleshov,,,fdgm2026.txt
+1,2026,paper,"Tracing Uncertainty in Language Model ""Reasoning",Nils Grünefeld; Bertram Højer; Philipp Mondorf; Barbara Plank; Anna Rogers; Christian Hardmeier; Stefan Heinrich; Jes Frellsen,,,fdgm2026.txt
+1,2026,paper,ReCAST: Probing Sparse Reference Use in In-Context Image Generation,YeonGyu Han; Junah Jung; Dongheon Lee,,,fdgm2026.txt
+1,2026,paper,Sparse Memory Finetuning as a Low-Forgetting Alternative to LoRA and Full Finetuning,Prakhar Gupta; Garv Shah; Satyam Goyal; Anirudh Kanchi,,,fdgm2026.txt
+1,2026,paper,Inverse-Confidence Sampling for Continuous Diffusion Language Models,Andrei Rekesh; Jarrid Rector-Brooks; Chenghao Liu,,,fdgm2026.txt
+1,2026,paper,Understanding LLM generalization through fine-tuning,Harshul Basava; Shih Ee Whang; Keshav Shenoy; Emil Ryd,,,fdgm2026.txt
+1,2026,paper,Reasoning as State Transition: A Representational Analysis of Reasoning Evolution in Large Language Models,Siyuan Zhang; Jialian Li; Yichi Zhang; Xiao Yang; Yinpeng Dong; Hang Su,,,fdgm2026.txt
+1,2026,paper,Quantifying the Effect of Test Set Contamination on Generative Evaluations,Rylan Schaeffer; Joshua Kazdan; Baber Abbasi; Ken Ziyu Liu; Brando Miranda; Ahmed Ahmed; Fazl Barez; Abhay Puri; Stella Biderman; Niloofar Mireshghallah; Sanmi Koyejo,,,fdgm2026.txt
+1,2026,paper,Do LLMs Really Memorize Personally Identifiable Information? Revisiting PII Leakage with a Cue-Controlled Memorization Framework,Xiaoyu Luo; Yiyi Chen; Qiongxiu Li; Johannes Bjerva,,,fdgm2026.txt
+1,2026,paper,Personalized Federated Training of Latent Diffusion Models with Privacy Guarantees,A F Kabir; Lingxiao Wang,,,fdgm2026.txt
+1,2026,paper,Flow Matching on General Manifolds via Pulling Back Geodesic Convex Latent Manifolds,Neil He; Ge Liu,,,fdgm2026.txt
+1,2026,paper,Chain-of-Image Generation: Toward Monitorable and Controllable Image Generation,Young Kyung Kim; Oded Schlesinger; Yuzhou Zhao; J. M Di Martino; Guillermo Sapiro,,,fdgm2026.txt
+1,2026,paper,Benign Overfitting Does Not Occur in Diffusion Models,Tyler Farghly; Benjamin Dupuis; Alain Oliviero Durmus; Umut Simsekli,,,fdgm2026.txt
+1,2026,paper,Quantifying the Memorization-to-Generalization Transition: Scaling Laws and Phase Structure in Grokking,Anish Kataria,,,fdgm2026.txt
+1,2026,paper,Scaling with Recursion in Masked Discrete Diffusion Models,Alba Carballo-Castro; Julianna Piskorz; Paulius Rauba; Mihaela van der Schaar; Pascal Frossard,,,fdgm2026.txt
+1,2026,paper,Evaluating Spatial World Modeling in Video \\ Generators via 3D Camera Trajectory Generation,Tianlong Wang; Lehan Yang; Yuheng Liu; Hanzhang Yuan; Wenhao Zhang; Pinqiao Wang; Yifan Li; Yu Kong; Sheng Li,,,fdgm2026.txt
+1,2026,paper,Locate and Replace: A Diffusion-Transformer Hybrid Architecture for Language Generation,Injin Kong; Hyoungjoon Lee; Yohan Jo,,,fdgm2026.txt
+1,2026,paper,Learning Manifold Data with Flow Matching,Sophia Pi; Mingcheng Lu; Jerry Yao-Chieh Hu; Maojiang Su; Weimin Wu; Han Liu,,,fdgm2026.txt
+1,2026,paper,Why is A+B Better Than B? A Simple Graph Perspective on Task Transfer,Dang Nguyen; Jianhao Huang; Ali Payani; Baharan Mirzasoleiman,,,fdgm2026.txt
+1,2026,paper,Learning Human Habits with Rule-Guided Active Inference,Zhiren Gong; Chao Yang; Wendi Ren; Shuang Li,,,fdgm2026.txt
+1,2026,paper,What Architectural Inductive Bias Makes Diffusion Models Succeed? A Perspective from the Implicit Regularization of Gradient Descent,Tongtong Liang; Esha Singh; Rahul Parhi; Alexander Cloninger; Yu-Xiang Wang,,,fdgm2026.txt
+1,2026,paper,Norm-Controlled Likelihood Guidance for Diffusion-based Inverse Solver,Yi Zhang; Xingwu Chen; Difan Zou,,,fdgm2026.txt
+1,2026,paper,On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity,Andrei Nicolicioiu; Mohammad Pezeshki; Aaron Courville,,,fdgm2026.txt
+1,2026,paper,Diagnosing LLM Judge Reliability: Conformal Prediction Sets and Transitivity Violations,Manan Gupta; Dhruv Kumar,,,fdgm2026.txt
+1,2026,paper,Within-Episode Failure Recovery in LLM Agents via Progress-Gated Dual-Process Routing,Ankush Kadu; Aswanth Krishnan,,,fdgm2026.txt
+1,2026,paper,Not Every Time and Frequency Need to Be Forgotten in Diffusion Unlearning,Jinseong Park; Mi Jung Park,,,fdgm2026.txt
+1,2026,paper,Separating Intrinsic Ambiguity from Estimation Uncertainty in Deep Generative Models for Linear Inverse Problems,Yuxin Guo; Dongrui Deng; Pulkit Grover,,,fdgm2026.txt
+1,2026,paper,The Confidence Shortcut: A Reasoning Failure Mode of Masked Diffusion Models,Dueun Kim; Albert No,,,fdgm2026.txt
+1,2026,paper,TIGER: Bridging the Multimodal Reasoning-Access Gap via Modality Counterfactuals,Gregory Kang Ruey Lau; Huynh Minh Nguyen; Bryan Kian Hsiang Low,,,fdgm2026.txt
+1,2026,paper,In- and Out-of-Distribution Generalization of Reasoning in Multimodal LLMs for Simple Visual Planning Tasks,Yannic Neuhaus; Chanoknan Tanchotikul; Nicolas Flammarion; Matthias Hein; Francesco Croce,,,fdgm2026.txt
+1,2026,paper,Relative Score Policy Optimization for Diffusion Language Models,Zichao Yu; Shengze Xu; Bingqing Jiang; Wenyi Zhang; Difan Zou,,,fdgm2026.txt
+1,2026,paper,Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering,Manan Gupta; Dhruv Kumar,,,fdgm2026.txt
+1,2026,paper,In-Place Feedback: Reliable Refinement for Multi-Turn Expert-LLM Collaboration,Youngbin Choi; Minjong Lee; Saemi Moon; Seunghyuk Cho; Chaehyeon Chung; MoonJeong Park; Dongwoo Kim,,,fdgm2026.txt
+1,2026,paper,Understanding Generalization in Diffusion Distillation via Probability Flow Distance,Huijie Zhang; Zijian Huang; Siyi Chen; Jinfan Zhou; Zekai Zhang; Peng Wang; Qing Qu,,,fdgm2026.txt
+1,2026,paper,The Surprising Effectiveness of Deleting Weights in LLM Reasoning and Adaptation,Jack Lu; Zhenbang Yang; Mike Lasby; Tejas Pote; Yani Ioannou; Mengye Ren,,,fdgm2026.txt
+1,2026,paper,Bidirectional Trajectory Smoothing for Training-Free Image Generation with Rectified Flows,Yan Luo; Henry Huang; Mengyu Wang,,,fdgm2026.txt
+1,2026,paper,Where’s the Plan? Locating Latent Planning in Language Models with Lightweight Mechanistic Interventions,Nicole H. Ma; Nick Rui,,,fdgm2026.txt
+1,2026,paper,Mamba as Measure-Valued Associative Memory: Infinite-Context Limits and Minimax-Optimal Learning,Zeyu Bao; Tianyao Zhang,,,fdgm2026.txt
+1,2026,paper,How to Train Your Latent Diffusion Language Model Jointly With the Latent Space,Viacheslav Meshchaninov; Alexander Shabalin; Egor Chimbulatov; Nikita Gushchin; Ilya Koziev; Aleksandr Korotin; Dmitry Vetrov,,,fdgm2026.txt
+1,2026,paper,Fine-Tuning Dynamics of In-Context Factual Recall in Transformers,Ruomin Huang; Eshaan Nichani; Jason Lee; Rong Ge,,,fdgm2026.txt
+1,2026,paper,EMA Policy Gradient: Taming Reinforcement Learning for LLMs with EMA Anchor and Top-k KL,Lunjun Zhang; Jimmy Ba,,,fdgm2026.txt
+1,2026,paper,ExeDream: Grounding Video Generation Models in Physical World via Robot Execution,Rui Zhao; Kaiming Yang; Jifeng Zhu; Siyang Chen; Ziqi Wang; Weijia Wu; Kevin Qinghong Lin; Mike Zheng Shou,,,fdgm2026.txt
+1,2026,paper,DVD: Deterministic Video Depth Estimation with Generative Priors,Hongfei Zhang; Harold Haodong Chen; Chenfei Liao; Jing He; Zixin Zhang; Haodong Li; Yihao Liang; Kanghao Chen; Bin Ren; Xu Zheng; Shuai Yang; Kun Zhou; Yinchuan Li; Nicu Sebe; YINGCONG CHEN,,,fdgm2026.txt
+1,2026,paper,DUEL: Exact Likelihood for Masked Diffusion via Deterministic Unmasking,Gilad Turok; Yair Schiff; Chris De Sa; Volodymyr Kuleshov,,,fdgm2026.txt
+1,2026,paper,Sobolev Regularized Score Difference Estimation in Diffusion Models,Chenghan Xie; Jose Blanchet; Renyuan Xu,,,fdgm2026.txt
+1,2026,paper,Fixed-Point Reasoning: Stable and Adaptive Deep Looped Models,Sajad Movahedi; Shlomo L Feigin; Vera Milovanović; Alexander Theus; Thomas Hofmann; Valentina Boeva; T. Konstantin Rusch; Antonio Orvieto,,,fdgm2026.txt
+1,2026,paper,Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision,Yinghui He; Simran Kaur; Adithya Bhaskar; Yongjin Yang; Jiarui Liu; Narutatsu Ri; Liam Fowl; Abhishek Panigrahi; Danqi Chen; Sanjeev Arora,,,fdgm2026.txt
+1,2026,paper,JUMP: Single-Pass Membership Inference on Fine-Tuned Diffusion Language Models,Yeachan Jun; Albert No,,,fdgm2026.txt
+1,2026,paper,Internal Tree Search Execution in Transformers,Hibiki FUKUSHIMA; Taiji Suzuki,,,fdgm2026.txt
+1,2026,paper,Frontier Learning: Training LLM Reasoners at the Edge of Capability,Shyam Sundhar Ramesh; Robin Faro; Enea Monzio Compagnoni; Ilija Bogunovic; Aurelien Lucchi,,,fdgm2026.txt
+1,2026,paper,Boltz-Perturb: Probing Generalization in Co-Folding Models via Inference-Time Perturbation,Hyeyun Jung; Alan Cheng; BoRam Lee,,,fdgm2026.txt
+1,2026,paper,DPMI: A Principled Index for Neural Polysemanticity via Dirichlet Process Mixture Modeling,Manan Gupta; Dhruv Kumar,,,fdgm2026.txt
+1,2026,paper,Model Capacity Determines Grokking through Competing Memorisation and Generalisation Speeds,Yiding Song; Hanming Ye,,,fdgm2026.txt
+1,2026,paper,Chain-of-Thought Gradient Descent,Hong-Yu Chen; Venkat Ganti; Jerry Yao-Chieh Hu; Hude Liu; Han Liu,,,fdgm2026.txt
+1,2026,paper,Active Flow Expansion for Out-of-Distribution Discovery: from Theory to Molecules,Riccardo De Santi; Bruce D Lee; Cristian P Jensen; Kimon Protopapas; Sophia Tang; Chenghao Liu; Pranam Chatterjee; Yisong Yue; Andreas Krause,,,fdgm2026.txt
+1,2026,paper,Feedforward Mixing is as Sharp as it is Slow in Reverse,Benedict Aaron Tjandra; Avi Wigderson; João Madeira Araujo; Oleksandr Vitvitskyi; Federico Barbero; Petar Veličković,,,fdgm2026.txt
+1,2026,paper,Beyond Raw Competence: Logical Equivariance in Diffusion Language Models,Sunwoo Hong; Seo Hyun Kim; Younwoo Choi; Chen-Hao Chao; Se-Young Yun; Rahul G. Krishnan,,,fdgm2026.txt
+1,2026,paper,The Distillation Game: Adaptive Attacks & Efficient Defenses,Youssef Allouah; Mahdi Haghifam; Sanmi Koyejo; Reza Shokri,,,fdgm2026.txt
+1,2026,paper,A Theoretical Analysis of Curriculum Training in Diffusion Models,Jiawei Sun; Shuai Zhang; Hongkang Li; Sijia Liu; Pin-Yu Chen; Meng Wang,,,fdgm2026.txt
+1,2026,paper,How Data Shapes RoPE Frequency Usage: From Positional Scale Matching to Length Generalization,Xinyi Wu; Siyuan Liu; Ali Jadbabaie,,,fdgm2026.txt
+1,2026,paper,Solve the Loop: Attractor Models for Language and Reasoning,Jacob Fein-Ashley; Paria Rashidinejad,,,fdgm2026.txt
+1,2026,paper,An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms,Nils Grünefeld; Jes Frellsen; Christian Hardmeier,,,fdgm2026.txt
+1,2026,paper,LLM-WikiRace: A Benchmark for Planning and Reasoning over Real-World Knowledge Graphs,Juliusz Ziomek; William Bankes; Lorenz Wolf; Shyam Sundhar Ramesh; Xiaohang Tang; Ilija Bogunovic,,,fdgm2026.txt
+1,2026,paper,What a Small Autoregressive Transformer Briefly Learns and Then Forgets: Transient Structural Capabilities and Probe-Specific Head Repurposing,Juliana Li; Diya Sreedhar,,,fdgm2026.txt
+1,2026,paper,Forward-Chaining Temporal Point Process,Chao Yang; Wendi Ren; Shuang Li,,,fdgm2026.txt
+1,2026,paper,Mixture-Greedy for Online Generative Model Selection: Is UCB Necessary in Diversity-Aware Multi-Armed Bandits?,Bahar Dibaei Nia; Farzan Farnia,,,fdgm2026.txt
+1,2026,paper,LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling,Yuxin Chen; Chumeng Liang; Hangke Sui; Ruihan Guo; Chaoran Cheng; Jiaxuan You; Ge Liu,,,fdgm2026.txt
+1,2026,paper,On the Relationship between the Choice of Representation and In-context Learning,Ioana Marinescu; Kyunghyun Cho; Eric Oermann,,,fdgm2026.txt
+1,2026,paper,Compositional Flow Matching with Factored Velocity Fields,Avery H Ryoo; Dane Malenfant; Matthew Perich; Guillaume Lajoie,,,fdgm2026.txt
+1,2026,paper,On the approximation of Schrödinger bridge potentials,Denis Belomestny; Alexey Naumov; Nikita Puchkin; Denis Suchkov,,,fdgm2026.txt
+1,2026,paper,When Does Diffusion Purification Amplify Perturbations?,Haibo Zhang; Saiyue Lyu; Yuntao Wang; Takeshi Saitoh,,,fdgm2026.txt
+1,2026,paper,MINDGRAPH: Faithful Concept-Graph Memory for Long-Context Reasoning,Xiangwen Wang; Varun Chandrasekaran,,,fdgm2026.txt
+1,2026,paper,TUBE: Tangent Upper Bound on Evidence for Discrete Diffusion Language Models,Arseny Ivanov; Sergei Kholkin; Vladislav Gromadskii; Grigoriy Ksenofontov; Ivan Oseledets; Aleksandr Korotin,,,fdgm2026.txt
+1,2026,paper,Growing Images: Spatial Scheduling in Diffusion Inpainting,Matteo Vilucchio; Luca Pesce; FLORENT KRZAKALA,,,fdgm2026.txt
+1,2026,paper,Few-Shot Learning in Video Diffusion Models,Pablo Acuaviva; Aram Davtyan; Mariam Hassan; Sebastian Stapf; Ahmad Rahimi; Alexandre Alahi; Paolo Favaro,,,fdgm2026.txt
+1,2026,paper,Diffusion Model's Generalization Can Be Characterized by Inductive Biases toward a Data-Dependent Ridge Manifold,Ye He; Yitong Qiu; Molei Tao,,,fdgm2026.txt
+1,2026,paper,Unlearning for One-Step Generative Models via Unbalanced Optimal Transport,Hyundo Choi; Junhyeong An; Jinseong Park; Jaewoong Choi,,,fdgm2026.txt
+1,2026,paper,Spectral Signatures of Memorization in Diffusion Models: A Multi-Scale Diagnostic Study,Raghav Agarwal; Aayam Bansal; Ishaan Gangwani; Kabir Jain,,,fdgm2026.txt
+1,2026,paper,Structuring The Future: Diffusion LLM Speculative Decoding via Calibrated Draft Graphs,Sudhanshu Agrawal; Risheek Garrepalli; Raghavv Goel; Christopher Lott; Fatih Porikli; Mingu Lee,,,fdgm2026.txt
+1,2026,paper,"Universality, Composition Generalization, and Algorithm Emulation All In-Context",Jerry Yao-Chieh Hu; Hong-Yu Chen; Po-Chiao Lin; Maojiang Su; Han Liu,,,fdgm2026.txt
+1,2026,paper,Pathwise Transported Memory Priors for Autoregressive Generative Models,Tomoya Mizuguchi; Bum Jun Kim,,,fdgm2026.txt
+1,2026,paper,Distributional Biases in Post-Training: A Markovian Analysis of Reasoning Trajectories,Dake Bu; Wei Huang; Andi Han; Bo Xue; Hau-San Wong; Qingfu Zhang; Taiji Suzuki; Atsushi Nitanda,,,fdgm2026.txt
+1,2026,paper,Scale Dependent Data Duplication,Joshua Kazdan; Noam Levi; Rylan Schaeffer; Jessica Chudnovsky; Abhay Puri; Bo He; Mehmet Donmez; Sanmi Koyejo; David Donoho,,,fdgm2026.txt
+1,2026,paper,How Cross-Entropy Shapes Representation Geometry: A Spectral Study on Cycle Graphs,Tina Behnia; Christos Thrampoulidis,,,fdgm2026.txt
+1,2026,paper,"How Deep Are Deep GPs, Really? A Sharp Threshold and a Non-Gaussian Limit for Compositional GPs",Mark Kozdoba; Shie Mannor,,,fdgm2026.txt
+1,2026,paper,Do Thinking Tokens Help with Safety?,Narutatsu Ri; Abhishek Panigrahi; Sanjeev Arora,,,fdgm2026.txt
+1,2026,paper,Local Coverage Governs Memorization in Diffusion Models,Claudia Merger; Sebastian Goldt,,,fdgm2026.txt
+1,2026,paper,Gating Enables Curvature: A Geometric Expressivity Gap in Attention,Satwik Bathula; Anand Joshi,,,fdgm2026.txt
+1,2026,paper,Emergent and Subliminal Misalignment Through the Lens of Data-Mediated Transfer,Baris Askin; Muhammed Ustaomeroglu; Anupam Nayak; Gauri Joshi; Guannan Qu; Carlee Joe-Wong,,,fdgm2026.txt
+1,2026,paper,Physics in 2-Steps: Locking Motion Priors Before Visual Refinement Erases Them,Woojung Han; Seil Kang; Youngjun Jun; Min-Hung Chen; Fu-En Yang; Seong Jae Hwang,,,fdgm2026.txt
+1,2026,paper,Generalization of Diffusion Models Arises with a Balanced Representation Space,Zekai Zhang; Xiao Li; Xiang Li; Lianghe Shi; Meng Wu; Molei Tao; Qing Qu,,,fdgm2026.txt
+1,2026,paper,On approximation and estimation of Schrödinger potentials without the curse of dimensionality,Artsiom Patarusau; Nikita Puchkin; Konstantin Yakovlev,,,fdgm2026.txt
+1,2026,paper,Personalized Privacy Control in LLMs via Attention Head Intervention,Junseok Kim; Nakyeong Yang; Kyomin Jung,,,fdgm2026.txt
+1,2026,paper,Beyond Power Spectra: Cross-Frequency Interactions in Generative Dynamics,Amir Mehrpanah; Mohammed Al-Jaff; Matteo Gamba; Hossein Azizpour,,,fdgm2026.txt
+1,2026,paper,Data-Forcing Distillation: Restoring Diversity and Fidelity in Few-Step Video Generation,Siyi Chen; Shaowei Liu; Yixuan Jia; Zian Wang; Huan Ling; Qing Qu; Jun Gao,,,fdgm2026.txt
+1,2026,paper,Learning to Trade Like an Expert: Cognitive Fine-Tuning for Stable Financial Reasoning in Language Models,Yuchen Pan; Soung Chang Liew,,,fdgm2026.txt
+1,2026,session,Talks and panels,,,,fdgm2026.txt
+1,2026,talk,"Structured Generative Modeling for Scientific Data: Geometry, Symmetry, and Variable Length",Ge Liu,Talks and panels,,fdgm2026.txt
+1,2026,talk,Statistical optimality theory and adaptation method of diffusion models,Taiji Suzuki,Talks and panels,,fdgm2026.txt
+1,2026,talk,"Memorization, Retrieval, and Reasoning in LLM-Driven EDA: A Case Study in FPGA Timing Closure",Saher Elsayed,Talks and panels,,fdgm2026.txt
+1,2026,talk,SRM-LoRA: Sub-Riemannian-Style Updates for Mitigating LLM Hallucination in Low-Rank Adaptation,changgyu Boo,Talks and panels,,fdgm2026.txt
+1,2026,talk,Distributional Readout: A Memorization Regime in Autoregressive Generative Models,Anany Kotawala,Talks and panels,,fdgm2026.txt
+1,2026,talk,SciReview: Diagnosing Compositional Scientific Reasoning in Frontier Models,Sushant Mehta,Talks and panels,,fdgm2026.txt
+1,2026,talk,Position Augmentation: Reducing RoPE Extrapolation Cliffs via Random Position Scaling During Training,Zacharie Bugaud,Talks and panels,,fdgm2026.txt
+1,2026,talk,How Recursive Training Collapses and What Can Be Done About It,Ajaz Bhat,Talks and panels,,fdgm2026.txt
+1,2026,talk,POLYOMINOGEN: A Controlled Testbed for Understanding Memorization and Compositional Generalization in Conditional Diffusion Models,Aishi Huang,Talks and panels,,fdgm2026.txt
+1,2026,talk,Imagined Memorisation: Training-Data Leakage in Model-Based RL World Models,Wang Ngai Ng,Talks and panels,,fdgm2026.txt
+1,2026,talk,Brain-Measurable Diffusion Decoding: Auditing Information Provenance in fMRI Reconstruction,Chun-Mei Tseng,Talks and panels,,fdgm2026.txt
+1,2026,talk,Sample Efficient Generative Model for Molecular Dynamics Trajectories via Twisted Sequential Monte Carlo,Qijia Jiang,Talks and panels,,fdgm2026.txt
+1,2026,talk,Early Semantic Commitment in Diffusion Sampling,Patrick Reichherzer,Talks and panels,,fdgm2026.txt
+1,2026,talk,"One Coupling to Rule Them All: Optimal Transport as the Unifying Geometry of Diffusion Models, Flow Matching, and Reasoning in Deep Generative Models",Mohammad Sajjad Ghaemi,Talks and panels,,fdgm2026.txt
+1,2026,session,Organizers,,,,fdgm2026.txt
+1,2026,talk,Organizing committee,Wei Huang (organizer); Qing Qu (organizer); Renyuan Xu (organizer); Valentin De Bortoli (organizer); Molei Tao (organizer); John Vastola (organizer); Peng Wang (organizer); Xiao Li (organizer); GEORGIOS PAPAIOANNOU (organizer); Beatrice Achilli (organizer),Organizers,,fdgm2026.txt

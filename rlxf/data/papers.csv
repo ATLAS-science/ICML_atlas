@@ -1,0 +1,98 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Reinforcement Learning from Rich Feedback with Distributional DAgger,Rishabh Agrawal; Jacob Fein-Ashley; Paria Rashidinejad,,,rlxf2026.txt
+1,2026,paper,Bootstrapping Language and Numerical Feedback for Reinforcement Learning in LLMs,Ang Li; Yifei Wang; Zhihang Yuan; Stefanie Jegelka; Yisen Wang,,,rlxf2026.txt
+1,2026,paper,ECHO: Terminal Agents Learn World Models for Free,Vaishnavi Shrivastava; Ahmed Awadallah; Dimitris Papailiopoulos,,,rlxf2026.txt
+1,2026,paper,Right in the Right Way: Combining Verifiable Rewards with Human Demonstrations,Mehul Damani; Isha Puri; Idan Shenfeld; Jacob Andreas,,,rlxf2026.txt
+1,2026,paper,ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions,Chuanyang Jin; Binze Li; Haopeng Xie; Cathy Mengying Fang; Tianjian Li; Shayne Longpre; Hongxiang Gu; Maximillian Chen; Tianmin Shu,,,rlxf2026.txt
+1,2026,paper,EMA Policy Gradient: Taming Reinforcement Learning for LLMs with EMA Anchor and Top-k KL,Lunjun Zhang; Jimmy Ba,,,rlxf2026.txt
+1,2026,paper,Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents,Changdae Oh; Wendi Li; Seongheon Park; Min-Hsuan Yeh; Tanwi Mallick; Sharon Li,,,rlxf2026.txt
+1,2026,paper,When Is World Feedback Transferable? A Convergence Gate in Contrastive Reinforcement Learning,Bruce C Xu; Jay J Park; Vivek Buch,,,rlxf2026.txt
+1,2026,paper,Single-Step Initialization for Exploratory Parallel Rollouts in Diffusion LLMs,Dongjae Jeon; Bumjun Kim; Mingyu Kim; Albert No,,,rlxf2026.txt
+1,2026,paper,Reinforcing VLAs in Task-Agnostic World Models,Yucen Wang; Rui Yu; Fengming Zhang; Junjie Lu; Xinyao Qin; Tianxiang Zhang; Kaixin Wang; Li Zhao,,,rlxf2026.txt
+1,2026,paper,Robust Exploration through Generative Replay,Inhyuck Song; Taeyoung Yun; Jaewoo Lee; Jinkyoo Park,,,rlxf2026.txt
+1,2026,paper,Coherent Off-Policy Improvement of Large Behaviour Models with Learned Rewards,Christian Scherer; Joe Watson; Daniel Palenicek; Theo Gruner; Ingmar Posner; Jan Peters,,,rlxf2026.txt
+1,2026,paper,What Drives Interactive Improvement from Feedback?,Bartłomiej Cupiał; Jan Łojek; Mikołaj Garstecki; Szymon J Pobłocki; Alicja Ziarko; Piotr Milos,,,rlxf2026.txt
+1,2026,paper,Learning to Ask May Be Better Than Learning to Answer,Asmi Kumar; Chuang Gan; Zhang-Wei Hong,,,rlxf2026.txt
+1,2026,paper,MAVRL: Learning Reward Functions from Multiple Feedback Types with Amortized Variational Inference,Raphaël Baur; Yannick Metz; Maria Gkoulta; Mennatallah El-Assady; Giorgia Ramponi; Thomas Kleine Buening,,,rlxf2026.txt
+1,2026,paper,Learning Diffusion Planners from World Feedback: A No-Go Result on Bit-Exact Safety Rewards and an ODD-Adaptive Shared/Expert Decomposition,Yun Li; Ehsan Javanmardi; Yidu Zhang; Simon Thompson; Qunli Zhang; Zifan Zeng; Shiming Liu; Peng Wang; Zixuan Guo; Manabu Tsukada,,,rlxf2026.txt
+1,2026,paper,Self-Improving World Modelling with Latent Actions,Yifu QIU; Zheng Zhao; Waylon Li; Yftah Ziser; Anna Korhonen; Shay Cohen; Edoardo Ponti,,,rlxf2026.txt
+1,2026,paper,Prompt-Driven Exploration,Sunshine Jiang; John Marangola; David Zhang; Raghuram Kowdeed; Ruiyang Luo; Nitish Dashora; Richard Li; Pulkit Agrawal; Zhang-Wei Hong,,,rlxf2026.txt
+1,2026,paper,Reinforced Neural Processes: Memory-Efficient Time-Series Forecasting with a World-Feedback-Trained Memory Policy,Nibraas Khan; Gordon Wichern; Christopher R Laughman,,,rlxf2026.txt
+1,2026,paper,Training Language Agents to Learn from Experience,Yuval Shalev; Zifeng Ding; Mateja Jamnik,,,rlxf2026.txt
+1,2026,paper,Multi-Objective Reinforcement Learning for Large-Scale Tote Allocation in Human-Robot Collaborative Fulfillment Centers,Sikata Sengupta; Guangyi Liu; Omer Gottesman; Joseph Durham; Michael Kearns; Aaron Roth; Michael Caldara,,,rlxf2026.txt
+1,2026,paper,FutureSim: Replaying World Events to Evaluate Adaptive Agents,Shashwat Goel; Nikhil Chandak; Arvindh Arun; Ameya Pandurang Prabhu; Steffen Staab; Moritz Hardt; Maksym Andriushchenko; Jonas Geiping,,,rlxf2026.txt
+1,2026,paper,"Matching Features, Not Tokens: Energy-Based Fine-Tuning of Language Models",Samy Jelassi; Mujin Kwun; Rosie Zhao; Yuanzhi Li; Nicolò Fusi; Yilun Du; Sham Kakade; Carles Domingo i Enrich,,,rlxf2026.txt
+1,2026,paper,"Where Rollouts Begin: Low-Load, High-Leverage First-Token Diversification for RLVR",Soeun Kim; Albert No,,,rlxf2026.txt
+1,2026,paper,Current-Inference Transformer Policies for Robust AUV Navigation from World Feedback,Seihun Kim; Joongheon Kim,,,rlxf2026.txt
+1,2026,paper,RL Excursions during Pre-training: How early is too early for on-policy learning?,Rachit Bansal; Clara Mohri; Tian Qin; David Alvarez-Melis; Sham Kakade,,,rlxf2026.txt
+1,2026,paper,When Internal Feedback Goodharts: SAE Rewards Fail to Improve Robot Success,Joy Z. Yang; Socrates Osorio,,,rlxf2026.txt
+1,2026,paper,RAGEN-2: Reasoning Collapse in Agentic RL,Zihan Wang; Chi Gui; Xing Jin; Qineng Wang; Licheng Liu; Kangrui Wang; Shiqi Chen; Linjie Li; Zhengyuan Yang; Pingyue Zhang; Yiping Lu; Jiajun Wu; Li Fei-Fei; Lijuan Wang; Yejin Choi; Manling Li,,,rlxf2026.txt
+1,2026,paper,Adaptive Action Chunking Strategy from World Feedback in Mixed Traffic,Hongki Kim; Sangeun Park; Minhae Kwon,,,rlxf2026.txt
+1,2026,paper,Workflow-R1: Group Sub-sequence Policy Optimization for Multi-turn Workflow Construction,Mingze Kong; Zikun Qu; Zhongquan Zhou; Pengyu Liang; Xiang Li; Zhiwei Shang; Zhi Hong; Kaiyu Huang; Zhiyong Wang; Zhongxiang Dai,,,rlxf2026.txt
+1,2026,paper,Orchestrating LLMs as Hierarchical Multi-Agent Reinforcement Learning System for Automotive Software Development,R Raghav; Mohammed Farag,,,rlxf2026.txt
+1,2026,paper,Code2World: A GUI World Model via Renderable Code Generation,Yuhao Zheng; Li'an Zhong; Yi Wang; Rui Dai; Kaikui Liu; Xiangxiang Chu; Linyuan Lü; Phil Torr; Kevin Qinghong Lin,,,rlxf2026.txt
+1,2026,paper,Towards Budget-Aware Agents: Can LLM Agents Know What They Will Spend?,Yuxiang Lin; Zihan Wang; Mengyang Liu; Yuxuan Shan; Longju Bai; Junyao Zhang; Xing Jin; Boshan Chen; Jinyan Su; Xingyao Wang; Jiaxin Pei; Manling Li,,,rlxf2026.txt
+1,2026,paper,Critic-Guided Reinforcement Unlearning in Text-to-Image Diffusion,Mykola Vysotskyi; Zakhar Kohut; Mariia Shpir; Taras Rumezhak; Volodymyr Karpiv,,,rlxf2026.txt
+1,2026,paper,Counterfactual Transport Flows for Offline Conservative Trajectory Refinement,Lena Krieger; Xuan Zhao; Zhuo Cao; Qin Wang; Hanno Scharr; Ira Assent,,,rlxf2026.txt
+1,2026,paper,The Interplay of Harness Design and Post-Training in LLM Agents,Kyungmin Kim; Youngbin Choi; Seoyeon Lee; Suhyeon Jun; Dongwoo Kim; Sangdon Park,,,rlxf2026.txt
+1,2026,paper,Real-world Reinforcement Learning from Suboptimal Interventions,yinuo zhao; Huiqian Jin; Lechun Jiang; Xinyi Zhang; Kun Wu; Pei Ren; Zhiyuan Xu; Zhengping Che; Junjie Ji; Lei Sun; Dapeng Wu; Chi Harold Liu; Jian Tang,,,rlxf2026.txt
+1,2026,paper,"When The Verifier Is The Only Trustworthy Feedback Source: A Self-Teacher RLVR Pilot, A Confounded Logprob Extension, And Four Corrective Probes",Ethan Y Wang; Aayan Alwani,,,rlxf2026.txt
+1,2026,paper,Aligning Language Models from User Interactions,Thomas Kleine Buening; Jonas Hübotter; Barna Pasztor; Idan Shenfeld; Giorgia Ramponi; Andreas Krause,,,rlxf2026.txt
+1,2026,paper,Rank-Then-Act: Reward-Free Control from Frame-Order Progress,Yuriy Maksyuta; George Bredis; Ruslan Rakhimov; Daniil Gavrilov,,,rlxf2026.txt
+1,2026,paper,Making Execution Time a Trainable Reward for Code Generation,Pierre Chambon; Kunhao Zheng; Juliette Decugis; Benoît Sagot; Gabriel Synnaeve,,,rlxf2026.txt
+1,2026,paper,Unified Noise Steering for Efficient Human-Guided VLA Adaptation,Junjie Lu; Xinyao Qin; Yuhua Jiang; Tianxiang Zhang; Xiaoyu Chen; Kaixin Wang; Chuheng Zhang; Bin Liang; Jun Yang; Min Xu; Li Zhao,,,rlxf2026.txt
+1,2026,paper,ShopGym: An Integrated Framework for Realistic Simulation and Scalable Benchmarking of E-Commerce Web Agents,Yuanzheng Zhu; Mingyu Zhao; Chinmay Savadikar; Han Li; Shuang Xie; Alberto Castelo; Tianfu Wu; Lingyun Wang,,,rlxf2026.txt
+1,2026,paper,Mahalanobis-Guided Latent OOD Detection for Hybrid RL-ES Control in Time-Varying Systems,Shaifalee Saxena; Alexander Scheinker,,,rlxf2026.txt
+1,2026,paper,NoiseGate: Learning Per-Latent Timestep Schedules as Information Gating in World Action Models,Wen Huang; Haoran Sun; Yongjian Guo; Yunxuan Ma; Haoran Li; Jing Long; Zhouying Mo; Guan Zhong; Yucheng Guo; shuai di; Xiong J Wu,,,rlxf2026.txt
+1,2026,paper,A Predictive Law for On-Policy Self-Distillation From World Feedback,Tommy He; Jerome Sieber; Matteo Saponati,,,rlxf2026.txt
+1,2026,paper,On-Policy Self-Distillation via Prompt Optimization,Jongho Park; Donghyun Lee; Matei Zaharia; Jason Lee,,,rlxf2026.txt
+1,2026,paper,Learning to Ideate for Scientific Impact,Shubham Kale; Aniketh Garikaparthi; Manasi Patwardhan,,,rlxf2026.txt
+1,2026,paper,Multi-Agent Reinforcement Learning from Delayed Marketplace Feedback for Objective-Weight Adaptation in Three-Sided Dispatch,Haochen Wu; Yi Hou; Shiguang Xie,,,rlxf2026.txt
+1,2026,paper,Learning Stateful Predictive Knowledge From Experience,Yan Song; Xidong Feng; Bo Liu; Xinyu Cui; Zichen Liu; Haotian Fu; Mengyue Yang; Cheng Deng; Jian Zhao; Jun Wang,,,rlxf2026.txt
+1,2026,paper,Bayesian Preference Learning for Test-Time Steerable Reward Models,Jiwoo Hong; Shao Tang; Zhipeng Wang,,,rlxf2026.txt
+1,2026,paper,Preference Alignment Improves Information Conveyance in Language Models,Yuwei Cheng; Weiyi Tian; Haifeng Xu,,,rlxf2026.txt
+1,2026,paper,Multi-Rollout On-Policy Distillation via Peer Successes and Failures,Weichen Yu; Xiaomin Li; Yizhou Zhao; Xiaoze Liu; RUOWANG ZHANG; Haixin Wang; Yinyi Luo; Chen Wu; Gaurav Mittal; Matt Fredrikson; Yu Hu,,,rlxf2026.txt
+1,2026,paper,Feedback Attribution Determines Representation Geometry: Metrics for Evaluating World-Feedback Quality in Multi-Agent RL,Tasha Pais; Richard E.L. Higgins,,,rlxf2026.txt
+1,2026,paper,Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision,Yinghui He; Simran Kaur; Adithya Bhaskar; Yongjin Yang; Jiarui Liu; Narutatsu Ri; Liam Fowl; Abhishek Panigrahi; Danqi Chen; Sanjeev Arora,,,rlxf2026.txt
+1,2026,paper,A Few Teacher Steps Go a Long Way: Cost-Efficient On-Policy Data Augmentation for Agent Post-Training,Junze Ye; Jiayi Cheng; Lu Miao; Michal Mankowski; Jose Blanchet; Mohsen Bayati,,,rlxf2026.txt
+1,2026,paper,Learning Visually-Grounded Active View Selection for Embodied Question Answering,Juil Koo; Daehyeon Choi; Sangwoo Youn; Phillip Y Lee; Minhyuk Sung,,,rlxf2026.txt
+1,2026,paper,Encoder-Adapted Sim-to-Real Transfer of Simulation-Trained Diffusion Policies for Robot Manipulation,Chanhyuk Jung; Dasom Ahn; Sungkeun Yoo; Byoung Chul Ko,,,rlxf2026.txt
+1,2026,paper,Can We Really Learn One Representation to Optimize All Rewards?,Chongyi Zheng; Royina Karegoudra Jayanth; Benjamin Eysenbach,,,rlxf2026.txt
+1,2026,paper,EvalStop: Using World Feedback to Detect and Correct Reward Overoptimization in Multi-Tenant RLHF Platforms,Guilin Zhang; Summer Sun; SHAHRYAR SARKANI; John M Fossaceca,,,rlxf2026.txt
+1,2026,paper,Retroactive Advantage Correction: Closed-Form V-Trace Bias Correction for Delay-Aware RLHF,Arnav Raj,,,rlxf2026.txt
+1,2026,paper,SignalBench: Comparing Dense Feedback Methods for Long-Horizon Agents,Sergio Hernández-Gutiérrez; Matteo Merler; Ilze Amanda Auzina; Joschka Strüber; Ameya Pandurang Prabhu; Matthias Bethge,,,rlxf2026.txt
+1,2026,paper,MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training,Wenhan Ma; Jianyu Wei; Liang Zhao; Hailin Zhang; Bangjun Xiao; Lei Li; Qibin Yang; Bofei Gao; Yudong Wang; Rang Li; Jinhao Dong; Fuli Luo; Zhifang Sui,,,rlxf2026.txt
+1,2026,paper,Bridging Physical Reasoning and Task Generalization via Visual Action Outcome Reasoning Alignment,Han-Jun Ko; Jr-Jen Chen; Haobo Yuan; Hsin-Ying Lee; Tiancheng SHEN; Ming-Hsuan Yang; Yu-Chiang Wang,,,rlxf2026.txt
+1,2026,paper,Learning from World Feedback: Why Model Uncertainty Fails as a Risk Signal in Model-Based RL,Zhaohui Wang,,,rlxf2026.txt
+1,2026,paper,The Role of Feedback Alignment in Self-Distillation,Semih Kara; Oguzhan Ersoy,,,rlxf2026.txt
+1,2026,paper,AutoOR: Scalably Post-training LLMs to Autoformalize Operations Research Problems,Sumeet Motwani; Chuan Du; Aleksandar Petrov; Christopher E Davis; Phil Torr; Antonio R Papania-Davis; Weishi Yan,,,rlxf2026.txt
+1,2026,paper,EXPO-FT: Sample-Efficient Reinforcement Learning Finetuning for Vision-Language-Action Models,Perry Dong; Kuo-Han Hung; Tian Gao; Dorsa Sadigh; Chelsea Finn,,,rlxf2026.txt
+1,2026,paper,ToolSelf: Unifying Task Execution and Self-Reconfiguration via Tool-Driven Emergent Adaptation,Jingqi Zhou; Sheng Wang; Dezhao Deng; Junwen Lu; Junwei Su; Qintong Li; Jiahui Gao; Hao Wu; Jiyue Jiang; Lingpeng Kong; Dunhong Jin; Chuan Wu,,,rlxf2026.txt
+1,2026,paper,Transferability for General Reasoning: An Automated Curriculum for Multi-Domain LLM RL,Yongjin Yang; Jiarui Liu; Yinghui He; Lechen Zhang; Bernhard Schölkopf; Zhijing Jin,,,rlxf2026.txt
+1,2026,paper,World Feedback for Clinical Agents: Diagnosing RL in FHIR Environments,Ananya Mantravadi; Harshit Rajgarhia; Prasanna Desikan; Abhishek Mukherji,,,rlxf2026.txt
+1,2026,paper,When Does Non-Uniform Replay Matter in Reinforcement Learning?,Michal Korniak; Mikołaj Czarnecki; Yarden As; Piotr Milos; Pieter Abbeel; Michal Nauman,,,rlxf2026.txt
+1,2026,paper,Training AI Co-Scientists using Rubric Rewards,Shashwat Goel; Rishi Hazra; Dulhan Jayalath; Timon Willi; Parag Jain; Shen; Ilias Leontiadis; Francesco Barbieri; Yoram Bachrach; Jonas Geiping; Chenxi Whitehouse,,,rlxf2026.txt
+1,2026,paper,FlowLPS: Langevin-Proximal Sampling for Measurement-Feedback-Guided Generative Inference,Jonghyun Park; Jong Chul YE,,,rlxf2026.txt
+1,2026,paper,PRICE-RL: Selection–Transmission Decomposed Reinforcement Learning for Sequential Biological Design,Bryan Cheng; Austin Jin; Jasper Zhang,,,rlxf2026.txt
+1,2026,paper,Playing with Fire : What Transfers When RL Trains a Language Agent?,Kaousheik Jayakumar; Mahesh Ramesh; Hemanth Ram; Pavan Thodima; Ramani Duraiswami; Dinesh Manocha; Aniket Rege; Emmanouil-Vasileios Vlatakis-Gkaragkounis,,,rlxf2026.txt
+1,2026,paper,"Learning, Fast and Slow: Towards LLMs That Adapt Continually",Rishabh Tiwari; Kusha Sareen; Lakshya A Agrawal; Joseph E Gonzalez; Matei Zaharia; Kurt Keutzer; Inderjit Dhillon; Rishabh Agarwal; Fnu Devvrit,,,rlxf2026.txt
+1,2026,paper,PubSwap: Public-Data Off-Policy Coordination for Federated RLVR,Anupam Nayak; Baris Askin; Muhammed Ustaomeroglu; Carlee Joe-Wong; Gauri Joshi,,,rlxf2026.txt
+1,2026,paper,On Learning to Think with Action Process Reward Models,Michael Zhang; Madison Ho,,,rlxf2026.txt
+1,2026,paper,"Reward, or the Observation Stream? Auditing World Model Quality in RL on a Turbofan Substrate",Lucas Thil; Jesse Read; Rim Kaddah; Guillaume Doquet,,,rlxf2026.txt
+1,2026,paper,Calibrated Ensemble Disagreement Gates DFT Calls in Reinforcement Learning for Transition-State Discovery,Austin Jin; Bryan Cheng; Jasper Zhang,,,rlxf2026.txt
+1,2026,paper,VLFEEDBACK-EEG: Neural Signals as Implicit Feedback for Vision-Language Model Alignment,Angela Lopez Cardona; Sebastian Idesis; Mireia M Bruns; Matteo Mazzini; Joemon Jose; Sergi Abadal; Ioannis Arapakis,,,rlxf2026.txt
+1,2026,paper,Learn Where Outcomes Diverge: Efficient VLA RL via Probabilistic Chunk Masking,Vaidehi Bagaria; Nikshep Grampurohit; Pulkit Verma,,,rlxf2026.txt
+1,2026,paper,Incentivizing Exploration with Returning Agents: Bandits with Decentralized Feedback for Invasive Species Removal,Icey Siyi Ai; Lily Xu,,,rlxf2026.txt
+1,2026,session,Talks and panels,,,,rlxf2026.txt
+1,2026,invited,& Catherine (Cathy) Ji: The Geometry of Empowerment,Benjamin Eysenbach; Catherine Ji,Talks and panels,,rlxf2026.txt
+1,2026,invited,The RL Environment Land Grab: What's Worth Backing and What Won't Work,Brian Zhan,Talks and panels,,rlxf2026.txt
+1,2026,invited,Beyond Human Feedback: Synthetic,Jesse Zhang,Talks and panels,,rlxf2026.txt
+1,2026,invited,Beyond the Scalar Reward Bottleneck,Chelsea Finn,Talks and panels,,rlxf2026.txt
+1,2026,invited,Superhuman Scientific Discovery,Roberta Raileanu,Talks and panels,,rlxf2026.txt
+1,2026,talk,An Adoption-Aware Crop Recommender from Farmer World Feedback,Vairaaj Bindal,Talks and panels,,rlxf2026.txt
+1,2026,talk,Coverage Cliffs in Learning from Logged World Feedback,Pauline Bourigault,Talks and panels,,rlxf2026.txt
+1,2026,talk,MapShift: Controlled Post-Intervention Evaluation for Embodied World Models,Aarav Sinha,Talks and panels,,rlxf2026.txt
+1,2026,talk,The Feedback-Operator Theorem: Identifying Welfare Orders in Reinforcement Learning from World Feedback,Manoj Saravanan,Talks and panels,,rlxf2026.txt
+1,2026,panel,Panel discussion,Shao-Hua Sun; Xingyou Song; Roberta Raileanu; Jesse Zhang; Yilun Du; Brian Zhan,Talks and panels,,rlxf2026.txt
+1,2026,session,Organizers,,,,rlxf2026.txt
+1,2026,talk,Organizing committee,Shao-Hua Sun (organizer); Xingyou Song (organizer); Akari Asai (organizer); Yash Akhauri (organizer); Chenglei Si (organizer); Tengyu Ma (organizer); Theresa Eimer (organizer),Organizers,,rlxf2026.txt

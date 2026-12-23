@@ -1,0 +1,124 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Handling the long tail in medical imaging,Jim Winkens; Abhijit Guha Roy,,,imlh2021.txt
+1,2021,paper,MACDA: Counterfactual Explanation with Multi-Agent Reinforcement Learning for Drug Target Prediction,Tri Nguyen; Thomas Quinn; Thin Nguyen; Truyen Tran,,,imlh2021.txt
+1,2021,paper,Causal Graph Recovery for Sepsis-Associated Derangements via Interpretable Hawkes Networks,Song Wei; Yao Xie; Rishi Kamaleswaran,,,imlh2021.txt
+1,2021,paper,Learning Robust Hierarchical Patterns of Human Brain across Many fMRI Studies,Dushyant Sahoo; Christos Davatzikos,,,imlh2021.txt
+1,2021,paper,Quantifying Explainability in NLP and Analyzing Algorithms for Performance-Explainability Tradeoff,Mitchell Naylor; Christi French; Samantha Terker; Uday Kamath,,,imlh2021.txt
+1,2021,paper,Using Associative Classification and Odds Ratios for In-Hospital Mortality Risk Estimation,Oliver Haas; Andreas Maier; Eva Rothgang,,,imlh2021.txt
+1,2021,paper,TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation,Jie-Neng Chen; Yongyi Lu; Qihang Yu; Xiangde Luo; Ehsan Adeli; Yan Wang; Le Lu; Alan L Yuille; Yuyin Zhou,,,imlh2021.txt
+1,2021,paper,Tree-based local explanations of machine learning model predictions – AraucanaXAI,Enea Parimbelli; Giovanna Nicora; Szymon Wilk; Wojtek Michalowski; Riccardo Bellazzi,,,imlh2021.txt
+1,2021,paper,Counterfactual Explanations in Sequential Decision Making Under Uncertainty,Stratis Tsirtsis; Abir De; Manuel Gomez-Rodriguez,,,imlh2021.txt
+1,2021,paper,Reinforcement Learning for Workflow Recognition in Surgical Videos,Wang Wei; Jingze Zhang; Qi Dou,,,imlh2021.txt
+1,2021,paper,Enhancing interpretability and reducing uncertainties in deep learning of electrocardiograms using a sub-waveform representation,Hossein Honarvar; Chirag Agarwal; Sulaiman Somani; Girish Nadkarni; Marinka Zitnik; Fei Wang; Benjamin Glicksberg,,,imlh2021.txt
+1,2021,paper,Online structural kernel selection for mobile health,Eura Shin; Predag Klasnja; Susan Murphy; Finale Doshi-Velez,,,imlh2021.txt
+1,2021,paper,Hierarchical Analysis of Visual COVID-19 Features from Chest Radiographs,Shruthi Bannur; Ozan Oktay; Melanie Bernhardt; Anton Schwaighofer; Besmira Nushi; Aditya Nori; Javier Alvarez-Valle; Daniel Coelho de Castro,,,imlh2021.txt
+1,2021,paper,Towards Privacy-preserving Explanations in Medical Image Analysis,Helena Montenegro; Wilson Silva; Jaime S. Cardoso,,,imlh2021.txt
+1,2021,paper,iFedAvg – Interpretable Data-Interoperability for Federated Learning,David Roschewitz; Mary-Anne Hartley; Luca Corinzia; Martin Jaggi,,,imlh2021.txt
+1,2021,paper,Personalized and Reliable Decision Sets: Enhancing Interpretability in Clinical Decision Support Systems,Francisco Valente; Simão Paredes; Jorge Henriques,,,imlh2021.txt
+1,2021,paper,Solving inverse problems with deep neural networks driven by sparse signal decomposition in a physics-based dictionary,Gaëtan Rensonnet; Louise Adam; Benoît Macq,,,imlh2021.txt
+1,2021,paper,Optimizing Clinical Early Warning Models to Meet False Alarm Constraints,Preetish Rath; Michael Hughes,,,imlh2021.txt
+1,2021,paper,Identifying cell type-specific chemokine correlates with hierarchical signal extraction from single-cell transcriptomes,Sherry Chao; Michael Brenner,,,imlh2021.txt
+1,2021,paper,Uncertainty Quantification for Amniotic Fluid Segmentation and Volume Prediction,Daniel Csillag; Lucas Monteiro Paes; Thiago Ramos; João Vitor Romano; Roberto Oliveira; Paulo Orenstein,,,imlh2021.txt
+1,2021,paper,Evaluating subgroup disparity using epistemic for breast density assessment in mammography,charlie lu; Andreanne Lemay; Katharina Hoebel; Jayashree Kalpathy-Cramer,,,imlh2021.txt
+1,2021,paper,BrainNNExplainer: An Interpretable Graph Neural Network Framework for Brain Network based Disease Analysis,Hejie Cui; Wei Dai; Yanqiao Zhu; Xiaoxiao Li; Lifang He; Carl Yang,,,imlh2021.txt
+1,2021,paper,Effective and Interpretable fMRI Analysis with Functional Brain Network Generation,Xuan Kan; Hejie Cui; Ying Guo; Carl Yang,,,imlh2021.txt
+1,2021,paper,Using a Cross-Task Grid of Linear Probes to Interpret CNN Model Predictions On Retinal Images,Katy Blumer; Subhashini Venugopalan; Michael Brenner; Jon Kleinberg,,,imlh2021.txt
+1,2021,paper,Learning sparse symbolic policies for sepsis treatment,Jacob Pettit; Brenden Petersen; Leno da Silva; Gary An; Daniel Faissol,,,imlh2021.txt
+1,2021,paper,Novel disease detection using ensembles with regularized disagreement,Alexandru Tifrea; Eric Stavarache; Fanny Yang,,,imlh2021.txt
+1,2021,paper,A reject option for automated sleep stage scoring,Dries Van der Plas; Wannes Meert; Jesse Davis,,,imlh2021.txt
+1,2021,paper,Assessing Bias in Medical AI,Melanie Ganz; Sune Hannibal Holm; Aasa Feragen,,,imlh2021.txt
+1,2021,paper,Enabling risk-aware Reinforcement Learning for medical interventions through uncertainty decomposition,Paul Festor; Giulia Luise; Matthieu Komorowski; Aldo Faisal,,,imlh2021.txt
+1,2021,paper,Do You See What I See? A Comparison of Radiologist Eye Gaze to Computer Vision Saliency Maps for Chest X-ray Classification,Jesse Kim; Helen Zhou; Zachary Lipton,,,imlh2021.txt
+1,2021,paper,An Interpretable Algorithm for Uveal Melanoma Subtyping from Whole Slide Cytology Images,Haomin Chen; Alvin Liu; Catalina Gomez; Zelia Correa; Mathias Unberath,,,imlh2021.txt
+1,2021,paper,One Map Does Not Fit All: Evaluating Saliency Map Explanation on Multi-Modal Medical Images,Weina Jin; Xiaoxiao Li; Ghassan Hamarneh,,,imlh2021.txt
+1,2021,paper,Reliable Post hoc Explanations: Modeling Uncertainty in Explainability,Dylan Slack; Sophie Hilgard; Sameer Singh; Himabindu Lakkaraju,,,imlh2021.txt
+1,2021,paper,Gifsplanation via Latent Shift: A Simple Autoencoder Approach to Counterfactual Generation for Chest X-rays,Joseph Paul Cohen; Rupert Brooks; Evan Zucker; Anuj Pareek; Lungren Matthew; Akshay Chaudhari,,,imlh2021.txt
+1,2021,paper,Variable selection via the sum of single effect neural networks with credible sets,Wei Cheng; Sohini Ramachandran; Lorin Crawford,,,imlh2021.txt
+1,2021,paper,Fast Hierarchical Games for Image Explanations,Jacopo Teneggi; Alexandre Luster; Jeremias Sulam,,,imlh2021.txt
+1,2021,paper,Interpretable learning-to-defer for sequential decision-making,Shalmali Joshi; Sonali Parbhoo; Finale Doshi-Velez,,,imlh2021.txt
+1,2021,paper,Interactive Visual Explanations for Deep Drug Repurposing,Qianwen Wang; Payal Chandak; Marinka Zitnik,,,imlh2021.txt
+1,2021,session,Talks and panels,,,,imlh2021.txt
+1,2021,talk,Quantitative epistemology: conceiving a new human-machine partnership,Mihaela van der Schaar,Talks and panels,,imlh2021.txt
+1,2021,talk,Integrating Convolutional Neural Networks and Probabilistic Graphical Models for Epileptic Seizure Detection and Localization,Archana Venkataraman,Talks and panels,,imlh2021.txt
+1,2021,talk,"In Search of Effective and Reproducible Clinical Imaging Biomarkers for Pancreatic Oncology Applications of Screening, Diagnosis and Prognosis",Le Lu,Talks and panels,,imlh2021.txt
+1,2021,talk,Towards Robust and Reliable Model Explanations for Healthcare,Himabindu Lakkaraju,Talks and panels,,imlh2021.txt
+1,2021,talk,Automating deep learning to interpret human genomic variations,Olga Troyanskaya,Talks and panels,,imlh2021.txt
+1,2021,talk,"Practical Considerations of Model Interpretability in Clinical Medicine: Stability, Causality and Actionability",Fei Wang,Talks and panels,,imlh2021.txt
+1,2021,talk,Toward Interpretable Health Care,Alan L Yuille,Talks and panels,,imlh2021.txt
+1,2021,talk,Explainable AI for healthcare,Su-In Lee,Talks and panels,,imlh2021.txt
+1,2021,talk,Transfer Learning with Real-World Nonverbal Vocalizations from Minimally Speaking Individuals,Jaya Narain,Talks and panels,,imlh2021.txt
+1,2021,talk,Prediction of intracranial hypertension in patients with severe traumatic brain injury,Ruud van Kaam,Talks and panels,,imlh2021.txt
+1,2021,session,Organizers,,,,imlh2021.txt
+1,2021,talk,Organizing committee,Yuyin Zhou (organizer); Xiaoxiao Li (organizer); Vicky Yao (organizer); Pengtao Xie (organizer); DOU QI (organizer); Nicha Dvornek (organizer); Julia Schnabel (organizer); Judy Wawira (organizer); Yifan Peng (organizer); Ronald Summers (organizer); Alan Karthikesalingam (organizer); Lei Xing (organizer); Eric Xing (organizer),Organizers,,imlh2021.txt
+2,2022,session,Talks and panels,,,,imlh2022.txt
+2,2022,invited,Talk,Cynthia Rudin,Talks and panels,,imlh2022.txt
+2,2022,invited,Talk,James Zou,Talks and panels,,imlh2022.txt
+2,2022,invited,. Talk Title: Friends Don’t Let Friends Deploy Black-Box Models: The Importance of Intelligibility in Machine Learning for Healthcare,Rich Caruana,Talks and panels,,imlh2022.txt
+2,2022,invited,Talk,Been Kim,Talks and panels,,imlh2022.txt
+2,2022,invited,"M.D. and Noam Barda, M.D. Title: Model explainability - the perspective of implementing prediction models for patient care in a large healthcare organization)",Noa Dagan,Talks and panels,,imlh2022.txt
+2,2022,invited,Atlas Wang. Title: “Free Knowledge” in Chest X-rays: Contrastive Learning of Images and Their Radiomics,Zhangyang “Atlas” Wang,Talks and panels,,imlh2022.txt
+2,2022,session,Organizers,,,,imlh2022.txt
+2,2022,talk,Organizing committee,Ramin Zabih (organizer); S. Kevin Zhou (organizer); Weina Jin (organizer); Yuyin Zhou (organizer); Ipek Oguz (organizer); Xiaoxiao Li (organizer); Yifan Peng (organizer); Zongwei Zhou (organizer); Yucheng Tang (organizer),Organizers,,imlh2022.txt
+3,2023,paper,Counterfactual Optimization of Treatment Policies Based on Temporal Point Process,Zilin JING; Chao Yang; Shuang Li,,,imlh2023.txt
+3,2023,paper,(Un)reasonable Allure of Ante-hoc Interpretability for High-stakes Domains: Transparency Is Necessary but Insufficient for Explainability,Kacper Sokol; Julia Vogt,,,imlh2023.txt
+3,2023,paper,Feature Importance Measurement based on Decision Tree Sampling,CHAO HUANG; Diptesh Das; Koji Tsuda,,,imlh2023.txt
+3,2023,paper,Identifying Inequity in Treatment Allocation,Yewon Byun; Dylan Sam; Zachary Lipton; Bryan Wilder,,,imlh2023.txt
+3,2023,paper,DBGDGM: A Dynamic Brain Graph Deep Generative Model,Simeon Spasov; Alexander Campbell; Nicola Toschi; Pietro Lió,,,imlh2023.txt
+3,2023,paper,DynDepNet: Learning Time-Varying Dependency Structures from fMRI Data via Dynamic Graph Structure Learning,Alexander Campbell; Antonio Zippo; Luca Passamonti; Nicola Toschi; Pietro Lió,,,imlh2023.txt
+3,2023,paper,"A Survey on Knowledge Graphs for Healthcare: Resources, Application Progress, and Promise",Hejie Cui; Jiaying Lu; Shiyu Wang; Ran Xu; Wenjing Ma; Shaojun Yu; Yue Yu; Xuan Kan; Tianfan Fu; Chen Ling; Joyce Ho; Fei Wang; Carl Yang,,,imlh2023.txt
+3,2023,paper,A ChatGPT Aided Explainable Framework for Zero-Shot Medical Image Diagnosis,Jiaxiang Liu; Tianxiang Hu; Yan Zhang; Xiaotang Gai; YANG FENG; Zuozhu Liu,,,imlh2023.txt
+3,2023,paper,A Pipeline for Interpretable Clinical Subtyping with Deep Metric Learning,Haoran Zhang; Qixuan Jin; Thomas Hartvigsen; Miriam Udler; Marzyeh Ghassemi,,,imlh2023.txt
+3,2023,paper,Signature Activation: A Sparse Signal View for Holistic Saliency,Jose Tello Ayala; Akl Fahed; Weiwei Pan; Eugene Pomerantsev; Patrick Ellinor; Anthony Philippakis; Finale Doshi-Velez,,,imlh2023.txt
+3,2023,paper,Explanation-guided dynamic feature selection for medical risk prediction,Nicasia Beebe-Wang; Wei Qiu; Su-In Lee,,,imlh2023.txt
+3,2023,paper,Rethinking Medical Report Generation: Disease Revealing Enhancement with Knowledge Graph,Yixin Wang; Zihao Lin; Haoyu Dong,,,imlh2023.txt
+3,2023,paper,ADMIRE++: Explainable Anomaly Detection in the Human Brain via Inductive Learning on Temporal Multiplex Networks,Ali Behrouz; Margo Seltzer,,,imlh2023.txt
+3,2023,paper,Reframing the Brain Age Prediction Problem to a More Interpretable and Quantitative Approach,Neha Gianchandani; Mahsa Dibaji; Mariana Bento; Ethan MacDonald; Roberto Souza,,,imlh2023.txt
+3,2023,paper,A Unifying Framework to the Analysis of Interaction Methods using Synergy Functions,Daniel Lundstrom; Ali Ghafelebashi; Meisam Razaviyayn,,,imlh2023.txt
+3,2023,paper,An interpretable data augmentation framework for improving generative modeling of synthetic clinical trial data,Afrah Shafquat; Mandis Beigi; Chufan Gao; Jason Mezey; Jimeng Sun; Jacob Aptekar,,,imlh2023.txt
+3,2023,paper,Automated Detection of Interpretable Causal Inference Opportunities: Regression Discontinuity Subgroup Discovery,Tong Liu; Patrick Lawlor; Lyle Ungar; Konrad Kording; Rahul Ladhania,,,imlh2023.txt
+3,2023,paper,Prospectors: Leveraging Short Contexts to Mine Salient Objects in High-dimensional Imagery,Gautam Machiraju; Arjun Desai; James Zou; Christopher Re; Parag Mallick,,,imlh2023.txt
+3,2023,paper,Bridging the Gap: From Post Hoc Explanations to Inherently Interpretable Models for Medical Imaging,Shantanu Ghosh; Ke Yu; Forough Arabshahi; Kayhan Batmanghelich,,,imlh2023.txt
+3,2023,paper,Designing optimal tests for slow converging Markov chains,Pratik Worah; Clifford Stein,,,imlh2023.txt
+3,2023,paper,Interpretable Ensemble-based Deep Learning Approach for Automated Detection of Macular Telangiectasia Type 2 by Optical Coherence Tomography,Shahrzad Gholami; Lea Scheppke; Rahul Dodhia; Juan Lavista Ferres; Aaron Lee,,,imlh2023.txt
+3,2023,paper,Semi-supervised Ordinal Regression via Cumulative Link Models for Predicting In-Hospital Length-of-Stay,Alexander Lobo; Preetish Rath; Michael Hughes,,,imlh2023.txt
+3,2023,paper,Learning where to intervene with a differentiable top-k operator: Towards data-driven strategies to prevent fatal opioid overdoses,Kyle Heuton; Shikhar Shrestha; Thomas J Stopka; Michael Hughes,,,imlh2023.txt
+3,2023,paper,Verifiable Feature Attributions: A Bridge between Post Hoc Explainability and Inherent Interpretability,Usha Bhalla; Suraj Srinivas; Himabindu Lakkaraju,,,imlh2023.txt
+3,2023,paper,"Mask, Stitch, and Re-Sample: Enhancing Robustness and Generalizability in Anomaly Detection through Automatic Diffusion Models",Cosmin Bercea; Michael Neumayr; Daniel Rueckert; Julia Schnabel,,,imlh2023.txt
+3,2023,paper,Adverse event prediction using a task-specific generative model,Otto Lönnroth; Siddharth Ramchandran; Pekka Tiikkainen; Mine Öğretir; Jussi Leinonen; Harri Lähdesmäki,,,imlh2023.txt
+3,2023,paper,Interpreting Differentiable Latent States for Healthcare Time-series Data,Yu Chen; Nivedita Bijlani; Samaneh Kouchaki; Payam Barnaghi,,,imlh2023.txt
+3,2023,paper,Self-verification improves few-shot clinical information extraction,Zelalem Gero; Chandan Singh; Hao Cheng; Tristan Naumann; Michel Galley; Jianfeng Gao; Hoifung Poon,,,imlh2023.txt
+3,2023,paper,Interpreting deep embeddings for disease progression clustering,Anna Munoz-Farre; Antonios Poulakakis-Daktylidis; Dilini Kothalawala; Andrea Rodriguez-Martinez,,,imlh2023.txt
+3,2023,paper,Explainable Deep Learning for Disease Activity Prediction in Chronic Inflammatory Joint Diseases,Cécile Trottet; Ahmed Allam; Raphael Micheroli; Aron Horvath; Michael Krauthammer; Caroline Ospelt,,,imlh2023.txt
+3,2023,paper,Data-Centric Diet: Effective Multi-center Dataset Pruning for Medical Image Segmentation,YongKang He; Mingjin Chen; Yongyi Lu; Zhijing Yang,,,imlh2023.txt
+3,2023,paper,Risk-adjusted Training and Evaluation for Medical Object Detection in Breast Cancer MRI,Dimitrios Bounias; Michael Baumgartner; Peter Neher; Balint Kovacs; Ralf Floca; Paul F. Jaeger; Lorenz Kapsner; Jessica Eberle; Dominique Hadler; Frederik Laun; Sabine Ohlmeyer; Klaus Maier-Hein; Sebastian Bickelhaupt,,,imlh2023.txt
+3,2023,paper,Curve your Enthusiasm: Concurvity Regularization in Differentiable Generalized Additive Models,Julien Siems; Konstantin Ditschuneit; Winfried Ripken; Alma Lindborg; Maximilian Schambach; Johannes Otterbach; Martin Genzel,,,imlh2023.txt
+3,2023,paper,Learning replacement variables in interpretable rule-based models,Lena Stempfle; Fredrik Johansson,,,imlh2023.txt
+3,2023,paper,Interpretable Alzheimer’s Disease Classification Via a Contrastive Diffusion Autoencoder,Ayodeji Ijishakin; Ahmed Abdulaal; Adamos Hadjivasiliou; Sophie Martin; James Cole,,,imlh2023.txt
+3,2023,paper,SepVAE: a contrastive VAE to separate pathological patterns from healthy ones,Robin Louiset; Edouard Duchesnay; Antoine Grigis; Benoit Dufumier; Pietro Gori,,,imlh2023.txt
+3,2023,paper,Better Calibration Error Estimation for Reliable Uncertainty Quantification,Shuman Peng; Parsa Alamzadeh; Martin Ester,,,imlh2023.txt
+3,2023,paper,Generating Global Factual and Counterfactual Explainer for Molecule under Domain Constraints,Danqing Wang; Antonis Antoniades; Ambuj Singh; Lei Li,,,imlh2023.txt
+3,2023,paper,TabCBM: Concept-based Interpretable Neural Networks for Tabular Data,Mateo Espinosa Zarlenga; Zohreh Shams; Michael Nelson; Been Kim; Mateja Jamnik,,,imlh2023.txt
+3,2023,paper,Continuous Time Evidential Distributions for Irregular Time Series,Taylor Killian; Haoran Zhang; Thomas Hartvigsen; Ava Amini,,,imlh2023.txt
+3,2023,paper,Consistent Explanations in the Face of Model Indeterminacy,Dan Ley; Leonard Tang; Matthew Nazari; Hongjin Lin; Suraj Srinivas; Himabindu Lakkaraju,,,imlh2023.txt
+3,2023,paper,Eye-tracking of clinician behaviour with explainable AI decision support: a high-fidelity simulation study,Myura Nagendran; Paul Festor; Matthieu Komorowski; Anthony Gordon; Aldo Faisal,,,imlh2023.txt
+3,2023,paper,Echocardiographic Clustering by Machine Learning in Children with Early Surgically Corrected Congenital Heart Disease,Wei-Hsuan Chien; Cristian Rodriguez Rivero; Stijn Haas; Mitchel Molenaar,,,imlh2023.txt
+3,2023,paper,Auditing for Human Expertise,Rohan Alur; Loren Laine; Darrick Li; Manish Raghavan; Devavrat Shah; Dennis Shung,,,imlh2023.txt
+3,2023,paper,Generating Explanations to understand Fatigue in Runners Using Time Series Data from Wearable Sensors,Bahavathy Kathirgamanathan; Padraig Cunningham,,,imlh2023.txt
+3,2023,paper,ProtoGate: Prototype-based Neural Networks with Local Feature Selection for Tabular Biomedical Data,Xiangjian Jiang; Andrei Margeloiu; Nikola Simidjievski; Mateja Jamnik,,,imlh2023.txt
+3,2023,paper,Understanding the Size of the Feature Importance Disagreement Problem in Real-World Data,Aniek Markus; Egill Fridgeirsson; Jan Kors; Katia Verhamme; Jenna Reps; Peter Rijnbeek,,,imlh2023.txt
+3,2023,paper,Is Task-Agnostic Explainable AI a Myth?,Alicja Chaszczewicz,,,imlh2023.txt
+3,2023,paper,Robust Ranking Explanations,Chao Chen; Chenghua Guo; Guixiang Ma; Ming Zeng; Xi Zhang; Sihong Xie,,,imlh2023.txt
+3,2023,paper,Participatory Personalization in Classification,Hailey Joren; Chirag Nagpal; Katherine Heller; Berk Ustun,,,imlh2023.txt
+3,2023,paper,GraphChef: Learning the Recipe of Your Dataset,Peter Müller; Lukas Faber; Karolis Martinkus; Roger Wattenhofer,,,imlh2023.txt
+3,2023,paper,Longitudinal Variational Autoencoder for Compositional Data Analysis,Mine Öğretir; Harri Lähdesmäki; Jamie Norton,,,imlh2023.txt
+3,2023,paper,Deep Learning Approach for Cardiac Electrophysiology Model Correction,Victoriya Kashtanova; Mihaela Pop; patrick gallinari; Maxime Sermesant,,,imlh2023.txt
+3,2023,paper,Efficient Estimation of Local Robustness of Machine Learning Models,Tessa Han; Suraj Srinivas; Himabindu Lakkaraju,,,imlh2023.txt
+3,2023,paper,What Works in Chest X-Ray Classification? A Case Study of Design Choices,Evan Vogelbaum; Logan Engstrom; Aleksander Madry,,,imlh2023.txt
+3,2023,paper,Towards Interpretable Classification of Leukocytes based on Deep Learning,Stefan Röhrl; Johannes Groll; Manuel Lengl; Simon Schumann; Christian Klenk; Dominik Heim; Martin Knopp; Oliver Hayden; Klaus Diepold,,,imlh2023.txt
+3,2023,paper,Why Deep Models Often Cannot Beat Non-deep Counterparts on Molecular Property Prediction?,Jun Xia; Lecheng Zhang; Xiao Zhu; Stan Z Li,,,imlh2023.txt
+3,2023,paper,Transfer Causal Learning: Causal Effect Estimation with Knowledge Transfer,Song Wei; Ronald Moore; Hanyu Zhang; Yao Xie; Rishikesan Kamaleswaran,,,imlh2023.txt
+3,2023,paper,Discovering Mental Health Research Topics with Topic Modeling,Xin Gao; Cem Sazara,,,imlh2023.txt
+3,2023,paper,Generalizing Neural Additive Models via Statistical Multimodal Analysis,Young Kyung Kim; Juan Di Martino; Guillermo Sapiro,,,imlh2023.txt
+3,2023,paper,Unsupervised Discovery of Steerable Factors in Graphsc,Shengchao Liu; Chengpeng Wang; Weili Nie; Hanchen Wang; Jiarui Lu; Bolei Zhou; Jian Tang,,,imlh2023.txt
+3,2023,session,Organizers,,,,imlh2023.txt
+3,2023,talk,Organizing committee,Weina Jin (organizer); Ramin Zabih (organizer); S. Kevin Zhou (organizer); Yuyin Zhou (organizer); Xiaoxiao Li (organizer); Yifan Peng (organizer); Zongwei Zhou (organizer); Yucheng Tang (organizer); Yuzhe Yang (organizer); Agni Kumar (organizer),Organizers,,imlh2023.txt

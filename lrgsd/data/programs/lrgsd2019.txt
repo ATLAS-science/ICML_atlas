@@ -1,0 +1,14 @@
+# LRGSD 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3519 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+PAN: Path Integral Based Convolution for Deep Graph Neural Networks | Zheng Ma {Zheng Ma Dblpbhxcghc}; Ming Li {Ming Li Dblpbibxcicbygf}; Yu Guang Wang {Yu Guang Wang Dblpadxbaacdyb}
+On Graph Classification Networks, Datasets and Baselines | Enxhell Luzhnica {Enxhell Luzhnica Dblpbgixejji}; Ben Day {Ben Day Dblpccixicfd}; Pietro Liò {Pietro Liò Dblplxpietrolio}
+Evolutionary Representation Learning for Dynamic Graphs | Aynaz Taheri {Aynaz Taheri Dblpcgxbagag}; Tanya Berger-Wolf
+@session Talks and panels |
+@invited Talk | Yaron Lipman {Yaron Lipman Dblpdaxfabf}
+@invited Talk | Alex Polozov {Alex Polozov Dblpbfbxddbi}
+@invited Talk | Sanja Fidler {Sanja Fidler Dblpaixggah}
+@invited Talk | Caroline Uhler {Caroline Uhler Dblpggxbaibd}
+@invited Talk | Alexander Schwing {Alexander Schwing Dblpedaxihhf}
+@session Organizers |
+@talk Organizing committee | Ethan Fetaya {Ethan Fetaya Dblpabxbaaeg} [organizer]; Zhiting Hu {Zhiting Hu Dblpbdexeadb} [organizer]; Thomas Kipf {Thomas Kipf Dblpbigxicag} [organizer]; Yujia Li {Yujia Li Dblpghxdagjyb} [organizer]; Xiaodan Liang {Xiaodan Liang Dblpbdgxajaa} [organizer]; Renjie Liao {Renjie Liao Dblpaixibiayb} [organizer]; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun} [organizer]; Hao Wang {Hao Wang Dblpwxhaowangybe} [organizer]; Max Welling {Max Welling Dblpbgxccig} [organizer]; Eric Xing {Eric Xing Dblpdgxdiff} [organizer]; Richard Zemel {Richard Zemel Dblpbgxgdgg} [organizer]

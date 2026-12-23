@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:barbara-rychalska-dblpbigxhcfh, dblp: "186/7257"}
+  - {id: name:beici-liang-dblpcaixcedh, dblp: "208/2437"}
+  - {id: name:delia-fano-yela-dblpbigxhjca, dblp: "186/7920"}
+  - {id: name:ed-chi-dblpbdxdba, dblp: "13/310"}
+  - {id: name:elena-georgieva-dblpdedxifcj, dblp: "343/8529"}
+  - {id: name:erik-schmidt-dblpcccxcibg, dblp: "222/2816"}
+  - {id: name:eva-zangerle-dblpdbxibjj, dblp: "31/8199"}
+  - {id: name:fabien-gouyon-dblpfbxcaig, dblp: "51/2086"}
+  - {id: name:gerhard-widmer-dblpwxgerhardwidmer, dblp: "w/GerhardWidmer"}
+  - {id: name:gert-lanckriet-dblpccxcdgi, dblp: "22/2368"}
+  - {id: name:hossein-taghavi-dblpchdxabde, dblp: "273/0134"}
+  - {id: name:jongpil-lee-dblpjfxecbf, dblp: "95/4215"}
+  - {id: name:juhan-nam-dblpbgxidai, dblp: "16/8308"}
+  - {id: name:jure-leskovec-dblplxjureleskovec, dblp: "l/JureLeskovec"}
+  - {id: name:matthias-mauch-dblpfbxhgef, dblp: "51/7645"}
+  - {id: name:minz-won-dblpcaixedde, dblp: "208/4334"}
+  - {id: name:nagendra-kamath-dblpcefxjcec, dblp: "245/9242"}
+  - {id: name:oriol-nieto-dblpbcaxdied, dblp: "120/3843"}
+  - {id: name:sanghyuk-chun-dblpcbdxbajf, dblp: "213/1095"}
+  - {id: name:seungheon-doh-dblpchbxhibf, dblp: "271/7815"}
+  - {id: name:shervin-ardeshir-dblpbfaxecdi, dblp: "150/4238"}
+  - {id: name:shiva-ebrahimi-dblpdgjxigej, dblp: "369/8649"}
+  - {id: name:shreyan-chowdhury-dblpcbcxgehi, dblp: "212/6478"}
+  - {id: name:tae-hong-park-dblpigxjaae, dblp: "86/9004"}
+  - {id: name:verena-haunschmid-dblpbijxiaai, dblp: "189/8008"}
+  - {id: name:xavier-serra-dblpabxcgia, dblp: "01/2680"}
+  - {id: name:yves-raimond-dblpidxffda, dblp: "83/5530"}

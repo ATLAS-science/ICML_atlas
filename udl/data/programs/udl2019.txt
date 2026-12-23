@@ -1,0 +1,15 @@
+# UDL 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3514 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Detecting Adversarial Examples and Other Misclassifications in Neural Networks by Introspection | Jonathan Aigrain {Jonathan Aigrain Dblpbfaxfjee}; Marcin Detyniecki {Marcin Detyniecki Dblpaaxfefb}
+Why ReLU networks yield high-confidence predictions far away from the training data and how to mitigate the problem | Matthias Hein {Matthias Hein Dblpjhxbcbdyb}; Maksym Andriushchenko {Maksym Andriushchenko Dblpcaaxiigf}; Julian Bitterwolf {Julian Bitterwolf Dblpcdcxbiih}
+Subspace Inference for Bayesian Deep Learning | Pavel Izmailov {Pavel Izmailov Dblpbjaxhcbi}; Wesley J. Maddox {Wesley J. Maddox Dblpcdgxeghf}; Polina Kirichenko {Polina Kirichenko Dblpcdjxigjj}; Timur Garipov {Timur Garipov Dblpbjaxhaef}; Dmitry P. Vetrov {Dmitry P. Vetrov Dblpijxddei}; Andrew Gordon Wilson {Andrew Gordon Wilson Dblpgfxbaefd}
+Quality of Uncertainty Quantification for Bayesian Neural Network Inference | Jiayu Yao {Jiayu Yao Dblpeaxhhae}; Weiwei Pan {Weiwei Pan Dblpgaxjgbb}; Soumya Ghosh {Soumya Ghosh Dblpfixfbdi}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+'In-Between' Uncertainty in Bayesian Neural Networks | Andrew Y. K. Foong {Andrew Y. K. Foong Dblpcedxhabe}; Yingzhen Li {Yingzhen Li Dblpbbhxjcda}; José Miguel Hernández-Lobato {José Miguel Hernández-Lobato Dblpeaxgafi}; Richard E. Turner {Richard E. Turner Dblpeaxfdfc}
+@session Talks and panels |
+@invited A Nonparametric Bayesian Approach to Deep Learning (without GPs) | Max Welling {Max Welling Dblpbgxccig}
+@invited Safety Challenges with Black-Box Predictors and Novel Learning Approaches for Failure Proofing | Suchi Saria {Suchi Saria Dblphcxcedd}
+@invited Adversarial Machine Learning: Challenges, Lessons, and Future Directions | Dawn Song {Dawn Song Dblpsxdxsong}
+@panel Panel discussion | Tom Dietterich {Thomas Dietterich Dblpdxtgdietterich}
+@session Organizers |
+@talk Organizing committee | Sharon Yixuan Li {Sharon Yixuan Li Dblpbeexgaihyb} [organizer]; Dan Hendrycks {Dan Hendrycks Dblpbicxcfae} [organizer]; Thomas Dietterich {Thomas Dietterich Dblpdxtgdietterich} [organizer]; Balaji Lakshminarayanan {Balaji Lakshminarayanan Dblphbxidce} [organizer]; Justin Gilmer {Justin Gilmer Dblpbdbxgfef} [organizer]

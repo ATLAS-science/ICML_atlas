@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Continual Adaptation for Efficient Machine Communication,Robert X. D. Hawkins; Minae Kwon; Dorsa Sadigh; Noah D. Goodman,,,amtl2019.txt
+1,2019,session,Talks and panels,,,,amtl2019.txt
+1,2019,invited,Building and Structuring Training Sets for Multi-Task Learning,Alex Ratner,Talks and panels,,amtl2019.txt
+1,2019,invited,Meta-Learning: Challenges and Frontiers,Chelsea Finn,Talks and panels,,amtl2019.txt
+1,2019,invited,ARUBA: Efficient and Adaptive Meta-Learning with Provable Guarantees,Ameet Talwalkar,Talks and panels,,amtl2019.txt
+1,2019,invited,Efficient Lifelong Learning Algorithms: Regret Bounds and Statistical Guarantees,Massimiliano Pontil,Talks and panels,,amtl2019.txt
+1,2019,invited,Multi-Task Learning in the Wilderness,Andrej Karpathy,Talks and panels,,amtl2019.txt
+1,2019,invited,Recent Trends in Personalization: A Netflix Perspective,Justin Basilico,Talks and panels,,amtl2019.txt
+1,2019,invited,Toward Robust AI Systems for Understanding and Reasoning Over Multimodal Data,Hannaneh Hajishirzi,Talks and panels,,amtl2019.txt
+1,2019,talk,Tricks of the Trade 1,Rich Caruana,Talks and panels,,amtl2019.txt
+1,2019,talk,Tricks of Trade 2,Rich Caruana,Talks and panels,,amtl2019.txt
+1,2019,session,Organizers,,,,amtl2019.txt
+1,2019,talk,Organizing committee,Maruan Al-Shedivat (organizer); Anthony Platanios (organizer); Otilia Stretcu (organizer); Jacob Andreas (organizer); Ameet Talwalkar (organizer); Rich Caruana (organizer); Tom Mitchell (organizer); Eric Xing (organizer),Organizers,,amtl2019.txt

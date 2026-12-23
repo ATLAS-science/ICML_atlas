@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Unsupervised Object Keypoint Learning using Local Spatial Predictability,Anand Gopalakrishnan; Sjoerd van Steenkiste; Jürgen Schmidhuber,,,ool2020.txt
+1,2020,paper,Counterfactual Data Augmentation using Locally Factored Dynamics,Silviu Pitis; Elliot Creager; Animesh Garg,,,ool2020.txt
+1,2020,paper,Amodal 3D Reconstruction for Robotic Manipulation via Stability and Connectivity,William Agnew; Christopher Xie; Aaron Walsman; Octavian Murad; Yubo Wang; Pedro Domingos; Siddhartha S. Srinivasa,,,ool2020.txt
+1,2020,session,Talks and panels,,,,ool2020.txt
+1,2020,talk,What are Objects,Klaus Greff,Talks and panels,,ool2020.txt
+1,2020,talk,Attentive Grouping and Graph Neural Networks for Object-Centric Learning,Thomas Kipf,Talks and panels,,ool2020.txt
+1,2020,talk,Learning Affordances in Object-Centric Generative Models,Yizhe Wu,Talks and panels,,ool2020.txt
+1,2020,talk,Learning Object-Centric Representations for High-Level Planning in Minecraft,Steven James,Talks and panels,,ool2020.txt
+1,2020,talk,Capsule Networks: A Generative Probabilistic Perspective,Lewis Smith,Talks and panels,,ool2020.txt
+1,2020,talk,Generative Adversarial Set Transformers,Karl Stelzner,Talks and panels,,ool2020.txt
+1,2020,talk,Object-level video understanding,Fabien Baradel,Talks and panels,,ool2020.txt
+1,2020,talk,"The treachery of images"": How the realness of objects affects brain activation and behavior",Jody Culham,Talks and panels,,ool2020.txt
+1,2020,talk,Object-Oriented Drawings,Moira R Dillon,Talks and panels,,ool2020.txt
+1,2020,talk,Learning from an infant's point of view,Linda Smith,Talks and panels,,ool2020.txt
+1,2020,talk,Implicit Neural Scene Representations,Vincent Sitzmann,Talks and panels,,ool2020.txt
+1,2020,talk,Energy-Based Models for Object-Oriented Learning,Igor Mordatch,Talks and panels,,ool2020.txt
+1,2020,talk,Learning 3D Object-Oriented World Models from Unlabeled Videos,Eric Crawford,Talks and panels,,ool2020.txt
+1,2020,talk,Rapid policy updating in human physical construction,William P McCarthy,Talks and panels,,ool2020.txt
+1,2020,talk,Hierarchical Decomposition and Generation of Scenes with Compositional Objects,Fei Deng,Talks and panels,,ool2020.txt
+1,2020,talk,Conditional Set Generation with Transformers,Adam Kosiorek,Talks and panels,,ool2020.txt
+1,2020,panel,Panel discussion,Jessica Hamrick,Talks and panels,,ool2020.txt
+1,2020,session,Organizers,,,,ool2020.txt
+1,2020,talk,Organizing committee,Sungjin Ahn (organizer); Adam Kosiorek (organizer); Jessica Hamrick (organizer); Sjoerd van Steenkiste (organizer); Yoshua Bengio (organizer),Organizers,,ool2020.txt

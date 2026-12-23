@@ -1,0 +1,102 @@
+# Hypothesis Testing 2026, held with ICML 2026
+# source: https://icml.cc/virtual/2026/workshop/54092 (read 2026-12-23)
+Valid Inference with Synthetic Data via Task Exchangeability | Lezhi Tan {Lezhi Tan Dblpdegxehea}; Tijana Zrnic {Tijana Zrnic Dblpbiixeedh}
+In-Context Pure Exploration in Continuous Decision Spaces | Alessio Russo {Alessio Russo Dblpbdxcidj}; Yin-Ching Lee {Yin-Ching Lee Dblpeagxhbji}; Ryan Welch {Ryan Welch Dblpdjbxghji}; Aldo Pacchiano {Aldo Pacchiano Dblpbcjxgddi}
+Sequential Membership Inference Attacks | Thomas Michel {Thomas Michel Dblpecxedeg}; Debabrota Basu {Debabrota Basu Dblpbcgxccaj}; Emilie Kaufmann {Emilie Kaufmann Dblpghxbbdfa}
+Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time | Shourya Pandey {Shourya Pandey Dblpchgxehah}; Purnamrita Sarkar {Purnamrita Sarkar Dblpcfxgjcj}; Ikjun Choi {Ikjun Choi Dblpdidxihag}
+ScoreStop: Gradient-based early stopping using functional score tests | Oliver J Hines {Oliver J Hines Dblpdiixcfdj}; Christian L Hines {Christian L Hines Dblpdiixdagb}
+Beyond Perplexity: Character Distribution Signatures and the MDTA Benchmark | Priyadarshan Narayanasamy {Priyadarshan Narayanasamy Dblpeafxdffj}; Swastik Agrawal {Swastik Agrawal Dblpedhxaabi}; Klint Faber {Klint Faber Dblpeabxgafg}; Fardina Fathmiul Alam {Fardina Fathmiul Alam Dblpcejxaeeb}
+Testing direction shifts under orthogonally invariant observations | Clément Pierquin {Clément Pierquin Dblpdgexbgic}; Aurélien Bellet {Aurélien Bellet Dblpgbxiabh}; Marc Tommasi {Marc Tommasi Dblptxmarctommasi}; Matthieu Boussard {Matthieu Boussard Dblpjdxddcd}
+Can Training Logs Make Model Comparisons More Precise? | Wei-Jung Huang {Wei-Jung Huang Dblpeecxfdcg}
+The Illusion of Intent: Linear Probes as Sophisticated Keyword Counters in LLM Safety Detection | Ghanem AMARI {Ghanem AMARI Dblpecexfhce}; Valentin NOËL {Valentin NOËL Dblpddbxgifa}; Charly K Capo-Chichi
+E-FairDrift: Anytime-Valid Tests for Intersectional Fairness Drift | Rajeev Ranjan Dwivedi {Rajeev Ranjan Dwivedi Dblpdijxjhai}; Vinod K Kurmi {Vinod K Kurmi Dblpcccxbfgh}
+CITE: Anytime-Valid Statistical Inference in LLM Self-Consistency | Hirofumi Ota {Hirofumi Ota Dblpdexdced}; Naoto Iwase {Naoto Iwase Dblpecaxefaf}; Yuki Ichihara {Yuki Ichihara Dblpdghxffci}; Junpei Komiyama {Junpei Komiyama Dblpbdhxeccg}; Masaaki Imaizumi {Masaaki Imaizumi Dblpbicxijed}
+Adaptive Hypothesis Testing for Dependent Graph-Valued Structures via Topological Value of Information | Susanna Di Vita; Philippe Schwaller {Philippe Schwaller Dblpcajxjgdc}
+Statistical Testing of Large Language Model Reasoning | Didier Chételat {Didier Chételat Dblpbhjxeeeh}; Han Zhou {Han Zhou Dblpefxfjgi}; Reza Moravej {Reza Moravej Dblpdacxdiha}; Joseph Cotnareanu {Joseph Cotnareanu Dblpdfhxfbca}; Yingxue Zhang; Mark Coates {Mark Coates Dblpcxmarkcoates}
+Metadata Predictability Is Not Evidence Dependence: An Intervention-Based Audit for Weak-Label Benchmarks | Kan Shao {Kan Shao Dblpcexbaibd}
+Online Safety Monitoring for LLMs | Mona Schirmer {Mona Schirmer Dblpdahxcihg}; Metod Jazbec {Metod Jazbec Dblpchhxbfid}; Alexander Timans {Alexander Timans Dblpdfexicjj}; Christian Andersson Naesseth {Christian Andersson Naesseth Dblpbegxajac}; Maja Waldron {Maja Waldron Dblpbgexffib}; Eric Nalisnick {Eric Nalisnick Dblpbdgxeafh}
+Prediction--Powered Active Testing | Kianoosh Ashouritaklimi {Kianoosh Ashouritaklimi Dblpdjaxbaha}; Valentin Kilian {Valentin Kilian Dblpeajxadjh}; Tom Rainforth {Tom Rainforth Dblpbggxbbji}; Francois Caron {Francois Caron Dblpagxdajb}
+The Cost of Learning under Multiple Change Points | Tomer Gafni {Tomer Gafni Dblpccexjhif}; Garud Iyengar {Garud Iyengar Dblpixgarudiyengar}; Assaf Zeevi {Assaf Zeevi Dblpifxcaig}
+Sticks and Stones: Positive vs. Negative Emotional Prompt Framings | Vipul Joshi; Vikash Sharma {Vikash Sharma Dblpbbfxggga}; Anurag Tripathi {Anurag Tripathi Dblpbfaxiceg}; Peyush Jain {Peyush Jain Dblpbdgxdehb}; Ujjal Das {Ujjal Das Dblpcjxhjda}; Archan Karmakar {Archan Karmakar Dblpeaixdhcg}
+CELEUS: Certifiable and Efficient LLM Evaluation via E-Processes | Zhijian Zhou {Zhijian Zhou Dblpdgxbgaa}; Zesheng Ye {Zesheng Ye Dblpdbfxedid}; Zhaorun Chen {Zhaorun Chen Dblpdacxbage}; Bo Li {Bo Li Dblpfaxdeacycg}; Feng Liu {Feng Liu Dblphhxbdbiyd}
+Betting Across Kernels: Anytime-Valid Two-Sample Testing over Kernel Families | Diya Sreedhar {Diya Sreedhar Dblpeabxaigb}; Juliana Li {Juliana Li Dblpdidxbaii}
+LLM Scheming Inversely Correlates with Pretraining Language Coverage | Nathan Truong {Nathan Truong Dblpeedxcdid}; Aryan Panda {Aryan Panda Dblpeedxaghb}; Rayming Ye {Rayming Ye Dblpeedxbhei}; Zoe Sun {Zoe Sun Dblpeedxcdaj}; Maheep Chaudhary {Maheep Chaudhary Dblpcjjxhgfc}
+Making Generative Models Know What They Don’t Know via Hypothesis Testing | Leander Kurscheidt {Leander Kurscheidt Dblpeacxedcc}; Antonio Vergari {Antonio Vergari Dblpbghxdcbe}
+WATCH: Adaptive Monitoring for AI Deployments via Weighted-Conformal Martingales | Drew Prinster {Drew Prinster Dblpdcexigcg}; Xing Han {Xing Han Dblpafxcbed}; Anqi Liu {Anqi Liu Dblpbfdxfbgjyb}; Suchi Saria {Suchi Saria Dblphcxcedd}
+Optimizing Social Utility in Sequential Experiments | Ander Artola Velasco {Ander Artola Velasco Dblpdjjxdiac}; Stratis Tsirtsis {Stratis Tsirtsis Dblpcfixdfjd}; Manuel Gomez-Rodriguez {Manuel Gomez-Rodriguez Dblphdxicga}
+Adaptive Personalized Federated Learning via Multi-task Averaging of Kernel Mean Embeddings | Jean-Baptiste Fermanian {Jean-Baptiste Fermanian Dblpchixijda}; Batiste Le Bars {Batiste Le Bars Dblpcdgxejcb}; Aurélien Bellet {Aurélien Bellet Dblpgbxiabh}
+Cycle-Aware Spectral Testing for Community Structure via Renewal Non-Backtracking Random Walks | Behnaz Moradi-Jamei {Behnaz Moradi-Jamei Dblpdacxdgie}; Heman Shakeri {Heman Shakeri Dblpbhjxcdbg}
+Asymptotically Log-Optimal Bayes-Assisted Confidence Sequences for Bounded Mean | Valentin Kilian {Valentin Kilian Dblpeajxadjh}; Stefano Cortinovis {Stefano Cortinovis Dblpeaaxjbcf}; Francois Caron {Francois Caron Dblpagxdajb}
+Knockoff-C2ST: False Discovery Controlled Attribution of Distribution Shift | Şuayp Talha Kocabay {Şuayp Talha Kocabay Dblpecaxgcfe}; Kerem Yalçın {Kerem Yalçın Dblpeeaxedjc}
+What Do Safety-Aligned LLMs Learn From Mixed Compliance Demonstrations? | Sihui Dai {Sihui Dai Dblpceexjgec}; Mann Patel {Mann Patel Dblpcjhxeggi}
+Posterior-Driven Actor-Critic Framework for Active Hypothesis Testing | Greg Fields {Greg Fields Dblphixdehg}; Tara Javidi {Tara Javidi Dblphexcfgj}
+Causal Risk Minimization for High-Dimensional Treatments | Nikita Dhawan {Nikita Dhawan Dblpcffxeigd}; Arnav Paruthi {Arnav Paruthi Dblpedixacii}; Andrew Kim {Andrew Kim Dblphfxbbgg}; Lovedeep Gondara {Lovedeep Gondara Dblpbhhxbhii}; Jekaterina Novikova {Jekaterina Novikova Dblpbecxdbcg}; Chris Maddison {Chris Maddison Dblpbdjxbdii}
+A Unified Framework for Statistical Testing of Invariance | Ashkan Soleymani {Ashkan Soleymani Dblpchaxddfd}; Behrooz Tahmasebi {Behrooz Tahmasebi Dblpccdxaiie}; Patrick Jaillet {Patrick Jaillet Dblpiixhcga}; Stefanie Jegelka {Stefanie Jegelka Dblpdixhaad}
+Trust from afar: Evaluating remote model instances | Rishit Chatterjee {Rishit Chatterjee Dblpdjexabcg}; Alexandre Dang {Alexandre Dang Dblpcdixgddd}; Marc Kaufmann {Marc Kaufmann Dblpdbhxhahh}; Mirco Giacobbe {Mirco Giacobbe Dblpbdexhieg}; Pascal Berrang {Pascal Berrang Dblpbcexgcff}
+Black-Box Detection of LLM-Generated Text Using Generalized Jensen Shannon Divergence | Shuangyi Chen {Shuangyi Chen Dblpdehxdche}; Ashish Khisti {Ashish Khisti Dblpiexfghj}
+SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts | Mayank Jauhari {Mayank Jauhari Dblpecgxfdid}; Amir Raza {Amir Raza Dblpefcxjehc}; Abishek Sankararaman {Abishek Sankararaman Dblpbghxeabe}; Anurag Tripathi {Anurag Tripathi Dblpbfaxiceg}; Vipul Joshi; Vikash Sharma {Vikash Sharma Dblpbbfxggga}; Boris Oreshkin
+Pseudo-Label Validation for Unsupervised Domain Adaptation | Nathan Weill {Nathan Weill Dblpdfixdgji}; Kaizheng Wang {Kaizheng Wang Dblpcadxiahg}
+Maximum Mean Discrepancy with Unequal Sample Sizes via Generalized U-Statistics | Aaron Wei {Aaron Wei Dblpecfxabgh}; Milad Jalali Asadabadi {Milad Jalali Asadabadi Dblpdbjxgjdg}; Danica J Sutherland {Danica J Sutherland Dblpjcxbajgg}
+Safe Particle Selection for Diffusion Steering | Kianoosh Ashouritaklimi {Kianoosh Ashouritaklimi Dblpdjaxbaha}; Leo Zhang {Leo Zhang Dblpcfcxiejd}; Iskander Azangulov {Iskander Azangulov Dblpchhxgadi}
+Evaluating the Predictive Added Value of Dynamics-Aware Spatial Partitions Under Tactical Distribution Shift | André Costa; Vitor Gomes; Petter Ogren {Petter Ogren Dblpfexfecf}
+DP-SPRT: Differentially Private Sequential Probability Ratio Tests | Thomas Michel {Thomas Michel Dblpecxedeg}; Debabrota Basu {Debabrota Basu Dblpbcgxccaj}; Emilie Kaufmann {Emilie Kaufmann Dblpghxbbdfa}
+Tweedie's Formula for Testing: Score Identities from Hypothesis Tests to Diffusion Models | Vadim Sokolov {Vadim Sokolov Dblpbbhxfcbg}; Nicholas Polson {Nicholas Polson Dblpfdxjdib}; Daniel Zantedeschi {Daniel Zantedeschi Dblpbjgxcdch}
+Testing the Test: Score-Direction Instability in Class-Split Anomaly Detection | Alejandro Ascarate Castro; Leo Lebrat {Leo Lebrat Dblpcdgxccii}; Rodrigo Santa Cruz {Rodrigo Santa Cruz Dblpbidxgdhd}; Clinton Fookes {Clinton Fookes Dblpadxffcj}; Olivier Salvado {Olivier Salvado Dblpejxbjha}
+Multiple-Comparison Testing for Cross-Validation Path Optimization Benchmarks: A Hessian-Mismatch Diagnostic for Holm--Bonferroni Failure Modes | Jinze Yu; Yanping Deng {Yanping Deng Dblpejxjfib}
+USAD: Uncertainty-aware Statistical Adversarial Detection | Zhijian Zhou {Zhijian Zhou Dblpdgxbgaa}; Xunye Tian {Xunye Tian Dblpdgaxggai}; Jiacheng Zhang {Jiacheng Zhang Dblpbehxhfcb}; Zesheng Ye {Zesheng Ye Dblpdbfxedid}; Yiyi Guo {Yiyi Guo Dblpeeaxdced}; Donghao Zhang {Donghao Zhang Dblpbfhxacia}; Liuhua Peng {Liuhua Peng Dblpbiaxhehe}; Feng Liu {Feng Liu Dblphhxbdbiyd}
+Membership Circuits: Tractable Membership Testing via Probabilistic Circuits | Bennet Wittelsbach {Bennet Wittelsbach Dblpcjexebhh}; Arseny Skryagin {Arseny Skryagin Dblpchexcffd}; Jonas Seng {Jonas Seng Dblpdccxfaja}; Moritz Willig {Moritz Willig Dblpcehxgcgh}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}
+Two-Sample Testing for Monte Carlo Evaluation in Particle Physics: Challenges and Opportunities | Zeyu Ding; Katja Ickstadt {Katja Ickstadt Dblpggxghai}; Kevin Kröninger {Kevin Kröninger Dblpggxhdif}
+Testing Structured Dependence in Decodable Brain-State Representations: Higher-Order Information and Temporal Topology in fMRI | Valeriia Kirova; Aleksandr Levin {Aleksandr Levin Dblpdfexjebe}; Ivan Butakov {Ivan Butakov Dblpdehxcbff}; Alexander Semenenko {Alexander Semenenko Dblpeaexhagb}; Alexey Frolov {Alexey Frolov Dblpbjdxdadj}
+A Paired Testing Protocol for Batch-Conditioned Refusal Robustness in LLM Serving | Sahil Kadadekar {Sahil Kadadekar Dblpedixbfac}
+Sequential Kernel-based Conditional Independence Testing via Adaptive Betting | Zheng He {Zheng He Dblpgbxghi}; Danica J Sutherland {Danica J Sutherland Dblpjcxbajgg}
+Adaptive Joint Testing of Policies in Discounted Markov Decision Processes | Po-An Wang {Po-An Wang Dblpcadxeefb}; Kaito Ariu {Kaito Ariu Dblpccjxhfhi}
+Rethinking Small VLM Quantization: From Component-Wise Analysis to Hardware-Aware Edge Deployment | Hyeju Shin {Hyeju Shin Dblpdedxghgd}; Chorwon Kim {Chorwon Kim Dblpcaixahgb}; Ryangsoo Kim {Ryangsoo Kim Dblpaixbbecg}; Hark Yoo {Hark Yoo Dblpbebxidec}; Jaein kim {Jaein kim Dblpchxjcjf}
+Total Variation Distance Estimation in Autoregressive Models | Eric Price {Eric Price Dblpeaxghe}; Kevin Tian {Kevin Tian Dblpdhxcjde}; Zhiyang Xun {Zhiyang Xun Dblpdahxfddb}; Yusong Zhu {Yusong Zhu Dblpchhxdcgb}
+Equivalence Testing of Parametric Models via the Effective Dimension | Marc Kaufmann {Marc Kaufmann Dblpdbhxhahh}; Rishit Chatterjee {Rishit Chatterjee Dblpdjexabcg}; Alexandre Dang {Alexandre Dang Dblpcdixgddd}; Mirco Giacobbe {Mirco Giacobbe Dblpbdexhieg}; Pascal Berrang {Pascal Berrang Dblpbcexgcff}
+ICMAPE: In-Context Multiagent Pure Exploration | Xinyi Hu {Xinyi Hu Dblpbfixhfbh}; Alessio Russo {Alessio Russo Dblpbdxcidj}; Aldo Pacchiano {Aldo Pacchiano Dblpbcjxgddi}
+Quantifying Ranking Uncertainty in LLM Benchmarks | Bitya Neuhof {Bitya Neuhof Dblpdfdxbcej}; Yuval Benjamini {Yuval Benjamini Dblpbicxcaje}
+Asymptotically Optimal Sequential Testing with Markovian Data | Alhad Sethi {Alhad Sethi Dblpdhixbhde}; SOFIA SAGAR KAVALI; Shubhada Agrawal {Shubhada Agrawal Dblpcehxjgfd}; Debabrota Basu {Debabrota Basu Dblpbcgxccaj}; P. N. Karthik {P. N. Karthik Dblpbjexdbdf}
+FraPPE: Fast and Efficient Preference-based Pure Exploration | Udvas Das {Udvas Das Dblpdjbxfcdg}; Apurv Shukla {Apurv Shukla Dblpbgixagfgyb}; Debabrota Basu {Debabrota Basu Dblpbcgxccaj}
+Prediction-Powered Inference Across Many Tasks for AI Evaluation | Nicolas Emmenegger {Nicolas Emmenegger Dblpcihxejdc}; Ellery Stahler {Ellery Stahler Dblpedixccce}; Chara Podimata {Chara Podimata Dblpcajxjhfc}
+Optimal Guarantees for Auditing Rényi Differentially Private Machine Learning | Benjamin Kim; Lav Varshney {Lav Varshney Dblpdgxeaci}; Daniel Alabi {Daniel Alabi Dblpbibxfjdc}
+CloudSplat: Distributional Contrastive Learning for Tabular Data | Amir Raza {Amir Raza Dblpefcxjehc}; Mayank Jauhari {Mayank Jauhari Dblpecgxfdid}; Vikash Sharma {Vikash Sharma Dblpbbfxggga}; Vipul Joshi; Anurag Tripathi {Anurag Tripathi Dblpbfaxiceg}; Christos Faloutsos {Christos Faloutsos Dblpfxcfaloutsos}
+Semiparametrically Efficient Inference for Kernel Measures of Noise Heterogeneity | Jakub Wornbard {Jakub Wornbard Dblpebaxhegg}; Zikai Shen {Zikai Shen Dblpdhixgfeh}; Dimitri Meunier {Dimitri Meunier Dblpciexjfce}; Arthur Gretton {Arthur Gretton Dblpfgxcfhe}
+Detecting 4-Bit Adversaries at the Token Level | Marc Kaufmann {Marc Kaufmann Dblpdbhxhahh}; Rishit Chatterjee {Rishit Chatterjee Dblpdjexabcg}; Alexandre Dang {Alexandre Dang Dblpcdixgddd}; Mirco Giacobbe {Mirco Giacobbe Dblpbdexhieg}; Pascal Berrang {Pascal Berrang Dblpbcexgcff}
+Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints | Udvas Das {Udvas Das Dblpdjbxfcdg}; Achraf Azize {Achraf Azize Dblpcihxecha}; Debabrota Basu {Debabrota Basu Dblpbcgxccaj}
+Non-Asymptotic Best Policy Identification Guarantees in Online Reinforcement Learning | Joseph Lazzaro {Joseph Lazzaro Dblpdjixgghg}; Alessio Russo {Alessio Russo Dblpbdxcidj}; Aldo Pacchiano {Aldo Pacchiano Dblpbcjxgddi}
+Incentive design in sequential statistical protocols | Drew T Nguyen {Drew T Nguyen Dblpdhcxhhai}; Alireza Fallah {Alireza Fallah Dblpbicxcfccyb}; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}
+Detecting Hidden Chain-of-Thought in Large Language Models With Linguistic, Behavioral, and Mechanistic Indicators | Armaan Singh {Armaan Singh Dblpedhxheci}; Ryan T Le; Jasmine Kaur {Jasmine Kaur Dblpchfxdgbf}; Edward L Lip; Kiran Nijjer {Kiran Nijjer Dblpebixcjdc}; Adnan Ahmed {Adnan Ahmed Dblpffxdgif}; Vasu Sharma {Vasu Sharma Dblpbgfxahgc}
+Anytime-Valid Confirmation of Label-Shift Corrections | Seungjin Choi {Seungjin Choi Dblpfgxeige}
+Sequential Conditional Independence Testing with Machine Learning Models | Angel REYERO LOBO; Michele Meziu {Michele Meziu Dblpeabxacfj}; Sebastian U Arias; Peter Grünwald {Peter Grünwald Dblpgxpgrunwald}
+NOVA-Test: Auditing LLM-Generated Research Hypotheses with Structural Analogy, Prior-Work, and Falsifiability Tests | David Scott Lewis; Karl Wang {Karl Wang Dblpbhcxghfi}; Saien Deng; Enrique Zueco; Xiping Gong {Xiping Gong Dblpigxfjii}
+$\lambda$-PSD: Scalable Approximate SNR-Optimised Polynomial Stein Discrepancies | Minh L Nguyen {Minh L Nguyen Dblpdaaxjbbi}; Thanh Long Vu; Christopher Drovandi {Christopher Drovandi Dblpcjxjfid}; Leah South {Leah South Dblpbdbxaabj}; TrungTin Nguyen {TrungTin Nguyen Dblpchfxdged}
+Strategic Hypothesis Testing | Yatong Chen {Yatong Chen Dblpcacxiegg}; Safwan Hossain {Safwan Hossain Dblpcdaxeddb}; Yiling Chen {Yiling Chen Dblphcxdhgc}
+Adaptive Inference with Weak Instruments | Apurv Shukla {Apurv Shukla Dblpbgixagfgyb}; Debabrota Basu {Debabrota Basu Dblpbcgxccaj}
+Resolution Diagnostics for Paired LLM Evaluation | Anany Kotawala {Anany Kotawala Dblpedhxjahi}
+Tippett-minimum Fusion of Representation-space Diffusion Models for Multi-Encoder Out-of-Distribution Detection | Neelkamal Bhuyan {Neelkamal Bhuyan Dblpdbaxbige}
+E-valuator: Reliable Agent Verifiers with Sequential Hypothesis Testing | Shuvom Sadhuka {Shuvom Sadhuka Dblpdjhxjiai}; Drew Prinster {Drew Prinster Dblpdcexigcg}; Clara Fannjiang {Clara Fannjiang Dblpcebxjdfh}; Gabriele Scalia {Gabriele Scalia Dblpcabxjcfi}; Bonnie Berger {Bonnie Berger Dblpbxbonnieberger}; Aviv Regev {Aviv Regev Dblpghxeej}; Hanchen Wang {Hanchen Wang Dblpcecxfbfcyc}
+@session Talks and panels |
+@talk Sequential Hypothesis Testing for Modern AI Systems: Computation, Robustness, and Online Monitoring | Yao Xie {Yao Xie Dblpbdxececyc}
+@talk Computational Safety for Generative AI: A Hypothesis Testing Approach | Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}
+@talk On the Game-Theoretic Nature of Optimality in Active Hypothesis Testing | Sushant Vijayan {Sushant Vijayan Dblpdbdxafbb}
+@talk Statistical Tests of Dependence and Conditional Dependence | Arthur Gretton {Arthur Gretton Dblpfgxcfhe}
+@talk Securing AI Agents: From Risk Assessment and Runtime Guardrails to Self-Improvement and Certification (remote) | Bo Li {Bo Li Dblpfaxdeacycg}
+@talk Learning Uncertainty Representations for Reliable Decision Making | Yisong Yue {Yisong Yue Dblpcixbcee}
+@talk Bayesian Frontier-Evaluation Testing Under Repeated Top-k Reporting | Yanan Long {Yanan Long Dblpdaaxebac}
+@talk Model Collapse Despite Ground-Truth Verification | Shuo L Liu {Shuo L Liu Dblpahxghhd}
+@talk Safety Washing: A Framework for Identifying Superficial Alignment in Large Language Models | Sharvin Goyal {Sharvin Goyal Dblpeeexhdge}
+@talk Full Conformal Prediction under Stochastic Non-Conformity Measure | Thanawat Sornwanee {Thanawat Sornwanee Dblpeafxicjd}
+@talk A Statistical Framework for Mechanistic Claims in Neural Networks: The Predict--Intervene--Validate Pipeline | Zacharie Bugaud {Zacharie Bugaud Dblpecdxhacd}
+@talk When Top-k Truncation Is Not the Bottleneck: An Equivalence-Test Audit of LLM Logprob Calibration | Robert Sneiderman
+@talk The Leaderboard Lottery: Why Top LLM Rankings Are Often Coin Flips, and How to Fix Them | Shourya V Jain
+@talk Auditing LLM Jailbreak Detectors as Hypothesis Tests: Permutation P-values and Type-I Error Control via Paraphrase Exchangeability | Vishal N Punjabi
+@talk Behavior Is Not Representation: Hypothesis Tests for Concept Steering in LLMs | Siddharth Shukla {Siddharth Shukla Dblpchbxgiee}
+@talk Anytime-Valid Hypothesis Testing for Sparse Autoencoder Feature Validation | Rudransh Khera
+@talk Why Inoculation Prompting Fails on Sycophancy | Nok Man Chan
+@talk Deadline-Valid Replay: Anytime-Valid Testing for LLM Inference Policies | Rui Gao {Rui Gao Dblpedxcgjeyb}
+@talk Persistent Homology for Distribution Drift Detection in LLM Embedding Streams | Lei Yang
+@talk Three Tests for an Adoption-Aware Crop Recommender: Sensitivity, Permutation, Placebo | Vairaaj Bindal
+@talk Transport Instability Coordinates for Early-Warning Tests of Training Loss Spikes | Kim sanghyun
+@talk Testing the "Benign Running Statistics" Hypothesis: Class-Conditional Batch-Normalization Substitution Rejects the Distribution-Shift Account at $p \lt10^{-19}$ | Ali Saffarini {Ali Saffarini Dblpdghxdhag}
+@session Organizers |
+@talk Organizing committee | Feng Liu [organizer]; Danica J Sutherland {Danica J Sutherland Dblpjcxbajgg} [organizer]; Lester Mackey {Lester Mackey Dblpafxcjgb} [organizer]; Xiuyuan Cheng {Xiuyuan Cheng Dblphjxjheh} [organizer]; Shayak Sen {Shayak Sen Dblpbfexddia} [organizer]; Nathaniel Xu {Nathaniel Xu Dblpcfdxhidj} [organizer]

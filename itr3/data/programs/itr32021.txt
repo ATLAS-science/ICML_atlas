@@ -1,0 +1,39 @@
+# ITR3 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8365 (read 2026-12-23)
+Single-Shot Compression for Hypothesis Testing | Fabrizio Carpi {Fabrizio Carpi Dblpcdexifaf}; Siddharth Garg {Siddharth Garg Dblpjexdiah}; Elza Erkip {Elza Erkip Dblpbfxfcdh}
+When Optimizing f-divergence is Robust with Label Noise | Jiaheng Wei {Jiaheng Wei Dblpchaxijdg}; Yang Liu {Yang Liu Dblpfbxdhbaybi}
+Active privacy-utility trade-off against a hypothesis testing adversary | Ecenaz Erdemir {Ecenaz Erdemir Dblpcacxhbef}; Pier Luigi Dragotti {Pier Luigi Dragotti Dblpehxbbdf}; Deniz Gunduz {Deniz Gunduz Dblpafxgffc}
+A unified PAC-Bayesian framework for machine unlearning via information risk minimization | Sharu Jose {Sharu Jose Dblpbhfxjdjc}; Osvaldo Simeone {Osvaldo Simeone Dblpbcxdddh}
+Neural Network-based Estimation of the MMSE | Mario Diaz {Mario Diaz Dblpbeexhggg}; Peter Kairouz {Peter Kairouz Dblpbcjxbcfe}; Lalitha Sankar {Lalitha Sankar Dblpicxfdad}
+Realizing GANs via a Tunable Loss Function | Gowtham Raghunath Kurri {Gowtham Raghunath Kurri Dblpccaxddba}; Tyler Sypherd {Tyler Sypherd Dblpcdgxehjd}; Lalitha Sankar {Lalitha Sankar Dblpicxfdad}
+True Few-Shot Learning with Language Models | Ethan Perez {Ethan Perez Dblpbjcxbibc}; Douwe Kiela {Douwe Kiela Dblpbdgxjbea}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+Learning under Distribution Mismatch and Model Misspecification | Mohammad Saeed Masiha {Mohammad Saeed Masiha Dblpcifxfcgd}; Mohammad Reza Aref {Mohammad Reza Aref Dblpjbxeidi}
+Soft BIBD and Product Gradient Codes: Coding Theoretic Constructions to Mitigate Stragglers in Distributed Learning | Animesh Sakorikar {Animesh Sakorikar Dblpcjcxecbj}; Lele Wang
+Information-Guided Sampling for Low-Rank Matrix Completion | Simon Mak {Simon Mak Dblpcagxgghf}; Shaowu Yuchi; Yao Xie {Yao Xie Dblpbdxececyc}
+Sliced Mutual Information: A Scalable Measure of Statistical Dependence | Ziv Goldfeld {Ziv Goldfeld Dblpbbjxdjcc}; Kristjan Greenewald {Kristjan Greenewald Dblpbegxafgd}
+Minimax Bounds for Generalized Pairwise Comparisons | Kuan-Yun Lee {Kuan-Yun Lee Dblpbiexdieg}; Thomas Courtade
+Characterizing the Generalization Error of Gibbs Algorithm with Symmetrized KL information | Gholamali Aminian {Gholamali Aminian Dblpbfdxbjha}; Yuheng Bu {Yuheng Bu Dblpbgixiddi}; Laura Toni {Laura Toni Dblpibxhihb}; Miguel Rodrigues {Miguel Rodrigues Dblpcbxghgd}; Gregory Wornell {Gregory Wornell Dblpjexfjgj}
+Prediction-focused Mixture Models | Abhishek Sharma {Abhishek Sharma Dblpfcxejbh}; Sanjana Narayanan {Sanjana Narayanan Dblpdaexhifc}; Catherine Zeng {Catherine Zeng Dblpdaexhjfi}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+Tighter Expected Generalization Error Bounds via Wasserstein Distance | Borja Rodríguez Gálvez {Borja Rodríguez Gálvez Dblpcfexcjgg}; German Bassi {German Bassi Dblphcxbaagc}; Ragnar Thobaben {Ragnar Thobaben Dblpefxdejh}; Mikael Skoglund {Mikael Skoglund Dblpbfxeahe}
+Data-Dependent PAC-Bayesian Bounds in the Random-Subset Setting with Applications to Neural Networks | Fredrik Hellström {Fredrik Hellström Dblpbghxgdai}; Giuseppe Durisi {Giuseppe Durisi Dblpbcxdeaf}
+Active Sampling for Binary Gaussian Model Testing in High Dimensions | Javad Heydari {Javad Heydari Dblpbgbxiice}; Ali Tajer {Ali Tajer Dblpgfxcida}
+Unsupervised Information Obfuscation for Split Inference of Neural Networks | Mohammad Samragh {Mohammad Samragh Dblpbjjxihef}; Hossein Hosseini {Hossein Hosseini Dblpjbxhcca}; Aleksei Triastcyn {Aleksei Triastcyn Dblpbcaxjafg}; Kambiz Azarian {Kambiz Azarian Dblpcbxcgce}; Joseph B Soriaga {Joseph B Soriaga Dblpiexehje}; Farinaz Koushanfar {Farinaz Koushanfar Dblpkxfarinazkoushanfar}
+Within-layer Diversity Reduces Generalization Gap | Firas Laakom {Firas Laakom Dblpcecxibhj}; Jenni Raitoharju {Jenni Raitoharju Dblpbbxigdg}; Alexandros Iosifidis {Alexandros Iosifidis Dblpabxjfdj}; Moncef Gabbouj {Moncef Gabbouj Dblpaixgfjh}
+Entropic Causal Inference: Identifiability for Trees and Complete Graphs | Spencer Compton {Spencer Compton Dblpcfixddac}; Murat Kocaoglu {Murat Kocaoglu Dblphexbbded}; Kristjan Greenewald {Kristjan Greenewald Dblpbegxafgd}; Dmitriy Katz {Dmitriy Katz Dblpebxjihj}
+Towards a Unified Information-Theoretic Framework for Generalization | Mahdi Haghifam {Mahdi Haghifam Dblpbidxgcbf}; Gintare Karolina Dziugaite {Gintare Karolina Dziugaite Dblpbgdxbhhe}; Shay Moran {Shay Moran Dblpbbjxfbbb}
+Sub-population Guarantees for Importance Weights and KL-Divergence Estimation | Parikshit Gopalan {Parikshit Gopalan Dblpbgxbfif}; Nina Narodytska {Nina Narodytska Dblpihxddgg}; Omer Reingold {Omer Reingold Dblprxomerreingold}; Vatsal Sharan {Vatsal Sharan Dblpbcgxcfed}; Udi Wieder {Udi Wieder Dblpwxudiwieder}
+Out-of-Distribution Robustness in Deep Learning Compression | Eric Lei {Eric Lei Dblpbgaxjjbb}; Hamed Hassani {Hamed Hassani Dblphdxejie}
+Coded Privacy-Preserving Computation at Edge Networks | Elahe Vedadi {Elahe Vedadi Dblpcihxedjg}; Yasaman Keshtkarjahromi {Yasaman Keshtkarjahromi Dblpbcaxhfae}; Hulya Seferoglu {Hulya Seferoglu Dblpchxicf}
+a-VAEs : Optimising variational inference by learning data-dependent divergence skew | Jacob Deasy {Jacob Deasy Dblpcejxcddf}; Tom McIver; Nikola Simidjievski {Nikola Simidjievski Dblpbgixjbfb}; Pietro Lió {Pietro Lió Dblplxpietrolio}
+@session Talks and panels |
+@invited Talk | Maxim Raginsky {Maxim Raginsky Dblpjbxgjaf}
+@invited Talk | Alexandros Dimakis {Alexandros Dimakis Dblpbjxfaaa}
+@invited Talk | Kamalika Chaudhuri {Kamalika Chaudhuri Dblpfgxgedf}
+@invited Talk | Todd Coleman {Todd Coleman Dblpchdxjieh}
+@invited Talk | Kush Varshney {Kush Varshney Dblpacxdagj}
+@invited Talk | Thomas Steinke {Thomas Steinke Dblphdxeacfyc}
+@invited Talk | Lalitha Sankar {Lalitha Sankar Dblpicxfdad}
+@invited Talk | David Tse {David Tse Dblptxdavidnctse}
+@talk Excess Risk Analysis of Learning Problems via Entropy Continuity | Aolin Xu {Aolin Xu Dblpdexhiicyb}
+@session Organizers |
+@talk Organizing committee | Ahmad Beirami {Ahmad Beirami Dblpebxjdgh} [organizer]; Flavio Calmon {Flavio Calmon Dblpijxegbb} [organizer]; Berivan Isik {Berivan Isik Dblpcgfxgbjh} [organizer]; Haewon Jeong {Haewon Jeong Dblpbfbxghig} [organizer]; Matthew Nokleby [organizer]; Cynthia Rush {Cynthia Rush Dblpbfhxidgi} [organizer]

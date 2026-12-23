@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,A Systematic Comparison of fMRI-to-video Reconstruction Techniques,Camilo Fosco; Benjamin Lahner; Alex Andonian; Bowen Pan; Aude Oliva,,,cvg2024.txt
+1,2024,paper,Vid3D: Synthesis of Dynamic 3D Scenes using 2D Video Diffusion,Rishab Parthasarathy; Zachary Ankner; Aaron Gokaslan,,,cvg2024.txt
+1,2024,paper,Fréchet Video Motion Distance: A Metric for Evaluating Motion Consistency in Videos,Jiahe Liu; Youran Qu; Qi Yan; xiaohui zeng; Lele Wang; Renjie Liao,,,cvg2024.txt
+1,2024,paper,EgoSim: Egocentric Exploration in Virtual Worlds with Multi-modal Conditioning,Wei Yu; Songheng Yin; Steve Easterbrook; Animesh Garg,,,cvg2024.txt
+1,2024,paper,Jafar: An Open-Source Genie Reimplemention in Jax,Timon Willi; Matthew T Jackson; Jakob Foerster,,,cvg2024.txt
+1,2024,paper,Slicedit: Zero-Shot Video Editing With Text-to-Image Diffusion Models Using Spatio-Temporal Slices,Nathaniel Cohen; Vladimir Kulikov; Matan Kleiner; Inbar Huberman-Spiegelglas; Tomer Michaeli,,,cvg2024.txt
+1,2024,paper,Large Language Models are Frame-Level Directors for Zero-Shot Text-to-Video Generation,Susung Hong; Junyoung Seo; Heeseong Shin; Sunghwan Hong; Seungryong Kim,,,cvg2024.txt
+1,2024,paper,Diverse and aligned audio-to-video generation via text-to-video model adaptation,Guy Yariv; Idan Schwartz; Itai Gat; Yossi Adi; Sagie Benaim; Lior Wolf,,,cvg2024.txt
+1,2024,paper,Overcoming Knowledge Barriers: Online Imitation Learning from Observation with Pretrained World Models,Xingyuan Zhang; Philip Becker-Ehmck; Patrick van der Smagt; Maximilian Karl,,,cvg2024.txt
+1,2024,paper,Alignment is All You Need: A Training-free Augmentation Strategy for Pose-guided Video Generation,Xiaoyu Jin; Zunnan Xu; Mingwen Ou; Wenming Yang,,,cvg2024.txt
+1,2024,session,Talks and panels,,,,cvg2024.txt
+1,2024,talk,Pre-Training Rectified Flow Transformer Models for Controllable Video Generation,Andreas Blattman,Talks and panels,,cvg2024.txt
+1,2024,talk,"Learning actions, policies, rewards, and environments from videos alone",Ashley Edwards,Talks and panels,,cvg2024.txt
+1,2024,talk,The Future of Video Generation: Beyond Data and Scale,Tali Dekel,Talks and panels,,cvg2024.txt
+1,2024,talk,Wading through the noise: an intuitive look at diffusion models,Sander Dieleman,Talks and panels,,cvg2024.txt
+1,2024,talk,William (Bill) Peebles - TBD,William Peebles,Talks and panels,,cvg2024.txt
+1,2024,talk,Leveraging LLMs to Imagine Like Humans by Aligning Representations from Vision and Language,Boyi Li,Talks and panels,,cvg2024.txt
+1,2024,session,Organizers,,,,cvg2024.txt
+1,2024,talk,Organizing committee,Michal Geyer (organizer); Joanna Materzynska (organizer); Jack Parker-Holder (organizer); Yuge Shi (organizer); Trevor Darrell (organizer); Nando de Freitas (organizer); Antonio Torralba (organizer),Organizers,,cvg2024.txt

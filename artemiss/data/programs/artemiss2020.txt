@@ -1,0 +1,12 @@
+# Artemiss 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5724 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Learning despite the unknown - missing data imputation in healthcare | Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+@invited Imputing Missing Data with the Gaussian Copula | Madeleine Udell {Madeleine Udell Dblpbfdxcbgg}
+@invited Efficient Missing-value Acquisition with Variational Autoencoders | Jose Miguel Hernandez-Lobato {Jose Miguel Hernandez-Lobato Dblpeaxgafi}
+@invited What Interpretable Machine Learning Can Tell Us About Missing Values | Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+@invited Graphical Models based Solutions for Missing Data Problems | Karthika Mohan {Karthika Mohan Dblpjcxichi}
+@invited Sequentially additive nonignorable missing data modelling using auxiliary marginal information | Mauricio Sadinle {Mauricio Sadinle Dblpjaxicbj}
+@session Organizers |
+@talk Organizing committee | Julie Josse {Julie Josse Dblpccxgdhg} [organizer]; Jes Frellsen {Jes Frellsen Dblpidxiceh} [organizer]; Pierre-Alexandre Mattei {Pierre-Alexandre Mattei Dblpbhhxhchf} [organizer]; Gael Varoquaux {Gael Varoquaux Dblpdgxhfif} [organizer]

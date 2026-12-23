@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Incentive-Aware PAC Learning,Hanrui Zhang; Vincent Conitzer,,,incentml2020.txt
+1,2020,paper,"Loss Functions, Axioms, and Peer Review",Ritesh Noothigattu; Nihar Shah; Ariel Procaccia,,,incentml2020.txt
+1,2020,paper,Incentives for Federated Learning: a Hypothesis Elicitation Approach,Yang Liu; Jiaheng Wei,,,incentml2020.txt
+1,2020,paper,Linear Models are Robust Optimal Under Strategic Behavior,Wei Tang; Chien-Ju Ho; Yang Liu,,,incentml2020.txt
+1,2020,paper,Classification with Strategically Withheld Data,Irving Rein; Hanrui Zhang; Vincent Conitzer,,,incentml2020.txt
+1,2020,paper,Incentivizing Bandit Exploration:Recommendations as Instruments,Dung Ngo; Logan Stapleton; Vasilis Syrgkanis; Steven Wu,,,incentml2020.txt
+1,2020,paper,Causal Feature Discovery through Strategic Modification,Yahav Bechavod; Steven Wu; Juba Ziani,,,incentml2020.txt
+1,2020,paper,Incentivizing and Rewarding High-Quality Data via Influence Functions,Adam Richardson; Boi Faltings,,,incentml2020.txt
+1,2020,paper,Bridging Truthfulness and Corruption-Robustness in Multi-Armed Bandit Mechanisms,Jacob Abernethy; Bhuvesh Kumar; Thodoris Lykouris; Yinglun Xu,,,incentml2020.txt
+1,2020,paper,Multi-Principal Assistance Games,Arnaud Fickinger; Stuart Russell,,,incentml2020.txt
+1,2020,paper,Mitigating Manipulation in Peer Review via Randomized Reviewer Assignments,Steven Jecmen; Hanrui Zhang; Ryan Liu; Nihar Shah; Vincent Conitzer,,,incentml2020.txt
+1,2020,paper,Debiasing Evaluations That are Biased by Evaluations,Jingyan Wang; Nihar Shah,,,incentml2020.txt
+1,2020,paper,Catch Me if I Can: Detecting Strategic Behaviour in Peer Assessment,Ivan Stelmakh; Nihar Shah; Aarti Singh,,,incentml2020.txt
+1,2020,paper,Talk,Nir Rosenfeld; Sai Srivatsa Ravindranath; David Parkes,,,incentml2020.txt
+1,2020,paper,Classification with Few Tests through Self-Selection,Hanrui Zhang; Yu Cheng; Vincent Conitzer,,,incentml2020.txt
+1,2020,session,Talks and panels,,,,incentml2020.txt
+1,2020,invited,"Follow the money, not the majority: Incentivizing and aggregating expert opinions with Bayesian markets",Aurelien Baillon,Talks and panels,,incentml2020.txt
+1,2020,invited,Strategic Considerations in Statistical Estimation and Learning,Yiling Chen,Talks and panels,,incentml2020.txt
+1,2020,invited,What is my data worth? Towards a Principled and Practical Approach for Data Valuation,Ruoxi Jia,Talks and panels,,incentml2020.txt
+1,2020,invited,Dominantly Truthful Multi-task Peer Prediction with a Constant Number of Tasks,Yuqing Kong,Talks and panels,,incentml2020.txt
+1,2020,invited,Thwarting Dr. Deceit's Malicious Activities in Conference Peer Review,Nihar Shah,Talks and panels,,incentml2020.txt
+1,2020,invited,Incentive-Compatible Forecasting Competitions,Jens Witkowski,Talks and panels,,incentml2020.txt
+1,2020,session,Organizers,,,,incentml2020.txt
+1,2020,talk,Organizing committee,Boi Faltings (organizer); Yang Liu (organizer); David Parkes (organizer); Goran Radanovic (organizer); Dawn Song (organizer),Organizers,,incentml2020.txt

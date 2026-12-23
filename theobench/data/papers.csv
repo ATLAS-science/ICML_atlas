@@ -1,0 +1,118 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering,Manan Gupta; Dhruv Kumar,,,theobench2026.txt
+1,2026,paper,BARISTA: A Multi-Task Egocentric Benchmark for Compositional Visual Understanding,Patrick Knab; Orgest Xhelili; Inis Buzi; Drago A Guggiana Nilo; Mohd S Khan; Lorenz Kolb; Manuel Scherzer; Kerem Yildirir; Christian Bartelt; Philipp J Schubert,,,theobench2026.txt
+1,2026,paper,Where’s the Plan? Locating Latent Planning in Language Models with Lightweight Mechanistic Interventions,Nicole H. Ma; Nick Rui,,,theobench2026.txt
+1,2026,paper,Perplexity Cannot Always Tell Right from Wrong,Petar Veličković; Federico Barbero; Christos Perivolaropoulos; Simon Osindero; Razvan Pascanu,,,theobench2026.txt
+1,2026,paper,Evaluator Failure Modes in Agentic Uncertainty Quantification,Suresh Raghu; Satwik Pandey; Shashwat Pandey,,,theobench2026.txt
+1,2026,paper,YC-Bench: Benchmarking AI Agents for Long-Term Planning and Consistent Execution,Muyu He; Vincent Tu; Adit Jain; Anand Kumar; Sachin Patro; Soumyadeep Bakshi; Nazneen Rajani,,,theobench2026.txt
+1,2026,paper,Talk,Sena Korkut; Maria A Bravo; Sanghwan Kim; Zeynep Akata,,,theobench2026.txt
+1,2026,paper,Hidden Sensitivity in Spatial Reasoning Evaluation: Diagnosis and Re-ranking with VSI-Bench,Phillip Y Lee; Jin Yoo; Minseo Kim; Leonidas Guibas; Minhyuk Sung,,,theobench2026.txt
+1,2026,paper,Toward Trustworthy LLM–GNN Fusion: A Fusion-Aware Evaluation and Reporting Framework,Zhifei Hu; Alexandra I Cristea,,,theobench2026.txt
+1,2026,paper,Prompt Optimization Is a Coin Flip: Diagnosing When It Helps in Compound AI Systems,Xing Zhang; Guanghui Wang; Yanwei CUI; Qucy W Qiu; Ziyuan Li; Bing Zhu; Peiyang He,,,theobench2026.txt
+1,2026,paper,The Propagation Field: A Geometric Substrate Theory of Deep Learning,Xingrui Gu,,,theobench2026.txt
+1,2026,paper,EditCLEVR: A Paired-Scene Intervention Benchmark for Compositional Faithfulness of Object-Centric Representations,Anuraag Gadehothur Karnam; Tarunesh Sathish,,,theobench2026.txt
+1,2026,paper,PromptSplit: Revealing Prompt-Level Disagreement in Generative Models,Mehdi Lotfian; Mohammad Jalali; Farzan Farnia,,,theobench2026.txt
+1,2026,paper,SafetyRepro: Configuration-Conditional Rank Instability on Alignment Benchmarks,Yanhang Li; Zhichao Fan; Zexin Zhuang,,,theobench2026.txt
+1,2026,paper,Task-Aligned Stability Analysis of Vision-Language Models for Autonomous Driving Hazard Detection,Everett Richards,,,theobench2026.txt
+1,2026,paper,Executable Ground Truth: A Closed-Loop Benchmark for Evaluating LLM Agents on Microservice Incident Remediation,Dhatri C; Tadisetty S Yashwanth,,,theobench2026.txt
+1,2026,paper,"Universality, Composition Generalization, and Algorithm Emulation All In-Context",Jerry Yao-Chieh Hu; Hong-Yu Chen; Po-Chiao Lin; Maojiang Su; Han Liu,,,theobench2026.txt
+1,2026,paper,Conformalized Scaling Laws: Distribution-Free Prediction Intervals for Out-of-Distribution Compute Regimes,Kaustubh Bukkapatnam; Siddharth Karuturi,,,theobench2026.txt
+1,2026,paper,Constructing Korean Benchmark Suite for Reliable Evaluation of Foundation Models,Yeonkyoung So; Jongmin Kim; Sungmok Jung; Gyuseong Lee; Sangho Kim; Jongyeon Park; Joonhak Lee; Seho Pyo; gyeongje cho; Seorin Kim; Jisoo Kim; Suyoung Park; Hyunji M Park; Yelim Ahn; Yeongho Seo; Jaejin Lee,,,theobench2026.txt
+1,2026,paper,Context Saturation in Zero-Shot Time-Series Foundation Models,Miguel Nogales; Luca Butera; Alberto Ferrante; Cesare Alippi,,,theobench2026.txt
+1,2026,paper,MultiVulnBench: A Large-Scale Benchmark for Count Bias in LLM-Based Multi-Vulnerability Detection,Manan Gupta; Chinmay Pushkar; Sanchit Kabra; Dhruv Kumar; Jagat S Challa,,,theobench2026.txt
+1,2026,paper,Certifiable Evaluation: A Low-Rank Framework for Foundation Model Benchmarking with Formal Performance Guarantees,Siddharth Karuturi; Kaustubh Bukkapatnam; Laksh Patel; Tanush A Shastry; Akshath Sharma; Mithil Shah; Matthew Park,,,theobench2026.txt
+1,2026,paper,Fuzzy-Clustered Mixture-of-Experts with Relational Regularization \\ for Interpretable Subgroup Modeling under Data Scarcity,Chien-Hung Lai; Yuh-Shyan Hwang; Yi Lin,,,theobench2026.txt
+1,2026,paper,The Shape of Noise: Layer-Wise Perturbation Profiles for Diagnosing Vision Robustness,Son Nguyen; Gia-Bao Vu; Quang M Phan; Trong P Le,,,theobench2026.txt
+1,2026,paper,Scale Dependent Data Duplication,Joshua Kazdan; Noam Levi; Rylan Schaeffer; Jessica Chudnovsky; Abhay Puri; Bo He; Mehmet Donmez; Sanmi Koyejo; David Donoho,,,theobench2026.txt
+1,2026,paper,You're reading LLM leaderboards wrong: Disentangling models from pipelines in engineering benchmarks,Marius Tacke; Shivam Suri; Matthias Busch; Mahish K Guru; Christian J Cyron; Roland Aydin,,,theobench2026.txt
+1,2026,paper,Internal Data Repetition Destroys Language Models,Jessica Chudnovsky; Joshua Kazdan; Noam Levi; Rylan Schaeffer; Yegor Denisov-Blanch; Sanmi Koyejo; David Donoho,,,theobench2026.txt
+1,2026,paper,Certified Evaluation for LLMs in Optimization Modeling: From Graph Isomorphism to Formulation Isomorphism,Zhuohan Wang; Ziwei Zhu; Ziniu Li; Congliang Chen; Zhihang Lin; MingZhe Yang; Yizhou Han; Yufeng Lin; Angyang Gu; Xinglin Hu; Ruoyu Sun; Tian Ding,,,theobench2026.txt
+1,2026,paper,"Joint Evaluation of Compliance, Planning, and Consistency under Paraphrase: A Relational-Complexity View of Frontier LLMs",Shivansh Bibra; Dhruv Kumar; Murari Mandal; Yash Sinha,,,theobench2026.txt
+1,2026,paper,LoopNav: Benchmarking Spatial Consistency in World Models,Kewei Lian; Shaofei Cai; Yitao Liang; Anji Liu,,,theobench2026.txt
+1,2026,paper,Symmetries of Functional Processes under Label Noise,Abhra Chaudhuri; Pedro Gomes,,,theobench2026.txt
+1,2026,paper,Instruction Bleed: A Theory-Anchored Benchmark for Cross-Module Interference in Prompt-Composed Agents,Ching-Yu Lin; Yifan Liu,,,theobench2026.txt
+1,2026,paper,Collaborative Adaptive Labeling with Imperfect Labelers and Selective Expert Escalation,Xinrui Ruan; Nanshan Jia; Waverly Wei; Sui Huang; Zhenyu Zhao; Zeyu Zheng; Jingshen Wang,,,theobench2026.txt
+1,2026,paper,Identifying Efficient Queries for Black-Box Model Classification,Merrick Ohata; Carey Priebe; Hayden Helm,,,theobench2026.txt
+1,2026,paper,AIE-Bench: Benchmarking Agents That Build Agents,Abhishek Mishra; Selvam Palanimalai; Yogendra Manawat; Samuel Verboomen; Prannay Hebbar; Damir Vrabac; Deepak Nathani; Sumeet Motwani; Kunal Bhatia; Vignesh Baskaran,,,theobench2026.txt
+1,2026,paper,A Benchmarked Diagnostic for Sparse Decomposability of Dense Causal Subspaces,Socrates Osorio; Joy Z. Yang,,,theobench2026.txt
+1,2026,paper,Efficient Safety Benchmarking via Item Response Theory,Fabio Spagliardi; Mírian Silva; Ayan Datta; Aiden Zhou; Vamshi Krishna Bonagiri; Diogo Cruz,,,theobench2026.txt
+1,2026,paper,A Numerical Study of Robustness Verification for Lightning Self-Attention,Yulia Alexandr; Hao Duan; Guido Montufar,,,theobench2026.txt
+1,2026,paper,When Agreement Becomes Unsafe: Loss-Aware Energy Control for Diagnostic Deliberation,Yuting Yan; Yinghao Fu; Haozhou Gao; Tianjian Zhang; Aoxi Liu; Shuang Li,,,theobench2026.txt
+1,2026,paper,Contextual Observability and Grammar Singularity for Compositional Task Families,Manoj Saravanan; Rohit Kumar Salla; Shrikar R Kota,,,theobench2026.txt
+1,2026,paper,Selective Perturbations as a Diagnostic for Benchmark-Based LLM Comparisons,Ivan Dubrovsky; Anastasia Orlova; Nina Gubina; Illarion Iov; Irena Gureeva; Nikolay Nikitin; Alexey Zaytsev,,,theobench2026.txt
+1,2026,paper,Correcting Optimizer Selection Bias via Large Deviation Hazards,Andrea Zerio; Andres R Masegosa,,,theobench2026.txt
+1,2026,paper,Stress-Testing Neural Network Verifiers with Provably Robust Instances,David Troxell; Yulia Alexandr; Sofia Hunt; Stephanie Lei; Guido Montufar,,,theobench2026.txt
+1,2026,paper,"Functional Subspace, where language models can use vector algebra to solve problems",Jung H Lee; Sujith Vijayan,,,theobench2026.txt
+1,2026,paper,Uplifting Human Decision Making in AI Evaluation by Automating Benchmark Validity Analysis,Rodolfo Corona; Sang Truong; Ritwik Gupta; Nhi N Truong; Atnafu Lambebo Tonja; Mena Attia; Fahim Faisal; Kaushal K Maurya; Fred Philippy; Belu Ticona; Sumaya Nur Adan; Fazl Barez; Omar Florez; Supheakmungkol Sarin; Aseem Srivastava; Xiaoyuan Yi; Nick Haber; Dan Klein; Thamar Solorio; Xing Xie; Sanmi Koyejo; Robert Trager,,,theobench2026.txt
+1,2026,paper,Context Over Content: Exposing Evaluation Faking in Automated Judges,Manan Gupta; Inderjeet Nair; Lu Wang; Dhruv Kumar,,,theobench2026.txt
+1,2026,paper,"Pre-Registering the Detectable Effect: A Paired-MDE Budget for 4-bit Quantization Benchmarks, with a Pilot Audit",Zexin Zhuang; Yanhang Li; Zhichao Fan,,,theobench2026.txt
+1,2026,paper,DeflectBench: A Benchmark for Evaluating Rhetorical Fallacy Generation in LLMs,Art Kanke,,,theobench2026.txt
+1,2026,paper,Active probabilistic reasoning in humans and LLMs,Gonçalo Guiomar; Elia Torre; Pehuen Moure; Victoria Shavina; Mario Giulianelli; Shih-Chii Liu; Valerio Mante,,,theobench2026.txt
+1,2026,paper,Evaluating LLM Reasoning on Operating System Algorithms via Step-Level Verification,Jalluri Mahesh Kumar; Junjunoori S Chakri; Yash Kothari; Murari Mandal; Yash Sinha; Dhruv Kumar,,,theobench2026.txt
+1,2026,paper,Operads for compositional reasoning in LLMs,Nathaniel Bottman; Kyle Richardson,,,theobench2026.txt
+1,2026,paper,Diagnosing LLM Judge Reliability: Conformal Prediction Sets and Transitivity Violations,Manan Gupta; Dhruv Kumar,,,theobench2026.txt
+1,2026,paper,Ensuring Calibration Robustness in Split Conformal Prediction Under Adversarial Attacks,Xunlei Qian; Yue Xing,,,theobench2026.txt
+1,2026,paper,Rethinking LLM Confidence: From Calibration to Coherence,Krish Matta; Atharv Naphade; Andy Zou,,,theobench2026.txt
+1,2026,paper,Stress Tests REVEAL Fragile Temporal and Visual Grounding in Video-Language Models,Sethuraman T V; Savya Khosla; Aditi Tiwari; Vidya Ganesh; Rakshana Jayaprakash; Aditya Jain; Vignesh Srinivasakumar; Onkar Susladkar; Joey Wang; Srinidhi Sunkara; Aditya Shanmugham; Abbaas Alif Mohamed Nishar; Rakesh Vaideeswaran Mahesh; Simon Jenni; Derek Hoiem,,,theobench2026.txt
+1,2026,paper,Aggregate Metrics Hide Shortcut Regimes: A Complexity-Stratified Benchmark for Novel View Synthesis,Han Lee; Rohan K Dalal; Irene Tang,,,theobench2026.txt
+1,2026,paper,How good is your harness?,Jiwoo Han; Yuekai Sun,,,theobench2026.txt
+1,2026,paper,Rethinking FID Through the Geometry of the Reference Dataset,Yunghee Lee; Byeonghyun Pak,,,theobench2026.txt
+1,2026,paper,A Unified Perturbation Framework for Analyzing Leaderboard Stability and Manipulation,Hosna Oyarhoseini; Jimmy Lin; Amir-Hossein Karimi,,,theobench2026.txt
+1,2026,paper,SemanticSRJudge: Spatially-Grounded VLM Evaluation for Super-Resolution Quality Assessment,Vishwajeet Shukla; Ankit Dhankhar; Ajay Bedi,,,theobench2026.txt
+1,2026,paper,Hidden in Plain Sight: Benchmarking Agent Safety Against Decomposition Attacks with DecompBench,Vikhyath Kothamasu; Virginia Smith; Chhavi Yadav,,,theobench2026.txt
+1,2026,paper,Cracks in the Foundation: Seemingly Minor Architectural Choices Impact Long Context Extension,Amanda Bertsch; Luca Soldaini; Matthew Gormley; Graham Neubig; Hannaneh Hajishirzi; Kyle Lo; Dirk Groeneveld,,,theobench2026.txt
+1,2026,paper,FRAME: Framework for Robotic Action and Motion Evaluation,Ameya Wagh; Vishnu Rudrasamudram,,,theobench2026.txt
+1,2026,paper,Instance-Optimal Estimation with Multiple LLM Judges on a Budget,Junghyun Lee; Sanghwa Kim; Yassir Jedra; Alexandre Proutiere; Se-Young Yun,,,theobench2026.txt
+1,2026,paper,How long is a piece of string? A brief empirical analysis of tokenizers,Jonathan Roberts; Kai Han; Samuel Albanie,,,theobench2026.txt
+1,2026,paper,Beyond Answer Correctness: Measuring and Reducing Explanation Faithfulness Gaps in Chart Understanding VLMs,Kshitij Dahiya; Vinay K Saini,,,theobench2026.txt
+1,2026,paper,Estimating Pass@$k$ from Fewer Samples with Hierarchical Bayesian Priors,Alexandre Verine; Florian Le Bronnec; benjamin negrevergne; Alexandre Allauzen,,,theobench2026.txt
+1,2026,paper,Correcting Mean Bias in Text Embeddings: A Refined Renormalization with Training-Free Improvements on MMTEB,Xingyu Ren; Youran Sun; Haoyu Liang,,,theobench2026.txt
+1,2026,paper,Benchmarks Are Not Atomic: Composition-Aware LLM Evaluation using BenchHub,Eunsu Kim; Haneul Yoo; Guijin Son; Hitesh Patel; Amit Agarwal; Alice Oh,,,theobench2026.txt
+1,2026,paper,Honeyval: A Comprehensive Evaluation Framework for LLM-powered HTTP Honeypots,Mark Vero; Fabian Kaczmarczyck; Ivan Petrov; Ilia Shumailov; Niels Heinen; Jamie Hayes; Tianqi Fan; Luca Invernizzi; Martin Vechev,,,theobench2026.txt
+1,2026,paper,Trace-Aware Routing for Cost-Effective Human–AI Collaborative Labeling,Waverly Wei; Xinrui Ruan; Zhenyu Zhao; Sui Huang; Zeyu Zheng; Jingshen Wang,,,theobench2026.txt
+1,2026,paper,Model Capacity Determines Grokking through Competing Memorisation and Generalisation Speeds,Yiding Song; Hanming Ye,,,theobench2026.txt
+1,2026,paper,Generalized Priority-Aware Shapley Value,Kiljae Lee; Ziqi Liu; Weijing Tang; Yuan Zhang,,,theobench2026.txt
+1,2026,paper,Generative vs Discriminative? Revisiting the shortcut learning debate in text classification,Siva Rajesh Kasa; Karthik Raavi; Sumegh Roychowdhury; Pattisapu Priyatam; Ashutosh Kumar; Yaswanth Biruduraju; SANTHOSH KASA; Ankith M S; Sumit Negi,,,theobench2026.txt
+1,2026,paper,Measuring the Limits of Continual Learning for LLMs,Nimit Kalra; Narutatsu Ri; Zerzar Bukhari; Ang Li; Sanae Lotfi; Liam Fowl; Micah Goldblum,,,theobench2026.txt
+1,2026,paper,"Cross-Language Evaluation of Prompt Inversion: Similarity Metrics, Decoding Strategies, and Prefix Sensitivity in Japanese and English",Yusei Kitamura; Ahmad A Kamal; Masaya Fujisawa,,,theobench2026.txt
+1,2026,paper,"Capacity-Gated Forgetting in LoRA Fine-Tuning: Rank, Proximity, and Endogenous Replay in Medical LLMs",Akanksha Narula; Aaditya Sharma; Dharya Jasuja; Aditya Dhawan,,,theobench2026.txt
+1,2026,paper,m2sv: A Scalable Benchmark for Map-to-Street-View Spatial Reasoning,Yosub Shin; Michael Buriek; Igor Molybog,,,theobench2026.txt
+1,2026,paper,Interactive Evaluation Requires a Design Science,Keyang Xuan; Peiyang Song; Pan Lu; Katie Collins; Pengrui Han; Wenkai Li; Zhenyu Zhang; Zexue He; Wenyue Hua; Manling Li; Jiaxuan You; Adrian Weller; Yizhong Wang; Jiaxin Pei,,,theobench2026.txt
+1,2026,paper,Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior,Rafal Kocielnik; Pengrui Han; Peiyang Song; Myrl G Marmarelis; Ramit Debnath; Dean Mobbs; Anima Anandkumar; R. Michael Alvarez,,,theobench2026.txt
+1,2026,paper,Feedforward Mixing is as Sharp as it is Slow in Reverse,Benedict Aaron Tjandra; Avi Wigderson; João Madeira Araujo; Oleksandr Vitvitskyi; Federico Barbero; Petar Veličković,,,theobench2026.txt
+1,2026,paper,On Cost-Effective LLM-as-a-Judge Improvement Techniques,Ryan Lail; Luke Markham,,,theobench2026.txt
+1,2026,paper,Quantifying Empirical Compute-Supervision Tradeoffs in RLVR,Ryo Mitsuhashi; Patrick Chen; Isabelle Tseng; Jasin Cekinmez; Addison J. Wu,,,theobench2026.txt
+1,2026,paper,Spectral Signatures of Large Language Models,Zhuoying Zhang; Ishan V Prasad; Zihang Liu; Yuanzhe Hu; HENGRUI LUO; Pu Ren; Yaoqing Yang,,,theobench2026.txt
+1,2026,paper,FormalImG: Evaluating Structural Compositional Generalization for T2I Models,Hong-Jie You; Jie-Jing Shao; Xiao-Wen Yang; Zhi-Fan Wu; Lin-Han Jia; Lan-Zhe Guo; Yu-Feng Li,,,theobench2026.txt
+1,2026,paper,Correcting Prompt Dependence in LLM Benchmarks: A Bayesian Hierarchical Model with Embedding-Space Clustering,Mary Llewellyn; Annie Gray,,,theobench2026.txt
+1,2026,paper,AMVICC: A Novel Benchmark for Cross-Modal Failure Mode Profiling for VLMs and IGMs,Pranay Goel; Aahana Basappa; Anusri Karra; Anish Karra; Kevin Zhu,,,theobench2026.txt
+1,2026,paper,Probabilistic Chain-of-Thought: Sequential Bayesian Inference over Latent Reasoning Correctness,Suriya Dev Saravanakumar; Ezra Wesenie; Kishore Nuthalapati; Laksh Patel,,,theobench2026.txt
+1,2026,paper,Retrieval Dwelling: A Principled Sampling Strategy for Exploiting Spurious State Exploration,Rohit Sinha; saroj Kumar,,,theobench2026.txt
+1,2026,paper,GraphStateEval: A Step-by-Step Evaluation Framework for Graph Algorithm Execution in Large Language Models via Intermediate State Tracing,Kanav Kapoor; Dhruv Kumar; Jagat S Challa; Murari Mandal; Yash Sinha,,,theobench2026.txt
+1,2026,paper,CLIP Models Generalize Less Than Compositional Benchmarks Suggest,Shuman Peng; Arnas Uselis; Darina Koishigarina; Martin Ester; Seong Joon Oh,,,theobench2026.txt
+1,2026,paper,Fast Inference via Hierarchical Speculative Decoding,Clara Mohri; Amir Globerson; Haim Kaplan; Yishay Mansour; Tal Schuster,,,theobench2026.txt
+1,2026,paper,GapPO: Gradient-Adaptive Pairwise Preference Optimization,Michelle Chang; Xiaodi Sun; Ethan C Chau; Zhaoqiong Huang; Arpita Das; Izzie Lau; Liyuan Zheng; Huancheng Chen; Jingwen Lu,,,theobench2026.txt
+1,2026,paper,The Complexity Ceiling Benchmark: A Multi-Domain Evaluation of Sequential Reasoning Under Depth Scaling,Shubh Chapra; Dhruv Kumar; Murari Mandal; Yash Sinha,,,theobench2026.txt
+1,2026,session,Talks and panels,,,,theobench2026.txt
+1,2026,invited,Combining theory and benchmarks: The DARPA Artificial Intelligence Quantified (AIQ) program,Patrick Shafto,Talks and panels,,theobench2026.txt
+1,2026,invited,Dropping Just a Handful of Preferences Can Change Top Large Language Model Rankings,Tamara Broderick,Talks and panels,,theobench2026.txt
+1,2026,invited,Talk,Cozmin Ududec,Talks and panels,,theobench2026.txt
+1,2026,invited,LabOS: The AI-XR Co-Scientist That Sees and Works With Humans,Mengdi Wang,Talks and panels,,theobench2026.txt
+1,2026,talk,CellARC: An Oracle-Calibrated Benchmark for Few-Shot Rule Induction,Miroslav Lžičař,Talks and panels,,theobench2026.txt
+1,2026,talk,Combining Theory and Benchmarks for Length Generalisation: Formal Certificates Meet Large-Scale Evaluation,Zacharie Bugaud,Talks and panels,,theobench2026.txt
+1,2026,talk,Simulating Field Experiments for Method Testing,Enoch H. Kang,Talks and panels,,theobench2026.txt
+1,2026,talk,A Controlled Benchmark for Lag-Structured Dependency Motifs,Bowen Qi,Talks and panels,,theobench2026.txt
+1,2026,talk,When Does Polynomial Attention Concentrate? A Relative-Margin Diagnostic for Zero-Shot Softmax Substitution,Sanny Kim,Talks and panels,,theobench2026.txt
+1,2026,talk,Frontier Inference Under Repeated Partial Reporting,Yanan Long,Talks and panels,,theobench2026.txt
+1,2026,talk,Null-Calibrated Evaluation of Sparse Autoencoder Decoder Reproducibility,Bright Liu,Talks and panels,,theobench2026.txt
+1,2026,talk,Bounding Compositional Incoherence in Foundation Models,Anany Kotawala,Talks and panels,,theobench2026.txt
+1,2026,talk,Choosing Training-Time Calibration Objectives for Frozen Foundation-Model Features: A Linear-Probing Benchmark,Heejin Choi,Talks and panels,,theobench2026.txt
+1,2026,talk,"Benchmark Scores Rank Methods, Not Capabilities: Theory, Evidence, and Protocols for the Saturation-Collapse Cycle",Dipam Paul,Talks and panels,,theobench2026.txt
+1,2026,talk,ShiftBench: A Benchmark for Per-Cohort Certify-or-Abstain Decisions on Positive Predictive Value Under Covariate Shift,Ananya Salian,Talks and panels,,theobench2026.txt
+1,2026,talk,"A Cognitive Battery for Foundation Models: Theory-Grounded Benchmarks for Attention, Learning, Metacognition, Executive Function, and Social Cognition",Zacharie Bugaud,Talks and panels,,theobench2026.txt
+1,2026,talk,On the Rotation-Equivariance Geometry of Tabular Foundation Models,Mert Ogul,Talks and panels,,theobench2026.txt
+1,2026,talk,Style Conventions Override Performance Predictions in Coding LLMs,Matthew Kotzbauer,Talks and panels,,theobench2026.txt
+1,2026,talk,Theory-Grounded Evaluation Exposes the Authorship Gap in LLM Personalization,Yash G Sawant,Talks and panels,,theobench2026.txt
+1,2026,talk,ContinuityBench: A Framework and Taxonomy for Evaluating Agent Recovery from Interrupted State,Aryan Gulati,Talks and panels,,theobench2026.txt
+1,2026,session,Organizers,,,,theobench2026.txt
+1,2026,talk,Organizing committee,Brian Hu (organizer); Nathaniel Bottman (organizer); Yaoqing Yang (organizer); Yujun Yan (organizer); Guido Montufar (organizer); Jaejin Lee (organizer),Organizers,,theobench2026.txt

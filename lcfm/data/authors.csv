@@ -1,0 +1,26 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:beidi-chen-dblpbjcxbddj,Beidi Chen,,1,0,0,0,0,1,0,2025,2025,2025,5,0,high,one spelling of the name
+name:emma-strubell-dblpbfdxccfd,Emma Strubell,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
+name:haizhong-zheng-dblpbfixeibh,Haizhong Zheng,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
+name:ranajoy-sadhukhan-dblpchhxfjgf,Ranajoy Sadhukhan,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
+name:yang-zhou-dblpahxefia,Yang Zhou,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
+name:zhuoming-chen-dblpccgxfhcj,Zhuoming Chen,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
+name:amanda-bertsch-dblpdafxhgbf,Amanda Bertsch,,0,0,0,0,0,2,0,2024,2025,2024 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:dima-rekesh-dblpdegxfahg,Dima Rekesh,,0,0,0,0,0,2,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:tianyu-gao-dblpcahxiijdyb,Tianyu Gao,,0,0,0,0,0,2,0,2024,2025,2024 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:tri-dao-dblpcagxhabi,Tri Dao,,0,0,0,0,0,2,0,2024,2025,2024 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:albert-gong-dblpcbhxcdja,Albert Gong,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:aviral-kumar-dblpcacxhjgb,Aviral Kumar,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:christopher-re-dblprxchristopherre,Christopher Re,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:danqi-chen-dblpihxhjej,Danqi Chen,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:graham-neubig-dblpadxibff,Graham Neubig,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:howard-yen-dblpdeixfjii,Howard Yen,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:jiajun-wu-dblpbbhxehgi,Jiajun Wu,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:mohit-iyyer-dblpbeixjbhi,Mohit Iyyer,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:pang-we-koh-dblpbaxbaefd,Pang We Koh,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:volodymyr-kuleshov-dblpibxigbc,Volodymyr Kuleshov,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:weijia-shi-dblpbdcxiaga,Weijia Shi,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:yuanbing-zhu-dblpdgfxbbgc,Yuanbing Zhu,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:yuandong-tian-dblptxyuandongtian,Yuandong Tian,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:yuzhen-mao-dblpddgxccej,Yuzhen Mao,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:zexue-he-dblpcbfxegii,Zexue He,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

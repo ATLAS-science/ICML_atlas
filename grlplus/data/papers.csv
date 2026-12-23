@@ -1,0 +1,84 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,(#74 / Sess. 2) Relation-Dependent Sampling for Multi-Relational Link Prediction,Veronika Thost; Arthur Feeney; Rishabh Gupta,,,grlplus2020.txt
+1,2020,paper,(#70 / Sess. 2) Molecule Edit Graph Attention Network: Modeling Chemical Reactions as Sequences of Graph Edits,Mikołaj Sacha; Mikołaj Błaż,,,grlplus2020.txt
+1,2020,session,Talks and panels,,,,grlplus2020.txt
+1,2020,invited,Talk,Xavier Bresson,Talks and panels,,grlplus2020.txt
+1,2020,invited,Talk,Thomas Kipf,Talks and panels,,grlplus2020.txt
+1,2020,invited,Talk,Kyle Cranmer,Talks and panels,,grlplus2020.txt
+1,2020,invited,Talk,Danai Koutra,Talks and panels,,grlplus2020.txt
+1,2020,invited,Talk,Tina Eliassi-Rad,Talks and panels,,grlplus2020.txt
+1,2020,invited,Talk,Raquel Urtasun,Talks and panels,,grlplus2020.txt
+1,2020,talk,Novel Applications: Wiki-CS: A Wikipedia-Based Benchmark for Graph Neural Networks,Péter Mernyei,Talks and panels,,grlplus2020.txt
+1,2020,talk,Novel Applications: Graph Neural Networks for Massive MIMO Detection,Andrea Scotti,Talks and panels,,grlplus2020.txt
+1,2020,talk,Novel Applications: Embedding a random graph via GNN: Extended mean-field inference theory and RL applications to NP-Hard multi-robot/machine scheduling,Hyunwook Kang,Talks and panels,,grlplus2020.txt
+1,2020,talk,Update: PyTorch Geometric,Matthias Fey,Talks and panels,,grlplus2020.txt
+1,2020,talk,Update: Deep Graph Library,George Karypis,Talks and panels,,grlplus2020.txt
+1,2020,talk,Update: Open Graph Benchmark,Jure Leskovec,Talks and panels,,grlplus2020.txt
+1,2020,talk,Original Research: Get Rid of Suspended Animation: Deep Diffusive Neural Network for Graph Representation Learning,Jiawei Zhang,Talks and panels,,grlplus2020.txt
+1,2020,talk,Original Research: Learning Graph Models for Template-Free Retrosynthesis,Vignesh Ram Somnath,Talks and panels,,grlplus2020.txt
+1,2020,talk,Original Research: Frequent Subgraph Mining by Walking in Order Embedding Space,Rex Ying,Talks and panels,,grlplus2020.txt
+1,2020,talk,COVID-19 Applications: Navigating the Dynamics of Financial Embeddings over Time,Antonia Gogoglou,Talks and panels,,grlplus2020.txt
+1,2020,talk,COVID-19 Applications: Integrating Logical Rules Into Neural Multi-Hop Reasoning for Drug Repurposing,Yushan Liu,Talks and panels,,grlplus2020.txt
+1,2020,talk,COVID-19 Applications: Gaining insight into SARS-CoV-2 infection and COVID-19 severity using self-supervised edge features and Graph Neural Networks,Arijit Sehanobish,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#2 / Sess. 1) When Spectral Domain Meets Spatial Domain in Graph Neural Networks,Muhammet Balcilar,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#3 / Sess. 2) Spectral-designed Depthwise Separable Graph Neural Networks,Muhammet Balcilar,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#8 / Sess. 2) Practical Adversarial Attacks on Graph Neural Networks,Shuangrui Ding,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#9 / Sess. 1) Graph Neural Networks in TensorFlow and Keras with Spektral,Daniele Grattarola,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#10 / Sess. 2) Multi-Graph Neural Operator for Parametric Partial Differential Equations,Zongyi Li,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#12 / Sess. 1) Deep Graph Contrastive Representation Learning,Yanqiao Zhu,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#15 / Sess. 2) Learning Distributed Representations of Graphs with Geo2DR,Paul Scherer,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#18 / Sess. 1) Hierarchical Protein Function Prediction with Tail-GNNs,Stefan Spalević,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#19 / Sess. 1) Neural Bipartite Matching,Dobrik Georgiev,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#20 / Sess. 1) Principal Neighbourhood Aggregation for Graph Nets,Gabriele Corso,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#21 / Sess. 2) Graph Neural Networks for the Prediction of Substrate-Specific Organic Reaction Conditions,Michael Maser,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#23 / Sess. 2) A Note on Over-Smoothing for Graph Neural Networks,Chen Cai,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#24 / Sess. 2) Degree-Quant: Quantization-Aware Training for Graph Neural Networks,Shyam Tailor,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#26 / Sess. 2) Message Passing Query Embedding,Daniel Daza,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#27 / Sess. 2) Learning Graph Structure with A Finite-State Automaton Layer,Daniel D Johnson,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#28 / Sess. 1) Contrastive Graph Neural Network Explanation,Lukas Faber,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#29 / Sess. 2) Few-shot link prediction via graph neural networks for Covid-19 drug-repurposing,Da Zheng,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#31 / Sess. 2) Generalized Multi-Relational Graph Convolution Network,Donghan Yu,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#101 / Sess. 1) Graph neural induction of value iteration,Andreea-Ioana Deac,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#34 / Sess. 1) Set2Graph: Learning Graphs From Sets,Hadar Serviansky,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#36 / Sess. 1) A Graph VAE and Graph Transformer Approach to Generating Molecular Graphs,Joshua Mitton,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#99 / Sess. 2) GraphNets with Spectral Message Passing,Kimberly Stachenfeld,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#37 / Sess. 1) Geometric Matrix Completion: A Functional View,Abhishek Sharma,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#97 / Sess. 1) Clustered Dynamic Graph CNN for Biometric 3D Hand Shape Recognition,Jan Svoboda,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#39 / Sess. 1) Hierarchically Attentive Graph Pooling with Subgraph Attention,Sambaran Bandyopadhyay,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#96 / Sess. 1) Active Learning on Graphs via Meta Learning,Kaushalya Madhawa,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#40 / Sess. 2) HNHN: Hypergraph Networks with Hyperedge Neurons,Yihe Dong,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#95 / Sess. 2) Graphein - a Python Library for Geometric Deep Learning and Network Analysis on Protein Structures,Arian Jamasb,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#43 / Sess. 2) Uncovering the Folding Landscape of RNA Secondary Structure with Deep Graph Embeddings,Egbert Castro,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#94 / Sess. 2) Are Hyperbolic Representations in Graphs Created Equal?,Maxim Kochurov,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#45 / Sess. 1) Hierarchical Inter-Message Passing for Learning on Molecular Graphs,Matthias Fey,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#93 / Sess. 1) Geoopt: Riemannian Optimization in PyTorch,Maxim Kochurov,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#46 / Sess. 2) Discrete Planning with End-to-end Trained Neuro-algorithmic Policies,Marin Vlastelica,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#92 / Sess. 1) From Graph Low-Rank Global Attention to 2-FWL Approximation,Omri Puny,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#90 / Sess. 1) Pointer Graph Networks,Petar Veličković,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#50 / Sess. 1) Graph Convolutional Gaussian Processes for Link Prediction,Felix Opolka,Talks and panels,,grlplus2020.txt
+1,2020,talk,"(#89 / Sess. 1) Graphs, Entities, and Step Mixture",Kyuyong Shin,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#51 / Sess. 1) Deep Lagrangian Propagation in Graph Neural Networks,Matteo Tiezzi,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#87 / Sess. 2) Bi-Level Attention Neural Architectures for Relational Data,Roshni Iyer,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#53 / Sess. 1) Scene Graph Reasoning for Visual Question Answering,Rajat Koner,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#86 / Sess. 2) Graph Generation with Energy-Based Models,Jenny Liu,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#54 / Sess. 2) SE(3)-Transformers: 3D Roto-Translation Equivariant Attention Networks,Fabian Fuchs,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#84 / Sess. 2) UniKER: A Unified Framework for Combining Embedding and Horn Rules for Knowledge Graph Inference,Kewei Cheng,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#83 / Sess. 2) Connecting Graph Convolutional Networks and Graph-Regularized PCA,Lingxiao Zhao,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#55 / Sess. 1) Uncertainty in Neural Relational Inference Trajectory Reconstruction,Vasileios Karavias,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#82 / Sess. 2) Scattering GCN: Overcoming Oversmoothness in Graph Convolutional Networks,Frederik Wenkel,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#58 / Sess. 1) Temporal Graph Networks for Deep Learning on Dynamic Graphs,Emanuele Rossi,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#80 / Sess. 2) Weisfeiler and Leman go sparse: Towards scalable higher-order graph embeddings,Christopher Morris,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#62 / Sess. 2) Relate and Predict: Structure-Aware Prediction with Jointly Optimized Neural Dependency Graph,Arshdeep Sekhon,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#79 / Sess. 1) TUDataset: A collection of benchmark datasets for learning with graphs,Nils Kriege,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#63 / Sess. 2) Stay Positive: Knowledge Graph Embedding Without Negative Sampling,Ainaz Hajimoradlou,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#77 / Sess. 1) SIGN: Scalable Inception Graph Neural Networks,Fabrizio Frasca,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#76 / Sess. 1) Graph Clustering with Graph Neural Networks,Anton Tsitsulin,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#64 / Sess. 1) Differentiable Graph Module (DGM) for Graph Convolutional Networks,Anees Kazi,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#75 / Sess. 1) Improving Graph Neural Network Expressivity via Subgraph Isomorphism Counting,Georgios Bouritsas,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#65 / Sess. 2) Software Engineering Event Modeling using Relative Time in Temporal Knowledge Graphs,Kian Ahrabian,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#66 / Sess. 2) Bi-Level Graph Neural Networks for Drug-Drug Interaction Prediction,Ken Gu,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#67 / Sess. 2) Continuous Graph Flow,Zhiwei Deng,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#73 / Sess. 2) Evaluating Logical Generalization in Graph Neural Networks,Koustuv Sinha,Talks and panels,,grlplus2020.txt
+1,2020,talk,(#71 / Sess. 1) Population Graph GNNs for Brain Age Prediction,Kamile Stankeviciute,Talks and panels,,grlplus2020.txt
+1,2020,session,Organizers,,,,grlplus2020.txt
+1,2020,talk,Organizing committee,Petar Veličković (organizer); Michael M. Bronstein (organizer); Andreea-Ioana Deac (organizer); Will Hamilton (organizer); Jessica Hamrick (organizer); Milad Hashemi (organizer); Stefanie Jegelka (organizer); Jure Leskovec (organizer); Renjie Liao (organizer); Federico Monti (organizer); Yizhou Sun (organizer); Kevin Swersky (organizer); Rex Ying (organizer); Marinka Zitnik (organizer),Organizers,,grlplus2020.txt

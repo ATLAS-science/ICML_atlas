@@ -1,0 +1,20 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alexander-h-miller-dblpbjaxhbbh,Alexander H. Miller,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:edward-grefenstette-dblpijxjafi,Edward Grefenstette,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:heinrich-kuttler-dblpbhixhagb,Heinrich Küttler,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:marco-selvatici-dblpcfaxdbhc,Marco Selvatici,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:nantas-nardelli-dblpbhdxgcie,Nantas Nardelli,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:roberta-raileanu-dblpcbfxffhj,Roberta Raileanu,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:tim-rocktaschel-dblpedxbbfdh,Tim Rocktäschel,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:alex-kearney-dblpbdfxgcgc,Alex Kearney,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:julia-hockenmaier-dblpgexceei,Julia Hockenmaier,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:katja-hofmann-dblpjhxdfaa,Katja Hofmann,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:kavya-srinet-dblpcahxichj,Kavya Srinet,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yoav-artzi-dblpdcxbaeij,Yoav Artzi,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:arthur-szlam-dblpccxghdd,Arthur Szlam,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:brandon-houghton-dblpcdjxgagf,Brandon Houghton,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:julian-togelius-dblpehxhgh,Julian Togelius,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:max-jaderberg-dblpbegxaiaa,Max Jaderberg,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:noboru-kuno-dblpdgixeefc,Noboru Kuno,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:ruslan-salakhutdinov-dblpgcxfiie,Ruslan Salakhutdinov,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:william-guss,William Guss,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

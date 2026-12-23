@@ -1,0 +1,68 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,A comparison of diffusion models and CycleGANs for virtual staining of slide-free microscopy images,Tanishq Abraham; Richard Levenson,,,deploygen2023.txt
+1,2023,paper,Temporal Attention Bottleneck is informative? Interpretability through Disentangled Generative Representations for Energy Time Series Disaggregation,khalid OUBLAL; Said Ladjal; David Benhaiem; Emmanuel le-borgne; François Roueff,,,deploygen2023.txt
+1,2023,paper,Conditional Diffusion Replay for Continual Learning in Medical Settings,Yewon Byun; Saurabh Garg; Sanket Vaibhav Mehta; Praveer Singh; Jayashree Kalpathy-cramer; Bryan Wilder; Zachary Lipton,,,deploygen2023.txt
+1,2023,paper,Deep Generative Clustering with Multimodal Variational Autoencoders,Emanuele Palumbo; Sonia Laguna; Daphné Chopard; Julia Vogt,,,deploygen2023.txt
+1,2023,paper,Do Users Write More Insecure Code with AI Assistants?,Neil Perry; Megha Srivastava; Deepak Kumar; Dan Boneh,,,deploygen2023.txt
+1,2023,paper,Risk-Aware Image Generation by Estimating and Propagating Uncertainty,Alejandro Perez; Iaroslav Elistratov; Fynn Schmitt-Ulms; Ege Demir; Sadhana Lolla; Elaheh Ahmadi; Daniela Rus; Alexander Amini,,,deploygen2023.txt
+1,2023,paper,Answering Causal Questions with Augmented LLMs,Nick Pawlowski; Joel Jennings; Cheng Zhang,,,deploygen2023.txt
+1,2023,paper,Circuit Breaking: Removing Model Behaviors with Targeted Ablation,Maximilian Li; Xander Davies; Max Nadeau,,,deploygen2023.txt
+1,2023,paper,LLM-Based Aspect Augmentations for Recommendation Systems,Reza Yousefi Maragheh; LALITESH MORISHETTI; Ramin Giahi; Kaushiki Nag; Jianpeng Xu; Jason Cho; Evren Korpeoglu; Sushant Kumar; Kannan Achan,,,deploygen2023.txt
+1,2023,paper,Can Public Large Language Models Help Private Cross-device Federated Learning?,Boxin Wang; Yibo Zhang; Yuan Cao; Bo Li; Hugh B McMahan; Sewoong Oh; Zheng Xu; Manzil Zaheer,,,deploygen2023.txt
+1,2023,paper,"Soft prompting might be a bug, not a feature",Luke Bailey; Gustaf Ahdritz; Anat Kleiman; Siddharth Swaroop; Finale Doshi-Velez; Weiwei Pan,,,deploygen2023.txt
+1,2023,paper,(Un)interpretability of Transformers: a case study with Dyck grammars,Kaiyue Wen; Yuchen Li; Bingbin Liu; Andrej Risteski,,,deploygen2023.txt
+1,2023,paper,Discovering Variable Binding Circuitry with Desiderata,Xander Davies; Max Nadeau; Nikhil Prakash; Tamar Rott Shaham; David Bau,,,deploygen2023.txt
+1,2023,paper,Decision Stacks: Flexible Reinforcement Learning via Modular Generative Models,Siyan Zhao; Aditya Grover,,,deploygen2023.txt
+1,2023,paper,Generative Autoencoders as Watermark Attackers: Analyses of Vulnerabilities and Threats,Xuandong Zhao; Kexun Zhang; Yu-Xiang Wang; Lei Li,,,deploygen2023.txt
+1,2023,paper,"The Journey, Not the Destination: How Data Guides Diffusion Models",Kristian Georgiev; Joshua Vendrow; Hadi Salman; Sung Min Park; Aleksander Madry,,,deploygen2023.txt
+1,2023,paper,One-Step Diffusion Distillation via Deep Equilibrium Models,Zhengyang Geng; Ashwini Pokle; Zico Kolter,,,deploygen2023.txt
+1,2023,paper,"Seeing Through the Facade: Understanding the Realism, Expressivity, and Limitations of Diffusion Models",Christopher Pondoc; Joseph O'Brien; Joseph Guman,,,deploygen2023.txt
+1,2023,paper,Local Differential Privacy with Entropic Wasserstein Distance,Daria Reshetova; Wei-Ning Chen; Ayfer Ozgur,,,deploygen2023.txt
+1,2023,paper,Provable Robust Watermarking for AI-Generated Text,Xuandong Zhao; Prabhanjan Ananth; Lei Li; Yu-Xiang Wang,,,deploygen2023.txt
+1,2023,paper,Exposing Attention Glitches with Flip-Flop Language Modeling,Bingbin Liu; Jordan Ash; Surbhi Goel; Akshay Krishnamurthy; Cyril Zhang,,,deploygen2023.txt
+1,2023,paper,Calibrating Language Models via Augmented Prompt Ensembles,Mingjian Jiang; Yangjun Ruan; Sicong Huang; Saifei Liao; Silviu Pitis; Roger Grosse; Jimmy Ba,,,deploygen2023.txt
+1,2023,paper,Adapting Blackbox Generative Models via Inversion,Sinjini Mitra; Rakshith Subramanyam; Rushil Anirudh; Jayaraman J. Thiagarajan; Ankita Shukla; Pavan Turaga,,,deploygen2023.txt
+1,2023,paper,Leaving Reality to Imagination: Robust Classification via Generated Datasets,Hritik Bansal; Aditya Grover,,,deploygen2023.txt
+1,2023,paper,Beyond Scale: the Diversity Coefficient as a Data Quality Metric Demonstrates LLMs are Pre-trained on Formally Diverse Data,Alycia Lee; Brando Miranda; Sanmi Koyejo,,,deploygen2023.txt
+1,2023,paper,Differentially Private Generation of High Fidelity Samples From Diffusion Models,Vikash Sehwag; Ashwinee Panda; Ashwini Pokle; Xinyu Tang; Saeed Mahloujifar; Mung Chiang; Zico Kolter; Prateek Mittal,,,deploygen2023.txt
+1,2023,paper,Towards Safe Self-Distillation of Internet-Scale Text-to-Image Diffusion Models,Sanghyun Kim; Seohyeon Jung; Balhae Kim; Moonseok Choi; Jinwoo Shin; Juho Lee,,,deploygen2023.txt
+1,2023,paper,DisasterResponseGPT: Large Language Models for Accelerated Plan of Action Development in Disaster Response Scenarios,Vinicius G. Goecks; Nicholas Waytowich,,,deploygen2023.txt
+1,2023,paper,Identifying Implicit Social Biases in Vision-Language Models,Kimia Hamidieh; Haoran Zhang; Thomas Hartvigsen; Marzyeh Ghassemi,,,deploygen2023.txt
+1,2023,paper,Analyzing Chain-of-Thought Prompting in Large Language Models via Gradient-based Feature Attributions,Skyler Wu; Eric Shen; Charumathi Badrinath; Jiaqi Ma; Himabindu Lakkaraju,,,deploygen2023.txt
+1,2023,paper,A Demand-Driven Perspective on Generative Audio AI,Sangshin Oh; Minsung Kang; Hyeongi Moon; Keunwoo Choi; Ben Sangbae Chon,,,deploygen2023.txt
+1,2023,paper,Predicting Task Forgetting in Large Language Models,Anat Kleiman; Jonathan Frankle; Sham Kakade; Mansheej Paul,,,deploygen2023.txt
+1,2023,paper,Understanding Data Replication in Diffusion Models,Gowthami Somepalli; Vasu Singla; Micah Goldblum; Jonas Geiping; Tom Goldstein,,,deploygen2023.txt
+1,2023,paper,AutoBiasTest: Controllable Test Sentence Generation for Open-Ended Social Bias Testing in Language Models at Scale,Rafal Kocielnik; Shrimai Prabhumoye; Vivian Zhang; R. Alvarez; Anima Anandkumar,,,deploygen2023.txt
+1,2023,paper,Word-Level Explanations for Analyzing Bias in Text-to-Image Models,Alexander Lin; Lucas Monteiro Paes; Sree Harsha Tanneru; Suraj Srinivas; Himabindu Lakkaraju,,,deploygen2023.txt
+1,2023,paper,Squeezing Large-Scale Diffusion Models for Mobile,Jiwoong Choi; Minkyu Kim; Daehyun Ahn; Taesu Kim; Yulhwa Kim; Dongwon Jo; Hyesung Jeon; jae-joon kim; Hyungjun Kim,,,deploygen2023.txt
+1,2023,paper,MargCTGAN: A ``Marginally'' Better CTGAN for the Low Sample Regime,Tejumade Afonja; Dingfan Chen; Mario Fritz,,,deploygen2023.txt
+1,2023,paper,On the Challenges of Deploying Privacy-Preserving Synthetic Data in the Enterprise,Lauren Arthur; Jason Costello; Jonathan Hardy; Will O’Brien; James Rea; Gareth Rees; Georgi Ganev,,,deploygen2023.txt
+1,2023,paper,Neuro-Symbolic Models of Human Moral Judgment: LLMs as Automatic Feature Extractors,joseph kwon; Sydney Levine; Josh Tenenbaum,,,deploygen2023.txt
+1,2023,paper,Tree Variational Autoencoders,Laura Manduchi; Moritz Vandenhirtz; Alain Ryser; Julia Vogt,,,deploygen2023.txt
+1,2023,paper,Mitigating Inappropriateness in Image Generation: Can there be Value in Reflecting the Worlds Ugliness?,Manuel Brack; Felix Friedrich; Patrick Schramowski; Kristian Kersting,,,deploygen2023.txt
+1,2023,paper,RustGen: An Augmentation Approach for Generating Compilable Rust Code with Large Language Models,Xingbo Wu; Nathanaël Cheriere; Cheng Zhang; Dushyanth Narayanan,,,deploygen2023.txt
+1,2023,paper,E3-VITS: Emotional End-to-End TTS with Cross-speaker Style Transfer,Wonbin Jung; Junhyeok Lee,,,deploygen2023.txt
+1,2023,paper,Are Emergent Abilities of Large Language Models a Mirage?,Rylan Schaeffer; Brando Miranda; Sanmi Koyejo,,,deploygen2023.txt
+1,2023,paper,Seeing Seeds Beyond Weeds: Green Teaming Generative AI for Beneficial Uses,Logan Stapleton; Jordan Taylor; Sarah Fox; Sherry Tongshuang Wu; Haiyi Zhu,,,deploygen2023.txt
+1,2023,paper,Continual Learning for Forgetting in Deep Generative Models,Alvin Heng; Harold Soh,,,deploygen2023.txt
+1,2023,paper,Compositional Abilities Emerge Multiplicatively: Exploring Diffusion Models on a Synthetic Task,Maya Okawa; Ekdeep Singh Lubana; Robert Dick; Hidenori Tanaka,,,deploygen2023.txt
+1,2023,paper,Functional Renyi Differential Privacy for Generative Modeling,Dihong Jiang; Sun Sun; Yaoliang Yu,,,deploygen2023.txt
+1,2023,paper,DP-LFlow: Differentially Private Latent Flow for Scalable Sensitive Image Generation,Dihong Jiang; Sun Sun,,,deploygen2023.txt
+1,2023,paper,Chain-of-Thought Hub: A Continuous Effort to Measure Large Language Models’ Reasoning Performance,Yao Fu; Litu Ou; Yuhao Wan; Mingyu Chen; Hao Peng; Tushar Khot,,,deploygen2023.txt
+1,2023,paper,"Surely You’re Lying, Mr. Model: Improving and Analyzing CCS",Naomi Bashkansky; Chloe Loughridge; Chuyue Tang,,,deploygen2023.txt
+1,2023,paper,Ensuring Visual Commonsense Morality for Text-to-Image Generation,Seongbeom Park; Suhong Moon; Jinkyu Kim,,,deploygen2023.txt
+1,2023,paper,Concept Bottleneck Generative Models,Aya Ismail; Julius Adebayo; Hector Corrada Bravo; Stephen Ra; Kyunghyun Cho,,,deploygen2023.txt
+1,2023,paper,Language Model Tokenizers Introduce Unfairness Between Languages,Aleksandar Petrov; Emanuele La Malfa; Phil Torr; Adel Bibi,,,deploygen2023.txt
+1,2023,paper,CLAM: Selective Clarification for Ambiguous Questions with Generative Language Models,Lorenz Kuhn; Yarin Gal; Sebastian Farquhar,,,deploygen2023.txt
+1,2023,paper,The Power of Sound (TPoS): Audio Reactive Video Generation with Stable Diffusion,Yujin Jeong; Wonjeong Ryoo; Seung Hyun Lee; Da Bin Seo; Wonmin Byeon; Sangpil Kim; Jinkyu Kim,,,deploygen2023.txt
+1,2023,paper,Large Language Models for Code: Security Hardening and Adversarial Testing,Jingxuan He; Martin Vechev,,,deploygen2023.txt
+1,2023,paper,TRAC: Trustworthy Retrieval Augmented Chatbot,Shuo Li; Sangdon Park; Insup Lee; Osbert Bastani,,,deploygen2023.txt
+1,2023,paper,Evaluation Metrics for Protein Structure Generation,Joshua Southern; Arne Schneuing; Michael Bronstein; Bruno Correia,,,deploygen2023.txt
+1,2023,paper,De-stereotyping Text-to-image Models through Prompt Tuning,Eunji Kim; Siwon Kim; Chaehun Shin; Sungroh Yoon,,,deploygen2023.txt
+1,2023,paper,Using Synthetic Data for Data Augmentation to Improve Classification Accuracy,Yongchao Zhou; Hshmat Sahak; Jimmy Ba,,,deploygen2023.txt
+1,2023,paper,Goal-conditioned GFlowNets for Controllable Multi-Objective Molecular Design,Julien Roy; Pierre-Luc Bacon; Christopher Pal; Emmanuel Bengio,,,deploygen2023.txt
+1,2023,paper,Interpolating between Images with Diffusion Models,Clinton Wang; Polina Golland,,,deploygen2023.txt
+1,2023,session,Talks and panels,,,,deploygen2023.txt
+1,2023,talk,The Unseen A+ Student: Navigating the Impact of Large Language Models in the Classroom,Matyáš Boháček,Talks and panels,,deploygen2023.txt
+1,2023,session,Organizers,,,,deploygen2023.txt
+1,2023,talk,Organizing committee,Swami Sankaranarayanan (organizer); Thomas Hartvigsen (organizer); Camille Bilodeau (organizer); Ryutaro Tanno (organizer); Cheng Zhang (organizer); Florian Tramer (organizer); Phillip Isola (organizer),Organizers,,deploygen2023.txt

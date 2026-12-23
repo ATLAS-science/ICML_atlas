@@ -1,0 +1,14 @@
+# Participatory ML 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5720 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk AI’s Contradiction: King’s Radical Revolution in Values | Tawana Petty
+@talk What does it mean for ML to be trustworthy? | Nicolas Papernot {Nicolas Papernot Dblpbgcxbeaf}
+@talk Turning the tables on Facebook: How we audit Facebook using their own marketing tools | Piotr Sapiezynski {Piotr Sapiezynski Dblpbdaxaecb}
+@talk Affected Community Perspectives on Algorithmic Decision-Making in Child Welfare Services | Alexandra Chouldechova {Alexandra Chouldechova Dblpbcfxifbf}
+@talk Actionable Recourse in Machine Learning | Berk Ustun {Berk Ustun Dblpbdixffif}
+@talk Beyond Fairness and Ethics: Towards Agency and Shifting Power | Jamelle Watson-Daniels {Jamelle Watson-Daniels Dblpdccxafbg}
+@panel Panel discussion | Deborah Raji {Deborah Raji Dblpceaxedbj}; Tawana Petty; Nicolas Papernot {Nicolas Papernot Dblpbgcxbeaf}; Piotr Sapiezynski {Piotr Sapiezynski Dblpbdaxaecb}; Aleksandra Korolova {Aleksandra Korolova Dblpaixbeeg}
+@panel Panel discussion | Deborah Raji {Deborah Raji Dblpceaxedbj}; Berk Ustun {Berk Ustun Dblpbdixffif}; Alexandra Chouldechova {Alexandra Chouldechova Dblpbcfxifbf}; Jamelle Watson-Daniels {Jamelle Watson-Daniels Dblpdccxafbg}
+@session Organizers |
+@talk Organizing committee | Angela Zhou {Angela Zhou Dblpbjexcfed} [organizer]; David Madras {David Madras Dblpbiixgcbb} [organizer]; Deborah Raji {Deborah Raji Dblpceaxedbj} [organizer]; Smitha Milli {Smitha Milli Dblpbifxhgch} [organizer]; Bogdan Kulynych {Bogdan Kulynych Dblpcadxjafg} [organizer]; Richard Zemel {Richard Zemel Dblpbgxgdgg} [organizer]

@@ -1,0 +1,10 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:amr-ahmed-dblpejxcjfb,Amr Ahmed,,1,0,0,0,0,0,0,2008,2008,2008,0,0,high,one spelling of the name
+name:catia-scricciolo-dblpjcxigje,Catia Scricciolo,,1,0,0,0,0,0,0,2008,2008,2008,0,1,high,one spelling of the name
+name:daniel-m-roy-dblpaexcagi,Daniel M. Roy,,1,0,0,0,0,0,0,2008,2008,2008,0,2,high,one spelling of the name
+name:emily-b-fox-dblpgixbcbc,Emily B. Fox,,1,0,0,0,0,0,0,2008,2008,2008,0,3,high,one spelling of the name
+name:jurgen-van-gael-dblpjbxghif,Jurgen Van Gael,,1,0,0,0,0,0,0,2008,2008,2008,0,4,high,one spelling of the name
+name:ryan-p-adams-dblpdcxjaj,Ryan P. Adams,,1,0,0,0,0,0,0,2008,2008,2008,0,5,high,one spelling of the name
+name:jim-e-griffin-dblpfexidcc,Jim E. Griffin,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:peter-muller,Peter Müller,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:sonia-petrone-dblpbehxdija,Sonia Petrone,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"

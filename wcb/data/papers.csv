@@ -1,0 +1,130 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Contrastive Principal Component Analysis,Abubakar Abid; Vivek Kumar Bagaria; Martin J. Zhang; James Y. Zou,,,wcb2017.txt
+1,2017,session,Talks and panels,,,,wcb2017.txt
+1,2017,invited,"Reasoning from ""Messy"" Clinical Time Series for Individualizing Care",Suchi Saria,Talks and panels,,wcb2017.txt
+1,2017,session,Organizers,,,,wcb2017.txt
+1,2017,talk,Organizing committee,Dana Pe'er (organizer); Christina Leslie (organizer); Barbara Engelhardt (organizer); Elham Azizi (organizer); Sandhya Prabhakaran (organizer); Meghana Kshirsagar (organizer); Ambrose Carr (organizer),Organizers,,wcb2017.txt
+2,2019,paper,Marttinen Pekka,Jacopo Cirrone; Elior Rahmani; Harri Lähdesmäki,,,wcb2019.txt
+2,2019,session,Talks and panels,,,,wcb2019.txt
+2,2019,invited,Talk,Caroline Uhler,Talks and panels,,wcb2019.txt
+2,2019,invited,Talk,Daphne Koller,Talks and panels,,wcb2019.txt
+2,2019,talk,Talk,Ali Oskooei,Talks and panels,,wcb2019.txt
+2,2019,talk,Talk,Bryan He,Talks and panels,,wcb2019.txt
+2,2019,session,Organizers,,,,wcb2019.txt
+2,2019,talk,Organizing committee,Donna Pe'er (organizer); Sandhya Prabhakaran (organizer); Elham Azizi (organizer); Abdoulaye Baniré Diallo (organizer); Anshul Kundaje (organizer); Barbara Engelhardt (organizer); Wajdi Dhifli (organizer); Engelbert MEPHU NGUIFO (organizer); Wesley Tansey (organizer); Julia Vogt (organizer); Jennifer Listgarten (organizer); Cassandra Burdziak (organizer),Organizers,,wcb2019.txt
+3,2020,session,Talks and panels,,,,wcb2020.txt
+3,2020,invited,Talk,Fabian Theis,Talks and panels,,wcb2020.txt
+3,2020,invited,Talk,Olga Troyanskaya,Talks and panels,,wcb2020.txt
+3,2020,invited,Talk,Thomas Fuchs,Talks and panels,,wcb2020.txt
+3,2020,invited,Talk,Debora Marks,Talks and panels,,wcb2020.txt
+3,2020,talk,Talk,Jacob C. Kimmel,Talks and panels,,wcb2020.txt
+3,2020,talk,Talk,Geoffrey Fudenberg,Talks and panels,,wcb2020.txt
+3,2020,talk,Talk,Guillaume Jaume,Talks and panels,,wcb2020.txt
+3,2020,talk,Talk,Minxing Pang,Talks and panels,,wcb2020.txt
+3,2020,session,Organizers,,,,wcb2020.txt
+3,2020,talk,Organizing committee,Delasa Aghamirzaie (organizer); Alexander Anderson (organizer); Elham Azizi (organizer); Abdoulaye Baniré Diallo (organizer); Cassandra Burdziak (organizer); Jill Gallaher (organizer); Anshul Kundaje (organizer); Dana Pe'er (organizer); Sandhya Prabhakaran (organizer); Amine Remita (organizer); Mark Robertson-Tessi (organizer); Wesley Tansey (organizer); Julia Vogt (organizer); Yubin Xie (organizer),Organizers,,wcb2020.txt
+4,2021,paper,Immuno-mimetic Deep Neural Networks (Immuno-Net),Ren Wang; Tianqi Chen; Stephen Lindsly; Cooper Stansbury; Indika Rajapakse; Alfred Olivier Hero,,,wcb2021.txt
+4,2021,paper,VoroCNN: Deep Convolutional Neural Network Built on 3D Voronoi Tessellation of Protein Structures,Ilia Igashov; Kliment Olechnovic; Maria Kadukova; Ceslovas Venclovas; Sergei Grudinin,,,wcb2021.txt
+4,2021,paper,Spherical Convolutions on Molecular Graphs for Protein Model Quality Assessment,Ilia Igashov; Nikita Pavlichenko; Sergei Grudinin,,,wcb2021.txt
+4,2021,paper,Synthetic COVID-19 Chest X-ray Dataset for Computer-Aided Diagnosis,Hasib Zunair; A. Ben Hamza,,,wcb2021.txt
+4,2021,paper,Equivariant Graph Neural Networks for 3D Macromolecular Structure,Bowen Jing; Stephan Eismann; Pratham N. Soni; Ron O. Dror,,,wcb2021.txt
+4,2021,paper,Graph Representation Learning on Tissue-Specific Multi-Omics,Amine Amor; Pietro Lio'; Vikash Singh; Ramón Viñas Torné; Helena Andrés-Terré,,,wcb2021.txt
+4,2021,paper,Deep neural networks identify sequence context features predictive of transcription factor binding,AN ZHENG; Michael Lamkin; Hanqing Zhao; Cynthia Wu; Hao Su; Melissa Gymrek,,,wcb2021.txt
+4,2021,paper,Neural message passing for joint paratope-epitope prediction,Alice Del Vecchio; Andreea Deac; Pietro Lio'; Petar Velickovic,,,wcb2021.txt
+4,2021,paper,APObind: A Dataset of Ligand Unbound Protein Conformations for Machine Learning Applications in De Novo Drug Design,Rishal Aggarwal; Akash Gupta; U. Deva Priyakumar,,,wcb2021.txt
+4,2021,paper,"Multimodal data visualization, denoising and clustering with integrated diffusion",MANIK KUCHROO; Abhinav Godavarthi; Guy Wolf; Smita Krishnaswamy,,,wcb2021.txt
+4,2021,session,Talks and panels,,,,wcb2021.txt
+4,2021,invited,Lessons from the Pandemic for Machine Learning and Medical Imaging,Carola-Bibiane Schönlieb; Michael Roberts,Talks and panels,,wcb2021.txt
+4,2021,invited,Anomaly detection to find rare phenotypes,Quaid Morris,Talks and panels,,wcb2021.txt
+4,2021,invited,Talk,Learning from evolution,Talks and panels,,wcb2021.txt
+4,2021,talk,Multigrate: single-cell multi-omic data integration,Mohammad Lotfollahi,Talks and panels,,wcb2021.txt
+4,2021,talk,Spotlight Set 1-1 / Statistical correction of input gradients for black box models trained with categorical input features,Antonio Majdandzic,Talks and panels,,wcb2021.txt
+4,2021,talk,Spotlight Set 1-2 / Opportunities and Challenges in Designing Genomic Sequences,Mengyan Zhang,Talks and panels,,wcb2021.txt
+4,2021,talk,Spotlight Set 1-3 / pmVAE: Learning Interpretable Single-Cell Representations with Pathway Modules,Stefan Stark,Talks and panels,,wcb2021.txt
+4,2021,talk,Spotlight Set 1-5 / Deep Contextual Learners for Protein Networks,Michelle Li,Talks and panels,,wcb2021.txt
+4,2021,talk,"Spotlight Set 1-4 / Multimodal data visualization, denoising and clustering with integrated diffusion",MANIK KUCHROO,Talks and panels,,wcb2021.txt
+4,2021,talk,Light Attention Predicts Protein Location from the Language of Life,Hannes Stärk,Talks and panels,,wcb2021.txt
+4,2021,talk,Highlight 1 / Representation of Features as Images with Neighborhood Dependencies forCompatibility with Convolutional Neural Networks,Omid Bazgir,Talks and panels,,wcb2021.txt
+4,2021,talk,Highlight 2 / VoroCNN: Deep Convolutional Neural Network Built on 3D Voronoi Tessellation of Protein Structures,Ilia Igashov,Talks and panels,,wcb2021.txt
+4,2021,talk,Highlight 3 / DIVERSE: Bayesian Data IntegratiVE learning for precise drug ResponSE prediction,Betul Guvenc Paltun,Talks and panels,,wcb2021.txt
+4,2021,talk,Highlight 4 / Spherical Convolutions on Molecular Graphs for Protein Model Quality Assessment,Nikita Pavlichenko,Talks and panels,,wcb2021.txt
+4,2021,talk,Highlight 5 / Data-driven Experimental Prioritization via Imputation and Submodular Optimization,Jacob Schreiber,Talks and panels,,wcb2021.txt
+4,2021,talk,"Highlight 6 / Data Inequality, Machine Learning and Health Disparity",Yan Gao,Talks and panels,,wcb2021.txt
+4,2021,talk,Highlight 7 / Deep neural networks identify sequence context features predictive of transcription factor binding,AN ZHENG,Talks and panels,,wcb2021.txt
+4,2021,talk,Reconstructing unobserved cellular states from paired single-cell lineage tracing and transcriptomics data,Khalil Ouardini,Talks and panels,,wcb2021.txt
+4,2021,talk,Spotlight Set 2-1 / Equivariant Graph Neural Networks for 3D Macromolecular Structure,Bowen Jing,Talks and panels,,wcb2021.txt
+4,2021,talk,Spotlight Set 2-2 / Viral Evolution and Antibody Escape Mutations using Deep Generative Models,Nicole Thadani,Talks and panels,,wcb2021.txt
+4,2021,talk,Spotlight Set 2-3 / Multi-Scale Representation Learning on Proteins,Charlotte Bunne,Talks and panels,,wcb2021.txt
+4,2021,talk,Spotlight Set 2-4 / Immuno-mimetic Deep Neural Networks (Immuno-Net),Ren Wang,Talks and panels,,wcb2021.txt
+4,2021,talk,"Spotlight Set 2-5 / Gene expression evolution across species, organs and sexes in Drosophila",Soumitra Pal,Talks and panels,,wcb2021.txt
+4,2021,talk,A Bayesian Mutation-Selection Model of Evolutionary Constraints on Coding Sequences,Berk Alpay,Talks and panels,,wcb2021.txt
+4,2021,talk,Improving confident peptide identifications across mass spectrometry runs by learning deep representations of TIMS-MS1 features,Soroor Hediyeh-zadeh,Talks and panels,,wcb2021.txt
+4,2021,talk,Semi-supervised Deconvolution of Spatial Transcriptomics in Breast Tumors,xueer chen,Talks and panels,,wcb2021.txt
+4,2021,talk,Epiphany: Predicting the Hi-C Contact Map from 1D Epigenomic Data,Rui Yang,Talks and panels,,wcb2021.txt
+4,2021,talk,MultImp: Multiomics Generative Models for Data Imputation,Yining Jiao,Talks and panels,,wcb2021.txt
+4,2021,talk,Multigrate: single-cell multi-omic data integration,Anastasia Litinetskaya,Talks and panels,,wcb2021.txt
+4,2021,talk,Deconvolution of the T cell immune response using multi-modal learning,Felix Drost,Talks and panels,,wcb2021.txt
+4,2021,talk,Deep Contextual Learners for Protein Networks,Michelle Li,Talks and panels,,wcb2021.txt
+4,2021,talk,Integrating unpaired scRNA-seq and scATAC-seq with unequal cell type compositions,Ziqi Zhang,Talks and panels,,wcb2021.txt
+4,2021,talk,Fingerprint VAE,Andrea Karlova,Talks and panels,,wcb2021.txt
+4,2021,talk,Identifying systematic variation in gene-gene interactions at the single-cell level by leveraging low-resolution population-level data,Elior Rahmani,Talks and panels,,wcb2021.txt
+4,2021,talk,Distance-Enhanced Graph Neural Network for Link Prediction,Yingce Xia,Talks and panels,,wcb2021.txt
+4,2021,talk,Viral Evolution and Antibody Escape Mutations using Deep Generative Models,Nicole Thadani,Talks and panels,,wcb2021.txt
+4,2021,talk,Statistical correction of input gradients for black box models trained with categorical input features,Antonio Majdandzic,Talks and panels,,wcb2021.txt
+4,2021,talk,Data-driven Experimental Prioritization via Imputation and Submodular Optimization,Jacob Schreiber,Talks and panels,,wcb2021.txt
+4,2021,talk,Opportunities and Challenges in Designing Genomic Sequences,Mengyan Zhang,Talks and panels,,wcb2021.txt
+4,2021,talk,"Data Inequality, Machine Learning and Health Disparity",Yan Gao,Talks and panels,,wcb2021.txt
+4,2021,talk,VEGN: variant effect prediction with graph neural network,Carolin Lawrence,Talks and panels,,wcb2021.txt
+4,2021,talk,NeuRL: Closed-form Inverse Reinforcement Learning for Neural Decoding,Joschka Boedecker,Talks and panels,,wcb2021.txt
+4,2021,talk,Prediction of RNA-protein Interactions Using a Nucleotide Language Model,Keisuke Yamada,Talks and panels,,wcb2021.txt
+4,2021,talk,Reference-free cell type annotation and phenotype characterisation in single cell RNA sequencing by learning geneset representations,Soroor Hediyeh-zadeh,Talks and panels,,wcb2021.txt
+4,2021,talk,Simultaneous Selection of Multiple Important Single Nucleotide Polymorphisms in Familial Genome Wide Association Studies Data,Subhabrata Majumdar,Talks and panels,,wcb2021.txt
+4,2021,talk,Designing Interpretable Convolution-Based Hybrid Networks for Genomics,Rohan Ghotra,Talks and panels,,wcb2021.txt
+4,2021,talk,"Gene expression evolution across species, organs and sexes in Drosophila",Soumitra Pal,Talks and panels,,wcb2021.txt
+4,2021,talk,Effective Surrogate Models for Protein Design with Bayesian Optimization,Nate Gruver,Talks and panels,,wcb2021.txt
+4,2021,talk,Drug Repurposing using Link Prediction on Knowledge Graphs,Martin Taraz,Talks and panels,,wcb2021.txt
+4,2021,talk,Exploring the latent space of deep generative models: Applications to G-protein coupled receptors,Lood van Niekerk,Talks and panels,,wcb2021.txt
+4,2021,talk,MultiMAP: Dimensionality Reduction and Integration of Multimodal Data,Mika Jain,Talks and panels,,wcb2021.txt
+4,2021,talk,Towards better understanding of developmental disorders from integration of spatial single-cell transcriptomics and epigenomics,Guojie Zhong,Talks and panels,,wcb2021.txt
+4,2021,talk,Representation of Features as Images with Neighborhood Dependencies forCompatibility with Convolutional Neural Networks,Omid Bazgir,Talks and panels,,wcb2021.txt
+4,2021,talk,pmVAE: Learning Interpretable Single-Cell Representations with Pathway Modules,Stefan Stark,Talks and panels,,wcb2021.txt
+4,2021,talk,DynaMorph: self-supervised learning of morphodynamic states of live cells,Zhenqin Wu,Talks and panels,,wcb2021.txt
+4,2021,talk,Graph attribution methods applied to understanding immunogenicity in glycans,Somesh Mohapatra,Talks and panels,,wcb2021.txt
+4,2021,talk,Prot-A-GAN: Automatic Protein Function Annotation using GAN-inspired Knowledge Graph Embedding,Bishnu Sarker,Talks and panels,,wcb2021.txt
+4,2021,talk,Representation learning of genomic sequence motifs via information maximization,Nicholas Lee,Talks and panels,,wcb2021.txt
+4,2021,talk,TCR-epitope binding affinity prediction using multi-head self attention model,Michael Cai,Talks and panels,,wcb2021.txt
+4,2021,talk,Multi-target optimization for drug discovery using generative models,Anirudh jain,Talks and panels,,wcb2021.txt
+4,2021,session,Organizers,,,,wcb2021.txt
+4,2021,talk,Organizing committee,Yubin Xie (organizer); Cassandra Burdziak (organizer); Amine Remita (organizer); Elham Azizi (organizer); Abdoulaye Baniré Diallo (organizer); Sandhya Prabhakaran (organizer); Debora Marks (organizer); Dana Pe'er (organizer); Wesley Tansey (organizer); Julia Vogt (organizer); Engelbert MEPHU NGUIFO (organizer); Jaan Altosaar (organizer); Anshul Kundaje (organizer); Sabeur Aridhi (organizer); Bishnu Sarker (organizer); Wajdi Dhifli (organizer); Alexander Anderson (organizer),Organizers,,wcb2021.txt
+5,2022,paper,Generative power of a protein language model trained on multiple sequence alignments,Damiano Sgarbossa; Umberto Lupo; Anne-Florence Bitbol,,,wcb2022.txt
+5,2022,paper,RITA: a Study on Scaling Up Generative Protein Sequence Models,Daniel Hesslow; Niccoló Zanichelli; Pascal Notin; Iacopo Poli; Debora Marks,,,wcb2022.txt
+5,2022,paper,COEM: Cross-Modal Embedding for MetaCell Identification,Haiyi Mao; Minxue Jia,,,wcb2022.txt
+5,2022,paper,EquiBind: Geometric Deep Learning for Drug Binding Structure Prediction,Hannes Stärk; Octavian Ganea; Lagnajit Pattanaik; Regina Barzilay; Tommi S. Jaakkola,,,wcb2022.txt
+5,2022,session,Talks and panels,,,,wcb2022.txt
+5,2022,talk,Learning Batch-Invariant Representations with Domain Adaptation in Large Scale Proteomics Data,Amir Alavi,Talks and panels,,wcb2022.txt
+5,2022,talk,Towards a Common Coordinate Framework: Alignment of Spatially Resolved Omics Data,Jean Fan,Talks and panels,,wcb2022.txt
+5,2022,talk,BayesTME: A reference-free Bayesian method for end-to-end analysis of spatial transcriptomic data,Haoran Zhang,Talks and panels,,wcb2022.txt
+5,2022,talk,Learning to rank metabolites across datasets,Sophie Jaro,Talks and panels,,wcb2022.txt
+5,2022,talk,7-UP: generating in silico CODEX from a small set of immunofluorescence markers,James Zou,Talks and panels,,wcb2022.txt
+5,2022,talk,RTfold: RNA secondary structure prediction using deep learning with domain inductive bias,Jongho Jung,Talks and panels,,wcb2022.txt
+5,2022,talk,A Deep Learning Framework for Estimating Cell-specific Kinetic Rates of RNA Velocity,Haotian Cui,Talks and panels,,wcb2022.txt
+5,2022,talk,Probabilistic basis decomposition for characterizing temporal dynamics of gene expression,Achille O R Nazaret,Talks and panels,,wcb2022.txt
+5,2022,talk,SNVformer: An Attention-based Deep Neural Network for GWAS Data,Kieran Elmes,Talks and panels,,wcb2022.txt
+5,2022,talk,Extracting Part of Signal Representation from Direct RNA Squiggle for Modification Detection,Christopher Hendra,Talks and panels,,wcb2022.txt
+5,2022,talk,A mechanistic probabilistic model of genomic compartments,Hagai Kariti,Talks and panels,,wcb2022.txt
+5,2022,talk,TCR-BERT: learning the grammar of T-cell receptors for flexible antigen-binding analyses,Kevin Wu,Talks and panels,,wcb2022.txt
+5,2022,talk,Interpretable RNA Foundation Model from Unannotated Data for Highly Accurate RNA Structure and Function Predictions,Yu Li,Talks and panels,,wcb2022.txt
+5,2022,talk,Assessing the utility of genomic deep learning models for disease-relevant variant effect prediction,Pooja Kathail,Talks and panels,,wcb2022.txt
+5,2022,talk,Molecular Fingerprints Are a Simple Yet Effective Solution to the Drug–Drug Interaction Problem,Yanan Long,Talks and panels,,wcb2022.txt
+5,2022,talk,DIISCO: Dynamic Intercellular Interactions in Single Cell transcriptOmics,Cameron Park,Talks and panels,,wcb2022.txt
+5,2022,talk,SPACE-GM: geometric deep learning of disease-associated microenvironments from multiplex spatial protein profiles,Zhenqin Wu,Talks and panels,,wcb2022.txt
+5,2022,panel,ML for drug discovery,Mohammed AlQuraishi; Elana Fertig; Patrick Schwab; Neeha Zaidi; Pascal Notin,Talks and panels,,wcb2022.txt
+5,2022,session,Organizers,,,,wcb2022.txt
+5,2022,talk,Organizing committee,Cassandra Burdziak (organizer); Yubin Xie (organizer); Amine Remita (organizer); Mauricio Tec (organizer); Achille O R Nazaret (organizer); Pascal Notin (organizer); Mafalda Dias (organizer); Steffan Paul (organizer); Cameron Park (organizer); Dana Pe'er (organizer); Debora Marks (organizer); Alexander Anderson (organizer); Elham Azizi (organizer); Abdoulaye Baniré Diallo (organizer); Wesley Tansey (organizer); Julia Vogt (organizer); Sandhya Prabhakaran (organizer),Organizers,,wcb2022.txt
+6,2023,paper,Genomic Interpreter: A Hierarchical Genomic Deep Neural Network with 1D Shifted Window Transformer,William Beardall; Zehui Li,,,wcb2023.txt
+6,2023,session,Talks and panels,,,,wcb2023.txt
+6,2023,talk,Geometric ML for designing new molecules,Michael M. Bronstein,Talks and panels,,wcb2023.txt
+6,2023,talk,Denoising single-cell RNA-seq data using Feature Propagation,Sukwon Yun,Talks and panels,,wcb2023.txt
+6,2023,talk,"Veridical data science for reliable, reproducible, and transparent data analysis and decision-making",Bin Yu,Talks and panels,,wcb2023.txt
+6,2023,session,Organizers,,,,wcb2023.txt
+6,2023,talk,Organizing committee,Yubin Xie (organizer); Cassandra Burdziak (organizer); Dana Pe'er (organizer); Debora Marks (organizer); Alexander Anderson (organizer); Elham Azizi (organizer); Abdoulaye Baniré Diallo (organizer); Wesley Tansey (organizer); Bianca Dumitrascu (organizer); Sandhya Prabhakaran (organizer); Maria Brbic (organizer); Mafalda Dias (organizer); Cameron Park (organizer); Pascal Notin (organizer); Joy Fan (organizer); Ruben Weizman (organizer); Lingting Shi (organizer); Siyu He (organizer); Yinuo Jin (organizer),Organizers,,wcb2023.txt

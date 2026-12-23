@@ -1,0 +1,7 @@
+# ML4MD 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3517 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Two-level Explanations in Music Emotion Recognition | Verena Haunschmid {Verena Haunschmid Dblpbijxiaai}; Shreyan Chowdhury {Shreyan Chowdhury Dblpcbcxgehi}; Gerhard Widmer {Gerhard Widmer Dblpwxgerhardwidmer}
+Visualizing and Understanding Self-attention based Music Tagging | Minz Won {Minz Won Dblpcaixedde}; Sanghyuk Chun {Sanghyuk Chun Dblpcbdxbajf}; Xavier Serra {Xavier Serra Dblpabxcgia}
+@session Organizers |
+@talk Organizing committee | Erik Schmidt {Erik Schmidt Dblpcccxcibg} [organizer]; Oriol Nieto {Oriol Nieto Dblpbcaxdied} [organizer]; Fabien Gouyon {Fabien Gouyon Dblpfbxcaig} [organizer]; Katherine Kinnaird [organizer]; Gert Lanckriet {Gert Lanckriet Dblpccxcdgi} [organizer]

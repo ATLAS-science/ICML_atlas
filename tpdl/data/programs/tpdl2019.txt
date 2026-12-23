@@ -1,0 +1,9 @@
+# Physics for DL 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3531 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Towards Understanding Regularization in Batch Normalization | Ping Luo {Ping Luo Dblpfexejijyc}; Xinjiang Wang {Xinjiang Wang Dblpcbfxdfeg}; Wenqi Shao {Wenqi Shao Dblpcchxdbcc}; Zhanglin Peng {Zhanglin Peng Dblpbfaxghib}
+Asymptotics of Wide Networks from Feynman Diagrams | Ethan Dyer {Ethan Dyer Dblpcdcxcadd}; Guy Gur-Ari {Guy Gur-Ari Dblpcdcxbjjh}
+A Mean Field Theory of Quantized Deep Networks: The Quantization-Depth Trade-Off | Yaniv Blumenfeld {Yaniv Blumenfeld Dblpcecxjdae}; Dar Gilboa {Dar Gilboa Dblpcadxeegj}; Daniel Soudry {Daniel Soudry Dblpbcgxbhhj}
+Learning the Arrow of Time | Nasim Rahaman {Nasim Rahaman Dblpcccxdbgf}; Steffen Wolf {Steffen Wolf Dblphfxedgeyb}; Anirudh Goyal {Anirudh Goyal Dblpbhcxbadj}; Roman Remme {Roman Remme Dblpceexcace}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+@session Organizers |
+@talk Organizing committee | Jaehoon Lee {Jaehoon Lee Dblpjfxdigyb} [organizer]; Jeffrey Pennington {Jeffrey Pennington Dblpfhxbaeij} [organizer]; Yasaman Bahri {Yasaman Bahri Dblpcadxeeij} [organizer]; Max Welling {Max Welling Dblpbgxccig} [organizer]; Surya Ganguli {Surya Ganguli Dblpfgxbaefd} [organizer]; Joan Bruna {Joan Bruna Dblpeexihhg} [organizer]

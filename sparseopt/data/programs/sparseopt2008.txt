@@ -1,0 +1,16 @@
+# Sparse Optimization 2008, held with ICML 2008
+# source: https://icml.cc/Conferences/2008/workshops.shtml.html (read 2026-12-23)
+Low l1-norm and guarantees on sparsifiability | Shai Shalev-Shwartz {Shai Shalev-Shwartz Dblpjfxchfa}; Nathan Srebro {Nathan Srebro Dblpfaxdgdd}
+Elastic net regularization in learning theory | Christine De Mol {Christine De Mol Dblpegxbggb}; Ernesto De Vito {Ernesto De Vito Dblpfjxbjaj}; Lorenzo Rosasco {Lorenzo Rosasco Dblpabxghii}
+Consistency of the group Lasso and multiple kernel learning | Francis R. Bach {Francis R. Bach Dblpbxfrancisrbach}
+Semi-supervised multi-task feature selection for learning discriminative image representations | Ariadna Quattoni {Ariadna Quattoni Dblphhxdiji}; Michael Collins {Michael Collins Dblpcjxbdeayb}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+A norm concentration argument for non-convex regularization | Ata Kabán {Ata Kabán Dblpkxatakaban}; Robert J. Durrant {Robert J. Durrant Dblpjcxdjji}
+In defense of l0 | Dongyu Lin {Dongyu Lin Dblpiexhcff}; Emily Pitler {Emily Pitler Dblpbgxbeid}; Dean P. Foster {Dean P. Foster Dblpiexfiga}; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar}
+@session Talks and panels |
+@invited Exploiting sparsity in compressed sensing | Richard G. Baraniuk {Richard G. Baraniuk Dblpdcxciae}
+@invited Hierarchical statistical methods in compressive sensing | Lawrence Carin {Lawrence Carin Dblpcdxcbgi}
+@invited Talk | Gert R. G. Lanckriet {Gert R. G. Lanckriet Dblpccxcdgi}
+@invited Sparse Optimizations for Speech and Audio Processing | Lawrence K. Saul {Lawrence K. Saul Dblpggxggbb}
+@talk Convex relaxations and sparsity in high-dimensional machine learning | Martin J. Wainwright {Martin J. Wainwright Dblpeixgdjg}
+@session Organizers |
+@talk Organizing committee | Irina Rish {Irina Rish Dblprxirinarish} [organizer]

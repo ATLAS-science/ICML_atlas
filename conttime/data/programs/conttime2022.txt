@@ -1,0 +1,45 @@
+# Continuous Time 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13452 (read 2026-12-23)
+Continuous-time event-based GRU for activity-sparse inference and learning | Mark Schoene; Anand Subramoney {Anand Subramoney Dblpbdaxbcih}; David Kappel {David Kappel Dblpbffxddhi}; Khaleelulla Khan Nazeer {Khaleelulla Khan Nazeer Dblpdccxdjac}; Christian Mayr {Christian Mayr Dblpeexghfe}
+Irregularly-Sampled Time Series Modeling with Spline Networks | Marin Biloš {Marin Biloš Dblpcejxfeca}; Emanuel Ramneantu {Emanuel Ramneantu Dblpcgexfajg}; Stephan Günnemann {Stephan Günnemann Dblpedxdabb}
+Implicit Bias of Gradient Descent on Reparametrized Models: On Equivalence toMirror Descent | Zhiyuan Li {Zhiyuan Li Dblpdjxhhiayf}; Tianhao Wang {Tianhao Wang Dblpcjgxdjib}; Jason Lee {Jason Lee Dblpiixdcgc}; Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
+Heat Diffusion Based Recurrent Neural Differential Equations | srinivas anumasa {srinivas anumasa Dblpcfgxhjgc}; geetakrishnasai gunapati {geetakrishnasai gunapati Dblpddgxjcbh}; Srijith Prabhakaran nair kusumam
+Continuous vs. Discrete Optimization of Deep Neural Networks | Omer Elkabetz {Omer Elkabetz Dblpcjhxfabc}; Nadav Cohen {Nadav Cohen Dblpbbjxhbff}
+On the SDEs and Scaling Rules for Adaptive Gradient Algorithms | Sadhika Malladi {Sadhika Malladi Dblpbhgxjiba}; Kaifeng Lyu {Kaifeng Lyu Dblpccaxdcid}; Abhishek Panigrahi {Abhishek Panigrahi Dblpcaixejcg}; Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
+Markovian Gaussian Process Autoencoders | Harrison Zhu {Harrison Zhu Dblpcghxbdic}; Carles Balsells Rodas {Carles Balsells Rodas Dblpdaexdbbf}; Yingzhen Li {Yingzhen Li Dblpbbhxjcda}
+Contrasting Discrete and Continuous Time Methods for Bayesian System Identification | Talay Cheema; Carl E Rasmussen {Carl E Rasmussen Dblpidxfeea}
+A Multistep Frank-Wolfe Method | zhaoyue chen {zhaoyue chen Dblpgdxideg}; Yifan Sun {Yifan Sun Dblpjjxbacgb}
+Everyone Matters: Customizing the Dynamics of Decision Boundary for Adversarial Robustness | Yuancheng Xu {Yuancheng Xu Dblpcgexbbdh}; Yanchao Sun {Yanchao Sun Dblpbdcxgiea}; Furong Huang {Furong Huang Dblphcxifbd}
+Accelerated Methods for Distributed Optimization Problems using Fixed-time Stability of Continuous-time Dynamical Systems | Kunal Garg {Kunal Garg Dblpcagxhdaf}; Mayank Baranwal {Mayank Baranwal Dblpgjxbaidc}
+Faster Training of Neural ODEs Using Gauß–Legendre Quadrature | Alexander Norcliffe {Alexander Norcliffe Dblpcghxfcja}; Marc Deisenroth {Marc Deisenroth Dblphgxfaed}
+Non-convex online learning via algorithmic equivalence | Udaya Ghai {Udaya Ghai Dblpcdgxegaf}; Zhou Lu {Zhou Lu Dblpgixbbfce}; Elad Hazan {Elad Hazan Dblphcxhdj}
+Gradient Flows for L2 Support Vector Machine Training | Christian Bauckhage {Christian Bauckhage Dblpeexcfga}; Rafet Sifa {Rafet Sifa Dblpbccxhjhc}; Helen Schneider {Helen Schneider Dblpbchxfddi}; Benjamin Wulff {Benjamin Wulff Dblpjhxbafhf}
+Recovering Stochastic Dynamics via Gaussian Schrödinger Bridges | Ya-Ping Hsieh {Ya-Ping Hsieh Dblpbccxfdbd}; Charlotte Bunne {Charlotte Bunne Dblpcbhxcdei}; Marco Cuturi {Marco Cuturi Dblpifxfbac}; Andreas Krause {Andreas Krause Dblpihxbidbyb}
+Modeling Solutions to Ordinary and Partial Differential Equations with Continuous Initial Value Networks | Marin Biloš {Marin Biloš Dblpcejxfeca}; Andrei Smirdin; Stephan Günnemann {Stephan Günnemann Dblpedxdabb}
+Temporal Graph Neural Networks with Time-Continuous Latent States | Joel Oskarsson {Joel Oskarsson Dblpdccxeaac}; Per Sidén {Per Sidén Dblpbjixabdc}; Fredrik Lindsten {Fredrik Lindsten Dblpccxidgj}
+Continuous Methods : Adaptively intrusive reduced order model closure | Emmanuel Menier {Emmanuel Menier Dblpdbexhibd}; Michele Alessandro Bucci {Michele Alessandro Bucci Dblpcecxjijg}; Mouadh Yagoubi {Mouadh Yagoubi Dblpiexbaaig}; Lionel Mathelin {Lionel Mathelin Dblpejxbbcff}; Raphael Meunier {Raphael Meunier Dblpccaxbfee}; Thibault Dairay {Thibault Dairay Dblpbjixgcde}; Marc Schoenauer {Marc Schoenauer Dblpghxfcdf}
+Continuous Methods : Hamiltonian Domain Translation | Emmanuel Menier {Emmanuel Menier Dblpdbexhibd}; Michele Alessandro Bucci {Michele Alessandro Bucci Dblpcecxjijg}; Mouadh Yagoubi {Mouadh Yagoubi Dblpiexbaaig}; Lionel Mathelin {Lionel Mathelin Dblpejxbbcff}; Marc Schoenauer {Marc Schoenauer Dblpghxfcdf}
+When Neural ODE Meets Adaptive Moment Estimation: Boosting Efficiency, Stability and Accuracy of Neural ODEs Together | Seunghyeon Cho {Seunghyeon Cho Dblpcjjxhhhj}; Sanghyun Hong {Sanghyun Hong Dblpbdfxijjb}; Kookjin Lee {Kookjin Lee Dblpbccxfbad}; Noseong Park {Noseong Park Dblpffxgdab}
+A New Look on Diffusion Times for Score-based Generative Models | Giulio Franzese {Giulio Franzese Dblpcbhxbifj}; Simone Rossi {Simone Rossi Dblpigxfheayb}; Lixuan YANG {Lixuan YANG Dblpbidxdgdf}; alessandro finamore {alessandro finamore Dblpajxccfc}; Dario Rossi; Maurizio Filippone {Maurizio Filippone Dblpdfxffjh}; Pietro Michiardi {Pietro Michiardi Dblpfexdaci}
+Towards a General Purpose CNN for Long Range Dependencies in $N$D | David Romero; David Knigge {David Knigge Dblpdaexibag}; Albert Gu {Albert Gu Dblpbdaxagbc}; Erik Bekkers {Erik Bekkers Dblpedxffjg}; Efstratios Gavves {Efstratios Gavves Dblpadxigjd}; Jakub Tomczak {Jakub Tomczak Dblpiaxicdi}; Mark Hoogendoorn {Mark Hoogendoorn Dblpbjxbbad}
+Learning to Discretize for Continuous-time Sequence Compression | Ricky T. Q. Chen {Ricky T. Q. Chen Dblpccixggji}; Maximilian Nickel {Maximilian Nickel Dblpidxbagcc}; Matthew Le {Matthew Le Dblpbddxbhhh}; Matthew Muckley {Matthew Muckley Dblpbfixiccg}; Karen Ullrich {Karen Ullrich Dblpbffxiacf}
+The Gap Between Continuous and Discrete Gradient Descent | Amirkeivan Mohtashami {Amirkeivan Mohtashami Dblpchbxhihd}; Martin Jaggi {Martin Jaggi Dblpbhxeeac}; Sebastian Stich {Sebastian Stich Dblpaexbafej}
+Principle of Least Action Approach to Accelerate Neural Ordinary Differential Equations | srinivas anumasa {srinivas anumasa Dblpcfgxhjgc}; Srijith Prabhakaran nair kusumam
+Estimating Treatment Effects in Continuous Time with Hidden Confounders | Defu Cao {Defu Cao Dblpchexbfdf}; James Enouen {James Enouen Dblpcfbxgbii}; Yan Liu {Yan Liu Dblplxyanliuc}
+Continuous-time Analysis for Variational Inequalities: An Overview & Desiderata | Tatjana Chavdarova {Tatjana Chavdarova Dblpbgaxgadi}; Ya-Ping Hsieh {Ya-Ping Hsieh Dblpbccxfdbd}
+MQTransformer: Context Dependent Attention and Bregman Volatility | Carson Eisenach {Carson Eisenach Dblpcccxbfdg}; Dhruv Madeka {Dhruv Madeka Dblpbjjxbiie}; Kevin Chen {Kevin Chen Dblpdjxbdad}; Lee Dicker {Lee Dicker Dblpdigxddfj}
+Physics-Informed Neural Operator for Learning Partial Differential Equations | Zongyi Li {Zongyi Li Dblpcajxjjig}; Hongkai Zheng {Hongkai Zheng Dblpcfaxjbje}; Nikola Kovachki {Nikola Kovachki Dblpccfxefdj}; David Jin {David Jin Dblpjaxbadad}; Haoxuan Chen {Haoxuan Chen Dblpcbcxhcab}; Burigede Liu {Burigede Liu Dblpcgaxaaic}; Kamyar Azizzadenesheli {Kamyar Azizzadenesheli Dblpbhgxffie}; Animashree Anandkumar {Animashree Anandkumar Dblpcfxbfcj}
+Riemannian Diffusion Schr\"odinger Bridge | James Thornton {James Thornton Dblpbbhxabcb}; Valentin De Bortoli {Valentin De Bortoli Dblpccexjddi}; Michael Hutchinson {Michael Hutchinson Dblphjxbehe}; Emile Mathieu {Emile Mathieu Dblpccdxgaie}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}; Arnaud Doucet {Arnaud Doucet Dblpgixbgci}
+Data Assimilation and Neural ODEs for learning latent dynamics | Matthew Levine {Matthew Levine Dblpbgaxeejh}; Andrew Stuart {Andrew Stuart Dblpidxihic}
+Identification of Hidden Clusters of Time Series with Hybrid Neural Networks Integrating Expert Models | András Formanek {András Formanek Dblpddbxdiec}; Edward De Brouwer {Edward De Brouwer Dblpcdaxibhd}; Péter Antal {Péter Antal Dblpaexifj}; Yves Moreau {Yves Moreau Dblpfcxfdhc}; Adam Arany {Adam Arany Dblpbhixabbb}
+Should You Follow the Gradient Flow? Insights from Runge-Kutta Gradient Descent | Xiang Li; Antonio Orvieto {Antonio Orvieto Dblpccixjcha}
+@session Talks and panels |
+@talk Deep neural network approximations for PDEs | Diyora Salimova {Diyora Salimova Dblpcehxjgbc}
+@talk Reinforcement learning in continuous-time and space | Cagatay Yildiz {Cagatay Yildiz Dblpcacxhaif}
+@talk Generative Modeling with Stochastic Differential Equations | Stefano Ermon {Stefano Ermon Dblpehxibdf}
+@talk ResNet after all? How (not) to design continuous neural network architectures | Katharina Ott {Katharina Ott Dblpbdexjbij}
+@talk Epsilon-Greedy Reinforcement Learning Policy in Continuous-Time Systems | Mohamad Kazem Shirani Faradonbeh {Mohamad Kazem Shirani Faradonbeh Dblpbgaxicad}
+@talk Two-Timescale Stochastic Approximation for Bilevel Optimisation Problems in Continuous-Time Models | Louis Sharrock {Louis Sharrock Dblpdaexfdbj}
+@talk Connections between Kernel Analog Forecasting and Gaussian Process Regression | Dmitry Burov {Dmitry Burov Dblpdacxegif}
+@session Organizers |
+@talk Organizing committee | Mihaela Rosca {Mihaela Rosca Dblpbiixfigg} [organizer]; Chongli Qin {Chongli Qin Dblpccjxecdg} [organizer]; Julien Mairal {Julien Mairal Dblpejxgfff} [organizer]; Marc Deisenroth {Marc Deisenroth Dblphgxfaed} [organizer]

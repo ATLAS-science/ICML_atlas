@@ -1,0 +1,402 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Learning to Plan in Multi-dimensional Stochastic Differential Equations,Mohamad Sadegh Shirani Faradonbeh; Mohamad Kazem Shirani Faradonbeh,,,hildyn2023.txt
+1,2023,paper,Elephant Neural Networks: Born to Be a Continual Learner,Qingfeng Lan; Rupam Mahmood,,,hildyn2023.txt
+1,2023,paper,Investigating the Edge of Stability Phenomenon in Reinforcement Learning,Rares Iordan; Mihaela Rosca; Marc Deisenroth,,,hildyn2023.txt
+1,2023,paper,Deep Neural Networks Extrapolate Cautiously in High Dimensions,Katie Kang; Amrith Setlur; Claire Tomlin; Sergey Levine,,,hildyn2023.txt
+1,2023,paper,Implicit regularisation in stochastic gradient descent: from single-objective to two-player games,Mihaela Rosca; Marc Deisenroth,,,hildyn2023.txt
+1,2023,paper,How to escape sharp minima,Kwangjun Ahn; Ali Jadbabaie; Suvrit Sra,,,hildyn2023.txt
+1,2023,paper,Adapting to Gradual Distribution Shifts with Continual Weight Averaging,Jared Fernandez; Saujas Vaduguru; Sanket Vaibhav Mehta; Yonatan Bisk; Emma Strubell,,,hildyn2023.txt
+1,2023,paper,Neural Collapse in the Intermediate Hidden Layers of Classification Neural Networks,Liam Parker; Emre Onal; Anton Stengel; Jake Intrater,,,hildyn2023.txt
+1,2023,paper,"Flatter, Faster: Scaling Momentum for Optimal Speedup of SGD",Aditya Cowsik; Tankut Can; Paolo Glorioso,,,hildyn2023.txt
+1,2023,paper,Which Features are Learned by Contrastive Learning? On the Role of Simplicity Bias in Class Collapse and Feature Suppression,Yihao Xue; Siddharth Joshi; Eric Gan; Pin-Yu Chen; Baharan Mirzasoleiman,,,hildyn2023.txt
+1,2023,paper,How Does Adaptive Optimization Impact Local Neural Network Geometry?,Kaiqi Jiang; Dhruv Malik; Yuanzhi Li,,,hildyn2023.txt
+1,2023,paper,Effects of Overparameterization on Sharpness-Aware Minimization: A Preliminary Investigation,Sungbin Shin; Dongyeop Lee; Namhoon Lee,,,hildyn2023.txt
+1,2023,paper,High-dimensional Learning Dynamics of Deep Neural Nets in the Neural Tangent Regime,Yongqi Du; Zenan Ling; Robert Qiu; Zhenyu Liao,,,hildyn2023.txt
+1,2023,paper,On the Equivalence Between Implicit and Explicit Neural Networks: A High-dimensional Viewpoint,Zenan Ling; Zhenyu Liao; Robert Qiu,,,hildyn2023.txt
+1,2023,paper,Hyperparameter Tuning using Loss Landscape,Jianlong Chen; Qinxue Cao; Yefan Zhou; Konstantin Schürholt; Yaoqing Yang,,,hildyn2023.txt
+1,2023,paper,Sharpness-Aware Minimization Leads to Low-Rank Features,Maksym Andriushchenko; Dara Bahri; Hossein Mobahi; Nicolas Flammarion,,,hildyn2023.txt
+1,2023,paper,Layerwise Linear Mode Connectivity,Linara Adilova; Asja Fischer; Martin Jaggi,,,hildyn2023.txt
+1,2023,paper,Does Double Descent Occur in Self-Supervised Learning?,Alisia Lupidi; Yonatan Gideoni; Dulhan Jayalath,,,hildyn2023.txt
+1,2023,paper,On the Universality of Linear Recurrences Followed by Nonlinear Projections,Antonio Orvieto; Soham De; Razvan Pascanu; Caglar Gulcehre; Samuel Smith,,,hildyn2023.txt
+1,2023,paper,Network Degeneracy as an Indicator of Training Performance: Comparing Finite and Infinite Width Angle Predictions,Cameron Jakub; Mihai Nica,,,hildyn2023.txt
+1,2023,paper,Latent State Transitions in Training Dynamics,Michael Hu; Angelica Chen; Naomi Saphra; Kyunghyun Cho,,,hildyn2023.txt
+1,2023,paper,Hessian Inertia in Neural Networks,Xuchan Bao; Alberto Bietti; Aaron Defazio; Vivien Cabannnes,,,hildyn2023.txt
+1,2023,paper,Generalization and Stability of Interpolating Neural Networks with Minimal Width,Hossein Taheri; Christos Thrampoulidis,,,hildyn2023.txt
+1,2023,paper,The Training Process of Many Deep Networks Explores the Same Low-Dimensional Manifold,Jialin Mao; Han Kheng Teoh; Itay Griniasty; Rahul Ramesh; Rubing Yang; Mark Transtrum; James Sethna; Pratik Chaudhari,,,hildyn2023.txt
+1,2023,paper,An Adaptive Method for Minimizing Non-negative Losses,Antonio Orvieto; Lin Xiao,,,hildyn2023.txt
+1,2023,paper,The Marginal Value of Momentum for Small Learning Rate SGD,Runzhe Wang; Sadhika Malladi; Tianhao Wang; Kaifeng Lyu; Zhiyuan Li,,,hildyn2023.txt
+1,2023,paper,Spectral Evolution and Invariance in Linear-width Neural Networks,Zhichao Wang; Andrew Engel; Anand Sarwate; Ioana Dumitriu; Tony Chiang,,,hildyn2023.txt
+1,2023,paper,"On the Joint Interaction of Models, Data, and Features",YiDing Jiang; Christina Baek; Zico Kolter,,,hildyn2023.txt
+1,2023,paper,Predictive Sparse Manifold Transform,Yujia Xie; Xinhui Li; Vince Calhoun,,,hildyn2023.txt
+1,2023,paper,Margin Maximization in Attention Mechanism,Davoud Ataee Tarzanagh; Yingcong Li; Xuechen Zhang; Samet Oymak,,,hildyn2023.txt
+1,2023,paper,Supervised-Contrastive Loss Learns Orthogonal Frames and Batching Matters,Ganesh Ramachandra Kini; Vala Vakilian; Tina Behnia; Jaidev Gill; Christos Thrampoulidis,,,hildyn2023.txt
+1,2023,paper,Characterizing and Improving Transformer Solutions for Dyck Grammars,Kaiyue Wen; Yuchen Li; Bingbin Liu; Andrej Risteski,,,hildyn2023.txt
+1,2023,paper,Benign Overfitting of Two-Layer Neural Networks under Inputs with Intrinsic Dimension,Shunta Akiyama; Kazusato Oko; Taiji Suzuki,,,hildyn2023.txt
+1,2023,paper,Implicit regularization of multi-task learning and finetuning in overparameterized neural networks,Samuel Lippl; Jack Lindsey,,,hildyn2023.txt
+1,2023,paper,Sharpness Minimization Algorithms Do Not Only Minimize Sharpness To Achieve Better Generalization,Kaiyue Wen; Tengyu Ma; Zhiyuan Li,,,hildyn2023.txt
+1,2023,paper,The phases of large learning rate gradient descent through effective parameters,Lawrence Wang; Stephen Roberts,,,hildyn2023.txt
+1,2023,paper,On Privileged and Convergent Bases in Neural Network Representations,Davis Brown; Nikhil Vyas; Yamini Bansal,,,hildyn2023.txt
+1,2023,paper,On the Effectiveness of Sharpness-Aware Minimization with Large Mini-batches,Jinseok Chung; Seonghwan Park; Jaeho Lee; Namhoon Lee,,,hildyn2023.txt
+1,2023,paper,Fast Test Error Rates for Gradient-based Algorithms on Separable Data,Puneesh Deora; Bhavya Vasudeva; Vatsal Sharan; Christos Thrampoulidis,,,hildyn2023.txt
+1,2023,paper,On the Advantage of Lion Compared to signSGD with Momentum,Alessandro Noiato; Luca Biggio; Antonio Orvieto,,,hildyn2023.txt
+1,2023,paper,On the Training and Generalization Dynamics of Multi-head Attention,Puneesh Deora; Rouzbeh Ghaderi; Hossein Taheri; Christos Thrampoulidis,,,hildyn2023.txt
+1,2023,paper,Learning Stochastic Dynamical Systems as an Implicit Regularization with Graph Neural Network,Jin Guo; Ting Gao; Yufu Lan; Peng Zhang; Sikun Yang; Jinqiao Duan,,,hildyn2023.txt
+1,2023,paper,Graph Neural Networks Provably Benefit from Structural Information: A Feature Learning Perspective,Wei Huang; Yuan Cao; Haonan Wang; Xin Cao; Taiji Suzuki,,,hildyn2023.txt
+1,2023,paper,Over-Parameterization Exponentially Slows Down Gradient Descent for Learning a Single Neuron,Weihang Xu; Simon Du,,,hildyn2023.txt
+1,2023,paper,Sharp predictions for mini-batched prox-linear iterations in rank one matrix sensing,MENGQI LOU; Kabir Chandrasekher; Ashwin Pananjady,,,hildyn2023.txt
+1,2023,paper,Scan and Snap: Understanding Training Dynamics and Token Composition in 1-layer Transformer,Yuandong Tian; Yiping Wang; Beidi Chen; Simon Du,,,hildyn2023.txt
+1,2023,paper,Learning in the Presence of Low-dimensional Structure: A Spiked Random Matrix Perspective,Jimmy Ba; Murat Erdogdu; Taiji Suzuki; Zhichao Wang; Denny Wu,,,hildyn2023.txt
+1,2023,session,Talks and panels,,,,hildyn2023.txt
+1,2023,talk,"Feature Learning in Two-layer Neural Networks under Structured Data, Murat A. Erdogdu",Murat Erdogdu,Talks and panels,,hildyn2023.txt
+1,2023,talk,High-dimensional Optimization in the Age of ChatGPT,Sanjeev Arora,Talks and panels,,hildyn2023.txt
+1,2023,talk,Multi-level theory of neural representations: Capacity of neural manifolds in biological and artificial neural networks,SueYeon Chung,Talks and panels,,hildyn2023.txt
+1,2023,talk,A strong implicit bias in SGD dynamics towards much simpler subnetworks through stochastic collapse to invariant sets,Surya Ganguli,Talks and panels,,hildyn2023.txt
+1,2023,talk,Solving overparametrized systems of random equations,Andrea Montanari,Talks and panels,,hildyn2023.txt
+1,2023,talk,On the Problem of Transferring Learning Trajectories Between Neural Networks,Daiki Chijiwa,Talks and panels,,hildyn2023.txt
+1,2023,talk,An improved residual based random forest for robust prediction,Mingyan Li,Talks and panels,,hildyn2023.txt
+1,2023,talk,Implicitly Learned Invariance and Equivariance in Linear Regression,Yonatan Gideoni,Talks and panels,,hildyn2023.txt
+1,2023,session,Organizers,,,,hildyn2023.txt
+1,2023,talk,Organizing committee,Courtney Paquette (organizer); Zhenyu Liao (organizer); Mihai Nica (organizer); Elliot Paquette (organizer); Andrew Saxe (organizer); Rene Vidal (organizer),Organizers,,hildyn2023.txt
+2,2024,paper,Generalization Error of min-norm interpolators in transfer learning,Yanke Song; Sohom Bhattacharya; Pragya Sur,,,hildyn2024.txt
+2,2024,paper,u-μP: The Unit-Scaled Maximal Update Parametrization,Charlie Blake; Constantin Eichenberg; Josef Dean; Lukas Balles; Luke Prince; Björn Deiseroth; Andres Felipe Cruz Salinas; Carlo Luschi; Samuel Weinbach; Douglas Orr,,,hildyn2024.txt
+2,2024,paper,All Roads Lead to Rome? Exploring Representational Similarities Between Latent Spaces of Generative Image Models,Charumathi Badrinath; Usha Bhalla; Alex Oesterling; Suraj Srinivas; Himabindu Lakkaraju,,,hildyn2024.txt
+2,2024,paper,The Hidden Pitfalls of the Cosine Similarity Loss,Andrew Draganov; Sharvaree Vadgama; Erik Bekkers,,,hildyn2024.txt
+2,2024,paper,Toward Global Convergence of Gradient EM for Over-Parameterized Gaussian Mixture Models,Weihang Xu; Maryam Fazel; Simon Du,,,hildyn2024.txt
+2,2024,paper,Asymptotic Dynamics for Delayed Feature Learning in a Toy Model,Blake Bordelon; Tanishq Kumar; Samuel Gershman; Cengiz Pehlevan,,,hildyn2024.txt
+2,2024,paper,Gradient Dissent in Language Model Training and Saturation,Andrei Mircea; Ekaterina Lobacheva; Irina Rish,,,hildyn2024.txt
+2,2024,paper,An exactly solvable model for emergence and scaling laws,Yoonsoo Nam; Nayara Fonseca; Seok Hyeong Lee; Chris Mingard; Ard Louis,,,hildyn2024.txt
+2,2024,paper,Gradient descent induces alignment between weights and the pre-activation tangents for deep non-linear networks,Daniel Beaglehole; Ioannis Mitliagkas; Atish Agarwala,,,hildyn2024.txt
+2,2024,paper,Probability Tools for Sequential Random Projection,Yingru Li,,,hildyn2024.txt
+2,2024,paper,Early Period of Training Impacts Out-of-Distribution Generalization,Chen Cecilia Liu; Iryna Gurevych,,,hildyn2024.txt
+2,2024,paper,The Implicit Bias of Adam on Separable Data,Chenyang Zhang; Difan Zou; Yuan Cao,,,hildyn2024.txt
+2,2024,paper,ReLU Characteristic Activation Analysis,Wenlin Chen; Hong Ge,,,hildyn2024.txt
+2,2024,paper,How Do Transformers Fill in the Blanks? A Case Study on Matrix Completion,Pulkit Gopalani; Ekdeep Singh Lubana; Wei Hu,,,hildyn2024.txt
+2,2024,paper,Effect of Random Learning Rate: Theoretical Analysis of SGD Dynamics in Non-Convex Optimization via Stationary Distribution,Naoki Yoshida; Shogo Nakakita; Masaaki Imaizumi,,,hildyn2024.txt
+2,2024,paper,Does SGD really happen in tiny subspaces?,Minhak Song; Kwangjun Ahn; Chulhee Yun,,,hildyn2024.txt
+2,2024,paper,Latent functional maps,Marco Fumero; Marco Pegoraro; Valentino Maiorca; Francesco Locatello; Emanuele Rodola,,,hildyn2024.txt
+2,2024,paper,Looking at Deep Learning Phenomena Through a Telescoping Lens,Alan Jeffares; Alicia Curth; M van der Schaar,,,hildyn2024.txt
+2,2024,paper,"The Empirical Impact of Neural Parameter Symmetries, or Lack Thereof",Derek Lim; Theo Putterman; Robin Walters; Haggai Maron; Stefanie Jegelka,,,hildyn2024.txt
+2,2024,paper,Feature Learning Dynamics under Grokking in a Sparse Parity Task,Javier Sanguino Baustiste; Gregor Bachmann; Bobby He; Lorenzo Noci; Thomas Hofmann,,,hildyn2024.txt
+2,2024,paper,Closed form of the Hessian spectrum for some Neural Networks,Sidak Pal Singh; Thomas Hofmann,,,hildyn2024.txt
+2,2024,paper,Decomposing and Editing Predictions by Modeling Model Computation,Harshay Shah; Andrew Ilyas; Aleksander Madry,,,hildyn2024.txt
+2,2024,paper,Three Mechanisms of Feature Learning in an Analytically Solvable Model,Yizhou Xu; Liu Ziyin,,,hildyn2024.txt
+2,2024,paper,A Unified Approach to Feature Learning in Bayesian Neural Networks,Noa Rubin; Zohar Ringel; Inbar Seroussi; Moritz Helias,,,hildyn2024.txt
+2,2024,paper,Exploring the development of complexity over depth and time in deep neural networks,Hannah Pinson; Aurélien Boland; Vincent Ginis; Mykola Pechenizkiy,,,hildyn2024.txt
+2,2024,paper,Gradient Descent Robustly Learns the Intrinsic Dimension of Data in Training Convolutional Neural Networks,Chenyang Zhang; Peifeng Gao; Difan Zou; Yuan Cao,,,hildyn2024.txt
+2,2024,paper,Emergent representations in networks trained with the Forward-Forward algorithm,Niccolo Tosato; Lorenzo Basile; Emanuele Ballarin; Giuseppe De Alteriis; Alberto Cazzaniga; Alessio Ansuini,,,hildyn2024.txt
+2,2024,paper,Learning Multi-Index Models with Neural Networks via Mean-Field Langevin Dynamics,Alireza Mousavi-Hosseini; Denny Wu; Murat Erdogdu,,,hildyn2024.txt
+2,2024,paper,The Butterfly Effect: Tiny Perturbations Cause Neural Network Training to Diverge,Gül Sena Altintas; Devin Kwok; David Rolnick,,,hildyn2024.txt
+2,2024,paper,How Truncating Weights Improves Reasoning in Language Models,Lei Chen; Joan Bruna; Alberto Bietti,,,hildyn2024.txt
+2,2024,paper,A Random Matrix Analysis of Learning with Noisy Labels,Aymane Firdoussi; Mohamed El Amine Seddik,,,hildyn2024.txt
+2,2024,paper,Analyzing & Eliminating Learning Rate Warmup in GPT Pre-Training,Atli Kosson; Bettina Messmer; Martin Jaggi,,,hildyn2024.txt
+2,2024,paper,Linear Weight Interpolation Leads to Transient Performance Gains,Gaurav Iyer; Gintare Karolina Dziugaite; David Rolnick,,,hildyn2024.txt
+2,2024,paper,Provable Tempered Overfitting of Minimal Nets and Typical Nets,Itamar Harel; William Hoza; Gal Vardi; Itay Evron; Nati Srebro; Daniel Soudry,,,hildyn2024.txt
+2,2024,paper,Effective Sharpness Aware Minimization Requires Layerwise Perturbation Scaling,Moritz Haas; Jin Xu; Volkan Cevher; Leena Chennuru Vankadara,,,hildyn2024.txt
+2,2024,paper,Neural collapse versus low-rank bias: Is deep neural collapse really optimal?,Peter Súkeník; Marco Mondelli; Christoph Lampert,,,hildyn2024.txt
+2,2024,paper,Analysing feature learning of gradient descent using periodic functions,Jaehui Hwang; Taeyoung Kim; Hongseok Yang,,,hildyn2024.txt
+2,2024,paper,A Universal Class of Sharpness-Aware Minimization Algorithms,Behrooz Tahmasebi; Ashkan Soleymani; Dara Bahri; Stefanie Jegelka; Patrick Jaillet,,,hildyn2024.txt
+2,2024,paper,Boundary between noise and information applied to filtering neural network weight matrices,Max Staats; Matthias Thamm; Bernd Rosenow,,,hildyn2024.txt
+2,2024,paper,Neural network learns low-dimensional polynomials with SGD near the information-theoretic limit,Kazusato Oko; Denny Wu; Jason Lee; Taiji Suzuki,,,hildyn2024.txt
+2,2024,paper,Interpolated-MLPs: Controllable Inductive Bias,Sean Wu; Jordan Hong; Keyu Bai; Gregor Bachmann,,,hildyn2024.txt
+2,2024,paper,Hidden Learning Dynamics of Capability before Behavior in Diffusion Models,Core Francisco Park; Maya Okawa; Andrew Lee; Ekdeep Singh Lubana; Hidenori Tanaka,,,hildyn2024.txt
+2,2024,paper,Landscaping Linear Mode Connectivity,Sidak Pal Singh; Linara Adilova; Michael Kamp; Asja Fischer; Bernhard Schölkopf; Thomas Hofmann,,,hildyn2024.txt
+2,2024,paper,Deep Networks Always Grok and Here is Why,Ahmed Imtiaz Humayun; Randall Balestriero; Richard Baraniuk,,,hildyn2024.txt
+2,2024,paper,Adam Exploits $\ell_\infty$-geometry of Loss Landscape via Coordinate-wise Adaptivity,Shuo Xie; Mohamad Amin Mohamadi; Zhiyuan Li,,,hildyn2024.txt
+2,2024,paper,Understanding Nonlinear Implicit Bias via Region Counts in Input Space,Jingwei Li; Jing Xu; Zifan Wang; Huishuai Zhang; Jingzhao Zhang,,,hildyn2024.txt
+2,2024,paper,"Simple, unified analysis of Johnson-Lindenstrauss with applications",Yingru Li,,,hildyn2024.txt
+2,2024,paper,Fundamental limits of weak learnability in high-dimensional multi-index models,Emanuele Troiani; Yatin Dandi; Leonardo Defilippis; Lenka Zdeborova; Bruno Loureiro; FLORENT KRZAKALA,,,hildyn2024.txt
+2,2024,paper,When Are Bias-Free ReLU Networks Like Linear Networks?,Yedi Zhang; Andrew Saxe; Peter Latham,,,hildyn2024.txt
+2,2024,paper,Provable Benefit of Cutout and CutMix for Feature Learning,Junsoo Oh; Chulhee Yun,,,hildyn2024.txt
+2,2024,paper,Where Do Large Learning Rates Lead Us? A Feature Learning Perspective,Ildus Sadrtdinov; Maxim Kodryan; Eduard Pokonechny; Ekaterina Lobacheva; Dmitry Vetrov,,,hildyn2024.txt
+2,2024,paper,Fine-grained Analysis of In-context Linear Estimation,Yingcong Li; Ankit Singh Rawat; Samet Oymak,,,hildyn2024.txt
+2,2024,paper,A Hessian-Aware Stochastic Differential Equation for Modelling SGD,Xiang Li; Zebang Shen; Liang Zhang; Niao He,,,hildyn2024.txt
+2,2024,paper,Expressivity of Neural Networks with Fixed Weights and Learned Biases,Ezekiel Williams; Hee-Woon Ryoo; Thomas Jiralerspong; Alexandre Payeur; Matthew Perich; Luca Mazzucato; Guillaume Lajoie,,,hildyn2024.txt
+2,2024,paper,Repetita Iuvant: Data Repetition Allows SGD to Learn High-Dimensional Multi-Index Functions,Luca Arnaboldi; Yatin Dandi; FLORENT KRZAKALA; Luca Pesce; Ludovic Stephan,,,hildyn2024.txt
+2,2024,paper,Nonconvex Meta-optimization for Deep Learning,Xinyi Chen; Evan Dogariu; Zhou Lu; Elad Hazan,,,hildyn2024.txt
+2,2024,paper,The optimization landscape of Spectral neural network,Chenghui Li; Rishi Sonthalia; Nicolas Garcia Trillos,,,hildyn2024.txt
+2,2024,paper,Gradient Descent with Polyak’s Momentum Finds Flatter Minima via Large Catapults,Prin Phunyaphibarn; Junghyun Lee; Bohan Wang; Huishuai Zhang; Chulhee Yun,,,hildyn2024.txt
+2,2024,paper,Merging Text Transformer Models from Different Initializations,Neha Verma; Maha Elbayad,,,hildyn2024.txt
+2,2024,paper,How Do Nonlinear Transformers Acquire Generalization-Guaranteed CoT Ability?,Hongkang Li; Meng Wang; Songtao Lu; Xiaodong Cui; Pin-Yu Chen,,,hildyn2024.txt
+2,2024,paper,InfoNCE: Identifying the Gap Between Theory and Practice,Roland S. Zimmermann; Evgenia Rusak; Wieland Brendel; Attila Juhos; Patrik Reizinger; Oliver Bringmann,,,hildyn2024.txt
+2,2024,paper,Do Parameters Reveal More than Loss for Membership Inference?,Anshuman Suri; Xiao Zhang; David Evans,,,hildyn2024.txt
+2,2024,paper,Neural Symmetry Detection for Learning Neural Network Constraints,Alex Gabel; Rick Quax; Efstratios Gavves,,,hildyn2024.txt
+2,2024,paper,Understanding Adversarially Robust Generalization via Weight-Curvature Index,Yuelin Xu; Xiao Zhang,,,hildyn2024.txt
+2,2024,paper,Random matrix theory analysis of neural network weight matrices,Matthias Thamm; Max Staats; Bernd Rosenow,,,hildyn2024.txt
+2,2024,paper,Loss landscape geometry reveals stagewise development of transformers,George Wang; Matthew Farrugia-Roberts; Jesse Hoogland; Liam Carroll; Susan Wei; Daniel Murfet,,,hildyn2024.txt
+2,2024,paper,Get rich quick: exact solutions reveal how unbalanced initializations promote rapid feature learning,Daniel Kunin; Allan Raventos; Clémentine Dominé; Feng Chen; David Klindt; Andrew Saxe; Surya Ganguli,,,hildyn2024.txt
+2,2024,paper,Correlated Noise in Epoch-Based Stochastic Gradient Descent: Implications for Weight Variances,Marcel Kühn; Bernd Rosenow,,,hildyn2024.txt
+2,2024,paper,A Phase Transition between Positional and Semantic Learning in a Solvable Model of Dot-Product Attention,Hugo Cui; Freya Behrens; FLORENT KRZAKALA; Lenka Zdeborova,,,hildyn2024.txt
+2,2024,paper,SGD vs GD: Rank Deficiency in Linear Networks,Aditya Vardhan Varre; Margarita Sagitova; Nicolas Flammarion,,,hildyn2024.txt
+2,2024,paper,"Rank Minimization, Alignment and Weight Decay in Neural Networks",David Yunis; Kumar Kshitij Patel; Samuel Wheeler; Pedro Henrique Pamplona Savarese; Gal Vardi; Karen Livescu; Michael Maire; Matthew Walter,,,hildyn2024.txt
+2,2024,session,Talks and panels,,,,hildyn2024.txt
+2,2024,talk,Spectral alignment for high-dimensional SGD,Aukosh Jagannath,Talks and panels,,hildyn2024.txt
+2,2024,talk,Misleading Endpoints – Lessons from LLM Training Dynamics,Angelica Chen,Talks and panels,,hildyn2024.txt
+2,2024,talk,Learning Representations and Associations with Gradient Descent,Jason Lee,Talks and panels,,hildyn2024.txt
+2,2024,talk,When is theory useful in practice? A guide to pitching your work to LLM trainers,Stella Biderman,Talks and panels,,hildyn2024.txt
+2,2024,talk,"Phase transition in high-dimensional learning, Lenka Zdeborová",Lenka Zdeborova,Talks and panels,,hildyn2024.txt
+2,2024,talk,Brain-Wide Compositionality and Learning Dynamics in Biological Agents,Kanaka Rajan,Talks and panels,,hildyn2024.txt
+2,2024,talk,Why Pruning and Conditional Computation Work: A High-Dimensional Perspective,Erdem Koyuncu,Talks and panels,,hildyn2024.txt
+2,2024,talk,"On the metastability of learning algorithms in physics-informed neural networks: a case study on Schr\""{o}dinger operators",Alessandro Selvitella,Talks and panels,,hildyn2024.txt
+2,2024,talk,Progress Measures for Grokking on Real-world Tasks,Satvik Golechha,Talks and panels,,hildyn2024.txt
+2,2024,session,Organizers,,,,hildyn2024.txt
+2,2024,talk,Organizing committee,Atish Agarwala (organizer); Courtney Paquette (organizer); Andrea Montanari (organizer); Cengiz Pehlevan (organizer); Sungyoon Lee (organizer); Murat Erdogdu (organizer); Naomi Saphra (organizer); Gowthami Somepalli (organizer); Swabha Swayamdipta (organizer); Tom Goldstein (organizer); Boaz Barak (organizer); Leshem Choshen (organizer); Shikhar Murty (organizer); Mengzhou Xia (organizer); Depen Morwani (organizer); Rosie Zhao (organizer),Organizers,,hildyn2024.txt
+3,2025,paper,Understanding Generalization in Diffusion Models via Probability Flow Distance,Huijie Zhang; Zijian Huang; Siyi Chen; Jinfan Zhou; Zekai Zhang; Peng Wang; Qing Qu,,,hildyn2025.txt
+3,2025,paper,Origins of Creativity in Attention Based Diffusion Models,Emma Finn; T. Anderson Keller; Emmanouil Theodosis; Demba Ba,,,hildyn2025.txt
+3,2025,paper,Towards an Optimal Control Perspective of ResNet Training,Jens Püttschneider; Simon Heilig; Asja Fischer; Timm Faulwasser,,,hildyn2025.txt
+3,2025,paper,Reduce and Conquer: Independent Component Analysis at linear sample complexity,Fabiola Ricci; Lorenzo Bardone; Sebastian Goldt,,,hildyn2025.txt
+3,2025,paper,Catalyst: Structured Pruning with Robust Bifurcation Dynamics,Jaeheun Jung; Donghun Lee,,,hildyn2025.txt
+3,2025,paper,Grokking and Generalization Collapse: Insights from HTSR theory,Hari Prakash; Charles H Martin,,,hildyn2025.txt
+3,2025,paper,Bayesian Influence Functions for Scalable Data Attribution,Philipp Kreer; Wilson Wu; Maxwell Adam; Zach Furman; Jesse Hoogland,,,hildyn2025.txt
+3,2025,paper,"On the Interaction of Noise, Compression, and Adaptivity under $(L_0,L_1)$-Smoothness: An SDE Approach",Enea Monzio Compagnoni; Rustem Islamov; Antonio Orvieto; Eduard Gorbunov,,,hildyn2025.txt
+3,2025,paper,Implicit Bias of Spectral Descent and Muon on Multiclass Separable Data,Chen Fan; Mark Schmidt; Christos Thrampoulidis,,,hildyn2025.txt
+3,2025,paper,Low Rank Gradients and Where To Find Them,Rishi Sonthalia; Michael Murray; Guido Montufar,,,hildyn2025.txt
+3,2025,paper,Reactivation: Empirical NTK Dynamics Under Task Shifts,Yuzhi LIU; Zixuan Chen; Zirui zhang; Yufei Liu; Giulia Lanzillotta,,,hildyn2025.txt
+3,2025,paper,The Price of Robustness: Stable Classifiers Need Overparameterization,Jonas von Berg; Adalbert Fono; Massimiliano Datres; Sohir Maskey; Gitta Kutyniok,,,hildyn2025.txt
+3,2025,paper,Theoretical Guarantees and Training Dynamics of Contrastive Learning: How Misaligned Data Influence Feature Purity,Jiawei Sun; Shuai Zhang; Hongkang Li; Meng Wang,,,hildyn2025.txt
+3,2025,paper,Towards Understanding Orthogonalization in Muon,Valentyn Boreiko; Zhiqi Bu; Sheng Zha,,,hildyn2025.txt
+3,2025,paper,When Do Transformers Outperform Feedforward and Recurrent Networks? A Statistical Perspective,Alireza Mousavi-Hosseini; Clayton Sanford; Denny Wu; Murat Erdogdu,,,hildyn2025.txt
+3,2025,paper,Langevin Learning Dynamics in Lazy and Non-Lazy Wide Neural Networks,Yehonatan Avidan; Haim Sompolinsky,,,hildyn2025.txt
+3,2025,paper,The Interplay Between Implicit Bias and Adversarial Robustness in Linear Convolutional Neural Networks,Aurélien Boland; Hannah Pinson,,,hildyn2025.txt
+3,2025,paper,Feature learning is decoupled from generalization in high capacity neural networks,Niclas Göring; Charles London; Abdurrahman Erturk; Chris Mingard; Yoonsoo Nam; Ard Louis,,,hildyn2025.txt
+3,2025,paper,Selective Prediction via Training Dynamics,Stephan Rabanser; Anvith Thudi; Kimia Hamidieh; Adam Dziedzic; Israfil Bahceci; Akram Bin Sediq; Hamza Sokun; Nicolas Papernot,,,hildyn2025.txt
+3,2025,paper,How Transformers Get Rich: Training Dynamics Analysis,Mingze Wang; Ruoxi Yu; Weinan E; Lei Wu,,,hildyn2025.txt
+3,2025,paper,Quantization and the Bottom of the Loss Landscape,Luca Di Carlo; Daniel Bernstein; David Schwab,,,hildyn2025.txt
+3,2025,paper,The Shape of Generalization through the Lens of Norm-based Capacity Control,Yichen Wang; Yudong Chen; Lorenzo Rosasco; Fanghui Liu,,,hildyn2025.txt
+3,2025,paper,What Happens During the Loss Plateau? Understanding Abrupt Learning in Transformers,Pulkit Gopalani; Wei Hu,,,hildyn2025.txt
+3,2025,paper,Talk,Junsoo Oh; Jerry Song; Chulhee Yun,,,hildyn2025.txt
+3,2025,paper,In Search of Adam’s Secret Sauce,Antonio Orvieto; Robert Gower,,,hildyn2025.txt
+3,2025,paper,On the Performance of Differentially Private Optimization with Heavy-Tail Class Imbalance,Qiaoyue Tang; Alain Zhiyanov; Mathias Lécuyer,,,hildyn2025.txt
+3,2025,paper,Two-point deterministic equivalence for SGD in random feature models,Alexander Atanasov; Blake Bordelon; Jacob A Zavatone-Veth; Courtney Paquette; Cengiz Pehlevan,,,hildyn2025.txt
+3,2025,paper,On the Existence of Hidden Subnetworks Within a Randomly Weighted Multi-Head Attention Mechanism,Hikari Otsuka; Yasuyuki Okoshi; Daichi Fujiki; Susumu Takeuchi; Masato Motomura; Daiki Chijiwa,,,hildyn2025.txt
+3,2025,paper,Studying Data Complexity and Learned Structure in Neural Networks with Bayesian Probes,Maxwell Adam; Zach Furman; Wilson Wu; Philipp Kreer; Jesse Hoogland,,,hildyn2025.txt
+3,2025,paper,Latent Concept Disentanglement in Transformer-based Language Models,Guan Zhe Hong; Bhavya Vasudeva; Vatsal Sharan; Cyrus Rashtchian; Prabhakar Raghavan; Rina Panigrahy,,,hildyn2025.txt
+3,2025,paper,Through the River: Understanding the Benefit of Schedule-Free Methods for Language Model Training,Minhak Song; Beomhan Baek; Kwangjun Ahn; Chulhee Yun,,,hildyn2025.txt
+3,2025,paper,New Evidence of the Two-Phase Learning Dynamics of Neural Networks,Zhanpeng Zhou; Yongyi Yang; Mahito Sugiyama; Junchi Yan,,,hildyn2025.txt
+3,2025,paper,Understanding Lookahead Dynamics Through Laplace Transforms,Aniket Sanyal; Tatjana Chavdarova,,,hildyn2025.txt
+3,2025,paper,Emergent Linear Separability of Unseen Data Points in High-dimensional Last-Layer Feature Space,Taehun Cha; Donghun Lee,,,hildyn2025.txt
+3,2025,paper,Attention with Trained Embeddings Provably Selects Important Tokens,Diyuan Wu; Aleksandr Shevchenko; Samet Oymak; Marco Mondelli,,,hildyn2025.txt
+3,2025,paper,How Compositional Generalization and Creativity Improve as Diffusion Models are Trained,Alessandro Favero; Antonio Sclocchi; Francesco Cagnetta; Pascal Frossard; Matthieu Wyart,,,hildyn2025.txt
+3,2025,paper,A Random Matrix Theory Perspective on the Learning Dynamics of Multi-head Latent Attention,Nandan Kumar Jha; Brandon Reagen,,,hildyn2025.txt
+3,2025,paper,Neural Collapse is Globally Optimal in Deep Regularized ResNets and Transformers,Peter Súkeník; Christoph Lampert; Marco Mondelli,,,hildyn2025.txt
+3,2025,paper,Topology-Aware Robust Representation Balancing for Estimating Causal Effects,Amirhossein Farzam; Ahmed Aloui; Vahid Tarokh; Guillermo Sapiro,,,hildyn2025.txt
+3,2025,paper,Training Dynamics of In-Context Learning in Linear Attention,Yedi Zhang; Aaditya Singh; Peter Latham; Andrew Saxe,,,hildyn2025.txt
+3,2025,paper,The Cost of Robustness: Tighter Bounds on Parameter Complexity for Robust Memorization in ReLU Nets,Yujun Kim; Chaewon Moon; Chulhee Yun,,,hildyn2025.txt
+3,2025,paper,The Silent Helper: How Implicit Regularization Enhances Group Robustness,Nahal Mirzaie; Mahdi Ghaznavi; Hosna Oyarhoseini; Alireza Alipanah; Erfan Sobhaei; Ali Abbasi; Amirmahdi Farzane; Hossein Jafarinia; Parsa Sedeh; Arefe Boushehrian; Mahdieh Soleymani Baghshah; Mohammad H Rohban,,,hildyn2025.txt
+3,2025,paper,Better Rates for Private Linear Regression in the Proportional Regime via Aggressive Clipping,Simone Bombari; Inbar Seroussi; Marco Mondelli,,,hildyn2025.txt
+3,2025,paper,Bayes optimal learning of attention-indexed models,Fabrizio Boncoraglio; Emanuele Troiani; Vittorio Erba; Lenka Zdeborova,,,hildyn2025.txt
+3,2025,paper,Adam Reduces a Unique Form of Sharpness: Theoretical Insights Near the Minimizer Manifold,Xinghan Li; Haodong Wen; Kaifeng Lyu,,,hildyn2025.txt
+3,2025,paper,Different simultaneous mechanisms for in-context recall have distinct learning dynamics,Sultan Daniels; Dylan Davis; Dhruv Gautam; Wentinn Liao; Gireeja Ranade; Anant Sahai,,,hildyn2025.txt
+3,2025,paper,A simple connection from loss flatness to compressed neural representations,Shirui Chen; Stefano Recanatesi; Eric SheaBrown,,,hildyn2025.txt
+3,2025,paper,Is your batch size the problem? Revisiting the Adam-SGD gap in language modeling,Teodora Srećković; Jonas Geiping; Antonio Orvieto,,,hildyn2025.txt
+3,2025,paper,Universal Dynamics of Warmup Stable Decay: understanding WSD beyond Transformers,Annalisa Belloni; Lorenzo Noci; Antonio Orvieto,,,hildyn2025.txt
+3,2025,paper,The Nuclear Route: Sharp Asymptotics of ERM in Overparameterized Quadratic Networks,Vittorio Erba; Emanuele Troiani; Lenka Zdeborova; FLORENT KRZAKALA,,,hildyn2025.txt
+3,2025,paper,Data-Free Transformer Quantization Using Parameter-Space Symmetry,Lucas Laird; Bo Zhao; Rose Yu; Robin Walters,,,hildyn2025.txt
+3,2025,paper,Implicit Bias and Loss of Plasticity in Matrix Completion: Depth Promotes Low-Rank Solutions,Baekrok Shin; Chulhee Yun,,,hildyn2025.txt
+3,2025,paper,Revisiting the Goldilocks Zone in Inhomogeneous Networks,Zacharie Cuchet; Sarath Chandar; Ekaterina Lobacheva,,,hildyn2025.txt
+3,2025,paper,Emergence of Hebbian Dynamics in Regularized Non-Local Learners,David Koplow; Tomaso A Poggio; Liu Ziyin,,,hildyn2025.txt
+3,2025,paper,On the Learning Dynamics of Two-layer Linear Networks with Label Noise SGD,Tongcheng Zhang; Zhanpeng Zhou; Mingze Wang; Andi Han; Wei Huang; Taiji Suzuki; Junchi Yan,,,hildyn2025.txt
+3,2025,paper,Rethinking Memorization–Generalization Trade-Off in Generative Models,Jiseok Chae; Kyuwon Kim; Donghwan Kim,,,hildyn2025.txt
+3,2025,paper,Data Free Metrics Are Not Reparameterisation Invariant Under the Critical and Robust Layer Phenomena,Gabryel Mason-Williams; Israel Mason-Williams; Fredrik Dahlqvist,,,hildyn2025.txt
+3,2025,paper,Information-Geometric Neural Granger Causality,Pauline Bourigault; Danilo Mandic,,,hildyn2025.txt
+3,2025,paper,Symmetries in Weight Space Learning: To Retain or Remove?,Fynn Kiwitt; Behrooz Tahmasebi; Stefanie Jegelka,,,hildyn2025.txt
+3,2025,paper,Emergent Specialization: Rare Token Neurons in Language Models,Jing Liu; Haozheng Wang; Yueheng Li,,,hildyn2025.txt
+3,2025,paper,Quantitative Bounds for Length Generalization in Transformers,Zachary Izzo; Eshaan Nichani; Jason Lee,,,hildyn2025.txt
+3,2025,paper,Lyapunov Learning at the Onset of Chaos,Alessandro Londei; Denise Lanzieri; Matteo Benati; Vittorio Loreto,,,hildyn2025.txt
+3,2025,paper,Understanding Mamba in In-Context Learning with Outliers: A Theoretical Generalization Analysis,Hongkang Li; Songtao Lu; Xiaodong Cui; Pin-Yu Chen; Meng Wang,,,hildyn2025.txt
+3,2025,paper,Input differentiation via negative computation,Linghao Kong; Angelina Ning; Nir Shavit,,,hildyn2025.txt
+3,2025,paper,Probing Geometry of Next Token Prediction Using Cumulant Expansion of the Softmax Entropy,Karthik Viswanathan; Sangeon Park,,,hildyn2025.txt
+3,2025,paper,Exploring L2-Phase Transitions on Error Landscapes,Ibrahim Ersoy; Karoline Wiesner,,,hildyn2025.txt
+3,2025,paper,Generalisation and Safety Critical Evaluations at Sharp Minima: A Geometric Reappraisal,Israel Mason-Williams; Gabryel Mason-Williams; Helen Yannakoudakis,,,hildyn2025.txt
+3,2025,paper,Learning curves theory of hierarchically compositional data with power-law distributed features,Francesco Cagnetta; Hyunmo Kang; Matthieu Wyart,,,hildyn2025.txt
+3,2025,paper,Tracing the representation geometry of language models from pretraining to post-training,Melody Li; Kumar Agrawal; Arna Ghosh; Komal Teru; Guillaume Lajoie; Blake Richards,,,hildyn2025.txt
+3,2025,paper,On Generalization of Spectral Gradient Descent: A Case Study on Imbalanced Data,Bhavya Vasudeva; Puneesh Deora; Christos Thrampoulidis,,,hildyn2025.txt
+3,2025,paper,Risk Phase Transitions in Spiked Regression: Alignment Driven Benign and Catastrophic Overfitting,Jiping Li; Rishi Sonthalia,,,hildyn2025.txt
+3,2025,paper,Exploration Behavior of Untrained Policies,Jacob Adamczyk,,,hildyn2025.txt
+3,2025,paper,Gluon: Making Muon & Scion Great Again! (Bridging Theory and Practice of LMO-based Optimizers for LLMs),Artem Riabinin; Egor Shulgin; Kaja Gruntkowska; Peter Richtarik,,,hildyn2025.txt
+3,2025,paper,Spectral Dynamics of Contrastive Learning with Spurious Features,Naghmeh Ghanooni; Dennis Wagner; Waleed Mustafa; Anthony Lin; Sophie Fellenz; Marius Kloft,,,hildyn2025.txt
+3,2025,paper,When Can You Get Away with Low Memory Adam?,Dayal Singh Kalra; John Kirchenbauer; Maissam Barkeshli; Tom Goldstein,,,hildyn2025.txt
+3,2025,paper,Benignity of loss landscape with weight decay requires both large overparametrization and initialization,Etienne Boursier; Matthew Bowditch; Matthias Englert; Ranko Lazic,,,hildyn2025.txt
+3,2025,paper,Exact Learning of Permutations for Nonzero Binary Inputs with Logarithmic Training Size and Quadratic Ensemble Complexity,George Giapitzakis; Artur Back de Luca; Kimon Fountoulakis,,,hildyn2025.txt
+3,2025,paper,Jacobian Alignment Explains Grokking and Centroid Alignment Identifies It,Thomas Walker; Ahmed Imtiaz Humayun; Randall Balestriero; Richard Baraniuk,,,hildyn2025.txt
+3,2025,paper,Fundamental Limits of Learning Single-Index Models under Structured Data,Jivan Waber; Alireza Mousavi-Hosseini; Murat Erdogdu,,,hildyn2025.txt
+3,2025,paper,Understanding Normalization Layers for Sparse Training,Mohammed Adnan; Ekansh Sharma; Rahul G. Krishnan; Yani Ioannou,,,hildyn2025.txt
+3,2025,session,Talks and panels,,,,hildyn2025.txt
+3,2025,talk,On the emergence of linear structure in word embeddings,Yasaman Bahri,Talks and panels,,hildyn2025.txt
+3,2025,talk,Local geometry and effective spectral theory of high-dimensional classification,Reza Gheissari,Talks and panels,,hildyn2025.txt
+3,2025,talk,Asymptotics of Neural Networks in High Dimensions: From Sparse Representations to Deep Hierarchies,FLORENT KRZAKALA,Talks and panels,,hildyn2025.txt
+3,2025,talk,"Nathan Srebro (TTIC& University of Chicago), Is A Good Input Distribution All You Need?",Nati Srebro,Talks and panels,,hildyn2025.txt
+3,2025,talk,Dynamical mean-field analysis of adaptive Langevin diffusions,Zhou Fan,Talks and panels,,hildyn2025.txt
+3,2025,talk,Adapting to High Dimensional Concepts with Metalearning,Max Gupta,Talks and panels,,hildyn2025.txt
+3,2025,talk,Learning how to step in gradient-based optimization: beyond convexity and smoothness,Dravyansh Sharma,Talks and panels,,hildyn2025.txt
+3,2025,talk,"A solvable generative model with a linear, one-step denoiser",Indranil Halder,Talks and panels,,hildyn2025.txt
+3,2025,session,Organizers,,,,hildyn2025.txt
+3,2025,talk,Organizing committee,Atish Agarwala (organizer); Aukosh Jagannath (organizer); Jason Lee (organizer); Bruno Loureiro (organizer); Inbar Seroussi (organizer),Organizers,,hildyn2025.txt
+4,2026,paper,Compute Efficiency and Serial Runtime Tradeoffs for Stochastic Momentum Methods,Depen Morwani; Alex Meterez; Pranav Nair; Sham Kakade,,,hildyn2026.txt
+4,2026,paper,Grokking or Glitching? How Low-Precision Drives Slingshot Loss Spikes,LIU Hanqing; Jianjun Cao; Yuanze Li; Zijian Zhou,,,hildyn2026.txt
+4,2026,paper,Diagonalizing the Softmax: Hadamard Initialization for Tractable Cross-Entropy Dynamics,Connall Garrod; Jonathan Keating; Christos Thrampoulidis,,,hildyn2026.txt
+4,2026,paper,Quantifying Hyperparameter Transfer and the Importance of Embedding Layer Learning Rate,Dayal Singh Kalra; Maissam Barkeshli,,,hildyn2026.txt
+4,2026,paper,How to Scale Mixture-of-Experts: From μP to the Maximally Scale-Stable Parameterization,Leena Chennuru Vankadara; Moritz Haas; Luke Hayward; Sebastian Bordt; Alessandro Breccia,,,hildyn2026.txt
+4,2026,paper,Towards Understanding Momentum Acceleration in River-Valley Loss Landscape,Lu Miao; Zeyu Bian; Kaiyue Wen; Beining Wu; Siyu Chen; Tianhao Wang; Zhiyuan Li,,,hildyn2026.txt
+4,2026,paper,Sharp Capacity Scaling of Spectral Optimizers in Learning Associative Memory,Juno Kim; Eshaan Nichani; Denny Wu; Alberto Bietti; Jason Lee,,,hildyn2026.txt
+4,2026,paper,Why Are DMD Students Lazy? Understanding the Copying Behavior in Few-Step Distillation,Shucheng Li; Iolo Jones; Alexander Tong; Michael Bronstein,,,hildyn2026.txt
+4,2026,paper,On the Mean-field Analysis of Normalized Steepest Descent via Linear Minimization Oracles,Yongtao Wu; Fanghui Liu; Taiji Suzuki; Volkan Cevher,,,hildyn2026.txt
+4,2026,paper,Worker Disagreement Reveals Sharp Directions in Local SGD,Tolga Dimlioglu; Kristi Topollai; Anna Choromanska,,,hildyn2026.txt
+4,2026,paper,"A ""feature ODE"" describing the learning behavior of shallow MLPs on simple functions",Joseph Turnbull; Berkan Ottlik; James B Simon,,,hildyn2026.txt
+4,2026,paper,Edge of Stability Selectively Shapes Learning Across the Data Distribution,Shauna Kwag; Anakha Ganesh; Tomaso A Poggio; Pierfrancesco Beneventano,,,hildyn2026.txt
+4,2026,paper,Transformers Can Learn Multiclass Classification In-Context: Isotropy Governs Generalization,Daehan Yoon; Chulhee Yun,,,hildyn2026.txt
+4,2026,paper,Dimension-Free Scaling Laws for Invariant Score Matching,Behrooz Tahmasebi; Melanie Weber,,,hildyn2026.txt
+4,2026,paper,$\delta$-Regularized Gradient Clipping for Stable Optimization: Analysis and Empirical Evaluation,Katsiaryna Novikava; Anna Lytova; Omar Rivasplata,,,hildyn2026.txt
+4,2026,paper,Activation Functions Control Finite-Width Concentration in Wide Neural Networks,Soumya Ganguly; Nilava Metya; Alexandre V Morozov; Anirvan Sengupta,,,hildyn2026.txt
+4,2026,paper,Global Linear Convergence of Inexact TD Under Generalized Smoothness,Alokendu Mazumder; Ila Ananta; Punit Rathore,,,hildyn2026.txt
+4,2026,paper,The Propagation Field: A Geometric Substrate Theory of Deep Learning,Xingrui Gu,,,hildyn2026.txt
+4,2026,paper,Optimal Attention Temperature Improves the Robustness of In-Context Learning under Distribution Shift in High Dimensions,Samet Demir; Zafer Dogan,,,hildyn2026.txt
+4,2026,paper,AMUSE: Anytime Muon with Stable Gradient Evaluation,Jueun Kim; Baekrok Shin; Jihun Yun; Beomhan Baek; Minhak Song; Chulhee Yun,,,hildyn2026.txt
+4,2026,paper,Rank-One Spectral Normalization Accelerates Projected Feature Learning,Chryseis Liu; Manuel Paez,,,hildyn2026.txt
+4,2026,paper,Optimal Scaling Needs Optimal Norm,Oleg Filatov; J. Wang; Jan Ebert; Stefan Kesselheim,,,hildyn2026.txt
+4,2026,paper,Is your LLM a sequence model on the training history? The origins and consequences of anticipation,Szilvia Ujvary; Bruno Mlodozeniec; Jose Miguel Hernandez-Lobato; Ferenc Huszár; Dmitrii Krasheninnikov,,,hildyn2026.txt
+4,2026,paper,On Lipschitz Explosion in Deep Neural Networks with Normalization: Consequences for Optimization and Adversarial Robustness,Ashkan Soleymani; Reyhaneh Hosseinpourkhoshkbari; Hadi Daneshmand; Patrick Jaillet,,,hildyn2026.txt
+4,2026,paper,Critical Batch Size for LLM Policy Optimization,Rachit Bansal; Clara Mohri; Natalie Abreu; David Alvarez-Melis; Sham Kakade,,,hildyn2026.txt
+4,2026,paper,Effects of width-dependent model hyperparameters and $\ell_2$-regularization on the loss landscape of two-layer ReLU networks,Haruka Eshima; Makoto Yamada,,,hildyn2026.txt
+4,2026,paper,Learning Rates Do Not Transfer Across Double Descent,Dayal Singh Kalra; Maissam Barkeshli,,,hildyn2026.txt
+4,2026,paper,Mode Collapse Emerges from Low-Rank Biases in the Learning Dynamics of Generative Models,Julian Brandon; Bruno Loureiro; N Alex Cayco Gajic; Arthur Pellegrino,,,hildyn2026.txt
+4,2026,paper,"Geometry, Not Scale Alone, Predicts Sparse Recovery of Causal Subspaces",Joy Z. Yang; Socrates Osorio,,,hildyn2026.txt
+4,2026,paper,NarrativeWorldBench: A Frontier-Saturated Benchmark and a Latent World Model for Long-Horizon Co-Creative Audio Drama,Logan Mann; Abdur Rahman; Mohammad Saifullah; Taaha Kazi; Vasu Sharma,,,hildyn2026.txt
+4,2026,paper,Recursive Scaling in Masked Diffusion Models,Alba Carballo-Castro; Julianna Piskorz; Paulius Rauba; Mihaela van der Schaar; Pascal Frossard,,,hildyn2026.txt
+4,2026,paper,SSM Adapters via Hankel Reduced-order Modeling: Injection Site Determines Task Suitability in Long-Context Fine-Tuning,Omanshu Thapliyal,,,hildyn2026.txt
+4,2026,paper,How Cross-Entropy Learns Data Modes: Emergence and Implicit Bias in the Unconstrained Features Model,Arman Lotfalikhani; Mohammad Moshtaghifar; Connall Garrod; Jonathan Keating; Christos Thrampoulidis,,,hildyn2026.txt
+4,2026,paper,How Excess Latent Dimensionality Delays Memorization in Diffusion Models,Trevor Chen; Ryan Shahbaba; Avni Garg; Kevin Peng,,,hildyn2026.txt
+4,2026,paper,Noise-driven escape from metastable phases explains grokking in deep neural networks,Ibrahim Ersoy; Karoline Wiesner,,,hildyn2026.txt
+4,2026,paper,A Coulomb Particle Model for Learning Kernel Attention in Transformers,Masoud Badiei Khuzani; Sharath Honnaiah; Atiq Islam; Alex Cozzi; Abraham Bagherjeiran,,,hildyn2026.txt
+4,2026,paper,Deep Learning as Neural Low-Degree Filtering: A Theory of Hierarchical Feature Learning,Yatin Dandi; Matteo Vilucchio; Luca Arnaboldi; Hugo Tabanelli; FLORENT KRZAKALA,,,hildyn2026.txt
+4,2026,paper,Training Dynamics of Softmax Self-Attention: Fast Global Convergence via Preconditioning,Gautam Goel; Mahdi Soltanolkotabi; Peter Bartlett,,,hildyn2026.txt
+4,2026,paper,In-Context Benign Overfitting: A Feature-Selection Model in In-Context Linear Regression,Puneesh Deora; Bhavya Vasudeva; Christos Thrampoulidis,,,hildyn2026.txt
+4,2026,paper,Continuous Sparsification via Minimizing Movement,Hoang Pham; Tom Jacobs; Binh T. Nguyen; Rebekka Burkholz; Long Tran-Thanh,,,hildyn2026.txt
+4,2026,paper,Self-Distillation for Data-Scarce Language Model Pretraining,Javid Lakha; Nihal Nayak; Bingbin Liu; Sham Kakade; David Alvarez-Melis,,,hildyn2026.txt
+4,2026,paper,Random Sparse Subnetworks Suffice for RLVR: The Multiple Ticket Hypothesis: Random Sparse Subnetworks Suffice for RLVR,Israel Adewuyi; Solomon Okibe; Vladimir V Ivanov,,,hildyn2026.txt
+4,2026,paper,Adam or Gauss-Newton? A Comparative Study In Terms of Basis Alignment and SGD Noise,Bingbin Liu; Rachit Bansal; Depen Morwani; David Alvarez-Melis; Sham Kakade,,,hildyn2026.txt
+4,2026,paper,RRD: Routing-and-Residual Distillation for Efficient MoE Recovery in Large Language Models,Hoyoon Byun; Kangjun Noh; Somin Kim; Heedong Kim; Jaeyoon Shim; Sungjun Lim; Youngjun Choi; Kyungwoo Song,,,hildyn2026.txt
+4,2026,paper,Alignment Is Not Stability: Closed-Loop Gain Control in Heterosynaptic Plastic Circuits,Marc G Bacvanski; Liu Ziyin; Tomaso A Poggio,,,hildyn2026.txt
+4,2026,paper,DOSA: Dynamic Online State Allocation for Adaptive Optimizers via Per-Tensor Sketched Smoothness Tests,Rohin Maganti; Rahul Maganti,,,hildyn2026.txt
+4,2026,paper,Stochastic Gradient Descent on the Linear Bigram Model: Bias-Variance Scaling and Critical Batch Size,Zeyu Bian; Dmitriy Drusvyatskiy; Tianhao Wang,,,hildyn2026.txt
+4,2026,paper,How does feature learning change the function space evolution?,João Lobo; Bruno Loureiro; Long Tran-Thanh; Fanghui Liu,,,hildyn2026.txt
+4,2026,paper,Outer-Momentum Restarting in High-Dimensional Two-Phase Optimization,Kristi Topollai; Allan Ma; Tolga Dimlioglu; Sui Jiet Tay; Anna Choromanska,,,hildyn2026.txt
+4,2026,paper,Task-Dependent Inference-Compute Scaling Frontiers: Diffusion vs. Autoregressive Language Models,Khurram Khalil; Ripan K Kundu,,,hildyn2026.txt
+4,2026,paper,Uniform Spectral Growth under Factor-wise Muon Orthogonalization in Matrix Factorization and LoRA,Changmin Kang; Jihun Yun; Baekrok Shin; Yeseul Cho; Chulhee Yun,,,hildyn2026.txt
+4,2026,paper,Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model,Arie Zurich; Hugo Tabanelli; Yatin Dandi; FLORENT KRZAKALA; Bruno Loureiro,,,hildyn2026.txt
+4,2026,paper,"Why Larger Models Learn More: Effects of Capacity, Interference, and Rare-Task Retention",Jing Huang; Daniel Wurgaft; Rachit Bansal; Laura Ruis; Naomi Saphra; David Alvarez-Melis; Andrew K Lampinen; Christopher Potts; Ekdeep Singh Lubana,,,hildyn2026.txt
+4,2026,paper,Provable Data Scaling Law for Meta Learning via Complexity Minimization,Kazuto Fukuchi; Ryuichiro Hataya; Kota Matsui,,,hildyn2026.txt
+4,2026,paper,Deriving Hyperparameter Scaling Laws via Modern Optimization Theory,Egor Shulgin; Jörg Franke; Dimitri von Rütte; Tianyue Zhang; Niccolò Ajroldi; Korbinian Pöppel; Bernhard Schölkopf; Aaron Klein; Peter Richtarik; Antonio Orvieto,,,hildyn2026.txt
+4,2026,paper,Optimistic Online Learning for Data Mixture Optimization,Sofija Orlovic; Francesco Tonin; Volkan Cevher,,,hildyn2026.txt
+4,2026,paper,HORST: Composing Optimizer Geometries for Sparse Transformer Training,Tom Jacobs; Rohan Jain; Rebekka Burkholz,,,hildyn2026.txt
+4,2026,paper,Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning,Yu-Ang Lee; Ching-Yun Ko; Pin-Yu Chen; MI-YEN YEH,,,hildyn2026.txt
+4,2026,paper,Gradient Descent with Projection Finds Over-Parameterized Neural Networks for Learning Low-Degree Polynomials with Nearly Minimax Optimal Rate,Yingzhen Yang; Ping Li,,,hildyn2026.txt
+4,2026,paper,Learning Dynamics of LISP: A Gradient-Free Constraint-Satisfaction Family Containing Backpropagation,Vardan Grigoryants; Alexander Hakobyan,,,hildyn2026.txt
+4,2026,paper,BLADE: Binary Learning via Algebraic Dual Estimation for the Exact Edge of Stability in 1-Bit Networks,Şuayp T Kocabay; Talha Rüzgar Akkuş,,,hildyn2026.txt
+4,2026,paper,"Test-time Verification via Optimal Transport: Coverage, ROC, & Sub-optimality",Arpan Mukherjee; Marcello Bullo; Debabrota Basu; Deniz Gunduz,,,hildyn2026.txt
+4,2026,paper,Understanding Polyak's Momentum in Deep Learning May Require Rethinking Non-Convex Optimization,Donghwa Kim; Chulhee Yun,,,hildyn2026.txt
+4,2026,paper,DynMuon: A Dynamic Spectral Shaping View of Muon,Fangzhou Wu; Rikhav Shah; Sandeep Silwal; Richard Zhang,,,hildyn2026.txt
+4,2026,paper,KiteNorm: Variance Regularisation for Stable and Scalable Post-LN Transformers,Leon A Trochelmann; Sajad Movahedi; Shiwei Liu; Antonio Orvieto,,,hildyn2026.txt
+4,2026,paper,Learning with Synthetic Data via SGD in High-Dimensional Linear Regression,Jichu Li; Difan Zou,,,hildyn2026.txt
+4,2026,paper,Learning-Forgetting Optimality in Supervised Finetuning: A Cliff Perspective,Albert Catalan-Tatjer; Jonas Geiping,,,hildyn2026.txt
+4,2026,paper,Causal Volterra Dynamics of Mamba,Ming-Ching Chang; Ting Yu Tsai; Davis Wertheimer; Felix X.-F. Ye,,,hildyn2026.txt
+4,2026,paper,Structure and Scale in Simplicial Sequence Modelling,Matthew Farrugia-Roberts,,,hildyn2026.txt
+4,2026,paper,Objective-Induced Conditional Mismatch in Sequence Diffusion Models,Matevz Matjasec; Antonio Orvieto,,,hildyn2026.txt
+4,2026,paper,Regularizing Optimizer Updates via Feasible-Set Projection,Insung Yun; Sungyoon Lee,,,hildyn2026.txt
+4,2026,paper,Dichotomy of Feature Learning and Unlearning: Fast-Slow Analysis on Neural Networks with Stochastic Gradient Descent,Shota Imai; Sota Nishiyama; Masaaki Imaizumi,,,hildyn2026.txt
+4,2026,paper,Optimal learning rate scaling depends on data in deep scalar linear networks,Yedi Zhang; Peter Latham; Leena Chennuru Vankadara; Andrew Saxe,,,hildyn2026.txt
+4,2026,paper,Layer Collapse in Diffusion Language Models,Alexander Conzelmann; Albert Catalan-Tatjer; Shiwei Liu,,,hildyn2026.txt
+4,2026,paper,On How Muon Reshapes Skill Learning Dynamics,Alex Reyes Aranda; Vincent-Daniel Yun; Vatsal Sharan; Bhavya Vasudeva,,,hildyn2026.txt
+4,2026,paper,Predicting Cross-Domain RAG Retrieval Quality using Von Neumann Graph Entropy,John Carlsson; Daniel Barcklow; Nikita Seleznev; Senthil Kumar; Ke Xu,,,hildyn2026.txt
+4,2026,paper,Data-Constrained Language Model Pretraining: Improved Regularization and Scaling Laws,Zhiwei Xu; Shihao Wu; Hanseul Cho; Wei Hu; Yixin Wang,,,hildyn2026.txt
+4,2026,paper,A Geometric Perspective on Stabilizing Value Conflict Resolution,Saket Reddy; Andy Liu,,,hildyn2026.txt
+4,2026,paper,How Does the ReLU Activation Affect the Implicit Bias of Gradient Descent on High-dimensional Neural Network Regression?,Kuo-Wei Lai; Guanghui Wang; Molei Tao; Vidya Muthukumar,,,hildyn2026.txt
+4,2026,paper,Feature Learning in High-Dimensions under Structured Covariance: Scaling Laws in Quadratic Networks,Qingyuan Yu; Nuri Mert Vural; Xin T Tong; Murat Erdogdu,,,hildyn2026.txt
+4,2026,paper,How Does Orthogonalization Adapt to the Neural-Network Hessian Structure? A Gradient Self Outer-Product Analysis at Initialization,Shenyang Deng; Shuhua Yu; Yaoqing Yang,,,hildyn2026.txt
+4,2026,paper,"A Quadratic Lens on Muon: Orthogonalization, Invariance, and Implicit Preconditioning",Egor Shulgin; Sam Laing; Antonio Orvieto; Peter Richtarik,,,hildyn2026.txt
+4,2026,paper,Spherical Boltzmann machines: a solvable theory of learning and generation in energy-based models,Thomas Tulinski; Simona Cocco; Remi Monasson; Jorge FERNANDEZ-DE-COSSIO-DIAZ,,,hildyn2026.txt
+4,2026,paper,Characterizing Optimizer-Dependent Training Dynamics Through Hessian Eigenvector Displacement and Localization,Marcelina Marjankowska; Paolo Barucca; Valerio Modugno,,,hildyn2026.txt
+4,2026,paper,Momentum Acceleration of Normalized Steepest Descent at the Edge of Stability,Beining Wu; Tianhao Wang; Zhiyuan Li,,,hildyn2026.txt
+4,2026,paper,Reward-Aware Population Scaling of Evolutionary Strategies in LLM Fine-Tuning,Sung Cho; Gyubin Han,,,hildyn2026.txt
+4,2026,paper,Rethinking Bregman Divergences in Kronecker-Factored Optimizers,Bing Liu; WenJie Zhou; Chengcheng Zhao,,,hildyn2026.txt
+4,2026,paper,Mini-batch Noise Lowers Sharpness via Dominant-Subspace Fluctuations,Junho So; Dongwook Shin,,,hildyn2026.txt
+4,2026,paper,A Simple and Efficient Measure of Loss Landscape Curvature,Hee-Sung Kim; Sungyoon Lee,,,hildyn2026.txt
+4,2026,paper,Learning High-Dimensional Transient Neural Dynamics for Zero-Shot Cross-Subject Reconstruction,Anima Kujur; Zahra Monfared,,,hildyn2026.txt
+4,2026,paper,Asymmetric Scaling Laws from Sparse Features,John Sous; Michael Winer,,,hildyn2026.txt
+4,2026,paper,Refresh-Scaling the Memory of Balanced Adam,Alberto Fernandez-Hernandez; Cristian Pérez-Corral; Jose I. Mestre; Manuel F Dolz; Enrique S. Quintana-Orti,,,hildyn2026.txt
+4,2026,paper,Orthogonal Gradient Constraints Shape Noisy-Label Memorization Dynamics,Richard Mai,,,hildyn2026.txt
+4,2026,paper,Positional LSH: Binary Block Matrix Approximation for Attention with Linear Biases,Daniel Wolfson; Tal Wagner,,,hildyn2026.txt
+4,2026,paper,"Too Sharp, Too Sure: When Calibration Follows Curvature",Alessandro Morosini; Matea Gjika; Tomaso A Poggio; Pierfrancesco Beneventano,,,hildyn2026.txt
+4,2026,paper,A loss curvature account of fine-tuning fragility,Ivaylo Dimitrov; Leo Karoubi; Sunny Howard; Dmitrii Krasheninnikov,,,hildyn2026.txt
+4,2026,paper,Radial Suppression Accelerates Algorithmic Generalization: A Geometric Analysis of Delayed Generalization,Srijan Tiwari; Aditya Chauhan; Manjot Singh,,,hildyn2026.txt
+4,2026,paper,M-seq Initialization: Using Pseudo-Random Binary Sequences to Initialize Deep Neural Networks,Zanya Gonzalez Tellez; Antonio Orvieto,,,hildyn2026.txt
+4,2026,paper,A Compute-Matched Study of Hidden Layer Distillation for LLM Pre-Training,Maxime Guigon; Lucas Dixon; Michael Sander,,,hildyn2026.txt
+4,2026,paper,"Be Greedy, Stay Linear: Universally Robust Feature Engineering",Yunze Leng; Rohan Ghosh; Mehul Motani,,,hildyn2026.txt
+4,2026,paper,A $p$-adic Perspective on Low-Bit Training of Neural Networks,Daniil Bershatskiy; Marina Munkhoeva; Ivan Oseledets,,,hildyn2026.txt
+4,2026,paper,Scaling Laws for Grid-Based Approximate Nearest Neighbor Search in High Dimensions,Matthew Liu; Wei H Zheng; Vidhan Purohit; Siqi Xie; Chieh-En Li; Jerry Li; Noah Flynn,,,hildyn2026.txt
+4,2026,paper,"Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima",Huanran Chen; Huaqing ZHANG; Xiao Li; Yinpeng Dong; Ke Shen; Jun Zhu,,,hildyn2026.txt
+4,2026,paper,A Data-Scaling Sweet Spot in Structured Algorithmic Learning,Shin So; Kyelim Lee; Albert No,,,hildyn2026.txt
+4,2026,paper,MIDUS: Memory-Infused Depth Up-Scaling,Taero Kim; Hoyoon Byun; Youngjun Choi; Sungrae Park; Kyungwoo Song,,,hildyn2026.txt
+4,2026,paper,On the Convergence of Low-Precision LoRA Training,Dechen Zhang; Xuan Tang; Difan Zou,,,hildyn2026.txt
+4,2026,paper,Neural Neural Scaling Laws,Michael Hu; Jane Pan; Ayush R Jhaveri; Nicholas Lourie; Kyunghyun Cho,,,hildyn2026.txt
+4,2026,paper,Training Transformers for KV Cache Compressibility,Yoav Gelberg; Yam Eitan; Michael Bronstein; Yarin Gal; Haggai Maron,,,hildyn2026.txt
+4,2026,paper,Small for Small: Exploring Optimal Teacher in Knowledge Distillation with Limited Data,Minjae Park; Taesun Yeom; Jaeho Lee,,,hildyn2026.txt
+4,2026,paper,Internal Data Repetition Destroys Language Models,Jessica Chudnovsky; Joshua Kazdan; Noam Levi; Rylan Schaeffer; Yegor Denisov-Blanch; Sanmi Koyejo; David Donoho,,,hildyn2026.txt
+4,2026,paper,"Matching Features, Not Tokens: Energy-Based Fine-Tuning of Language Models",Samy Jelassi; Mujin Kwun; Rosie Zhao; Yuanzhi Li; Nicolò Fusi; Yilun Du; Sham Kakade; Carles Domingo i Enrich,,,hildyn2026.txt
+4,2026,paper,DeltaMomentum: A Key-Value based Anisotropic Momentum Update via Delta Rule,Euijin Hong; Guannan Qu,,,hildyn2026.txt
+4,2026,paper,Dynamics of Nonlinear Feature Learning in Two-Layer GCNs on XOR-CSBM,Zen Inagaki; Guillaume Braun; Masaaki Imaizumi,,,hildyn2026.txt
+4,2026,paper,When and Why Grouping Attention Heads Accelerates Muon Optimization,Hongtao Zhang; WenJie Zhou; Wei Chen; Xueqi Cheng,,,hildyn2026.txt
+4,2026,paper,Understanding Clipping in Zeroth-order Optimization,Saket Gollapudi; Elisa Bertino; Sewoong Oh,,,hildyn2026.txt
+4,2026,paper,What it means by learning in a neural network: easing the knot,Atiya Ibnat Tasnim; Rushmila S Khan; Md. Shahriar Karim,,,hildyn2026.txt
+4,2026,paper,Optimal scaling laws in learning hierarchical multi-index models,Leonardo Defilippis; FLORENT KRZAKALA; Bruno Loureiro; Antoine Maillard,,,hildyn2026.txt
+4,2026,paper,Anytime Pretraining: Horizon-Free Learning-Rate Schedules with Weight Averaging,Alex Meterez; Pranav Nair; Depen Morwani; Cengiz Pehlevan; Sham Kakade,,,hildyn2026.txt
+4,2026,paper,Reparametrizing Shampoo and SOAP for Subspace Basis Updates and BFloat16 Storage,Alan Milligan; Zikun Xu; Simon Lacoste-Julien; Felix Dangel; Wu Lin,,,hildyn2026.txt
+4,2026,paper,Why Routers Freeze: Infinite Width Learning Dynamics for Mixture of Experts,Anish Dhir; Volkan Cevher; Leena Chennuru Vankadara,,,hildyn2026.txt
+4,2026,paper,Sequential Correlations Change In-Context Learning: Effective Context Length and Architectural Mismatch,Mary Letey; Yue Lu; Cengiz Pehlevan; Jacob A Zavatone-Veth,,,hildyn2026.txt
+4,2026,paper,BReD: Stabilizing Quantized EMA Dynamics for Memory-Efficient Large-Scale Training,Heshen Zhan; Youhan Huang; Yunke Peng; Yao Wang; Linghui Kong; Ziwei Zhu; Qingyu Han; Yaoyuan Wang; Congliang Chen; Ruoyu Sun,,,hildyn2026.txt
+4,2026,paper,"Scaling Theory for SlowRunning: Model size, Ensembling, and Training Horizon in the Multi-Epoch Regime",Zhen Yang; Yidi Miao; Blake Bordelon,,,hildyn2026.txt
+4,2026,paper,Weight Anisotropy in Mean-Field Theory: Learning on Isotropic Data,Niclas Göring; Chris Mingard; Yoonsoo Nam; Jake Reid; Ard Louis,,,hildyn2026.txt
+4,2026,paper,Signal Frequency Imbalance and Ill-Conditioning,Tianyue Zhang; Francis Bach; Frederik Kunstner,,,hildyn2026.txt
+4,2026,paper,Loss and Optimizer as Two Essential Factors Behind Knowledge Distillation,Satoki Ishikawa; Sameer S Deshmukh; Sakina Fatima; Takumi Honda; Rio Yokota,,,hildyn2026.txt
+4,2026,paper,On the Surprising Effectiveness of Masking Updates in LLM Training,Taejong Joo; Wenhan Xia; Cheolmin Kim; Ming Zhang; Eugene Ie,,,hildyn2026.txt
+4,2026,paper,Linear Loss Classification: Efficient Training Through Neural Collapse,Wonyeong Song; Donghwan Kim,,,hildyn2026.txt
+4,2026,paper,Physics-Guided Policy Optimization with Self-Distillation,Ke Wang; Yuning Wu; Haoran Liu; Chaoqun Jia; Devin Chen; Kai Wei,,,hildyn2026.txt
+4,2026,paper,Learnability and Competition in High-Dimensional Multi-Component ICA,Eser İlke Genç; Samet Demir; Zafer Dogan,,,hildyn2026.txt
+4,2026,paper,Reset-and-Discard (ReD) Improves Coverage at every Budget under Inference Power-Law Scaling,Sagi Meir; Tommer D Keidar; Noam Levi; Shlomi Reuveni; Barak Hirshberg,,,hildyn2026.txt
+4,2026,paper,High-Dimensional Limit of Stochastic Gradient Flow via Dynamical Mean-Field Theory,Sota Nishiyama; Masaaki Imaizumi,,,hildyn2026.txt
+4,2026,paper,Rank-One Potential Geometry for Normalized Optimizers,Insung Yun; Sungyoon Lee,,,hildyn2026.txt
+4,2026,paper,Detecting overfitting in Neural Networks during long-horizon grokking using Random Matrix Theory,Hari Prakash; Charles H Martin,,,hildyn2026.txt
+4,2026,paper,Model Behavior and Predictive Stability Under Severe Class Imbalance in High-Dimensional Classification,Linxi Li; Li Xing,,,hildyn2026.txt
+4,2026,paper,On the Optimizer Dependence of Neural Scaling Laws,Shourya V Jain; Vansh Ramani,,,hildyn2026.txt
+4,2026,paper,Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers,Sajad Movahedi; Vera Milovanović; Shlomo L Feigin; Alexander Theus; Thomas Hofmann; Valentina Boeva; T. Konstantin Rusch; Antonio Orvieto,,,hildyn2026.txt
+4,2026,paper,Efficient Clustering with Provable Guardrails for LLM Inference at Scale,Longshaokan Wang; Waitsang Keung; Punit Ghodasara; Roman Z Wang; Ali Dashti; Francesc Moreno-Noguer,,,hildyn2026.txt
+4,2026,paper,Gradient Descent on Two ReLU Neurons: Global Landscape and Bifurcation Dynamics,Binghua Li; Mengzhe Li; Denny Wu; Tianhao Wang,,,hildyn2026.txt
+4,2026,paper,Pathwise EMA: An Intrinsic Clock for Weight Averaging,Nghi Dao; Adam Block,,,hildyn2026.txt
+4,2026,paper,Generalization Analysis of Linear Knowledge Distillation,Taesun Yeom; Taehyeok Ha; Jaeho Lee,,,hildyn2026.txt
+4,2026,paper,Hourglass MLP: Rethinking the Shape of Residual Architectures,Meng-Hsi Chen; Yu-Ang Lee; Feng-Ting Liao; Da-shan Shiu,,,hildyn2026.txt
+4,2026,paper,Self-Influence Governs Generalization: A von Mises Expansion Approach,John Sous; Anirvan Sengupta,,,hildyn2026.txt
+4,2026,paper,Depth scaling and Muon enable balanced expert usage in MoE training,Xi Wang; Soufiane Hayou; Eric Nalisnick,,,hildyn2026.txt
+4,2026,paper,Model Capacity Determines Grokking through Competing Memorisation and Generalisation Speeds,Yiding Song; Hanming Ye,,,hildyn2026.txt
+4,2026,paper,Understanding Feature Learning Dynamics in Isotropic Regularizers via BHEP Statistics,Jeongyou Lee; Sungyoon Lee,,,hildyn2026.txt
+4,2026,paper,A Horizon-Dependent Intrinsic-Dimension Theory of Scaling for Biological Forecasting,Bryan Cheng; Austin Jin; Jasper Zhang; Arnav Pemmaraju; Brendan Lo; Joshua Chang,,,hildyn2026.txt
+4,2026,paper,Representation Stability in High-Dimensional Noisy Time Series via Koopman-Based Features,Sucheta Ghosh; Zahra Monfared,,,hildyn2026.txt
+4,2026,paper,Explaining Data Mixing Scaling Laws,rui dai; SHURAN ZHENG,,,hildyn2026.txt
+4,2026,paper,How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks,Julius Girardin; Emanuele Troiani; Yizhou Xu; Vittorio Erba; FLORENT KRZAKALA; Lenka Zdeborova,,,hildyn2026.txt
+4,2026,paper,How the Hessian-Spectrum of Neural Networks Depends on Data,Jasraj Singh; Enea Monzio Compagnoni; Antonio Orvieto,,,hildyn2026.txt
+4,2026,paper,Fast Learning Rate Transfer for Gradient Descent in Sketched Linear Regression,Garrett Wen; Alberto Bietti; Nikhil Ghosh; Theodor Misiakiewicz; Denny Wu,,,hildyn2026.txt
+4,2026,session,Talks and panels,,,,hildyn2026.txt
+4,2026,talk,Empirical Model-Size Scaling for Neural PDE Solvers on the LQR-HJB Benchmark,Rohan K Dalal,Talks and panels,,hildyn2026.txt
+4,2026,talk,Why Adversarial Diffusion Trains More Stably Than GANs: A Local Jacobian View,Florian Ochs,Talks and panels,,hildyn2026.txt
+4,2026,talk,Compute-Optimal Training as Stochastic Optimal Control,Rohan K Dalal,Talks and panels,,hildyn2026.txt
+4,2026,talk,Timescale Separation in Sparse Dictionary Learning: Reconstruction Converges Before Reproducibility,Bright Liu,Talks and panels,,hildyn2026.txt
+4,2026,talk,Effective Dimension Ratios under Symmetry Augmentation,Hikaru Matsuoka,Talks and panels,,hildyn2026.txt
+4,2026,talk,Pseudospectral Bounds for Transient Amplification in Coupled Gradient Descent,Ahanaf Ariq,Talks and panels,,hildyn2026.txt
+4,2026,talk,Beyond the Hessian Edge: The Stochastic Stability Cocycle of Mini-Batch SGD,Manoj Saravanan,Talks and panels,,hildyn2026.txt
+4,2026,talk,Compute-Optimal Scaling Laws for the Generalization Phase Transition in Grokking,Anish Kataria,Talks and panels,,hildyn2026.txt
+4,2026,talk,Lightweight Surrogate-Assisted Language Model Pretraining,Nathan Truong,Talks and panels,,hildyn2026.txt
+4,2026,talk,Spectral Equalization Minimizes Total Training Energy: A Control-Theoretic Account of Muon's Advantage,Euijin Hong,Talks and panels,,hildyn2026.txt
+4,2026,talk,LoRA-Lens: Training Induces Spectral Compression in Low-Rank Adapters,Zhiyuan Gao,Talks and panels,,hildyn2026.txt
+4,2026,talk,Rank Allocation in Low-Rank Optimizers,Ansh Tiwari,Talks and panels,,hildyn2026.txt
+4,2026,talk,"Common Origins, Divergent Destinations: The Development of Cross-Layer Alignment Under GELU and SwiGLU",Delbert Bray Jr,Talks and panels,,hildyn2026.txt
+4,2026,talk,Sharp Generalization for Shallow Neural Networks with Channel Attention,Yingzhen Yang,Talks and panels,,hildyn2026.txt
+4,2026,session,Organizers,,,,hildyn2026.txt
+4,2026,talk,Organizing committee,Elliot Paquette (organizer); Inbar Seroussi (organizer),Organizers,,hildyn2026.txt
