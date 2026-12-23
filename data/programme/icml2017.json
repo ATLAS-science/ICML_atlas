@@ -1,0 +1,2852 @@
+{
+ "year": 2017,
+ "source": "https://icml.cc/Conferences/2017/Schedule",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Causal Learning",
+     "authors": [
+      "Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Genomics, Big Data, and Machine Learning: Understanding the Human Wiring Diagram and Driving the Healthcare Revolution",
+     "authors": [
+      "Peter Donnelly {Peter Donnelly Dblpacxcghb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Towards Reinforcement Learning in the Real World",
+     "authors": [
+      "Raia Hadsell {Raia Hadsell Dblpjixfbdg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "How AI Designers will Dictate Our Civic Future",
+     "authors": [
+      "Latanya Sweeney {Latanya Sweeney Dblpsxlatanyasweeney}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 1: backprop",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decoupled Neural Interfaces using Synthetic Gradients",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Synthetic Gradients and Decoupled Neural Interfaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "meProp: Sparsified Back Propagation for Accelerated Deep Learning with Reduced Overfitting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Important Features Through Propagating Activation Differences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating the Variance of Likelihood-Ratio Gradient Estimators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep generative models 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PixelCNN Models with Auxiliary Variables for Natural Image Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Multiscale Autoregressive Density Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Video Pixel Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adversarial Variational Bayes: Unifying Variational Autoencoders and Generative Adversarial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Texture Manifolds with the Periodic Spatial GAN",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Continuous optimization 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight Bounds for Approximate Carathéodory and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Oracle Complexity of Second-Order Methods for Finite-Sum Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global optimization of Lipschitz functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strong NP-Hardness for Sparse Optimization with Concave Penalty Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Convex Optimization: Faster Local Growth Implies Faster Global Convergence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement learning 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust Adversarial Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimax Regret Bounds for Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fairness in Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosted Fitted Q-Iteration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Why is Posterior Sampling Better than Optimism for Reinforcement Learning?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic learning 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust Probabilistic Modeling with Bayesian Data Reweighting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Post-Inference Prior Swapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Bayesian Models with Posterior Dispersion Indices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Discovery of the Statistical Types of Variables in a Dataset",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Models of Data Streams with Hierarchical Power Priors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online learning 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-objective Bandits: Optimizing the Generalized Gini Index",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Learning with Local Permutations and Delayed Feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-Independent Online Learning for Influence Maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Learning to Rank in Stochastic Click Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Sample Complexity of Online One-Class Collaborative Filtering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Latent feature models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Communication-efficient Algorithms for Distributed Stochastic Principal Component Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPLICE: Fully Tractable Hierarchical Extension of ICA with Pooling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latent Feature Lasso",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Partial Least Square Optimization: Dropping Convexity for Better Efficiency and Scalability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning theory 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The loss surface of deep and wide neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Taylor Approximations: Convergence and Exploration in Rectifier Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sharp Minima Can Generalize For Deep Nets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geometry of Neural Network Loss Surfaces via Random Matrix Theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Shattered Gradients Problem: If resnets are the answer, then what is the question?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Supervised learning 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enumerating Distinct Decision Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simultaneous Learning of Trees and Representations for Extreme Classification and Density Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource-efficient Machine Learning in 2 KB RAM for the Internet of Things",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Class Optimal Margin Distribution Machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kernelized Support Tensor Machines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 2: invariances",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Equivariance Through Parameter-Sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Warped Convolutions: Efficient Invariance to Spatial Transformations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph-based Isometry Invariant Representation Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deriving Neural Architectures from Sequence and Graph Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Learning by Predicting Noise",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep generative models 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generalization and Equilibrium in Generative Adversarial Nets (GANs)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "McGan: Mean and Covariance Feature Matching GAN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conditional Image Synthesis with Auxiliary Classifier GANs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Discover Cross-Domain Relations with Generative Adversarial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wasserstein Generative Adversarial Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Continuous optimization 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GSOS: Gauss-Seidel Operator Splitting Algorithm for Multi-Term Nonsmooth Convex Composite Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Breaking Locality Accelerates Block Gauss-Seidel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic DCA for the Large-sum of Non-convex Functions Problem and its Application to Group Variable Selection in Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gradient Projection Iterative Sketch for Large-Scale Constrained Least-Squares",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Connected Subgraph Detection with Mirror Descent on SDPs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement learning 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Constrained Policy Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning with Deep Energy-Based Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prediction and Control with Temporal Segment Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Alternative Softmax Operator for Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fake News Mitigation via Point Process Based Intervention",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic learning 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ordinal Graphical Models: A Tale of Two Approaches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Bayesian Rule Lists",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Determinantal Point Processes with Moments and Cycles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Bayesian Active Learning with Image Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Boolean Matrix Factorisation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online learning 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Regret Minimization in Non-Convex Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identify the Nash Equilibrium in Static Games with Random Payoffs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Follow the Compressed Leader: Faster Online Learning of Eigenvectors and Faster MMWU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Kernelized Multi-armed Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Second-Order Kernel Online Convex Optimization with Adaptive Sketching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matrix factorization 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coresets for Vector Summarization with Applications to Network Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partitioned Tensor Factorizations for Learning Mixed Membership Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Mixed Memberships and Symmetric Nonnegative Matrix Factorizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonnegative Matrix Factorization for Time Series Recovery From a Few Temporal Aggregates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frame-based Data Factorizations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning theory 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Recovery Guarantees for One-hidden-layer Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Failures of Gradient-Based Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analytical Guarantees on Numerical Precision of Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Follow the Moving Leader in Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Theoretical Properties for Neural Networks with Weight Matrices of Low Displacement Rank",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Supervised learning 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dual Supervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Infinite Layer Networks without the Kernel Trick",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Fourier Features for Kernel Ridge Regression: Approximation Bounds and Statistical Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logarithmic Time One-Against-Some",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Black-box Predictions via Influence Functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 3: metalearning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Transfer Learning with Joint Adaptation Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SplitNet: Learning to Semantically Split Deep Networks for Parameter Reduction and Model Parallelization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AdaNet: Adaptive Structural Learning of Artificial Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep generative models 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Hierarchical Features from Deep Generative Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bottleneck Conditional Density Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Deep Latent Gaussian Models with Markov Chain Monte Carlo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Inflated Exponential Family Embeddings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Continuous optimization 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Prox-PDA: The Proximal Primal-Dual Algorithm for Fast Distributed Nonconvex Optimization and Learning Over Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Strong Convexity from Data with Primal-Dual First-Order Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Doubly Greedy Primal-Dual Coordinate Descent for Sparse Empirical Risk Minimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Richer Theory of Convex Constrained Optimization with Reduced Projections and Improved Rates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convex Phase Retrieval without Lifting via PhaseMax",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement learning 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Curiosity-driven Exploration by Self-supervised Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive Learning from Policy-Dependent Human Feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-End Differentiable Adversarial Imitation Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning in POMDPs with Monte Carlo Tree Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DARLA: Improving Zero-Shot Transfer in Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic learning 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning the Structure of Generative Models without Labeled Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Discover Sparse Graphical Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local-to-Global Bayesian Network Structure Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Composing Tree Graphical Models with Persistent Homology Features for Clustering Mixed-Type Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Relaxing Determinism in Arithmetic Circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online learning 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dueling Bandits with Weak Regret",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Context-Dependent Clustering of Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably Optimal Algorithms for Generalized Linear Contextual Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Safety-Aware Algorithms for Adversarial Contextual Bandit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Multiple-Arm Identification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matrix factorization 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nearly Optimal Robust Matrix Completion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provable Alternating Gradient Descent for Non-negative Matrix Factorization with Strong Correlations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "No Spurious Local Minima in Nonconvex Low Rank Problems: A Unified Geometric Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coherence Pursuit: Fast, Simple, and Robust Subspace Recovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor Decomposition with Smoothness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning theory 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Globally Optimal Gradient Descent for a ConvNet with Gaussian Inputs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convexified Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Expressive Power of Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Depth-Width Tradeoffs in Approximating Natural Functions With Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semisupervised and curriculum learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Re-revisiting Learning on Hypergraphs: Confidence Interval and Subgradient Method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Paced Co-training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-Supervised Classification Based on Classification from Positive and Unlabeled Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Iterative Machine Teaching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Curriculum Learning for Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 4: learning to learn",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning to Learn without Gradient Descent by Gradient Descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learned Optimizers that Scale and Generalize",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Gradient Descent: Better Generalization and Longer Horizons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Algorithms for Active Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Recurrent neural networks 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Attentive Recurrent Comparators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "State-Frequency Memory Recurrent Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delta Networks for Optimized Recurrent Network Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recurrent Highway Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Continuous optimization 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Semismooth Newton Method for Fast, Generic Convex Programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate Newton Methods and Their Local Convergence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Adaptive Quasi-Newton Methods for Minimizing Expected Values",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Gauss-Newton Optimisation for Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor Balancing on Statistical Manifold",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement learning 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unifying task specification in reinforcement learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Distributional Perspective on Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchy Through Composition with Multitask LMDPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Laplacian Framework for Option Discovery in Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modular Multitask Reinforcement Learning with Policy Sketches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bayesian Nonparametrics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Infinite Hidden Markov Model With Similarity-Biased Transitions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Batched High-dimensional Bayesian Optimization via Structural Kernel Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Patches to Images: A Nonparametric Generative Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Bayesian Intensity Estimation for the Permanental Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Birth-Death Process for Feature Allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online learning 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Online Bandit Multiclass Learning with O(sqrt{T}) Regret",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Learning for Accurate Estimation of Linear Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Feature Selection: Computationally Efficient Online Sparse Linear Regression under RIP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emulating the Expert: Inverse Optimization through Online Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variants of RMSProp and Adagrad with Logarithmic Regret Bounds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matrix factorization 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Orthogonalized ALS: A Theoretically Principled Tensor Decomposition Algorithm for Practical Use",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor Decomposition via Simultaneous Power Iteration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Variance Reduction-Based Framework for Nonconvex Low-Rank Matrix Recovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient, Sparsity-Preserving, Online Algorithm for Low-Rank Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithms for $\\ell_p$ Low-Rank Approximation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Active learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Nonmyopic Active Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Union of Subspace Structure to Improve Constrained Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Heteroscedastic Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Learning for Cost-Sensitive Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diameter-Based Active Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transfer and multitask learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asymmetric Tri-training for Unsupervised Domain Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Source-Target Similarity Modelings for Multi-Source Transfer Gaussian Process Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-task Learning with Labeled and Unlabeled Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Risk Bounds for Transferring Representations With and Without Fine-Tuning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 5: Fisher approximations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Relative Fisher Information and Natural Gradient for Learning Large Modular Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Deep Architectures via Generalized Whitened Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continual Learning Through Synaptic Intelligence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Neural Networks for Efficient Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combined Group and Exclusive Sparsity for Deep Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Recurrent neural networks 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Orthogonal Parametrisation of Recurrent Neural Networks Using Householder Reflections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On orthogonality and learning recurrent networks with long term dependencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tunable Efficient Unitary Neural Networks (EUNN) and their application to RNNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Statistical Recurrent Unit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Input Switched Affine Networks: An RNN Architecture Designed for Interpretability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Continuous optimization 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lazifying Conditional Gradient Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conditional Accelerated Lazy Stochastic Gradient Descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SARAH: A Novel Method for Machine Learning Problems Using Stochastic Recursive Gradient",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate Steepest Coordinate Descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StingyCD: Safely Avoiding Wasteful Updates in Coordinate Descent",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement learning 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data-Efficient Policy Evaluation Through Behavior Policy Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Variance Reduction Methods for Policy Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal and Adaptive Off-policy Evaluation in Contextual Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consistent On-Line Off-Policy Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contextual Decision Processes with low Bellman rank are PAC-Learnable",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic inference 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exact MAP Inference by Avoiding Fractional Vertices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exact Inference for Integer Latent-Variable Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Viterbi is Hard: Better Runtimes Imply Faster Clique Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variational Inference for Sparse and Undirected Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor Belief Propagation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks and relational learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Leveraging Node Attributes for Incomplete Relational Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian inference on random simple graphs with power law degree distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analogical Inference for Multi-relational Embeddings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Generative Models for Relational Data with Side Information",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Spectral methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "How Close Are the Eigenvectors of the Sample and Actual Covariance Matrices?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster Principal Component Regression and Stable Matrix Chebyshev Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spectral Learning from a Single Trajectory under Finite-State Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Capacity Releasing Diffusion for Speed and Locality.",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Doubly Accelerated Methods for Faster CCA and Generalized Eigendecomposition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning theory 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sketched Ridge Regression: Optimization Perspective, Statistical Perspective, and Model Averaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating the unseen from multiple populations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meritocratic Fairness for Cross-Population Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural networks and rational functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Clustering 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed and Provably Good Seedings for k-Means in Constant Rounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consistent k-Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards K-means-friendly Spaces: Simultaneous Deep Learning and Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hyperplane Clustering Via Dual Principal Component Pursuit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multilevel Clustering via Wasserstein Means",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Input Convex Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OptNet: Differentiable Optimization as a Layer in Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parseval Networks: Improving Robustness to Adversarial Examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regularising Non-linear Models Using Feature Side-information",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Recurrent neural networks 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online and Linear-Time Attention by Enforcing Monotonic Alignments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequence Tutor: Conservative fine-tuning of sequence generation models with KL-control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Voice: Real-time Neural Text-to-Speech",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepBach: a Steerable Model for Bach Chorales Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Audio Synthesis of Musical Notes with WaveNet Autoencoders",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Continuous optimization 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stochastic modified equations and adaptive stochastic gradient algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dissipativity Theory for Nesterov's Accelerated Method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Analytical Formula of Population Gradient for two-layered ReLU network and its Applications in Convergence and Critical Point Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Forward and Reverse Gradient-Based Hyperparameter Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Sampling Probabilities for Non-Smooth Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ensemble methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Simple Multi-Class Boosting Framework with Theoretical Guarantees and Empirical Proficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gradient Boosted Decision Trees for High Dimensional Sparse Output",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Globally Induced Forest: A Prepruning Compression Scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Forest-type Regression with General Losses and Robust Forest",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Confident Multiple Choice Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic inference 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Faster Greedy MAP Inference for Determinantal Point Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zonotope hit-and-run for efficient sampling from projection DPPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Divergence Bound for Hybrids of MCMC and Variational Inference and an Application to Langevin Dynamics and SGVI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Sampling Problem for Kernel Quadrature",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring Sample Quality with Kernels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ranking and preferences",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ChoiceRank: Identifying Preferences from Node Traffic in Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Inference for Incomplete Ranking Data: The Case of Rank-Dependent Coarsening",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Just Sort It! A Simple and Effective Approach to Active Preference Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximum Selection and Ranking under Noisy Comparisons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Learning for Top-$K$ Rank Aggregation from Noisy Comparisons",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sparsity 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Iteration Complexity of Support Recovery via Hard Thresholding Pursuit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dual Iterative Hard Thresholding: From Non-convex Sparse Minimization to Non-smooth Concave Maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On The Projection Operator to A Three-view Cardinality Constrained Set",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse + Group-Sparse Dirty Models: Statistical Guarantees without Unreasonable Conditions and a Case for Non-Convexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compressed Sensing using Generative Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning theory 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Uniform Deviation Bounds for k-Means Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uniform Convergence Rates for Kernel Density Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Density Level Set Estimation on Manifolds with DBSCAN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithmic Stability and Hypothesis Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consistency Analysis for Binary Classification Revisited",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Clustering 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Co-clustering through Optimal Transport",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple Clustering Views from Multiple Uncertain Experts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering by Sum of Norms: Stochastic Incremental Algorithm, Convergence and Cluster Recovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering High Dimensional Dynamic Data Streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 7: analysis",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Closer Look at Memorization in Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cognitive Psychology for Deep Neural Networks: A Shape Bias Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visualizing and Understanding Multilayer Perceptron Models: A Case Study in Speech Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Axiomatic Attribution for Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Calibration of Modern Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Recurrent neural networks 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning to Generate Long-term Future via Hierarchical Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequence to Better Sequence: Continuous Revision of Combinatorial Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor-Train Recurrent Neural Networks for Video Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequence Modeling via Segmentations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latent LSTM Allocation: Joint clustering and non-linear dynamic modeling of sequence data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Continuous optimization 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sub-sampled Cubic Regularization for Non-convex Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natasha: Faster Non-Convex Stochastic Optimization Via Strongly Non-Convex Parameter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "“Convex Until Proven Guilty”: Dimension-Free Acceleration of Gradient Descent on Non-Convex Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convergence Analysis of Proximal Gradient with Momentum for Nonconvex Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to Escape Saddle Points Efficiently",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Game theory and multiagents",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Regret Minimization in Behaviorally-Constrained Zero-Sum Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reduced Space and Faster Convergence in Imperfect-Information Games via Pruning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strongly-Typed Agents are Guaranteed to Interact Safely",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coordinated Multi-Agent Imitation Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Decentralized Multi-task Multi-Agent Reinforcement Learning under Partial Observability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic inference 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Variational Boosting: Iteratively Refining Posterior Approximations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lost Relatives of the Gumbel Trick",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Aggregate Ordinal Labels by Maximizing Separating Width",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uncorrelation and Evenness: a New Diversity-Promoting Regularizer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Latent Space Models with Angular Constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ML and programming",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning to Align the Source Code to the Compiled Object Code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RobustFill: Neural Program Learning under Noisy I/O",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programming with a Differentiable Forth Interpreter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentiable Programs with Neural Libraries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Developing Bug-Free Machine Learning Systems With Formal Mathematics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sparsity 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling Up Sparse Support Vector Machines by Simultaneous Feature and Sample Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Distributed Learning with Sparsity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Innovation Pursuit: A New Approach to the Subspace Clustering Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Selective Inference for Sparse High-Order Interaction Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dictionary Learning Based on Sparse Distribution Tomography",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Infomation theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Mean Estimation with Limited Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonparanormal Information Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Maximum Likelihood Approach for Estimating Symmetric Properties of Discrete Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gradient Coding: Avoiding Stragglers in Distributed Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Discrete Representations via Information Maximizing Self-Augmented Training",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Metric learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast k-Nearest Neighbour Search via Prioritized DCI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Spectral Clustering Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Dimensionality Reduction and Metric Learning: A Geometric Take",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ProtoNN: Compressed and Accurate kNN for Resource-scarce Devices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 8: hardware",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Device Placement Optimization with Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Tensor Convolution on Multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MEC: Memory-efficient Convolution for Deep Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Filters: Compact Feature Map for Portable Deep Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient softmax approximation for GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Word Embeddings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gram-CTC: Automatic Unit Selection and Target Decomposition for Sequence Labelling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coupling Distributed and Symbolic Execution for Natural Language Queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image-to-Markup Generation with Coarse-to-Fine Attention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multichannel End-to-end Speech Recognition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asynchronous Stochastic Gradient Descent with Delay Compensation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Consensus ADMM for Distributed Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Algorithms for Smooth and Strongly Convex Distributed Optimization in Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Projection-free Distributed Online Learning in Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Continuous control",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Stochastic Policy Gradients in Continuous Control with Deep Reinforcement Learning using the Beta Distribution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Model-Based and Model-Free Updates for Trajectory-Centric Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prediction under Uncertainty in Sparse Spectrum Gaussian Processes with Applications to Filtering and Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Stable Stochastic Nonlinear Dynamical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local Bayesian Optimization of Motor Skills",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Monte Carlo methods 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fractional Langevin Monte Carlo: Exploring Levy Driven Stochastic Differential Equations for MCMC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Bouncy Particle Sampler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Canopy --- Fast Sampling with Cover Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simulated Annealing Based Inexact Oracle for Wasserstein Loss Minimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Gibbs Sampler Scan Quality with DoGS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bayesian Optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Preferential Bayesian Optmization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Max-value Entropy Search for Efficient Bayesian Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Optimization with Tree-structured Dependencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-fidelity Bayesian Optimisation with Continuous Approximations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel and Distributed Thompson Sampling for Large-scale Accelerated Exploration of Chemical Space",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High dimensional estimation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Being Robust (in High Dimensions) Can Be Practical",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multilabel Classification with Group Testing and Codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Dimensional Structured Quantile Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-dimensional Non-Gaussian Single Index Models via Thresholded Score Function Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Structured Estimation with Single-Index Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Privacy and security 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Differentially Private Ordinary Least Squares",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Priv’IT: Private and Sample Efficient Identity Testing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentially Private Submodular Maximization: Data Summarization in Disguise",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentially Private Learning of Undirected Graphical Models Using Collective Graphical Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing Trust Leaks for Robust Sybil Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Healthcare",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "When can Multi-Site Datasets be Pooled for Regression? Hypothesis Tests, $\\ell_2$-consistency and Neuroscience Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning from Clinical Judgments: Semi-Markov-Modulated Marked Hawkes Processes for Risk Prognosis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Detect Sepsis with a Multitask Gaussian Process RNN Classifier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "iSurvive: An Interpretable, Event-time Prediction Model for mHealth",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Sleep Stages from Radio Signals: A Conditional Adversarial Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning 9: probabilistic",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dropout Inference in Bayesian Neural Networks with Alpha-divergences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiplicative Normalizing Flows for Variational Bayesian Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variational Dropout Sparsifies Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unimodal Probability Distributions for Deep Ordinal Classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Latent Intention Dialogue Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discovering Discrete Latent Topics with Neural Variational Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Controlled Generation of Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Continuous Semantic Representations of Symbolic Expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adversarial Feature Matching for Text Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Combinatorial optimization 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust Guarantees of Stochastic Greedy Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Guarantees for Greedy Maximization of Non-submodular Functions with Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Submodular Maximization: A Non-Uniform Partitioning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic Submodular Maximization in Sub-Linear Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Approximation Guarantees for Greedy Low Rank Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep reinforcement learning 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Count-Based Exploration with Neural Density Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Shot Task Generalization with Multi-Task Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stabilising Experience Replay for Deep Multi-Agent Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Predictron: End-To-End Learning and Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Averaged-DQN: Variance Reduction and Stabilization for Deep Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Monte Carlo methods 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Magnetic Hamiltonian Monte Carlo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic Path Hamiltonian Monte Carlo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Gradient Monomial Gamma Sampler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Gradient MCMC Methods for Hidden Markov Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Latent Dirichlet Allocation with Topic-Layer-Adaptive Stochastic Gradient Riemannian MCMC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Causal Inference 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Uncertainty Assessment and False Discovery Rate Control in High-Dimensional Granger Causal Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uncovering Causality from Multivariate Hawkes Integrated Cumulants",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cost-Optimal Learning of Causal Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identification and Model Testing in Linear Structural Equation Models using Auxiliary Variables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating individual treatment effect: generalization bounds and algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Robust Estimation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward Efficient and Accurate Covariance Matrix Estimation on Compressed Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Gaussian Graphical Model Estimation with Arbitrary Corruption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algebraic Variety Models for High-Rank Matrix Completion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Dimensional Variance-Reduced Stochastic Gradient Expectation-Maximization Algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Privacy and security 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Price of Differential Privacy For Online Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pain-Free Random Differential Privacy with Sensitivity Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentially Private Clustering in High-Dimensional Euclidean Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentially Private Chi-squared Test by Unit Circle Mechanism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collect at Once, Use Effectively: Making Non-interactive Locally Private Learning Possible",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Time series",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bidirectional learning for time-series models with hidden units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Hawkes Processes from Short Doubly-Censored Event Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coherent probabilistic forecasts for hierarchical time series",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Soft-DTW: a Differentiable Loss Function for Time-Series",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variational Policy for Guiding Point Processes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dance Dance Convolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "World of Bits: An Open-Domain Platform for Web-Based Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Adaptive Image Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Message Passing for Quantum Chemistry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Eulerian Fluid Simulation With Convolutional Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Language Modeling with Gated Convolutional Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convolutional Sequence to Sequence Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Variational Autoencoders for Text Modeling using Dilated Convolutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Grammar Variational Autoencoder",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Combinatorial optimization 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deletion-Robust Submodular Maximization: Data Summarization with \"the Right to be Forgotten\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis and Optimization of Graph Decompositions by Lifted Multicuts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Design of Experiments via Regret Minimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Budget Allocation via Continuous Submodular Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rule-Enhanced Penalized Regression by Column Generation using Rectangular Maximum Agreement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep reinforcement learning 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FeUdal Networks for Hierarchical Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deciding How to Decide: Dynamic Routing in Artificial Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Episodic Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Optimizer Search using Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Gaussian processes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Batch Gaussian Process Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Multi-Class Gaussian Process Classification using Expectation Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Feature Expansions for Deep Gaussian Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous Distributed Variational Gaussian Processes for Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Dimensional Bayesian Optimization with Elastic Gaussian Process",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Causal Inference 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Recursive Partitioning for Personalization using Observational Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying Best Interventions through Online Importance Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep IV: A Flexible Approach for Counterfactual Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Counterfactual Data-Fusion for Online Reinforcement Learners",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Large scale learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal Densification for Fast and Accurate Minwise Hashing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Generative Hashing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ZipML: Training Linear Models with End-to-End Low Precision, and a Little Bit of Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large-Scale Evolution of Image Classifiers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Kernel methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Adaptive Test of Independence with Analytic Kernel Embeddings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sliced Wasserstein Kernel for Persistence Diagrams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adapting Kernel Representations Online Using Submodular Maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spherical Structured Feature Maps for Kernel Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nyström Method with Kernel K-means++ Samples as Landmarks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Structured prediction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Value Networks Learn to Evaluate and Iteratively Refine Structured Outputs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deeply AggreVaTeD: Differentiable Imitation Learning for Sequential Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-End Learning for Structured Prediction Energy Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified View of Multi-Label Performance Measures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Generative Models for Multi-label Learning with Missing Labels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Distributed Deep Learning with MxNet Gluon",
+     "authors": [
+      "Alex Smola {Alexander J. Smola Dblpsxalexanderjsmola}",
+      "Aran Khanna {Aran Khanna Dblpcacxcbbi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Interpretable Machine Learning",
+     "authors": [
+      "Been Kim {Been Kim Dblphhxidgf}",
+      "Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Learning for Autonomous Vehicles",
+     "authors": [
+      "Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}",
+      "Andrew Gray {Andrew Gray Dblpcaxeajj}",
+      "Carl Wellington {Carl Wellington Dblpccxdif}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Advances in Stochastic Convex and Non-Convex Optimization",
+     "authors": [
+      "Zeyuan Allen-Zhu {Zeyuan Allen-Zhu Dblpbaxhfdg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Deep Reinforcement Learning, Decision Making, and Control",
+     "authors": [
+      "Sergey Levine {Sergey Levine Dblpiaxhfje}",
+      "Chelsea Finn {Chelsea Finn Dblpbdbxbhid}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Deep Learning for Health Care Applications: Challenges and Solutions",
+     "authors": [
+      "Yan Liu {Yan Liu Dblplxyanliuc}",
+      "Jimeng Sun {Jimeng Sun Dblpfexejei}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Real World Interactive Learning",
+     "authors": [
+      "Alekh Agarwal {Alekh Agarwal Dblpcexedid}",
+      "John Langford {John Langford Dblphhxeeii}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Sequence-To-Sequence Modeling with Neural Networks",
+     "authors": [
+      "Oriol Vinyals {Oriol Vinyals Dblpafxhcg}",
+      "Navdeep Jaitly {Navdeep Jaitly Dblpaexgbdh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Robustness Meets Algorithms (and Vice-Versa)",
+     "authors": [
+      "Ankur Moitra {Ankur Moitra Dblpaexjfc}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxcghb": "02/2671",
+  "Dblpaexgbdh": "04/6137",
+  "Dblpaexjfc": "04/952",
+  "Dblpafxhcg": "05/726",
+  "Dblpbaxhfdg": "10/7536",
+  "Dblpbdbxbhid": "131/1783",
+  "Dblpcacxcbbi": "202/2118",
+  "Dblpcaxeajj": "20/4099",
+  "Dblpccxdif": "22/385",
+  "Dblpcexedid": "24/4383",
+  "Dblpfexejei": "54/4948",
+  "Dblpgexhafg": "64/7056",
+  "Dblphhxeeii": "77/4488",
+  "Dblphhxidgf": "77/8365",
+  "Dblpiaxhfje": "80/7594",
+  "Dblpjhxbbj": "97/119",
+  "Dblpjixfbdg": "98/5136",
+  "Dblplxyanliuc": "l/YanLiu2",
+  "Dblpsxalexanderjsmola": "s/AlexanderJSmola",
+  "Dblpsxlatanyasweeney": "s/LatanyaSweeney",
+  "Dblpuxraquelurtasun": "u/RaquelUrtasun"
+ }
+}

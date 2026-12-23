@@ -1,0 +1,53 @@
+# Machine Learning Workshop 1990 (the later ICML)
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Knowledge Acquisition from Examples using Maximal Representation Learning | S. Arunkumar {S. Arunkumar Dblpdhxfdbyb}; S. Yegneshwar {S. Yegneshwar Dblpchxggfe}
+KBG : A Knowledge Based Generalizer | Gilles Bisson {Gilles Bisson Dblpggxbdfi}
+Performance Analysis of a Probabilistic Inductive Learning System | Keith C. C. Chan {Keith C. C. Chan Dblphbxgfbd}; Andrew K. C. Wong {Andrew K. C. Wong Dblpccxccec}
+A Comparative Study of ID3 and Backpropagation for English Text-to-Speech Mapping | Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}; Hermann Hild {Hermann Hild Dblpcexfjjf}; Ghulum Bakiri {Ghulum Bakiri Dblpiexchhf}
+Learning from Data with Bounded Inconsistency | Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}
+Conceptual Set Covering: Improving Fit-And-Split Algorithms | Carl Myers Kadie {Carl Myers Kadie Dblpeexchaf}
+Incremental Learning of Rules and Meta-rules | Marc Schoenauer {Marc Schoenauer Dblpghxfcdf}; Michèle Sebag {Michèle Sebag Dblpsxmichelesebag}
+An Incremental Method for Finding Multivariate Splits for Decision Trees | Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}; Carla E. Brodley {Carla E. Brodley Dblpcexbjeb}
+Incremental Induction of Topologically Minimal Trees | Walter Van de Velde {Walter Van de Velde Dblpcfxccba}
+A Rational Analysis of Categorization | John R. Anderson {John R. Anderson Dblpgjxceah}; Michael Matessa {Michael Matessa Dblpejxihd}
+Search Control, Utility, and Concept Induction | Brian M. Carlson {Brian M. Carlson Dblpfixgchg}; Jerry B. Weinberg {Jerry B. Weinberg Dblpecxffbh}; Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}
+Graph Clustering and Model Learning by Data Compression | Jakub Segen {Jakub Segen Dblpjixeiec}
+An Analysis of Representation Shift in Concept Learning | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Learning Procedures by Environment-Driven Constructive Induction | David V. Hume {David Hume Dblpjcxbcf}
+Beyond Inversion of Resolution | Céline Rouveirol {Céline Rouveirol Dblprxcelinerouveirol}; Jean-Francois Puget {Jean-Francois Puget Dblppxjfpuget}
+Genetic Programming | Hugo de Garis {Hugo de Garis Dblpeixfbeg}
+Improving the Performance of Genetic Algorithms in Automated Discovery of Parameters | Nagesh Kadaba {Nagesh Kadaba Dblphdxcbeh}; Kendall E. Nygard {Kendall E. Nygard Dblpcaxeh}
+Using Genetic Algorithms to Learn Disjunctive Rules from Examples | R. Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}; Kent A. Spackman {Kent A. Spackman Dblpabxeeeh}
+Newboole: A Fast GBML System | Pierre Bonelli {Pierre Bonelli Dblpaexbjfc}; Alexandre Parodi {Alexandre Parodi Dblphhxfjhb}; Sandip Sen {Sandip Sen Dblpbjxbaae}; Stewart W. Wilson {Stewart W. Wilson Dblpaixdgid}
+Learning Functions in k-DNF from Reinforcement | Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}
+Is Learning Rate a Good Performance Criterion for Learning? | Claude Sammut {Claude Sammut Dblpsxclaudesammut}; James Cribb {James Cribb Dblphdxgfi}
+Active Perception and Reinforcement Learning | Steven D. Whitehead {Steven D. Whitehead Dblpiixfdhf}; Dana H. Ballard {Dana H. Ballard Dblpgixgecj}
+Learning Plans for Competitive Domains | Susan L. Epstein {Susan L. Epstein Dblphjxedfd}
+Explanations of Empirically Derived Reactive Plans | Diana F. Gordon {Diana F. Gordon Dblpsxdianafspears}; John J. Grefenstette {John J. Grefenstette Dblphbxfaig}
+Learning and Enforcement: Stabilizing Environments to Facilitate Activity | Kristian J. Hammond {Kristian J. Hammond Dblpdaxbgec}
+Simulation-Assisted Learning by Competition: Effects of Noise Differences Between Training Model and Target Environment | Connie Loggia Ramsey {Connie Loggia Ramsey Dblpbfxebch}; John J. Grefenstette {John J. Grefenstette Dblphbxfaig}; Alan C. Schultz {Alan C. Schultz Dblphixcda}
+Integrated Architectures for Learning, Planning, and Reacting Based on Approximating Dynamic Programming | Richard S. Sutton {Richard S. Sutton Dblpeixgaha}
+Reducing Real-world Failures of Approximate Explanation-based Rules | Scott W. Bennett {Scott W. Bennett Dblphexbieh}
+Correcting and Extending Domain Knowledge using Outside Guidance | John E. Laird {John E. Laird Dblplxjohnelaird}; Michael Hucka {Michael Hucka Dblpbgxfei}; Eric S. Yager {Eric S. Yager Dblpajxeiif}; Christopher M. Tuck {Christopher M. Tuck Dblpagxgfbf}
+Acquisition of Dynamic Control Knowledge for a Robotic Manipulator | Andrew W. Moore {Andrew W. Moore Dblpjfxcchj}
+Feature Extraction and Clustering of Tactile Impressions with Connectionist Models | Marcus Thint {Marcus Thint Dblpahxcicb}; Paul P. Wang {Paul P. Wang Dblpfgxgigb}
+Generalizing the Order of Goals as an Approach to Generalizing Number | Henrik Boström {Henrik Boström Dblpdjxgghe}
+Learning Approximate Control Rules of High Utility | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Applying Abstraction and Simplification to Learn in Intractable Domains | Nicholas S. Flann {Nicholas S. Flann Dblpfxnicholassflann}
+Explanation-Based Learning with Incomplete Theories: A Three-step Approach | Jean Genest {Jean Genest Dblpjcxdfjg}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}; Boris Plante {Boris Plante Dblpehxcec}
+Using Abductive Recovery of Failed Proofs for Problem Solving by Analogy | Yves Kodratoff {Yves Kodratoff Dblpkxykodratoff}
+Issues in the Design of Operator Composition Systems | Steven Minton {Steven Minton Dblpmxsminton}
+Incremental Learning of Explanation Patterns and Their Indices | Ashwin Ram {Ashwin Ram Dblprxashwinram}
+Integrated Learning in a real Domain | Francesco Bergadano {Francesco Bergadano Dblpdhxbiaa}; Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}; Davide De Marchi {Davide De Marchi Dblpagxcjec}; Filippo Brancadori {Filippo Brancadori Dblpegxdjch}
+Incremental Version-Space Merging | Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}
+Average Case Analysis of Conjunctive Learning Algorithms | Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}; Wendy Sarrett {Wendy Sarrett Dblpgcxcbce}
+A Framework for Multi-Paradigmatic Learning | Bernard Silver {Bernard Silver Dblpaexdbag}; William J. Frawley {William J. Frawley Dblpeaxgefi}; Glenn A. Iba {Glenn A. Iba Dblpidxecf}; John Vittal {John Vittal Dblpjdxchej}; Kelly Bradford {Kelly Bradford Dblpjcxgidb}
+An Integrated Framework of Inducing Rules from Examples | Yihua Wu {Yihua Wu Dblpgixfaaa}; Shulin Wang {Shulin Wang Dblpcexdjg}; Qing Zhou {Qing Zhou Dblphbxgjhh}
+A General Method for Learning Idiosyncratic Grammars | Jill Fain Lehman {Jill Fain Lehman Dblpadxcdib}
+A Comparison of Learning Techniques in Second Language Learning | Steven L. Lytinen {Steven L. Lytinen Dblpdhxdfjj}; Carol E. Moon {Carol E. Moon Dblphgxfded}
+Learning String Patterns and Tree Patterns from Examples | Ker-I Ko {Ker-I Ko Dblpefxchah}; Assaf Marron {Assaf Marron Dblpjixfbcb}; Wen-Guey Tzeng {Wen-Guey Tzeng Dblphdxfifd}
+Learning with Discrete Multi-Valued Neurons | Zoran Obradovic {Zoran Obradovic Dblpjcxbjee}; Ian Parberry {Ian Parberry Dblppxianparberry}
+The General Utility Problem in Machine Learning | Lawrence B. Holder {Lawrence B. Holder Dblphxlawrencebholder}
+A Robust Approach to Numeric Discovery | Bernd Nordhausen {Bernd Nordhausen Dblpehxfgaj}; Pat Langley {Pat Langley Dblplxpatlangley}
+More Results on the Complexity of Knowledge Base Refinement: Belief Networks | Marco Valtorta {Marco Valtorta Dblpffxbggf}

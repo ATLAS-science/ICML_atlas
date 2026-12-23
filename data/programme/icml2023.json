@@ -1,0 +1,1141 @@
+{
+ "year": 2023,
+ "source": "https://icml.cc/virtual/2023/calendar",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Taking the Pulse Of Ethical ML in Health",
+     "authors": [
+      "Marzyeh Ghassemi {Marzyeh Ghassemi Dblpbefxgfgd}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Machine Learning with Social Purpose",
+     "authors": [
+      "Shakir Mohamed {Shakir Mohamed Dblpadxgagd}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Future of ML in Biology: CRISPR for Health and Climate",
+     "authors": [
+      "Jennifer Doudna {Jennifer A. Doudna Dblpbjgxeaba}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Test of Time Award: Learning Fair Representations",
+     "authors": [
+      "Richard Zemel {Richard S. Zemel Dblpbgxgdgg}",
+      "Yu Wu {Yu Wu Dblpccxa}",
+      "Kevin Swersky {Kevin Swersky Dblpdfxjdib}",
+      "Toniann Pitassi {Toniann Pitassi Dblppxtpitassi}",
+      "Cynthia Dwork {Cynthia Dwork Dblpidxggbg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Proxy objectives in reinforcement learning from human feedback",
+     "authors": [
+      "John Schulman {John Schulman Dblpbdfxiehc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "ICML Education Outreach Panel",
+     "authors": [
+      "Andreas Krause {Andreas Krause Dblpihxbidbyb}",
+      "Barbara Engelhardt {Barbara E. Engelhardt Dblpfdxdci}",
+      "Emma Brunskill {Emma Brunskill Dblpchxbchh}",
+      "Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "AI and Marginalized Languages",
+     "authors": [
+      "Shruti Rijhwani {Shruti Rijhwani Dblpbiixjaia}",
+      "Keoni Kealoha Mahelona {Keoni Mahelona Dblpdcexddhh}",
+      "Hady Elsahar {Hady Elsahar Dblpbeexghdj}",
+      "Jihyung Moon {Jihyung Moon Dblpcbdxhjdj}",
+      "Steven Bird {Steven Bird Dblpaixddba}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "The Societal Impacts of AI",
+     "authors": [
+      "Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}",
+      "Samy Bengio {Samy Bengio Dblpbxsamybengio}",
+      "Ashia Wilson {Ashia C. Wilson Dblpcfaxjbfd}",
+      "Kirikowhai Mikaere",
+      "Joelle Pineau {Joelle Pineau Dblppxjoellepineau}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral A1 Causal Learning, RL, Personalization",
+   "chairs": [
+    "Yuxin Chen"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bayesian Design Principles for Frequentist Sequential Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Theoretical Understanding of Inverse Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Power of Pre-training for Generalization in RL: Provable Benefits and Hardness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delayed Feedback in Kernel Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably Learning Object-Centric Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Task-specific experimental design for treatment effect estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Are labels informative in semi-supervised learning? Estimating and leveraging the missing-data mechanism.",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interventional Causal Representation Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Returning The Favour: When Regression Benefits From Probabilistic Causal Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Underspecified Instrument Selection for Cause-Effect Estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral A2 Computer Vision and Efficient ML",
+   "chairs": [
+    "Jonathon Shlens {Jonathon Shlens Dblpdhxejef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Raising the Cost of Malicious AI-Powered Image Editing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamics-inspired Neuromorphic Visual Representation Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling Vision Transformers to 22 Billion Parameters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Facial Expression Recognition with Adaptive Frame Rate based on Multiple Testing Correction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fourmer: An Efficient Global Modeling Paradigm for Image Restoration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Signed Distance Functions from Noisy 3D Point Clouds via Noise to Noise Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hiera: A Hierarchical Vision Transformer without the Bells-and-Whistles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rockmate: an Efficient, Fast, Automatic and Generic Tool for Re-materialization in PyTorch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SparseProp: Efficient Sparse Backpropagation for Faster Training of Neural Networks at the Edge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Inference from Transformers via Speculative Decoding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral A3 ML Theory",
+   "chairs": [
+    "Audrey Durand {Audrey Durand Dblphaxjiae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Repellent Random Walks on General Graphs - Achieving Minimal Sampling Variance via Nonlinear Markov Chains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tighter Lower Bounds for Shuffling SGD: Random Permutations and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Which Features are Learnt by Contrastive Learning? On the Role of Simplicity Bias in Class Collapse and Feature Suppression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tighter Information-Theoretic Generalization Bounds from Supersamples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond the Universal Law of Robustness: Sharper Laws for Random Features and Neural Tangent Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayes-optimal Learning of Deep Random Networks of Extensive-width",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Why does Throwing Away Data Improve Worst-Group Error?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Marginalization is not Marginal: No Bad VAE Local Minima when Learning Optimal Sparse Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sharper Bounds for $\\ell_p$ Sensitivity Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AdaBoost is not an Optimal Weak to Strong Learner",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalization on the Unseen, Logic Reasoning and Degree Curriculum",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral A4 Diffusion",
+   "chairs": [
+    "Fei Sha {Fei Sha Dblpbdxdgab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AdaptDiffuser: Diffusion Models as Adaptive Self-evolving Planners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adversarial Example Does Good: Preventing Painting Imitation from Diffusion Models via Adversarial Examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graphically Structured Diffusion Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diffusion Models as Artists: Are we Closing the Gap between Humans and Machines?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Refining Generative Process with Discriminator Guidance in Score-based Diffusion Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diffusion Models are Minimax Optimal Distribution Estimators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GibbsDDRM: A Partially Collapsed Gibbs Sampler for Solving Blind Inverse Problems with Denoising Diffusion Restoration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OCD: Learning to Overfit with Conditional Diffusion Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Denoising MCMC for Accelerating Diffusion-Based Generative Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cones: Concept Neurons in Diffusion Models for Customized Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral A5 Reinforcement Learning 1",
+   "chairs": [
+    "Amy Zhang {Amy Zhang Dblpedxchfeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Do the Rewards Justify the Means? Measuring Trade-Offs Between Rewards and Ethical Behavior in the Machiavelli Benchmark",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information-Theoretic State Space Model for Multi-View Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reparameterized Policy Learning for Multimodal Trajectory Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Representation Learning with Multi-Step Inverse Kinematics: An Efficient and Optimal Approach to Rich-Observation RL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Subequivariant Graph Reinforcement Learning in 3D Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Study of Global and Episodic Bonuses for Exploration in Contextual MDPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Warm-Start Actor-Critic: From Approximation Error to Sub-optimality Gap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient RL via Disentangled Environment and Agent Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flipping Coins to Estimate Pseudocounts for Exploration in Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Statistical Benefits of Temporal Difference Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral A6 Reinforcement Learning 2",
+   "chairs": [
+    "Sharan Vaswani {Sharan Vaswani Dblpbdgxfjbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning GFlowNets From Partial Episodes For Improved Convergence And Stability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Dormant Neuron Phenomenon in Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning from Passive Data via Latent Intentions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Best of Both Worlds Policy Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exponential Smoothing for Off-Policy Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantile Credit Assignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mastering the Unsupervised Reinforcement Learning Benchmark from Pixels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchies of Reward Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Human-Timescale Adaptation in an Open-Ended Task Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Settling the Reward Hypothesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral B1 Language Models: Human Impact",
+   "chairs": [
+    "Yutian Chen {Yutian Chen Dblpjfxheebyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "When Personalization Harms Performance: Reconsidering the Use of Group Attributes in Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Whose Opinions Do Language Models Reflect?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Watermark for Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inflow, Outflow, and Reciprocity in Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structure-informed Language Models Are Protein Designers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transformers Learn In-Context by Gradient Descent",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral B2 Language Models: Algorithms and Architecture",
+   "chairs": [
+    "Yuandong Tian {Yuandong Tian Dblptxyuandongtian}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pretraining Language Models with Human Preferences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instant Soup: Cheap Pruning Ensembles in A Single Pass Can Draw Lottery Tickets from Large Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Specializing Smaller Language Models towards Multi-Step Reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SparseGPT: Massive Language Models Can be Accurately Pruned in One-Shot",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Arithmetic Sampling: Parallel Diverse Decoding for Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BPipe: Memory-Balanced Pipeline Parallelism for Training Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tractable Control for Autoregressive Language Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Equivariant Architectures for Learning in Deep Weight Spaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral B3 Privacy",
+   "chairs": [
+    "Gautam Kamath {Gautam Kamath Dblphdxbbbea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nonparametric Extensions of Randomized Response for Private Confidence Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentially Private Hierarchical Clustering with Provable Approximation Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight Data Access Bounds for Private Top-$k$ Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JAWS-X: Addressing Efficiency Bottlenecks of Conformal Prediction Under Standard and Feedback Covariate Shift",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Ranking of Experts Based on their Performances in Many Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Price of Differential Privacy under Continual Observation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HETAL: Efficient Privacy-preserving Transfer Learning with Homomorphic Encryption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sketch-Flip-Merge: Mergeable Sketches for Private Distinct Counting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Private Kernel Density Estimation via Locality Sensitive Quantization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Epoch Matrix Factorization Mechanisms for Private Machine Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral B4 Robustness / Adversarial / Rl Bandits",
+   "chairs": [
+    "Jasper Snoek {Jasper Snoek Dblpjfxgajh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adversarial Policies Beat Superhuman Go AIs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adapting to game trees in zero-sum imperfect information games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi Bandit dynamics in Congestion Games: Convergence to Nash Equilibrium and No-Regret Guarantees.",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delving into Noisy Label Detection with Clean Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robustly Learning a Single Neuron via Sharpness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Feedback Loops: Model-driven Amplification of Dataset Biases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Reliable Neural Specifications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Do Perceptually Aligned Gradients Imply Robustness?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ODS: Test-Time Adaptation in the Presence of Open-World Data Shift",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Error Feedback in Federated Non-Convex Optimization with Biased Compression: Fast Convergence and Partial Participation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral B5 Self/Semi-Supervised Learning and Interpretability / Observing Aspects of NN",
+   "chairs": [
+    "Brian Kulis {Brian Kulis Dblpedxdhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RankMe: Assessing the Downstream Performance of Pretrained Self-Supervised Representations by Their Rank",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Self-Supervised Learning via Risk Decomposition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BEATs: Audio Pre-Training with Acoustic Tokenizers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Self-supervised Learning with Contextualized Target Representations for Vision, Speech and Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bidirectional Adaptation for Robust Semi-Supervised Learning with Inconsistent Data Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TRAK: Attributing Model Behavior at Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Plasticity in Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fundamental Limits of Two-layer Autoencoders, and Achieving Them with Gradient Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Classification Noise does not defeat All Convex Potential Boosters Irrespective of Model Choice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brauer's Group Equivariant Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral C1 Supervised Learning",
+   "chairs": [
+    "Pascal Germain {Pascal Germain Dblpdbxgecb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mimetic Initialization of Self-Attention Layers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Difference of submodular minimization via DC programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simplex Random Features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Patch-level Routing in Mixture-of-Experts is Provably Sample-efficient for Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tilted Sparse Additive Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Regularized Sharpness Aware Minimization in Federated Learning: Approaching Global Consistency and Smooth Landscape",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hyena Hierarchy: Towards Larger Convolutional Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct Parameterization of Lipschitz-Bounded Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Subsample Ridge Ensembles: Equivalences and Generalized Cross-Validation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral C2 Time Series / Dynamics / Sequences",
+   "chairs": [
+    "Ramin Hasani {Ramin M. Hasani Dblpbjaxdbgi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neural Continuous-Discrete State Space Models for Irregularly-Sampled Time Series",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Interpretable Time Series Prediction with Counterfactual Explanations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resurrecting Recurrent Neural Networks for Long Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inferring Relational Potentials in Interacting Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory-Based Dual Gaussian Processes for Sequential Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "H-Likelihood Approach to Deep Neural Networks with Temporal-Spatial Random Effects for High-Cardinality Categorical Features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalized Teacher Forcing for Learning Chaotic Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gaussian Process Priors for Systems of Linear Partial Differential Equations with Constant Coefficients",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spherical Fourier Neural Operators: Learning Stable Dynamics on the Sphere",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Control-Oriented Dynamical Structure from Data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral C3 Multimodal and Pretaining",
+   "chairs": [
+    "Baharan Mirzasoleiman {Baharan Mirzasoleiman Dblpfcxbaahf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pix2Struct: Screenshot Parsing as Pretraining for Visual Language Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calibrating Multimodal Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StyleGAN-T: Unlocking the Power of GANs for Fast Large-Scale Text-to-Image Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ProtST: Multi-Modality Learning of Protein Sequences and Biomedical Texts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-Modal Fine-Tuning: Align then Refine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mu$^2$SLAM: Multitask, Multilingual Speech and Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pre-training for Speech Translation: CTC Meets Optimal Transport",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Same Pre-training Loss, Better Downstream: Implicit Bias Matters for Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spherical Inducing Features for Orthogonally-Decoupled Gaussian Processes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral C4 Optimization",
+   "chairs": [
+    "Samuel Vaiter {Samuel Vaiter Dblpfbxbacgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Second-Order Optimization with Lazy Hessians",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unifying Nesterov's Accelerated Gradient Methods for Convex and Strongly Convex Objective Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transformer-based Stagewise Decomposition for Large-Scale Multistage Stochastic Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuation Path Learning for Homotopy Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Over-parametrization via Lifting for Low-rank Matrix Sensing: Conversion of Spurious Solutions to Strict Saddle Points",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Buying Information for Stochastic Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fully First-Order Method for Stochastic Bilevel Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical and Matching Gradient Variance Bounds for Black-Box Variational Bayesian Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning-Rate-Free Learning by D-Adaptation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral C5 Misc",
+   "chairs": [
+    "Kamyar Azizzadenesheli {Kamyar Azizzadenesheli Dblpbhgxffie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Mixtures of Markov Chains and MDPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uncertain Evidence in Probabilistic Models and Stochastic Simulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How Bad is Top-$K$ Recommendation under Competing Content Creators?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weighted Flow Diffusion for Local Graph Clustering with Node Attributes: an Algorithm and Statistical Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Equivariant Polynomials for Graph Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taming graph kernels with random features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Budget Pacing with a Single Sample",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multicalibration as Boosting for Regression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Reinforcement Learning from Human Feedback: A Tutorial *",
+     "authors": [
+      "Dmitry Ustalov {Dmitry Ustalov Dblpbeixefai}",
+      "Nathan Lambert {Nathan Lambert Dblpccixjfie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Multimodal Machine Learning: Principles, Challenges, and Open Questions",
+     "authors": [
+      "Paul Liang {Paul Liang Dblpbgaxfdej}",
+      "LP Morency {Louis-Philippe Morency Dblpdbxhdj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Optimal Transport in Learning, Control, and Dynamical Systems",
+     "authors": [
+      "Charlotte Bunne {Charlotte Bunne Dblpcbhxcdei}",
+      "Marco Cuturi {Marco Cuturi Dblpifxfbac}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Disinformation, Fake News and Computational Propaganda: Challenges and Opportunities for Machine Learning Research",
+     "authors": [
+      "Giovanni Da San Martino {Giovanni Da San Martino Dblpcfxdcdg}",
+      "Preslav Nakov {Preslav Nakov Dblpbjxbjeh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Self-Supervised Learning in Vision: from Research Advances to Best Practices",
+     "authors": [
+      "Xinlei Chen {Xinlei Chen Dblpebxjjcc}",
+      "Ishan Misra {Ishan Misra Dblpbcxbajfe}",
+      "Randall Balestriero {Randall Balestriero Dblpbhfxfdge}",
+      "Mathilde Caron {Mathilde Caron Dblpccdxeaif}",
+      "Christoph Feichtenhofer {Christoph Feichtenhofer Dblpbchxbjdh}",
+      "Mark Ibrahim {Mark Ibrahim Dblpbiaxfgga}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: How to DP-fy ML: A Practical Tutorial to Machine Learning with Differential Privacy",
+     "authors": [
+      "Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife}",
+      "Natalia Ponomareva {Natalia Ponomareva Dblphbxghgiyb}",
+      "Zheng Xu {Zheng Xu Dblpidxcfdfyc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Discovering Agent-Centric Latent States in Theory and in Practice",
+     "authors": [
+      "John Langford {John Langford Dblphhxeeii}",
+      "Alex Lamb {Alex Lamb Dblpbdexdfeg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Responsible AI for Generative AI in Practice: Lessons Learned and Open Challenges",
+     "authors": [
+      "Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}",
+      "Hima Lakkaraju {Himabindu Lakkaraju Dblpgixjdhg}",
+      "Nazneen Rajani {Nazneen Fatema Rajani Dblpbggxbhcj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Advances in the Generalization Theory of Neural Networks *",
+     "authors": [
+      "Tengyu Ma {Tengyu Ma Dblpfexjagb}",
+      "Alex Damian {Alex Damian Dblpcjexiifb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpadxgagd": "03/6063",
+  "Dblpaixddba": "08/3310",
+  "Dblpbchxbjdh": "127/1937",
+  "Dblpbcxbajfe": "12/10954",
+  "Dblpbdexdfeg": "134/3546",
+  "Dblpbdfxiehc": "135/8472",
+  "Dblpbdgxfjbg": "136/5916",
+  "Dblpbdxdgab": "13/3601",
+  "Dblpbeexghdj": "144/6739",
+  "Dblpbefxgfgd": "145/6563",
+  "Dblpbeixefai": "148/4508",
+  "Dblpbexiiif": "14/8885",
+  "Dblpbgaxfdej": "160/5349",
+  "Dblpbggxbhcj": "166/1729",
+  "Dblpbgxgdgg": "16/6366",
+  "Dblpbhfxfdge": "175/5364",
+  "Dblpbhgxffie": "176/5584",
+  "Dblpbiaxfgga": "180/5660",
+  "Dblpbiixjaia": "188/9080",
+  "Dblpbjaxdbgi": "190/3168",
+  "Dblpbjgxeaba": "196/4010",
+  "Dblpbjxbjeh": "19/1947",
+  "Dblpbxsamybengio": "b/SamyBengio",
+  "Dblpcbdxhjdj": "213/7939",
+  "Dblpcbhxcdei": "217/2348",
+  "Dblpccdxeaif": "223/4085",
+  "Dblpccixjfie": "228/9584",
+  "Dblpccxa": "22/0",
+  "Dblpcfaxjbfd": "250/9153",
+  "Dblpcfxdcdg": "25/3236",
+  "Dblpchxbchh": "27/1277",
+  "Dblpcjexiifb": "294/8851",
+  "Dblpcjxehib": "29/4781",
+  "Dblpdbxgecb": "31/6421",
+  "Dblpdbxgife": "31/6854",
+  "Dblpdbxhdj": "31/739",
+  "Dblpdcexddhh": "324/3377",
+  "Dblpdfxjdib": "35/9381",
+  "Dblpdhxejef": "37/4945",
+  "Dblpebxjhdg": "41/9736",
+  "Dblpebxjjcc": "41/9922",
+  "Dblpedxchfeyb": "43/2754-1",
+  "Dblpedxdhdc": "43/3732",
+  "Dblpfbxbacgb": "51/10261",
+  "Dblpfcxbaahf": "52/10075",
+  "Dblpfdxdci": "53/328",
+  "Dblpfexjagb": "54/9061",
+  "Dblpgixjdhg": "68/9376",
+  "Dblphaxjiae": "70/9804",
+  "Dblphbxghgiyb": "71/6768-1",
+  "Dblphdxbbbea": "73/11140",
+  "Dblphhxeeii": "77/4488",
+  "Dblpidxcfdfyc": "83/2535-2",
+  "Dblpidxggbg": "83/6616",
+  "Dblpifxfbac": "85/5102",
+  "Dblpihxbidbyb": "87/1831-1",
+  "Dblpjfxgajh": "95/6097",
+  "Dblpjfxheebyb": "95/7441-1",
+  "Dblppxjoellepineau": "p/JoellePineau",
+  "Dblppxtpitassi": "p/TPitassi",
+  "Dblptxyuandongtian": "t/YuandongTian"
+ }
+}

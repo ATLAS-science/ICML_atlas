@@ -1,0 +1,28 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: icml                       # short id, lower case; ids of papers start with it ("icml2025:004")
+short: ICML (ML Workshop)
+name: International Conference on Machine Learning (ICML; Machine Learning Workshop until 1992)
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/
+intro: >-
+  Every circle is a person who took part in ICML (the International Conference on Machine Learning; it began in 1980 as the
+  Machine Learning Workshop), one of the largest yearly conferences on machine learning: how a computer can learn from
+  examples instead of following rules written by hand. For example, a mail program sees thousands of letters marked
+  "spam" or "not spam" and learns to sort the next letter by itself.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at ICML.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles; the papers dblp does not have yet
+  (1985, 1987 and 2026) come from the publishers of the proceedings.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the papers of the first two meetings (1980 and 1983), which no open catalogue lists one by one; the programmes of
+  1985-1995, 1997, 2001, 2004 and 2006; the sessions of 1999; and the session chairs of 1996, 2000, 2005, 2007, 2010, 2017-2021, 2024
+  and 2026, whom the programmes do not name.
+talks_note: >-
+  Invited talks, tutorials, panels and session chairs are shown with a label and counted apart from the papers; choose what
+  to see in the list “Show”.

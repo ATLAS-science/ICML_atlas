@@ -1,0 +1,1119 @@
+{
+ "year": 2000,
+ "source": "https://icml.cc/Conferences/2000/schedule.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Predictive Learning through Gradient Boosting",
+     "authors": [
+      "Jerome Friedman {Jerome H. Friedman Dblpjcxfdja}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learning From and About Users",
+     "authors": [
+      "Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Feature Construction",
+     "authors": [
+      "Paul Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ensemble Methods (Thursday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bayesian Averaging of Classifiers and the Overfitting Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounds on the Generalization Performance of Kernel Machine Ensembles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Normative Examination of Ensemble Learning Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Anomaly Detection (Thursday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Local Expert Autoassociators for Anomaly Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Reduction Techniques for Instance-Based Learning from Human/Computer Interface Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anomaly Detection over Noisy Data using Learned Probability Distributions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning with Continuous States (Thursday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Practical Reinforcement Learning in Continuous Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Reinforcement Learning with a Local Control Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hidden Strengths and Limitations: An Empirical Investigation of Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Supervised Learning (Thursday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Effect of the Input Density Distribution on Kernel-based Classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classification with Multiple Latent Variable Models using Maximum Entropy Discrimination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Duality and Geometry in SVM Classifiers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Ensemble Learning (Thursday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Selective Voting for Perception-like Online Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Ensemble Learning: An Empirical Study",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Regression Learning (Thursday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning to Predict Performance from Formula Modeling and Training Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partial Linear Trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning with Continuous States (Thursday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rates of Convergence for Variable Resolution Schemes in Optimal Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Resolution Model-Free Reinforcement Learning: Decision Boundary Partitioning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Knowledge Transfer in Learning (Thursday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Empirical Bayes for Learning to Learn",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Disciple-COA: From Agent Programming to Agent Teaching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ensemble Methods (Thursday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Voting Nearest-Neighbor Subclassifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight Rule Induction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MultiStage Cascading of Multiple Classifiers: One Man's Noise is Another Man's Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "\"Boosting'' a Positive-Data-Only Learner",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning from Text (Thursday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximate Dimension Equalization in Vector-based Information Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Error-Correcting Codes for Text Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Support Vector Machine Active Learning with Application sto Text Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Select Text Databases with Neural Nets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning Motor Skills (Thursday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Behavioral Cloning of Student Pilots with Modular Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Fly: An Application of Hierarchical Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-line Learning for Humanoid Robot Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Acquisition of Stand-up Behavior by a Real Robot using Hierarchical Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Unsupervised Learning (Thursday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding Variational Structure in Data by Cross-Entropy Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Approach to Data Reduction and Clustering with Theoretical Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "X-means: Extending K-means with Efficient Estimation of the Number of Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model Selection Criteria for Learning Belief Nets: An Empirical Comparison",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning Structures and Relations (Thursday 4:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Distributed Representations by Mapping Concepts and Relations into a Linear Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classification of Individuals with Complex Structure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data as Ensembles of Records: Representation and Comparison",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Horn Expressions with LogAn-H",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ideal Theory Refinement under Object Identity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning from Text (Thursday 4:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining Multiple Learning Strategies for Effective Cross Validation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting Concept Drift with Support Vector Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Probabilistically Identify Authoritative Documents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Short-Text Classification using Unlabeled Data for Classification Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically Extracting Features for Concept Learning from the Web",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning Motor Skills (Thursday 4:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Integrated Connectionist Approach to Reinforcement Learning for Robotic Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Multiple Models for Reward Maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning in Non-stationary Conditions: A Control Theoretic Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locally Weighted Projection Regression: Incremental Real Time Learning in High Dimensional Space",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Scientific Discovery (Thursday 4:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enhancing the Plausibility of Law Equation Discovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discovering the Structure of Partial Differential Equations from Example Behaviour",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Identification of Mathematical Concepts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Divide and Conquer Approach to Learning from Prior Knowledge",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Active Learning and Experimentation (Friday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Less is More: Active Learning with Support Vector Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Mining from Large Databases by Query Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Query Learning with Large Margin Classifiers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Increasing the Rate of Reinforcement Learning (Friday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Eligibility Traces for Off-Policy Policy Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge Propagation in Model-based Reinforcement Learning Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shaping in Reinforcement Learning by Changing the Physics of the Problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Efficiency Issues in Learning (Friday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Dynamic Adaptation of AD-trees for Efficient Machine Learning on Large Data Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dimension Reduction Techniques for Training Polynomial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complete Cross-Validation for Nearest Neighbor Classifiers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Supervised Learning (Friday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Space of Jumping Emerging Patterns and Its Incremental Maintenance Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct Bayes Point Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FeatureBoost: A Meta-Learning Algorithm that Improves Model Robustness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dealing with Noise (Friday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Priorities From Noisy Examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Nonparametric Approach to Noisy and Costly Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Increasing the Rate of Reinforcement Learning (Friday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Localizing Policy Gradient Estimates to Action Transition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Bayesian Framework for Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Efficiency Issues in Learning (Friday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Estimating the Generalization Performance of an SVM Efficiently",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Greedy Matrix Approximation for Machine Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Supervised Learning (Friday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Column Generation Algorithm For Boosting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear Discriminant Trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Adaptive User Interfaces (Friday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Subjective Functions with Large Margins",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithms for Inverse Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering the Users of Large Web Sites into Communities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Version Space Algebra and its Application to Programming by Demonstration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning in Problem Solving (Friday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Knowledge Representation Issues in Control Knowledge Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Declarative Control Rules for Constraint-BAsed Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine Learning for Subproblem Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Achieving Efficient and Cognitively Plausible Learning in Backgammon",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Empirical Predictions of Learning Behavior (Friday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Quantification of Distance Bias Between Evaluation Metrics In Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analyzing Relational Learning in the Phase Transition Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta-Learning by Landmarking Various Learning Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing Model Erros and Differences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semi-supervised Learning (Friday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discovering Test Set Regularities in Relational Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Adaptive Regularization Criterion for Supervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing Supervised Learning with Unlabeled Data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Adaptive User Interfaces (Friday 4:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Incremental Learning in SwiftFile",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Create Customized Authority Lists",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Challenges of the Email Domain for Text Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "State-based Classification of Finger Gestures from Electromyographic Signals",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning Plans and Programs (Friday 4:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Probabilistic Models for Decision-Theoretic Navigation of Mobile Robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Learning Through Evolution: Neural Programming and Internal Reinforcement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning in POMDP's via Direct Gradient Ascent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithm Selection using Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theoretical Predictions of Learning Behavior (Friday 4:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Unifeid Bias-Variance Decomposition and its Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalized Average-Case Analyses of the Nearest Neighbor Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Why Discretization Works for Naive Bayesian Classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting the Generalization Performance of Cross Validatory Model Selection Criteria",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Unsupervised Learning (Friday 4:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Clustering with Instance-level Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Unsupervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Bayesian Approach to Temporal Data Clustering using Hidden Markov Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mixtures of Factor Analyzers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Feature and Instance Selection in Supervised Learning (Saturday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Selection of Support Vector Kernel Parameters for Improved Generalization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instance Pruning as an Information Preserving Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Correlation-based Feature Selection for Discrete and Numeric Class Machine Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analyses of Reinforcement Learning (Saturday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fixed Points of Approximate Value Iteration and Temporal-Difference Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relative Loss Bounds for Temporal-Difference Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Universal Generalization for Temporal-Difference Learning Using Haar Basis Functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cost-Sensitive Learning (Saturday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Comparative Study of Cost-Sensitive Boosting Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrap Methods for the Cost-Sensitive Evaluation of Classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting the Cost (In)sensitivity of Decision Tree Splitting Criteria",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Natural Language (Saturday 9:00 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discriminative Reranking for Natural Language Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximum Entropy Markov Models for Information Extraction and Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta-Learning for Phonemic Annotation of Corpora",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Feature Selection in Unsupervised Learning (Saturday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Feature Selection and Incremental Learning of Probabilistic Concept Hierarchies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Subset Selection and Order Identification for Unsupervised Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-agent Learning (Saturday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining Multiple Perspectives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-agent Q-learning and Regression Trees for Automated Pricing Decisions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Supervised Learning (Saturday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Solving the Multiple-Instance Problem: A Lazy Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Multiclass to Binary: A Unifying Approach for Margin Classifiers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Natural Language (Saturday 11:45 AM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unpacking Multi-valued Symbolic Features and Classes in Memory-Based Language Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Curved Multinomial Subfamilies for Natural Language Processing and Information Retrieval",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Feature Construction (Saturday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Induction of Concept Hierarchies from Noisy Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mutual Information in Learning Feature Transformations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Knowledge to Speed Learning: A Comparison of Knowledge-based Cascade-correlation and Multi-task Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-Agent Learning in Cooperative Settings (Saturday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-Agent Reinforcement Leraning for Traffic Light Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TPOT-RL Applied to Network Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Algorithm for Distributed Reinforcement Learning in Cooperative Multi-Agent Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer Vision (Saturday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Learning by Discovery to Segment Remotely Sensed Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discovering Homogeneous Regions in Spatial Data through Competition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image Color Constancy Using EM and Cached Statistics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Natural Language (Saturday 2:00 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Natural Language Processing and discourse Features to Identify Understanding Errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing the Minimum Description Length Principle and Boosting in the Automatic Analysis of Discourse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Boosting Approach to Topic Spotting on Subdialogues",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scientific Applications of Machine Learning (Saturday 3:30 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Filaments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Multiple Levels of Learning and Diverse Evidence to Uncover Coordinately Controlled Genes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Chomsky-like Grammars for Biological Sequence Families",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-Agent Learning in Competitive Settings (Saturday 3:30 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pseudo-convergent Q-Learning by Competitive Pricebots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convergence Problems of General-Sum Multiagent Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experimental Results on Q-Learning for General-Sum Stochastic Games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer Vision (Saturday 3:30 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Initial Study of an Adaptive Hierarchical Vision System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Bayesian Networks for Diverse and Varying numbers of Evidence Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructive Feature Learning and the Development of Visual Expertise",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Natural Language (Saturday 3:30 PM)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bootstrapping Syntax and Recursion using Alginment-Based Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Evolutionary Approach to Evidence-Based Learning of Deterministic Finite Automata",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic DFA Inference using Kullback-Leibler Divergence and Minimality",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Data Mining for Manufacturing: From Processes to Factories to Logistics Networks",
+     "authors": [
+      "Andrew Moore {Andrew W. Moore Dblpjfxcchjyb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Learning from Text",
+     "authors": [
+      "Tom Mitchell {Tom M. Mitchell Dblpibxbega}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Fraud and Intrusion Detection",
+     "authors": [
+      "Scott Bennett {Scott W. Bennett Dblphexbieh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Mining Customer Data: An Industrial Perspective",
+     "authors": [
+      "Mehran Sahami {Mehran Sahami Dblpjgxeib}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Adaptive Interfaces and Personalized Services",
+     "authors": [
+      "Pat Langley {Pat Langley Dblplxpatlangley}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphexbieh": "74/1847",
+  "Dblphxhaymhirsh": "h/HaymHirsh",
+  "Dblpibxbega": "81/1460",
+  "Dblpjcxfdja": "92/5390",
+  "Dblpjfxcchjyb": "95/2279-1",
+  "Dblpjgxeib": "96/481",
+  "Dblplxpatlangley": "l/PatLangley",
+  "Dblpuxpauleutgoff": "u/PaulEUtgoff"
+ }
+}

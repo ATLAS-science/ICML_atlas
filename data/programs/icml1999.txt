@@ -1,0 +1,63 @@
+# ICML 1999
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://icml.cc/Conferences/1999/italks.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 3 talks only in the programme, 54 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Associative Reinforcement Learning using Linear Probabilistic Concepts | Naoki Abe {Naoki Abe Dblpiixgeif}; Philip M. Long {Philip M. Long Dblpggxfchf}
+Learning to Optimally Schedule Internet Banner Advertisements | Naoki Abe {Naoki Abe Dblpiixgeif}; Atsuyoshi Nakamura {Atsuyoshi Nakamura Dblpgexgeih}
+A Minimum Risk Metric for Nearest Neighbor Classification | Enrico Blanzieri {Enrico Blanzieri Dblpfbxfijb}; Francesco Ricci {Francesco Ricci Dblprxfrancescoricci}
+Local Learning for Iterated Time-Series Prediction | Gianluca Bontempi {Gianluca Bontempi Dblpgexgddg}; Mauro Birattari {Mauro Birattari Dblpgcxgejj}; Hugues Bersini {Hugues Bersini Dblpgjxdfac}
+Instance-Family Abstraction in Memory-Based Language Learning | Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}
+Least-Squares Temporal Difference Learning | Justin A. Boyan {Justin A. Boyan Dblpdcxgae}
+Learning to Ride a Bicycle using Iterated Phantom Induction | Mark Brodie {Mark Brodie Dblpfcxgefa}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Sonar-Based Mapping of Large-Scale Mobile Robot Environments using EM | Wolfram Burgard {Wolfram Burgard Dblpbxwolframburgard}; Dieter Fox {Dieter Fox Dblpfxdieterfox}; Hauke Jans {Hauke Jans Dblpfaxhcd}; Christian Matenar {Christian Matenar Dblpbdxebbj}; Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}
+Hierarchical Models for Screening of Iron Deficiency Anemia | Igor V. Cadez {Igor V. Cadez Dblpjbxhacd}; Christine E. McLaren {Christine E. McLaren Dblpeixdacj}; Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}; Geoffrey J. McLachlan {Geoffrey J. McLachlan Dblpidxdceg}
+Combining Error-Driven Pruning and Classification for Partial Parsing | Claire Cardie {Claire Cardie Dblpcxclairecardie}; Scott Anthony Mardis {Scott Anthony Mardis Dblphcxegja}; David R. Pierce {David R. Pierce Dblpaaxgigi}
+AdaCost: Misclassification Cost-Sensitive Boosting | Wei Fan {Wei Fan Dblpfexdeiiyb}; Salvatore J. Stolfo {Salvatore J. Stolfo Dblpsxsalvatorejstolfo}; Junxin Zhang {Junxin Zhang Dblpjfxcfbg}; Philip K. Chan {Philip K. Chan Dblpcbxbjhf}
+Abstracting from Robot Sensor Data using Hidden Markov Models | Laura Firoiu {Laura Firoiu Dblpefxehac}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+Making Better Use of Global Discretization | Eibe Frank {Eibe Frank Dblpfxeibefrank}; Ian H. Witten {Ian H. Witten Dblpwxianhwitten}
+The Alternating Decision Tree Learning Algorithm | Yoav Freund {Yoav Freund Dblpfxyoavfreund}; Llew Mason {Llew Mason Dblpdhxfcij}
+Discriminant Trees | João Gama {João Gama Dblpgxjgama}
+Experiments with Noise Filtering in a Medical Domain | Dragan Gamberger {Dragan Gamberger Dblpddxbcbj}; Nada Lavrac {Nada Lavrac Dblplxnadalavrac}; Ciril Groselj {Ciril Groselj Dblpagxcbeb}
+Learning User Evaluation Functions for Adaptive Scheduling Assistance | Melinda T. Gervasio {Melinda T. Gervasio Dblpdexehcf}; Wayne Iba {Wayne Iba Dblpiexbhga}; Pat Langley {Pat Langley Dblplxpatlangley}
+On Some Misbehaviour of Back-Propagation with Non-Normalized RBFNs and a Solution | Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}; Roberto Piola {Roberto Piola Dblpahxchfc}
+Boosting a Strong Learner: Evidence Against the Minimum Margin | Michael Bonnell Harries {Michael Bonnell Harries Dblpfdxgehi}
+Detecting Motifs from Sequences | Yuh-Jyh Hu {Yuh-Jyh Hu Dblpdhxddfd}; Suzanne B. Sandmeyer {Suzanne B. Sandmeyer Dblpbixgiid}; Dennis F. Kibler {Dennis F. Kibler Dblpkxdennisfkibler}
+Distributed Robotic Learning: Adaptive Behavior Acquisition for Distributed Autonomous Swimming Robot in Real World | Daisuke Iijima {Daisuke Iijima Dblpjhxfada}; Wenwei Yu {Wenwei Yu Dblpecxejge}; Hiroshi Yokoi {Hiroshi Yokoi Dblpgaxciif}; Yukinori Kakazu {Yukinori Kakazu Dblpdcxbaja}
+Transductive Inference for Text Classification using Support Vector Machines | Thorsten Joachims {Thorsten Joachims Dblpjxthorstenjoachims}
+Efficient Non-Linear Control by Combining Q-learning with Local Linear Controllers | Hajime Kimura {Hajime Kimura Dblpjixbide}; Shigenobu Kobayashi {Shigenobu Kobayashi Dblpfexgfbj}
+Tractable Average-Case Analysis of Naive Bayesian Classifiers | Pat Langley {Pat Langley Dblplxpatlangley}; Stephanie Sage {Stephanie Sage Dblpgcxfdca}
+Learning Hierarchical Performance Knowledge by Observation | Michael van Lent {Michael van Lent Dblpfixdfii}; John E. Laird {John E. Laird Dblplxjohnelaird}
+Correcting Noisy Data | Choh Man Teng {Choh Man Teng Dblptxchohmanteng}
+An Accelerated Chow and Liu Algorithm: Fitting Tree Distributions to High-Dimensional Sparse Data | Marina Meila {Marina Meila Dblpmxmarinameila}
+Feature Selection for Unbalanced Class Distribution and Naive Bayes | Dunja Mladenic {Dunja Mladenic Dblpmxdunjamladenic}; Marko Grobelnik {Marko Grobelnik Dblpdgxghfh}
+Combining Statistical Learning with a Knowledge-Based Approach - A Case Study in Intensive Care Monitoring | Katharina Morik {Katharina Morik Dblpmxkatharinamorik}; Peter Brockhausen {Peter Brockhausen Dblpbcxbfdb}; Thorsten Joachims {Thorsten Joachims Dblpjxthorstenjoachims}
+Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping | Andrew Y. Ng {Andrew Y. Ng Dblpnxandrewyng}; Daishi Harada {Daishi Harada Dblpghxdgbi}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+Learning Discriminatory and Descriptive Rules by an Inductive Logic Programming System | Maziar Palhang {Maziar Palhang Dblpiixcgfi}; Arcot Sowmya {Arcot Sowmya Dblpidxddbj}
+Simple DFA are Polynomially Probably Exactly Learnable from Simple Examples | Rajesh Parekh {Rajesh Parekh Dblpedxfedf}; Vasant G. Honavar {Vasant G. Honavar Dblphxvasanthonavar}
+Learning Policies with External Memory | Leonid Peshkin {Leonid Peshkin Dblpfcxbjag}; Nicolas Meuleau {Nicolas Meuleau Dblpgbxcbia}; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}
+Noise-Tolerant Recursive Best-First Induction | Uros Pompe {Uros Pompe Dblpjjxgbif}
+Implicit Imitation in Multiagent Reinforcement Learning | Bob Price {Bob Price Dblpehxfbii}; Craig Boutilier {Craig Boutilier Dblpbaxdebb}
+Using Reinforcement Learning to Spider the Web Efficiently | Jason Rennie {Jason D. M. Rennie Dblpccxdjah}; Andrew Kachites McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Attribute Dependencies, Understandability and Split Selection in Tree Based Models | Marko Robnik-Sikonja {Marko Robnik-Sikonja Dblpchxdjaf}; Igor Kononenko {Igor Kononenko Dblpecxdajj}
+GA-based Learning of Context-Free Grammars using Tabular Representations | Yasubumi Sakakibara {Yasubumi Sakakibara Dblphexfjd}; Mitsuhiro Kondo {Mitsuhiro Kondo Dblpeixbie}
+Expected Error Analysis for Model Selection | Tobias Scheffer {Tobias Scheffer Dblpsxtobiasscheffer}; Thorsten Joachims {Thorsten Joachims Dblpjxthorstenjoachims}
+Distributed Value Functions | Jeff G. Schneider {Jeff G. Schneider Dblpdixceh}; Weng-Keen Wong {Weng-Keen Wong Dblpbjxbabf}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}; Martin A. Riedmiller {Martin A. Riedmiller Dblprxmartinariedmiller}
+Feature Engineering for Text Classification | Sam Scott {Sam Scott Dblpifxddcg}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}
+Feature Selection as a Preprocessing Step for Hierarchical Clustering | Luis Talavera {Luis Talavera Dblpdhxbaa}
+OPT-KD: An Algorithm for Optimizing Kd-Trees | Douglas A. Talbert {Douglas A. Talbert Dblpfgxjad}; Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}
+Active Learning for Natural Language Parsing and Information Extraction | Cynthia A. Thompson {Cynthia A. Thompson Dblpchxcahb}; Mary Elaine Califf {Mary Elaine Califf Dblpdhxgbib}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Monte Carlo Hidden Markov Models: Learning Non-Parametric Models of Partially Observable Stochastic Processes | Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}; John Langford {John Langford Dblphhxeeii}; Dieter Fox {Dieter Fox Dblpfxdieterfox}
+Approximation Via Value Unification | Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}; David J. Stracuzzi {David J. Stracuzzi Dblpbixfedj}
+Model Selection in Unsupervised Learning with Applications To Document Clustering | Shivakumar Vaithyanathan {Shivakumar Vaithyanathan Dblpibxgbcf}; Byron Dom {Byron Dom Dblpdfxbdhd}
+Machine-Learning Applications of Algorithmic Randomness | Volodya Vovk {Volodya Vovk Dblpvxvolodyavovk}; Alexander Gammerman {Alex Gammerman Dblpgxalexandergammerman}; Craig Saunders {Craig Saunders Dblpggxeafd}
+Learning Comprehensible Descriptions of Multivariate Time Series | Mohammed Waleed Kadous {Mohammed Waleed Kadous Dblpfixcbdi}
+Hierarchical Optimization of Policy-Coupled Semi-Markov Decision Processes | Gang Wang {Gang Wang Dblphbxecjc}; Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}
+Large Margin Trees for Induction and Transduction | Donghui Wu {Donghui Wu Dblpifxfbhg}; Kristin P. Bennett {Kristin P. Bennett Dblpcexecaj}; Nello Cristianini {Nello Cristianini Dblpbbxedia}; John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}
+An Region-Based Learning Approach to Discovering Temporal Structures in Data | Wei Zhang {Wei Zhang Dblpbaxeggb}
+Lazy Bayesian Rules: A Lazy Semi-Naive Bayesian Learning Technique Competitive to Boosting Decision Trees | Zijian Zheng {Zijian Zheng Dblpeaxgjebyc}; Geoffrey I. Webb {Geoffrey I. Webb Dblpwxgeoffreyiwebb}; Kai Ming Ting {Kai Ming Ting Dblpdfxdahe}
+A Hybrid Lazy-Eager Approach to Reducing the Computation and Memory Requirements of Local Parametric Learning Algorithms | Yuanhui Zhou {Yuanhui Zhou Dblpafxdhbb}; Carla E. Brodley {Carla E. Brodley Dblpcexbjeb}
+@session Invited Talks | 
+@invited Learning in ACT-R | John R. Anderson {John R. Anderson Dblpgjxceah}
+@invited What can we learn from the Web? | William Cohen {William W. Cohen Dblpcxwwcohen}
+@invited Invited talk (joint with ILP-99) | J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}

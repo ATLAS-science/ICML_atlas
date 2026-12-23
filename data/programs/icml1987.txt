@@ -1,0 +1,43 @@
+# Machine Learning Workshop 1987 (the later ICML)
+# source: https://www.crossref.org/ (read 2026-12-23): 40 works that dblp lacks (data/sources/extra-icml.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Learning about speech sounds: The NEXUS Project | Gary Bradshaw {Gary Bradshaw Dblpjgxedjg}
+Protos: An Exemplar-Based Learning Apprentice | E. Ray Bareiss {E. Ray Bareiss Dblpfgxi}; Bruce W. Porter {Bruce W. Porter Dblphexbahh}; Craig C. Wier {Craig C. Wier Dblpgixffhe}
+Learning Representative Exemplars of Concepts: An Initial Case Study | Dennis Kibler {Dennis F. Kibler Dblpkxdennisfkibler}; David W. Aha {David W. Aha Dblpcfxffh}
+Decision trees as probabilistic classifiers | J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}
+Conceptual Clustering, Learning from Examples, and Inference | Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}
+How to Learn Imprecise Concepts: A Method for Employing a Two-Tiered Knowledge Representation in Learning | Ryszard S. Michalski {Ryszard S. Michalski Dblphcxghba}
+Quasi-Darwinian Learning in a Classifier System | Stewart W. Wilson {Stewart W. Wilson Dblpaixdgid}
+More robust concept learning using dynamically – variable bias | Larry Rendell {Larry A. Rendell Dblprxlarendell}; Raj Seshu {Raj Seshu Dblpiixbbe}; David Tcheng {David Tcheng Dblpigxibij}
+Incremental Adjustment of Representations for Learning | Jeffrey C. Schlimmer {Jeffrey C. Schlimmer Dblpsxjeffreycschlimmer}
+Concept Learning in Context | Richard M. Keller {Richard M. Keller Dblpeexgbf}
+Strategy Learning with Multilayer Connectionist Representations | Charles W. Anderson {Charles W. Anderson Dblpjcxfceb}
+Learning a Preference Predicate | Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}; Sharad Saxena {Sharad Saxena Dblpgixeffj}
+Acquiring Effective Search Control Rules: Explanation-Based Learning in the PRODIGY System | Steven Minton {Steven Minton Dblpmxsminton}; Jaime G. Carbonell {Jaime G. Carbonell Dblpfgxddjf}; Oren Etzioni {Oren Etzioni Dblpexoetzioni}; Craig A. Knoblock {Craig A. Knoblock Dblpkxcaknoblock}; Daniel R. Kuokka {Daniel R. Kuokka Dblpfexgjce}
+The Anatomy of a Weak Learning Method for Use in Goal Directed Search | T. L. McCluskey {Thomas Leo McCluskey Dblpmxtlmccluskey}
+Learning and Reusing Explanations | Kristian J. Hammond {Kristian J. Hammond Dblpdaxbgec}
+LT Revisited: Experimental Results of Applying Explanation-Based Learning to the Logic of Principia Mathematica | Paul O'Rorke {Paul O'Rorke Dblpcaxgcdj}
+What is an explanation in disciple? | Yves Kodratoff {Yves Kodratoff Dblpkxykodratoff}; Gheorghe Tecuci {Gheorghe Tecuci Dblpacxdbji}
+Extending Problem Solver Capabilities Through Case-Based Inference | Janet L. Kolodner {Janet L. Kolodner Dblpkxjlkolodner}
+Learning to integrate syntax and semantics | Wendy G. Lehnert {Wendy G. Lehnert Dblplxwendyglehnert}
+How Do Machine-Learning Paradigms Fare in Language Acquisition? | Uri Zernik {Uri Zernik Dblpjdxbbef}
+The Acquisition of Polysemy | James H. Martin {James H. Martin Dblpfgxdddb}
+Cirrus: an automated protocol analysis tool | Kurt VanLehn {Kurt VanLehn Dblpbfxfhbi}; Steve Garlick
+Scientific Theory Formation Through Analogical Inference | Brian Falkenhainer {Brian Falkenhainer Dblpjaxfbdc}
+Inducing Causal and Social Theories: A Prerequisite for Explanation-based Learning | Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+The role of abstractions in learning qualitative models | Igor Mozetic {Igor Mozetic Dblpffxciec}
+Learning by Experimentation | Jaime G. Carbonell {Jaime G. Carbonell Dblpfgxddjf}; Yolanda Gil {Yolanda Gil Dblpiixcgig}
+Observation and Generalisation in a Simulated Robot World | Claude Sammut {Claude Sammut Dblpsxclaudesammut}; David Hume {David Hume Dblpjcxbcf}
+Empirical and Analytic Discovery in IL | Michael H. Sims {Michael H. Sims Dblpiixfjah}
+Combining many searches in the FAHRENHEIT discovery system | Jan M. Zytkow {Jan M. Zytkow Dblpgdxgcbf}
+Causal Analysis and Inductive Learning | John R. Anderson {John R. Anderson Dblpgjxceah}
+Varieties of Learning in Soar: 1987 | David M. Steier {David M. Steier Dblpiixeche}; John E. Laird {John E. Laird Dblplxjohnelaird}; Allen Newell {Allen Newell Dblpabxejeg}; Paul S. Rosenbloom {Paul S. Rosenbloom Dblphfxbjf}; Rex A. Flynn {Rex A. Flynn Dblpbcxbfac}; Andrew Golding {Andrew Golding Dblpebxcjje}; Thad A. Polk {Thad A. Polk Dblpabxeejg}; Olin G. Shivers {Olin G. Shivers Dblpsxolinshivers}; Amy Unruh {Amy Unruh Dblpcexeggh}; Gregg R. Yost {Gregg R. Yost Dblpfdxbaih}
+Hill-Climbing Theories of Learning | Pat Langley {Pat Langley Dblplxpatlangley}; John H. Gennari {John H. Gennari Dblpcexbadi}; Wayne Iba {Wayne Iba Dblpiexbhga}
+Bias, Version Spaces and Valiant's Learning Framework | David Haussler {David Haussler Dblphxdavidhaussler}
+Recent Results on Boolean Concept Learning | Michael Kearns {Michael J. Kearns Dblphixgifi}; Ming Li {Ming Li Dblplxminglib}; Leonard Pitt {Leonard Pitt Dblphgxehib}; Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+Machine Learning from Structured Objects | Robert E. Stepp {Robert E. Stepp Dblpiaxbbad}
+A New Approach to Unsupervised Learning in Deterministic Environments | Ronald L. Rivest {Ronald L. Rivest Dblprxronaldlrivest}; Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}
+Searching for Operational Concept Descriptions in BAR, MetaLEX, and EBG | Jack Mostow {Jack Mostow Dblpmxjackmostow}
+Explanation-Based Generalization as Resolution Theorem Proving | Smadar Kedar {Smadar Kedar Dblpghxggjg}; L. Thorne McCarty {L. Thorne McCarty Dblphaxfaig}
+Analogy and Single-Instance Generalization | Stuart J. Russell {Stuart Russell Dblprxsjrussell}
+The Devolving Science of Machine Learning | Bat Gangly

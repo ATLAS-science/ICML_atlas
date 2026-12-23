@@ -1,0 +1,213 @@
+# ICML 2000
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://icml.cc/Conferences/2000/schedule.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 149 papers of the proceedings placed in their sessions, 8 talks only in the programme, 2 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Obtaining Simplified Rule Bases by Hybrid Learning | Ricardo Bezerra de Andrade e Silva {Ricardo Bezerra de Andrade e Silva Dblpajxdbed}; Teresa Bernarda Ludermir {Teresa Bernarda Ludermir Dblpaaxgccg}
+Crafting Papers on Machine Learning | Pat Langley {Pat Langley Dblplxpatlangley}
+@session Invited Talks | 
+@invited Predictive Learning through Gradient Boosting | Jerome Friedman {Jerome H. Friedman Dblpjcxfdja}
+@invited Learning From and About Users | Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}
+@invited Feature Construction | Paul Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}
+@session Ensemble Methods (Thursday 9:00 AM) | 
+Bayesian Averaging of Classifiers and the Overfitting Problem | Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Bounds on the Generalization Performance of Kernel Machine Ensembles | Theodoros Evgeniou {Theodoros Evgeniou Dblpeexgbfc}; Luis Pérez-Breva {Luis Pérez-Breva Dblpcaxbhhe}; Massimiliano Pontil {Massimiliano Pontil Dblpghxffh}; Tomaso A. Poggio {Tomaso A. Poggio Dblpbcxffee}
+A Normative Examination of Ensemble Learning Algorithms | David M. Pennock {David M. Pennock Dblppxdavidmpennock}; Pedrito Maynard-Reid II {Pedrito Maynard-Reid II Dblpgjxfcgd}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}; Eric Horvitz {Eric Horvitz Dblphxerichorvitz}
+@session Anomaly Detection (Thursday 9:00 AM) | 
+Local Expert Autoassociators for Anomaly Detection | Geoffrey G. Towell {Geoffrey G. Towell Dblpgcxchcc}
+Data Reduction Techniques for Instance-Based Learning from Human/Computer Interface Data | Terran Lane {Terran Lane Dblpabxgfca}; Carla E. Brodley {Carla E. Brodley Dblpcexbjeb}
+Anomaly Detection over Noisy Data using Learned Probability Distributions | Eleazar Eskin {Eleazar Eskin Dblpexeeskin}
+@session Reinforcement Learning with Continuous States (Thursday 9:00 AM) | 
+Practical Reinforcement Learning in Continuous Spaces | William D. Smart {William D. Smart Dblpfexbded}; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}
+Combining Reinforcement Learning with a Local Control Algorithm | Jette Randløv {Jette Randløv Dblpgbxdeac}; Andrew G. Barto {Andrew G. Barto Dblpaxandrewgbarto}; Michael T. Rosenstein {Michael T. Rosenstein Dblpbfxjaj}
+Hidden Strengths and Limitations: An Empirical Investigation of Reinforcement Learning | Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+@session Supervised Learning (Thursday 9:00 AM) | 
+The Effect of the Input Density Distribution on Kernel-based Classifiers | Christopher K. I. Williams {Christopher K. I. Williams Dblpwxchristopherkiwilliams}; Matthias W. Seeger {Matthias W. Seeger Dblpedxfidc}
+Classification with Multiple Latent Variable Models using Maximum Entropy Discrimination | Machiel Westerdijk {Machiel Westerdijk Dblpjdxgdhe}; Wim Wiegerinck {Wim Wiegerinck Dblpwxwimwiegerinck}
+Duality and Geometry in SVM Classifiers | Kristin P. Bennett {Kristin P. Bennett Dblpcexecaj}; Erin J. Bredensteiner {Erin J. Bredensteiner Dblpihxdeja}
+@session Online Ensemble Learning (Thursday 11:45 AM) | 
+Selective Voting for Perception-like Online Learning | Yi Li {Yi Li Dblpfjxihb}
+Online Ensemble Learning: An Empirical Study | Alan Fern {Alan Fern Dblpejxghge}; Robert Givan {Robert Givan Dblpgxrobertgivan}
+@session Regression Learning (Thursday 11:45 AM) | 
+Learning to Predict Performance from Formula Modeling and Training Data | Bryan Singer {Bryan Singer Dblpagxdhhj}; Manuela M. Veloso {Manuela Veloso Dblpvxmanuelamveloso}
+Partial Linear Trees | Luís Torgo {Luís Torgo Dblpgaxbbfd}
+@session Reinforcement Learning with Continuous States (Thursday 11:45 AM) | 
+Rates of Convergence for Variable Resolution Schemes in Optimal Control | Rémi Munos {Rémi Munos Dblpgjxgibf}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}
+Adaptive Resolution Model-Free Reinforcement Learning: Decision Boundary Partitioning | Stuart I. Reynolds {Stuart I. Reynolds Dblpafxbehh}
+@session Knowledge Transfer in Learning (Thursday 11:45 AM) | 
+Empirical Bayes for Learning to Learn | Tom Heskes {Tom Heskes Dblpadxbbef}
+Disciple-COA: From Agent Programming to Agent Teaching | Mihai Boicu {Mihai Boicu Dblphcxecdc}; Gheorghe Tecuci {Gheorghe Tecuci Dblpacxdbji}; Dorin Marcu {Dorin Marcu Dblpbjxbafh}; Michael Bowman {Michael Bowman Dblpjjxgddi}; Ping Shyr {Ping Shyr Dblpdbxdfif}; Florin Ciucu {Florin Ciucu Dblpgdxebfd}; Cristian Levcovici {Cristian Levcovici Dblpjcxfghj}
+@session Ensemble Methods (Thursday 2:00 PM) | 
+Voting Nearest-Neighbor Subclassifiers | Miroslav Kubat {Miroslav Kubat Dblpiixcbaf}; Martin Cooperson Jr. {Martin Cooperson Jr. Dblpbbxgada}
+Lightweight Rule Induction | Sholom M. Weiss {Sholom M. Weiss Dblpwxsholommweiss}; Nitin Indurkhya {Nitin Indurkhya Dblpijxdcgd}
+MultiStage Cascading of Multiple Classifiers: One Man's Noise is Another Man's Data | Cenk Kaynak {Cenk Kaynak Dblpggxehcj}; Ethem Alpaydin {Ethem Alpaydin Dblpaxethemalpaydin}
+"Boosting'' a Positive-Data-Only Learner | Andrew R. Mitchell {Andrew R. Mitchell Dblpejxii}
+@session Learning from Text (Thursday 2:00 PM) | 
+Approximate Dimension Equalization in Vector-based Information Retrieval | Fan Jiang {Fan Jiang Dblpfixdhje}; Michael L. Littman {Michael L. Littman Dblplxmllittman}
+Using Error-Correcting Codes for Text Classification | Rayid Ghani {Rayid Ghani Dblpbjxggih}
+Support Vector Machine Active Learning with Application sto Text Classification | Simon Tong {Simon Tong Dblpegxfhef}; Daphne Koller {Daphne Koller Dblpkxdaphnekoller}
+Learning to Select Text Databases with Neural Nets | Yong S. Choi {Yong S. Choi Dblpgdxfgbd}; Suk I. Yoo {Suk I. Yoo Dblpdcxddic}
+@session Learning Motor Skills (Thursday 2:00 PM) | 
+Behavioral Cloning of Student Pilots with Modular Neural Networks | Charles W. Anderson {Charles W. Anderson Dblpjcxfceb}; Bruce A. Draper {Bruce A. Draper Dblphixfehi}; David A. Peterson {David A. Peterson Dblpcaxdcjb}
+Learning to Fly: An Application of Hierarchical Reinforcement Learning | Malcolm Ryan {Malcolm R. K. Ryan Dblpeaxbcfyb}; Mark D. Reid {Mark D. Reid Dblpfjxgjfe}
+On-line Learning for Humanoid Robot Systems | Jörg Conradt {Jörg Conradt Dblpgjxdfbf}; Gaurav Tevatia {Gaurav Tevatia Dblpaixbhd}; Sethu Vijayakumar {Sethu Vijayakumar Dblpgixbdeh}; Stefan Schaal {Stefan Schaal Dblpdcxdjfc}
+Acquisition of Stand-up Behavior by a Real Robot using Hierarchical Reinforcement Learning | Jun Morimoto {Jun Morimoto Dblphfxgece}; Kenji Doya {Kenji Doya Dblpaaxbaa}
+@session Unsupervised Learning (Thursday 2:00 PM) | 
+Finding Variational Structure in Data by Cross-Entropy Optimization | Matthew Brand {Matthew Brand Dblpejxdicj}
+An Approach to Data Reduction and Clustering with Theoretical Guarantees | Partha Niyogi {Partha Niyogi Dblpcaxfddj}; Narendra Karmarkar {Narendra Karmarkar Dblphexdcjb}
+X-means: Extending K-means with Efficient Estimation of the Number of Clusters | Dan Pelleg {Dan Pelleg Dblpdexddfb}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}
+Model Selection Criteria for Learning Belief Nets: An Empirical Comparison | Tim Van Allen {Tim Van Allen Dblpcexehfi}; Russell Greiner {Russell Greiner Dblpgxrussellgreiner}
+@session Learning Structures and Relations (Thursday 4:00 PM) | 
+Learning Distributed Representations by Mapping Concepts and Relations into a Linear Space | Alberto Paccanaro {Alberto Paccanaro Dblpjexdahg}; Geoffrey E. Hinton {Geoffrey E. Hinton Dblpbaxdcei}
+Classification of Individuals with Complex Structure | Antony Francis Bowers {Antony Francis Bowers Dblpbgxeafe}; Christophe G. Giraud-Carrier {Christophe G. Giraud-Carrier Dblpcjxcadc}; John W. Lloyd {John W. Lloyd Dblplxjwlloyd}
+Data as Ensembles of Records: Representation and Comparison | Nicholas R. Howe {Nicholas R. Howe Dblpbcxceae}
+Learning Horn Expressions with LogAn-H | Roni Khardon {Roni Khardon Dblpgcxbhij}
+Ideal Theory Refinement under Object Identity | Floriana Esposito {Floriana Esposito Dblpgixgjgb}; Nicola Fanizzi {Nicola Fanizzi Dblpacxgjfg}; Stefano Ferilli {Stefano Ferilli Dblpegxeeeh}; Giovanni Semeraro {Giovanni Semeraro Dblpebxeeg}
+@session Learning from Text (Thursday 4:00 PM) | 
+Combining Multiple Learning Strategies for Effective Cross Validation | Yiming Yang {Yiming Yang Dblpcfxbgggyc}; Tom Ault {Tom Ault Dblpejxejgd}; Thomas Pierce {Thomas Pierce Dblpefxbe}
+Detecting Concept Drift with Support Vector Machines | Ralf Klinkenberg {Ralf Klinkenberg Dblpkxralfklinkenberg}; Thorsten Joachims {Thorsten Joachims Dblpjxthorstenjoachims}
+Learning to Probabilistically Identify Authoritative Documents | David Cohn {David Cohn Dblpjaxdjaf}; Huan Chang {Huan Chang Dblpehxdfej}
+Improving Short-Text Classification using Unlabeled Data for Classification Problems | Sarah Zelikovitz {Sarah Zelikovitz Dblpcfxccbb}; Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}
+Automatically Extracting Features for Concept Learning from the Web | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+@session Learning Motor Skills (Thursday 4:00 PM) | 
+An Integrated Connectionist Approach to Reinforcement Learning for Robotic Control | Dean F. Hougen {Dean F. Hougen Dblpifxeaca}; Maria L. Gini {Maria L. Gini Dblpgxmarialgini}; James R. Slagle {James R. Slagle Dblpgbxfaaf}
+Learning Multiple Models for Reward Maximization | Dani Goldberg {Dani Goldberg Dblpddxggic}; Maja J. Mataric {Maja J. Mataric Dblpdhxfcbg}
+Learning in Non-stationary Conditions: A Control Theoretic Approach | Jefferson A. Coelho Jr. {Jefferson A. Coelho Jr. Dblpjjxebdd}; Roderic A. Grupen {Roderic A. Grupen Dblpgxrodericagrupen}
+Locally Weighted Projection Regression: Incremental Real Time Learning in High Dimensional Space | Sethu Vijayakumar {Sethu Vijayakumar Dblpgixbdeh}; Stefan Schaal {Stefan Schaal Dblpdcxdjfc}
+@session Computational Scientific Discovery (Thursday 4:00 PM) | 
+Enhancing the Plausibility of Law Equation Discovery | Takashi Washio {Takashi Washio Dblpwxtakashiwashio}; Hiroshi Motoda {Hiroshi Motoda Dblpaixgfcf}; Yuji Niwa {Yuji Niwa Dblpcgxdcei}
+Discovering the Structure of Partial Differential Equations from Example Behaviour | Ljupco Todorovski {Ljupco Todorovski Dblpacxcieh}; Saso Dzeroski {Saso Dzeroski Dblpdxsasodzeroski}; Ashwin Srinivasan {Ashwin Srinivasan Dblphfxgjdayb}; Jonathan P. Whiteley {Jonathan P. Whiteley Dblpbbfxhghf}; David Gavaghan {David Gavaghan Dblpdgxdefa}
+Automatic Identification of Mathematical Concepts | Simon Colton {Simon Colton Dblpjcxgdie}; Alan Bundy {Alan Bundy Dblpbxalanbundy}; Toby Walsh {Toby Walsh Dblpigxcfhg}
+A Divide and Conquer Approach to Learning from Prior Knowledge | Eric Chown {Eric Chown Dblpfdxgigc}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+@session Active Learning and Experimentation (Friday 9:00 AM) | 
+Less is More: Active Learning with Support Vector Machines | Greg Schohn {Greg Schohn Dblpggxgacc}; David Cohn {David Cohn Dblpjaxdjaf}
+Efficient Mining from Large Databases by Query Learning | Hiroshi Mamitsuka {Hiroshi Mamitsuka Dblpfjxcaib}; Naoki Abe {Naoki Abe Dblpiixgeif}
+Query Learning with Large Margin Classifiers | Colin Campbell {Colin Campbell Dblpeixccbh}; Nello Cristianini {Nello Cristianini Dblpbbxedia}; Alexander J. Smola {Alexander J. Smola Dblpsxalexanderjsmola}
+@session Increasing the Rate of Reinforcement Learning (Friday 9:00 AM) | 
+Eligibility Traces for Off-Policy Policy Evaluation | Doina Precup {Doina Precup Dblppxdoinaprecup}; Richard S. Sutton {Richard S. Sutton Dblpeixgaha}; Satinder Singh {Satinder Singh Dblpajxdafi}
+Knowledge Propagation in Model-based Reinforcement Learning Tasks | Corinna Richter {Corinna Richter Dblpjixfied}; Jörg Stachowiak {Jörg Stachowiak Dblphexgjhb}
+Shaping in Reinforcement Learning by Changing the Physics of the Problem | Jette Randløv {Jette Randløv Dblpgbxdeac}
+@session Efficiency Issues in Learning (Friday 9:00 AM) | 
+A Dynamic Adaptation of AD-trees for Efficient Machine Learning on Large Data Sets | Paul Komarek {Paul Komarek Dblpbjxfcfc}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}
+Dimension Reduction Techniques for Training Polynomial Networks | William M. Campbell {William M. Campbell Dblpjgxeeba}; Kari Torkkola {Kari Torkkola Dblpfhxedij}; Sreeream V. Balakrishnan {Sreeream V. Balakrishnan Dblpjhxcea}
+Complete Cross-Validation for Nearest Neighbor Classifiers | Matthew D. Mullin {Matthew D. Mullin Dblpfhxdhff}; Rahul Sukthankar {Rahul Sukthankar Dblpfhxdhhf}
+@session Supervised Learning (Friday 9:00 AM) | 
+The Space of Jumping Emerging Patterns and Its Incremental Maintenance Algorithms | Jinyan Li {Jinyan Li Dblpcehxjaejyb}; Kotagiri Ramamohanarao {Kotagiri Ramamohanarao Dblprxkramamohanarao}; Guozhu Dong {Guozhu Dong Dblpdxguozhudong}
+Direct Bayes Point Machines | Matthias Rychetsky {Matthias Rychetsky Dblphgxbigj}; John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+FeatureBoost: A Meta-Learning Algorithm that Improves Model Robustness | Joseph O'Sullivan {Joseph O'Sullivan Dblpiixbibd}; John Langford {John Langford Dblphhxeeii}; Rich Caruana {Rich Caruana Dblpcxrichcaruana}; Avrim Blum {Avrim Blum Dblpbxavrimblum}
+@session Dealing with Noise (Friday 11:45 AM) | 
+Learning Priorities From Noisy Examples | Geoffrey G. Towell {Geoffrey G. Towell Dblpgcxchcc}; Thomas Petsche {Thomas Petsche Dblpeaxfcj}; Michael R. Miller {Michael R. Miller Dblpgexdggf}
+A Nonparametric Approach to Noisy and Costly Optimization | Brigham S. Anderson {Brigham S. Anderson Dblpfgxgbe}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}; David Cohn {David Cohn Dblpjaxdjaf}
+@session Increasing the Rate of Reinforcement Learning (Friday 11:45 AM) | 
+Localizing Policy Gradient Estimates to Action Transition | Gregory Z. Grudic {Gregory Z. Grudic Dblpgxgregoryzgrudic}; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar}
+A Bayesian Framework for Reinforcement Learning | Malcolm J. A. Strens {Malcolm J. A. Strens Dblpfgxghai}
+@session Efficiency Issues in Learning (Friday 11:45 AM) | 
+Estimating the Generalization Performance of an SVM Efficiently | Thorsten Joachims {Thorsten Joachims Dblpjxthorstenjoachims}
+Sparse Greedy Matrix Approximation for Machine Learning | Alexander J. Smola {Alexander J. Smola Dblpsxalexanderjsmola}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+@session Supervised Learning (Friday 11:45 AM) | 
+A Column Generation Algorithm For Boosting | Kristin P. Bennett {Kristin P. Bennett Dblpcexecaj}; Ayhan Demiriz {Ayhan Demiriz Dblpcbxgdah}; John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}
+Linear Discriminant Trees | Olcay Taner Yildiz {Olcay Taner Yildiz Dblpcexbbgg}; Ethem Alpaydin {Ethem Alpaydin Dblpaxethemalpaydin}
+@session Adaptive User Interfaces (Friday 2:00 PM) | 
+Learning Subjective Functions with Large Margins | Claude-Nicolas Fiechter {Claude-Nicolas Fiechter Dblpfexdgbd}; Seth Rogers {Seth Rogers Dblpegxdace}
+Algorithms for Inverse Reinforcement Learning | Andrew Y. Ng {Andrew Y. Ng Dblpnxandrewyng}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+Clustering the Users of Large Web Sites into Communities | Georgios Paliouras {Georgios Paliouras Dblpffxcadj}; Christos Papatheodorou {Christos Papatheodorou Dblpjbxedce}; Vangelis Karkaletsis {Vangelis Karkaletsis Dblphjxfifh}; Constantine D. Spyropoulos {Constantine D. Spyropoulos Dblphhxffab}
+Version Space Algebra and its Application to Programming by Demonstration | Tessa A. Lau {Tessa A. Lau Dblpicxbcda}; Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}; Daniel S. Weld {Daniel S. Weld Dblpwxdanielsweld}
+@session Learning in Problem Solving (Friday 2:00 PM) | 
+Knowledge Representation Issues in Control Knowledge Learning | Ricardo Aler {Ricardo Aler Dblpgjxghcd}; Daniel Borrajo {Daniel Borrajo Dblpafxchda}; Pedro Isasi {Pedro Isasi Dblpvxpedroisasivinuela}
+Learning Declarative Control Rules for Constraint-BAsed Planning | Yi-Cheng Huang {Yi-Cheng Huang Dblpfjxdcec}; Bart Selman {Bart Selman Dblpsxbartselman}; Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}
+Machine Learning for Subproblem Selection | Robert Moll {Robert Moll Dblpmxrobertmoll}; Theodore J. Perkins {Theodore J. Perkins Dblpgbxbfaa}; Andrew G. Barto {Andrew G. Barto Dblpaxandrewgbarto}
+Achieving Efficient and Cognitively Plausible Learning in Backgammon | Scott Sanner {Scott Sanner Dblpiixddhe}; John R. Anderson {John R. Anderson Dblpgjxceah}; Christian Lebiere {Christian Lebiere Dblpfhxceb}; Marsha C. Lovett {Marsha C. Lovett Dblpfcxbifd}
+@session Empirical Predictions of Learning Behavior (Friday 2:00 PM) | 
+A Quantification of Distance Bias Between Evaluation Metrics In Classification | Ricardo Vilalta {Ricardo Vilalta Dblpvxricardovilalta}; Daniel Oblinger {Daniel Oblinger Dblpoxdanieloblinger}
+Analyzing Relational Learning in the Phase Transition Framework | Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}; Michèle Sebag {Michèle Sebag Dblpsxmichelesebag}; Marco Botta {Marco Botta Dblpjaxfecg}
+Meta-Learning by Landmarking Various Learning Algorithms | Bernhard Pfahringer {Bernhard Pfahringer Dblpbaxbea}; Hilan Bensusan {Hilan Bensusan Dblphbxdhie}; Christophe G. Giraud-Carrier {Christophe G. Giraud-Carrier Dblpcjxcadc}
+Characterizing Model Erros and Differences | Stephen D. Bay {Stephen D. Bay Dblpggxbcja}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+@session Semi-supervised Learning (Friday 2:00 PM) | 
+Discovering Test Set Regularities in Relational Domains | Seán Slattery {Seán Slattery Dblpjaxdjjc}; Tom M. Mitchell {Tom M. Mitchell Dblpibxbega}
+An Adaptive Regularization Criterion for Supervised Learning | Dale Schuurmans {Dale Schuurmans Dblpjgxggga}; Finnegan Southey {Finnegan Southey Dblpejxdfcj}
+Enhancing Supervised Learning with Unlabeled Data | Sally A. Goldman {Sally A. Goldman Dblpfixgdei}; Yan Zhou {Yan Zhou Dblpgaxfbfh}
+@session Adaptive User Interfaces (Friday 4:00 PM) | 
+Incremental Learning in SwiftFile | Richard B. Segal {Richard B. Segal Dblphgxjaff}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+Learning to Create Customized Authority Lists | Huan Chang {Huan Chang Dblpehxdfej}; David Cohn {David Cohn Dblpjaxdjaf}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Challenges of the Email Domain for Text Classification | Jake D. Brutlag {Jake D. Brutlag Dblpcixdjhe}; Christopher Meek {Christopher Meek Dblpmxchristophermeek}
+State-based Classification of Finger Gestures from Electromyographic Signals | Peter Ju {Peter Ju Dblpjgxdbfi}; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}; Yoram Singer {Yoram Singer Dblpsxyoramsinger}
+@session Learning Plans and Programs (Friday 4:00 PM) | 
+Learning Probabilistic Models for Decision-Theoretic Navigation of Mobile Robots | Daniel Nikovski {Daniel Nikovski Dblphfxcfcc}; Illah R. Nourbakhsh {Illah R. Nourbakhsh Dblpdexcfba}
+Efficient Learning Through Evolution: Neural Programming and Internal Reinforcement | Astro Teller {Astro Teller Dblpgexdhag}; Manuela M. Veloso {Manuela Veloso Dblpvxmanuelamveloso}
+Reinforcement Learning in POMDP's via Direct Gradient Ascent | Jonathan Baxter {Jonathan Baxter Dblpggxfhca}; Peter L. Bartlett {Peter L. Bartlett Dblpgixeaca}
+Algorithm Selection using Reinforcement Learning | Michail G. Lagoudakis {Michail G. Lagoudakis Dblpddxcfde}; Michael L. Littman {Michael L. Littman Dblplxmllittman}
+@session Theoretical Predictions of Learning Behavior (Friday 4:00 PM) | 
+A Unifeid Bias-Variance Decomposition and its Applications | Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Generalized Average-Case Analyses of the Nearest Neighbor Algorithm | Seishi Okamoto {Seishi Okamoto Dblpiixfijd}; Nobuhiro Yugami {Nobuhiro Yugami Dblpeaxbjec}
+Why Discretization Works for Naive Bayesian Classifiers | Chun-Nan Hsu {Chun-Nan Hsu Dblphxchunnanhsu}; Hung-Ju Huang {Hung-Ju Huang Dblpgfxbgag}; Tzu-Tsung Wong {Tzu-Tsung Wong Dblpghxbcd}
+Predicting the Generalization Performance of Cross Validatory Model Selection Criteria | Tobias Scheffer {Tobias Scheffer Dblpsxtobiasscheffer}
+@session Unsupervised Learning (Friday 4:00 PM) | 
+Clustering with Instance-level Constraints | Kiri Wagstaff {Kiri Wagstaff Dblphfxedgg}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Hierarchical Unsupervised Learning | Shivakumar Vaithyanathan {Shivakumar Vaithyanathan Dblpibxgbcf}; Byron Dom {Byron Dom Dblpdfxbdhd}
+A Bayesian Approach to Temporal Data Clustering using Hidden Markov Models | Cen Li {Cen Li Dblplxcenli}; Gautam Biswas {Gautam Biswas Dblpbfxgcec}
+Mixtures of Factor Analyzers | Geoffrey J. McLachlan {Geoffrey J. McLachlan Dblpidxdceg}; David Peel {David Peel Dblpijxchbh}
+@session Feature and Instance Selection in Supervised Learning (Saturday 9:00 AM) | 
+Selection of Support Vector Kernel Parameters for Improved Generalization | Loo-Nin Teow {Loo-Nin Teow Dblpgaxehcf}; Kia-Fock Loe {Kia-Fock Loe Dblpaixcbdi}
+Instance Pruning as an Information Preserving Problem | Marc Sebban {Marc Sebban Dblpsxmarcsebban}; Richard Nock {Richard Nock Dblpnxrichardnock}
+Correlation-based Feature Selection for Discrete and Numeric Class Machine Learning | Mark A. Hall {Mark A. Hall Dblphxmarkahall}
+@session Analyses of Reinforcement Learning (Saturday 9:00 AM) | 
+Fixed Points of Approximate Value Iteration and Temporal-Difference Learning | Daniela Pucci de Farias {Daniela Pucci de Farias Dblpegxchg}; Benjamin Van Roy {Benjamin Van Roy Dblpebxedbe}
+Relative Loss Bounds for Temporal-Difference Learning | Jürgen Forster {Jürgen Forster Dblpffxfcgh}; Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+A Universal Generalization for Temporal-Difference Learning Using Haar Basis Functions | Susumu Katayama {Susumu Katayama Dblphjxgcdh}; Hajime Kimura {Hajime Kimura Dblpjixbide}; Shigenobu Kobayashi {Shigenobu Kobayashi Dblpfexgfbj}
+@session Cost-Sensitive Learning (Saturday 9:00 AM) | 
+A Comparative Study of Cost-Sensitive Boosting Algorithms | Kai Ming Ting {Kai Ming Ting Dblpdfxdahe}
+Bootstrap Methods for the Cost-Sensitive Evaluation of Classifiers | Dragos D. Margineantu {Dragos D. Margineantu Dblpdexfdfg}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+Exploiting the Cost (In)sensitivity of Decision Tree Splitting Criteria | Chris Drummond {Chris Drummond Dblpgixejde}; Robert C. Holte {Robert C. Holte Dblphxrobertholte}
+@session Natural Language (Saturday 9:00 AM) | 
+Discriminative Reranking for Natural Language Parsing | Michael Collins {Michael Collins Dblpcjxbdeayb}
+Maximum Entropy Markov Models for Information Extraction and Segmentation | Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}; Dayne Freitag {Dayne Freitag Dblpiaxcche}; Fernando C. N. Pereira {Fernando C. N. Pereira Dblppxfernandocnpereira}
+Meta-Learning for Phonemic Annotation of Corpora | Véronique Hoste {Véronique Hoste Dblphxveroniquehoste}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}; Erik F. Tjong Kim Sang {Erik F. Tjong Kim Sang Dblpahxcdjj}; Steven Gillis {Steven Gillis Dblpihxdjei}
+@session Feature Selection in Unsupervised Learning (Saturday 11:45 AM) | 
+Feature Selection and Incremental Learning of Probabilistic Concept Hierarchies | Luis Talavera {Luis Talavera Dblpdhxbaa}
+Feature Subset Selection and Order Identification for Unsupervised Learning | Jennifer G. Dy {Jennifer G. Dy Dblpcexgaaa}; Carla E. Brodley {Carla E. Brodley Dblpcexbjeb}
+@session Multi-agent Learning (Saturday 11:45 AM) | 
+Combining Multiple Perspectives | Bikramjit Banerjee {Bikramjit Banerjee Dblpbixggje}; Sandip Debnath {Sandip Debnath Dblpicxfi}; Sandip Sen {Sandip Sen Dblpbjxbaae}
+Multi-agent Q-learning and Regression Trees for Automated Pricing Decisions | Manu Sridharan {Manu Sridharan Dblpidxcffj}; Gerald Tesauro {Gerald Tesauro Dblpgixcbjh}
+@session Supervised Learning (Saturday 11:45 AM) | 
+Solving the Multiple-Instance Problem: A Lazy Learning Approach | Jun Wang {Jun Wang Dblpbcfxibij}; Jean-Daniel Zucker {Jean-Daniel Zucker Dblphixcehi}
+Reducing Multiclass to Binary: A Unifying Approach for Margin Classifiers | Erin L. Allwein {Erin L. Allwein Dblpdexfiig}; Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}; Yoram Singer {Yoram Singer Dblpsxyoramsinger}
+@session Natural Language (Saturday 11:45 AM) | 
+Unpacking Multi-valued Symbolic Features and Classes in Memory-Based Language Learning | Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}; Jakub Zavrel {Jakub Zavrel Dblpebxejfe}
+Learning Curved Multinomial Subfamilies for Natural Language Processing and Information Retrieval | Keith B. Hall {Keith B. Hall Dblpcexcbad}; Thomas Hofmann {Thomas Hofmann Dblphxthhofmann}
+@session Feature Construction (Saturday 2:00 PM) | 
+Induction of Concept Hierarchies from Noisy Data | Blaz Zupan {Blaz Zupan Dblpzxblazzupan}; Ivan Bratko {Ivan Bratko Dblpbxivanbratko}; Marko Bohanec {Marko Bohanec Dblpaaxgiia}; Janez Demsar {Janez Demsar Dblpjexdgfj}
+Mutual Information in Learning Feature Transformations | Kari Torkkola {Kari Torkkola Dblpfhxedij}; William M. Campbell {William M. Campbell Dblpjgxeeba}
+Using Knowledge to Speed Learning: A Comparison of Knowledge-based Cascade-correlation and Multi-task Learning | Thomas R. Shultz {Thomas R. Shultz Dblphdxbdhh}; François Rivest {François Rivest Dblpgfxcce}
+@session Multi-Agent Learning in Cooperative Settings (Saturday 2:00 PM) | 
+Multi-Agent Reinforcement Leraning for Traffic Light Control | Marco A. Wiering {Marco A. Wiering Dblpfhxcfgf}
+TPOT-RL Applied to Network Routing | Peter Stone {Peter Stone Dblpsxpeterstone}
+An Algorithm for Distributed Reinforcement Learning in Cooperative Multi-Agent Systems | Martin Lauer {Martin Lauer Dblpihxcadb}; Martin A. Riedmiller {Martin A. Riedmiller Dblprxmartinariedmiller}
+@session Computer Vision (Saturday 2:00 PM) | 
+Using Learning by Discovery to Segment Remotely Sensed Images | Leen-Kiat Soh {Leen-Kiat Soh Dblpcjxfgge}; Costas Tsatsoulis {Costas Tsatsoulis Dblpdgxjef}
+Discovering Homogeneous Regions in Spatial Data through Competition | Slobodan Vucetic {Slobodan Vucetic Dblpbdxfhhg}; Zoran Obradovic {Zoran Obradovic Dblpjcxbjee}
+Image Color Constancy Using EM and Cached Statistics | Charles R. Rosenberg {Charles R. Rosenberg Dblpiexccda}
+@session Natural Language (Saturday 2:00 PM) | 
+Using Natural Language Processing and discourse Features to Identify Understanding Errors | Marilyn A. Walker {Marilyn A. Walker Dblpwxmarilynawalker}; Jeremy H. Wright {Jeremy H. Wright Dblpgfxfheh}; Irene Langkilde {Irene Langkilde Dblplxirenelangkilde}
+Comparing the Minimum Description Length Principle and Boosting in the Automatic Analysis of Discourse | Tadashi Nomoto {Tadashi Nomoto Dblpifxcaia}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+A Boosting Approach to Topic Spotting on Subdialogues | Kary L. Myers {Kary L. Myers Dblpaaxchac}; Michael J. Kearns {Michael J. Kearns Dblphixgifi}; Satinder Singh {Satinder Singh Dblpajxdafi}; Marilyn A. Walker {Marilyn A. Walker Dblpwxmarilynawalker}
+@session Scientific Applications of Machine Learning (Saturday 3:30 PM) | 
+Learning Filaments | Geoffrey J. Gordon {Geoffrey J. Gordon Dblpebxeih}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}
+Using Multiple Levels of Learning and Diverse Evidence to Uncover Coordinately Controlled Genes | Mark W. Craven {Mark W. Craven Dblpcbcxhiai}; David Page {David Page Dblppxdavidpage}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}; Joseph Bockhorst {Joseph Bockhorst Dblpeixhabi}; Jeremy D. Glasner {Jeremy D. Glasner Dblphjxeeaj}
+Learning Chomsky-like Grammars for Biological Sequence Families | Stephen H. Muggleton {Stephen H. Muggleton Dblpmxstephenmuggleton}; Christopher H. Bryant {Christopher H. Bryant Dblpffxchae}; Ashwin Srinivasan {Ashwin Srinivasan Dblphfxgjdayb}
+@session Multi-Agent Learning in Competitive Settings (Saturday 3:30 PM) | 
+Pseudo-convergent Q-Learning by Competitive Pricebots | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Gerald Tesauro {Gerald Tesauro Dblpgixcbjh}
+Convergence Problems of General-Sum Multiagent Reinforcement Learning | Michael H. Bowling {Michael Bowling Dblphbxfbgb}
+Experimental Results on Q-Learning for General-Sum Stochastic Games | Junling Hu {Junling Hu Dblpbgxfhai}; Michael P. Wellman {Michael P. Wellman Dblpwxmichaelpwellman}
+@session Computer Vision (Saturday 3:30 PM) | 
+An Initial Study of an Adaptive Hierarchical Vision System | Marcus A. Maloof {Marcus A. Maloof Dblpffxbedd}
+Learning Bayesian Networks for Diverse and Varying numbers of Evidence Sets | Zu Whan Kim {Zu Whan Kim Dblpjdxddjf}; Ramakant Nevatia {Ramakant Nevatia Dblpnxramakantnevatia}
+Constructive Feature Learning and the Development of Visual Expertise | Justus H. Piater {Justus H. Piater Dblppxjustushpiater}; Roderic A. Grupen {Roderic A. Grupen Dblpgxrodericagrupen}
+@session Natural Language (Saturday 3:30 PM) | 
+Bootstrapping Syntax and Recursion using Alginment-Based Learning | Menno van Zaanen {Menno van Zaanen Dblpedxgije}
+An Evolutionary Approach to Evidence-Based Learning of Deterministic Finite Automata | Stefan Veeser {Stefan Veeser Dblpegxgjji}
+Probabilistic DFA Inference using Kullback-Leibler Divergence and Minimality | Franck Thollard {Franck Thollard Dblptxfranckthollard}; Pierre Dupont {Pierre Dupont Dblpgdxcead}; Colin de la Higuera {Colin de la Higuera Dblphxcdlhiguera}
+@session Tutorials | 
+@talk Tutorial: Data Mining for Manufacturing: From Processes to Factories to Logistics Networks | Andrew Moore {Andrew W. Moore Dblpjfxcchjyb}
+@talk Tutorial: Learning from Text | Tom Mitchell {Tom M. Mitchell Dblpibxbega}
+@talk Tutorial: Fraud and Intrusion Detection | Scott Bennett {Scott W. Bennett Dblphexbieh}
+@talk Tutorial: Mining Customer Data: An Industrial Perspective | Mehran Sahami {Mehran Sahami Dblpjgxeib}
+@talk Tutorial: Adaptive Interfaces and Personalized Services | Pat Langley {Pat Langley Dblplxpatlangley}

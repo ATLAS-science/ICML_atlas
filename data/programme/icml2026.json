@@ -1,0 +1,1284 @@
+{
+ "year": 2026,
+ "source": "https://icml.cc/virtual/2026/calendar",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Towards AI Agents In the Real World",
+     "authors": [
+      "Pascale Fung {Pascale Fung Dblpcjxebih}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Causal Inference with Transformer Models",
+     "authors": [
+      "Susan Athey {Susan Athey Dblpfjxgadc}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "How Far Can Quadratics Take Us? Lessons for LLM Pretraining",
+     "authors": [
+      "Sham Kakade {Sham M. Kakade Dblpsxsmkakade}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Lab-in-the-Loop for Drug R&D with AI",
+     "authors": [
+      "Aviv Regev {Aviv Regev Dblpghxeej}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Test of Time Award: Asynchronous Methods for Deep Reinforcement Learning",
+     "authors": [
+      "Volodymyr Mnih {Volodymyr Mnih Dblpaexbjda}",
+      "Adria Puigdomenech Badia {Adrià Puigdomènech Badia Dblpbhgxffjh}",
+      "Mehdi Mirza {Mehdi Mirza Dblpbbjxbejd}",
+      "Alex Graves {Alex Graves Dblpfhxfbhh}",
+      "Timothy Lillicrap {Timothy P. Lillicrap Dblpdhxbaiej}",
+      "Tim Harley {Tim Harley Dblpbhgxfgaj}",
+      "David Silver {David Silver Dblpdexdgab}",
+      "Koray Kavukcuoglu {Koray Kavukcuoglu Dblpjcxfejh}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "From Behavioural Guardrails to Principled Agency",
+     "authors": [
+      "Verena Rieser {Verena Rieser Dblphfxfgac}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "What will be left for us to work on?",
+     "authors": [
+      "Arvind Narayanan {Arvind Narayanan Dblpaixdaia}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral 1A LLM Adaptation and Dataset Selection",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Do We Need Adam? Surprisingly Strong and Sparse Reinforcement Learning with SGD in LLMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Unmasking Policies for Diffusion Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OPUS: Towards Efficient and Principled Data Selection in Large Language Model Pre-training in Every Iteration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1B Agentic Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Benchmarking at the Edge of Comprehension",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "daVinci-Dev: Agent-native Mid-training for Software Engineering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VenusBench-Mobile: A Challenging and User-Centric Benchmark for Mobile GUI Agents with Capability Diagnostics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1C AI for Science: Proteins and Genomic Sequences",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "dnaHNet: A Scalable and Hierarchical Foundation Model for Genomic Sequence Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Protein Autoregressive Modeling via Multiscale Structure Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Protein Fold Classification at Scale: Benchmarking and Pretraining",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1D DL: Representations & Distributions",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DiScoFormer: Plug-In Density and Score Estimation with Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LASER: Learning Active Sensing for Continuum Field Reconstruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multimodal Nested Learning for Decoupled and Coordinated Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Riemannian Metric Matching for Scalable Geometric Modeling of Distributions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1E Understanding: Interpretability & Cognition",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Position: Don't Just \"Fix it in Post'': A Science of AI Must Study Learning Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Systematic Study of Behavioral Cloning for Scientific Data Annotation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AI Engram: In Search of Memory Traces in Artificial Intelligence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Guaranteed Optimal Compositional Explanations for Neurons",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1F Vision-Language Models & Video",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CLEAR: Context-Aware Learning with End-to-End Mask-Free Inference for Adaptive Video Subtitle Removal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Motion Attribution for Video Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1G Optimization & Games",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asymmetric Perturbation in Solving Bilinear Saddle-Point Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mixtures Closest To A Given Measure: A Semidefinite Programming Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Convergence Rate of LoRA Gradient Descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revenue Guarantees of No-Swap-Regret Dynamics in First Price Auctions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2A DL: Architectures & Inference",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Controlled LLM Training on Spectral Sphere",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting the Semantic Fixed Point: A Geometric Framework for Efficient Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ECHO: Elastic Speculative Decoding with Sparse Gating for High-Concurrency Scenarios",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MuonSSM: Orthogonalizing State Space Models for Sequence Modeling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2B LLM Reasoning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Don't Force the Fit: Bounded Log-Likelihood Loss for Enhanced Reasoning in Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Robustness of Reasoning Models on Parameterized Logical Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TG-RAG: A Retrieval-Augmented Framework for Reasoning Guidance in Specialized Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RAGEN-2: Reasoning Collapse in Agentic RL",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2C AI Safety & Alignment",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Position: Anthropomorphic Misalignment Research Needs Stronger Evidence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monitoring Monitorability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2D AI for Science: Differential Equations & Molecular Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "From Feasible to Practical: Pareto-Optimal Synthesis Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReViT: Rotational-equivariant Vision Transformers for Neural PDE Solvers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rex: A Family of Reversible Exponential (Stochastic) Runge-Kutta Solvers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Sub-Second Molecular Docking as a Structural Primitive: A Quantized Consistency Diffusion Framework",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2E Reinforcement Learning: Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Chebyshev Policies and the Mountain Car Problem: Reinforcement Learning for Low-Dimensional Control Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximum Likelihood Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimax Optimal Strategy for Delayed Observations in Online Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Decision-Making Based on Prediction Sets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2F Robotics and Multi-agent RL",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Human-Robot Collaboration via Heterogeneous-Agent Lyapunov Policy Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal and Scalable MAPF via Multi-Marginal Optimal Transport and Schrödinger Bridges",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Partner Design Enables Robust Ad-hoc Teamwork",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2G Theory: Deep Learning Expressivity",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diffract: Spectral View of LLM Domain Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Foundations of Equivariant Deep Learning: Unifying Graph and Sheaf Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Minimum Depth and Width of Floating-Point Neural Networks for Representing Floating-Point Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How Many Different Outputs Can a Transformer Generate?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3A Diffusion Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Any-Order GPT as Masked Diffusion Model: Decoupling Formulation and Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-accuracy and dimension-free sampling with diffusions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3B Reinforcement Learning: RLHF and Post-training",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simultaneous Speech-to-Speech Translation Without Aligned Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3C LLM Social Impact & Interpretability",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Position: AI Should Facilitate Democratic Deliberation at Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large Language Models Develop Novel Social Biases Through Adaptive Exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3D Computer Vision",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bad Seeing or Bad Thinking? Rewarding Perception for Multimodal Reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DroneDINO: Towards Heterogeneous Routed Mixture of Experts for Drone-based Unified Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lottery Prior: Randomized Neural Compression for Zero-Shot Inverse Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Event Cloud Network for Event-based Classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3E Peer Review & Mechanism Design",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Position: Stop Automating Peer Review Without Rigorous Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Position: The AI Imperative: Scaling High-Quality Peer Review in Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incentivizing Truthfulness and Collaborative Fairness in Bayesian Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3F AI Safety & Jailbreaks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Jailbreak Foundry: From Papers to Runnable Attacks for Reproducible Benchmarking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When the Prompt Becomes Visual: Vision-Centric Jailbreak Attacks for Large Image Editing Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3G Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exact Functional ANOVA Decomposition for Categorical Inputs Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Learning in the Gaussian Single Index Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SVRG and Beyond via Posterior Correction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Causal Decomposition Approach for Fair Contextual Multi-Armed Bandits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4A LLM Training & Efficiency",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CAT-Q: Cost-efficient and Accurate Ternary Quantization for LLMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Skip a Layer or Loop It? Learning Program-of-Layers in LLMs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4B Robotics: Vision-Language-Action Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4C LLM Alignment & Reliability",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Position: The Alignment Community is Unintentionally Building a Censor’s Toolkit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information Flow Reveals When to Trust Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Hierarchical Thinking in Large Reasoning Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reward-free Alignment for Conflicting Objectives",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4D Causal & Probabilistic Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Recursive Decomposition Framework for Causal Structure Learning in the Presence of Latent Variables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DISCO: Mitigating Bias in Deep Learning with Conditional Distance Correlation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Disentangling Latent Risk Pathways via Bayesian Hypergraph Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Identifiability of Poisson Branching Structural Causal Model Under Latent Confounding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4E AI for Science: Dynamical Systems and Processes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CoEvol-NO: State and Coordinate Co-Evolution with an Error-Driven Predictor-Corrector Paradigm for Neural Operator Transformer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geometric Flow Grounding: A Unified Manifold Decoupling Framework for Dynamics Discovery and Verification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving Time-Dependent Differential Equations with Physical Dynamical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Training-Free Bayesian Filtering with Generative Emulators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4F Learning Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DPO Unchained: Your Training Algorithm is Secretly Disentangled in Human Choice Theory (and Its Loss' Convexity is Dispensable)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rational Transductors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4G Time Series Modeling & Sampling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ConFlux: Multivariate Time Series in Flux, One Unified Forecast in Confluence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Markov Chain Monte Carlo without Evaluating the Target: an Auxiliary Variable Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Path-dependent Discrete Amortized Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5A LLM Training & Inference Efficiency",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Midtraining Bridges Pretraining and Posttraining Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ThreadWeaver: Adaptive Threading for Efficient Parallel Reasoning in Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5B Data-efficient Learning & Distillation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mind Your Margin and Boundary: Are Your Distilled Datasets Truly Robust?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Difficulty of Learning a Meta-network for Training Data Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Signal is in the Steps: Local Scoring for Reasoning Data Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transforming Weather Data from Pixel to Latent Space",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5C Reinforcement Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributional Inverse Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Role of Computation in Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Second-Order Smooth Planning with Optimal-Transport Bellman Smoothing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stabilizing the Q-Gradient Field for Policy Smoothness in Actor-Critic Methods",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5D AI Evaluation & Methodology",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Position: There are futures that benchmark-driven AI cannot see",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CausalGame: Benchmarking Causal Thinking of LLM Agents in Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing, Evaluating, and Optimizing Complex Reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rare Event Analysis of Large Language Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5E Theory: Optimization, Generalization, Privacy",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compositional Generalization Requires Linear, Orthogonal Representations in Vision Embedding Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Euclidean Gradient Descent Operates at the Edge of Stability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Contextual Optimization with Missing Covariates",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5F Graph & Federated Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MV-FGAD: Towards Efficient and Effective Federated Graph Anomaly Detection via Multi-view Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PhenoBrain: Phenotype-Conditioned Long-Range Communication for Multi-Modal Brain Network Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Hierarchy–Uniformity Equilibrium: Recovering Semantic Depth in Hypergraph Contrastive Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5G Spatial Reasoning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Holi-Spatial: Evolving Video Streams into Holistic 3D Spatial Intelligence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6A LLMs",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Expressivity-Efficiency Tradeoffs for Hybrid Sequence Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How much can language models memorize?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Procedural Pretraining: Warming Up Language Models with Abstract Data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6B Agentic Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring Agents in Production",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CVE-Factory: Scaling Expert-Level Agentic Tasks for Code Security Vulnerability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6C LLM Understanding & Reliability",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DOUBT: Decoupled Object-level Understanding and Bridging via vMF-based Trustworthiness for Hallucination Detection in MLLMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Theorize the World from Observation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Limits of LLM Adaptability: Impact of Model-Internalized Priors on Annotation Task Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6D Scalability, Software, Hardware",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Faster Activation Functions at the Edge for Post-Training Speedups",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlashSinkhorn: IO-Aware Entropic Optimal Transport on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlashSketch: Sketch-Kernel Co-Design for Fast Sparse Sketching on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SoftJAX & SoftTorch: Empowering Automatic Differentiation Libraries with Informative Gradients",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6E Game Theory & Big Tech",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Position: Irresponsible AI: big tech’s influence on AI research and associated impacts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Equilibrium Pricing in Oligopolistic Data Markets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nash Equilibria in Games with Playerwise Concave Coupling Constraints: Existence and Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Preferences Can—and Cannot—Predict in Multi-Agent Online Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6F Social Impacts: GenAI & Video",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Position: AI/ML Deepfake Research is Misaligned with AI Generated Non-Consensual Intimate Imagery (AIG-NCII)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GoodDiffusion: Proactive Copyright Protection for Diffusion Bridge Models via Learnable Sample-specific Signatures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Orthogonal Concept Erasure for Diffusion Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Privacy-Aware Video Anomaly Detection through Orthogonal Subspace Projection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6G Theory: Transformers & GNNs",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Random Matrix Perspective on the Consistency of Diffusion Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Equivalence of Context and Parameter Updates in Modern Transformer Blocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Focus and Dilution: The Multi-stage Learning Process of Attention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Which Algorithms Can Graph Neural Networks Learn?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Unlearning Data at Scale",
+     "authors": [
+      "Vinith Suriyakumar {Vinith Suriyakumar Dblpeahxjghb}",
+      "Gautam Kamath {Gautam Kamath Dblphdxbbbea}",
+      "Ashia Wilson {Ashia C. Wilson Dblpcfaxjbfd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Proving Theorems with Lean and Machine Learning",
+     "authors": [
+      "Rémy Degenne {Rémy Degenne Dblpbfhxbaha}",
+      "Wenda Li"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Unifying Attention and Diffusion with Kan Extension Transformers: Structured Deep Learning with Diagrammatic Backpropagation",
+     "authors": [
+      "Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Diffusion and Flow-Matching: From Memorization to Generalization & Beyond",
+     "authors": [
+      "Mathurin Massias {Mathurin Massias Dblpbjixaeff}",
+      "Quentin Bertrand {Quentin Bertrand Dblpcadxiieb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic Numerics — Computation is Machine Learning",
+     "authors": [
+      "Philipp Hennig {Philipp Hennig Dblpaixjahh}",
+      "Marvin Pförtner {Marvin Pförtner Dblpdaixageh}",
+      "Tim Weiland {Tim Weiland Dblpdiaxcbfe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Calibration, Decisions, and Collaboration in Learning",
+     "authors": [
+      "Aaron Roth {Aaron Roth Dblpiaxddbb}",
+      "Natalie Collina {Natalie Collina Dblpcgjxfabg}",
+      "Ira Globus-Harris {Ira Globus-Harris Dblpcdhxjffe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Evaluating and Training LLMs for Math Copilots and Theorem Proving",
+     "authors": [
+      "Simon Frieder {Simon Frieder Dblpdacxacbi}",
+      "Philip Vonderlind"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Adaptive Reasoning in LLMs: From Post-Training to Test-Time Learning (partially remote)",
+     "authors": [
+      "Akhil Arora {Akhil Arora Dblpbbixdhbf}",
+      "Vishrav Chaudhary {Vishrav Chaudhary Dblpcdgxecfd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: New Techniques for Sequence Prediction: Spectral Filtering and Preconditioning",
+     "authors": [
+      "Elad Hazan {Elad Hazan Dblphcxhdj}",
+      "Annie Marsden {Annie Marsden Dblpcahxidhe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Is numerical optimization theory irrelevant to machine learning practice in 2026?",
+     "authors": [
+      "Mark Schmidt {Mark Schmidt Dblpdfxcgdi}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexbjda": "04/1930",
+  "Dblpaixdaia": "08/3080",
+  "Dblpaixjahh": "08/9077",
+  "Dblpbbixdhbf": "118/3715",
+  "Dblpbbjxbejd": "119/1493",
+  "Dblpbfhxbaha": "157/1070",
+  "Dblpbhgxffjh": "176/5597",
+  "Dblpbhgxfgaj": "176/5609",
+  "Dblpbjixaeff": "198/0455",
+  "Dblpcadxiieb": "203/8841",
+  "Dblpcahxidhe": "207/8374",
+  "Dblpcdgxecfd": "236/4253",
+  "Dblpcdhxjffe": "237/9554",
+  "Dblpcfaxjbfd": "250/9153",
+  "Dblpcgjxfabg": "269/5016",
+  "Dblpcjxebih": "29/4187",
+  "Dblpdacxacbi": "302/0218",
+  "Dblpdaixageh": "308/0647",
+  "Dblpdexdgab": "34/3601",
+  "Dblpdfxcgdi": "35/2638",
+  "Dblpdhxbaiej": "37/10849",
+  "Dblpdiaxcbfe": "380/2154",
+  "Dblpeahxjghb": "407/9671",
+  "Dblpfhxfbhh": "57/5177",
+  "Dblpfjxgadc": "59/6032",
+  "Dblpghxeej": "67/449",
+  "Dblphcxhdj": "72/739",
+  "Dblphdxbbbea": "73/11140",
+  "Dblphfxfgac": "75/5602",
+  "Dblpiaxddbb": "80/3311",
+  "Dblpjcxfejh": "92/5497",
+  "Dblpjhxdieh": "97/3847",
+  "Dblpsxsmkakade": "s/SMKakade"
+ }
+}

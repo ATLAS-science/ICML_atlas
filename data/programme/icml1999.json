@@ -1,0 +1,40 @@
+{
+ "year": 1999,
+ "source": "https://icml.cc/Conferences/1999/italks.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Learning in ACT-R",
+     "authors": [
+      "John R. Anderson {John R. Anderson Dblpgjxceah}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "What can we learn from the Web?",
+     "authors": [
+      "William Cohen {William W. Cohen Dblpcxwwcohen}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Invited talk (joint with ILP-99)",
+     "authors": [
+      "J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxwwcohen": "c/WWCohen",
+  "Dblpgjxceah": "69/2407",
+  "Dblpqxjrquinlan": "q/JRQuinlan"
+ }
+}

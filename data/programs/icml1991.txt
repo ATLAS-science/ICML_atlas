@@ -1,0 +1,131 @@
+# Machine Learning Workshop 1991 (the later ICML)
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Design Rationale Capture as Knowledge Acquisition | Thomas R. Gruber {Thomas R. Gruber Dblpgxthomasrgruber}; Catherine Baudin {Catherine Baudin Dblpbexgcjb}; John H. Boose {John H. Boose Dblpejxcffc}; Jay Webber {Jay Webber Dblpdgxefbc}
+A Domain-Independent Framework for Effective Experimentation in Planning | Yolanda Gil {Yolanda Gil Dblpiixcgig}
+Knowledge Refinement Using a High Level, Non-Technical Vocabulary | Eric K. Jones {Eric K. Jones Dblphhxcdab}
+Improving the Performance of Inconsistent Knowledge Bases via Combined Optimization Method | Yong Ma {Yong Ma Dblpddxdabd}; David C. Wilkins {David C. Wilkins Dblpidxhfe}
+The Flexibility of Speculative Refinement | Susan Craw {Susan Craw Dblpfcxccig}; Derek H. Sleeman {Derek H. Sleeman Dblpsxderekhsleeman}
+Generating Error Candidates for Assigning Blame in a Knowledge Base | Michael A. Weintraub {Michael A. Weintraub Dblpgbxdajf}; Tom Bylander {Tom Bylander Dblpajxbceb}
+A Prototype Based Symbolic Concept Learning System | Michael de la Maza {Michael de la Maza Dblphdxggc}
+Combining Evidence of Deep and Surface Similarity | Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}; Jungsoon P. Yoo {Jungsoon P. Yoo Dblpgcxdghe}
+The Importance of Causal Structure and Facts in Evaluating Explanations | Mary Gick {Mary Gick Dblpcfxdeig}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}
+Learning Words From Context | Peter M. Hastings {Peter M. Hastings Dblpiexfgcc}; Steven L. Lytinen {Steven L. Lytinen Dblpdhxdfjj}; Robert K. Lindsay {Robert K. Lindsay Dblpbixcdfi}
+Modeling the Acquisition and Improvement of Motor Skkills | Wayne Iba {Wayne Iba Dblpiexbhga}
+A Computational Model of Acquisition for Children's Addtion Strategies | Randolph M. Jones {Randolph M. Jones Dblpejxecad}; Kurt VanLehn {Kurt VanLehn Dblpbfxfhbi}
+Internal World Models and Supervised Learning | Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}; David E. Rumelhart {David E. Rumelhart Dblpgdxceia}
+Babel: A Psychologically Plausible Cross-Linguistic Model of Lexical and Syntactic Acquisition | Rick Kazman {Rick Kazman Dblpjaxdhhe}
+The Acquisition of Human Planning Expertise | Pat Langley {Pat Langley Dblplxpatlangley}; John A. Allen {John A. Allen Dblpajxdfde}
+Adaptive Pattern-Oriented Chess | Robert Levinson {Robert Levinson Dblplxrobertlevinson}; Richard Snyder {Richard Snyder Dblpbbxfbbg}
+Variability Bias and Category Learning | Joel D. Martin {Joel D. Martin Dblpgjxbeag}; Dorrit Billman {Dorrit Billman Dblpbxdorritbillman}
+A Constraint-Motivated Model of Lexical Acquisition | Craig S. Miller {Craig S. Miller Dblpaixfegi}; John E. Laird {John E. Laird Dblplxjohnelaird}
+Computer Modelling of Acquisition Orders in Child Language | Sheldon Nicholl {Sheldon Nicholl Dblpecxgjad}; David C. Wilkins {David C. Wilkins Dblpidxhfe}
+Simulating Stages of Human Cognitive Development With Connectionist Models | Thomas R. Shultz {Thomas R. Shultz Dblphdxbdhh}
+Learning Physics Via Explanation-Based Learning of Correctness and Analogical Search Control | Kurt VanLehn {Kurt VanLehn Dblpbfxfhbi}; Randolph M. Jones {Randolph M. Jones Dblpejxecad}
+Incremental Constructive Induction: An Instance-Based Approach | David W. Aha {David W. Aha Dblpcfxffh}
+A Transformational Approach to Constructive Induction | James P. Callan {James P. Callan Dblpcxjamespcallan}; Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}
+Learning Variable Descriptors for Applying Heuristics Across CSP Problems | David S. Day {David S. Day Dblpgdxefcf}
+Informed Pruning in Constructive Induction | George Drastal {George Drastal Dblpcexdidj}
+A Hybrid Method for Feature Generation | Tom Fawcett {Tom Fawcett Dblpfxtomfawcett}; Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}
+Abstracting Concepts with Inverse Resolution | Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}; Davide Roverso {Davide Roverso Dblpdgxdefi}
+Opportunistic Constructive Induction | Gregg H. Gunsch {Gregg H. Gunsch Dblpagxgija}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Quantifying the Value of Constructive Induction, Knowledge, and Noise Filtering on Inductive Learning | Carl Myers Kadie {Carl Myers Kadie Dblpeexchaf}
+Discovering Production Rules with Higher Order Neural Networks | Adam Kowalczyk {Adam Kowalczyk Dblpeixdajd}; Herman L. Ferrá {Herman L. Ferrá Dblpfaxbi}; Ken Gardiner {Ken Gardiner Dblpeaxccgd}
+Constructive Induction on Symbolic Features | Bing Leng {Bing Leng Dblphcxebid}; Bruce G. Buchanan {Bruce G. Buchanan Dblpbxbgbuchanan}
+Comparison of Methods Based on Inverse Resolution | Xiaofeng Ling {Xiaofeng Ling Dblpbaxdfhg}; Malur Aji Narayan {Malur Aji Narayan Dblpdaxeija}
+The Need for Constructive Induction | Christopher J. Matheus {Christopher J. Matheus Dblpjcxdfjj}
+Constructive Induction in Theory Refinement | Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}; Dirk Ourston {Dirk Ourston Dblpagxfdab}
+Constructive Induction of M-of-N Terms | Patrick M. Murphy {Patrick M. Murphy Dblpijxbbh}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+Relations, Knowledge and Empirical Learning | Harish Ragavan {Harish Ragavan Dblpghxdbbj}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Learning Concepts by Synthesizing Minimal Threshold Gate Networks | Arlindo L. Oliveira {Arlindo L. Oliveira Dblpoxarlindololiveira}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+On the Effect of Instance Representation on Generalization | Sharad Saxena {Sharad Saxena Dblpgixeffj}
+Relational Clichés: Constraining Induction During Relational Learning | Glenn Silverstein {Glenn Silverstein Dblpfixfabc}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+Learning Polynomial Functions by Feature Construction | Richard S. Sutton {Richard S. Sutton Dblpeixgaha}; Christopher J. Matheus {Christopher J. Matheus Dblpjcxdfjj}
+Constructive Induction in Knowledge-Based Neural Networks | Geoffrey G. Towell {Geoffrey G. Towell Dblpgcxchcc}; Mark W. Craven {Mark W. Craven Dblpcbcxhiai}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+Feature Construction in Structural Decision Trees | Larry Watanabe {Larry Watanabe Dblpjexebhg}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Fringe-Like Feature Construction: A Comparative Study and a Unifying Scheme | Der-Shung Yang {Der-Shung Yang Dblpebxbbhf}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}; Gunnar Blix {Gunnar Blix Dblpahxccda}
+A Neural Network Approach to Constructive Induction | Dit-Yan Yeung {Dit-Yan Yeung Dblpebxfggi}
+Learning in Intelligent Information Retrieval | David D. Lewis {David D. Lewis Dblplxdaviddlewis}
+A Probabilistic Retrieval Scheme for Cluster-based Adaptive Information Retrieval | Jay N. Bhuyan {Jay N. Bhuyan Dblphgxfage}; Vijay V. Raghavan {Vijay V. Raghavan Dblprxvvraghavanb}
+Classification Trees for Information Retrieval | Stuart L. Crawford {Stuart L. Crawford Dblpefxdjjd}; Robert M. Fung {Robert M. Fung Dblpggxcbdh}; Lee A. Appelbaum {Lee A. Appelbaum Dblpgbxchii}; Richard M. Tong {Richard M. Tong Dblpbgxbega}
+Query Formulation Through Knowledge Acquisition | Sanjiv K. Bhatia {Sanjiv K. Bhatia Dblpdjxdfhf}; Jitender S. Deogun {Jitender S. Deogun Dblpdxjitendersdeogun}; Vijay V. Raghavan {Vijay V. Raghavan Dblprxvvraghavanb}
+Incremental Learning in a Probalistic Information Retrieval System | A. Goker {A. Goker Dblpbfxdide}; Thomas Leo McCluskey {Thomas Leo McCluskey Dblpmxtlmccluskey}
+Query Learning Using an ANN with Adaptive Architecture | K. L. Kwok {K. L. Kwok Dblpkxkuilamkwok}
+A Goal-Based Approach to Intelligent Information Retrieval | Ashwin Ram {Ashwin Ram Dblprxashwinram}; Lawrence Hunter {Lawrence Hunter Dblphxlawrencehunter}
+Machine Learning in the Combination of Expert Opinion Approach to IR | Paul Thompson {Paul Thompson Dblpibxefac}
+Predicting Actions from Induction on Past Performance | Steven Walczak {Steven Walczak Dblpgixbjfc}
+Decision-Theoretic Learning in an Action System | Matthew Brand {Matthew Brand Dblpejxdicj}
+On Becoming Decreasingly Reactive: Learning to Deliberate Minimally | Steve A. Chien {Steve A. Chien Dblpcxsteveachien}; Melinda T. Gervasio {Melinda T. Gervasio Dblpdexehcf}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Learning the Persistence of Actions in Reactive Control Rules | Helen G. Cobb {Helen G. Cobb Dblpfcxefie}; John J. Grefenstette {John J. Grefenstette Dblphbxfaig}
+Learning to Avoid Obstacles Through Reinforcement | José del R. Millán {José del R. Millán Dblpmxjosedelrmillan}; Carme Torras {Carme Torras Dblptxcarmetorras}
+Learning Football Evaluation for a Walking Robot | Goang-Tay Hsu {Goang-Tay Hsu Dblpdfxehbf}; Reid G. Simmons {Reid G. Simmons Dblpsxreidgsimmons}
+The Blind Leading the Blind: Mutual Refinement of Approximate Theories | Smadar Kedar {Smadar Kedar Dblpghxggjg}; John L. Bresina {John L. Bresina Dblpiexedcg}; C. Lisa Dent {C. Lisa Dent Dblpcfxcifj}
+Learning to Select a Model in a Changing World | Mieczyslaw M. Kokar {Mieczyslaw M. Kokar Dblpbcxefjj}; Spyros A. Reveliotis {Spyros A. Reveliotis Dblpgfxhhf}
+Learning from Deliberated Reactivity | Bruce Krulwich {Bruce Krulwich Dblphgxhaad}
+Self-improvement Based on Reinforcement Learning, Planning and Teaching | Long Ji Lin {Long Ji Lin Dblpgjxgdhj}
+Scaling Reinforcement Learning to Robotics by Exploiting the Subsumption Architecture | Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}; Jonathan Connell {Jonathan Connell Dblpcxjonathanhconnell}
+Variable Resolution Dynamic Programming | Andrew W. Moore {Andrew W. Moore Dblpjfxcchj}
+Learning a Set of Primitive Actions with an Uninterpreted Sensorimotor Apparatus | David R. Pierce {David R. Pierce Dblpaaxgigi}
+Incremental Development of Complex Behaviors | Mark B. Ring {Mark B. Ring Dblphfxgfba}
+Transfer of Learning Across Compositions of Sequentail Tasks | Satinder P. Singh {Satinder Singh Dblpajxdafi}
+Planning by Incremental Dynamic Programming | Richard S. Sutton {Richard S. Sutton Dblpeixgaha}
+Learning a Cost-Sensitive Internal Representation for Reinforcement Learning | Ming Tan {Ming Tan Dblpcfxbbfa}
+Complexity and Cooperation in Q-Learning | Steven D. Whitehead {Steven D. Whitehead Dblpiixfdhf}
+Scaling Reinforcement Learning Techniques via Modularity | Lambert E. Wixson {Lambert E. Wixson Dblpdcxffae}
+Probabilistic Concept Formation in Relational Domains | John A. Allen {John A. Allen Dblpajxdfde}; Kevin Thompson {Kevin Thompson Dblpjbxeifjyb}
+Experiments in Non-Monotonic Learning | Michael Bain {Michael Bain Dblpafxgfb}
+Learning Qualitative Models of Dynamic Systems | Ivan Bratko {Ivan Bratko Dblpbxivanbratko}; Stephen H. Muggleton {Stephen H. Muggleton Dblpmxstephenmuggleton}; Alen Varsek {Alen Varsek Dblpcjxbgib}
+An Investigation of Noise-Tolerant Relational Concept Learning Algorithms | Clifford Brunk {Clifford Brunk Dblpcfxefaa}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+Integrity Constraints and Interactive Concept-Learning | Luc De Raedt {Luc De Raedt Dblprxlucderaedt}; Maurice Bruynooghe {Maurice Bruynooghe Dblpbxmauricebruynooghe}; Bern Martens {Bern Martens Dblpiexdfed}
+Learning Relations from Noisy Examples: An Empirical Comparison of LINUS and FOIL | Saso Dzeroski {Saso Dzeroski Dblpdxsasodzeroski}; Nada Lavrac {Nada Lavrac Dblplxnadalavrac}
+Inducing Temporal Fault Diagnostic Rules from a Qualitative Model | C. Feng {C. Feng Dblphjxefjh}
+Learning Spatial Relations from Images | Kazuo Hiraki {Kazuo Hiraki Dblpbfxgjc}; John H. Gennari {John H. Gennari Dblpcexbadi}; Yoshinobu Yamamoto {Yoshinobu Yamamoto Dblpdixffej}; Yuichiro Anzai {Yuichiro Anzai Dblpgaxfhie}
+Using Inverse Resolution to Learn Relations from Experiments | David Humme {David Humme Dblpbixfbgd}; Claude Sammut {Claude Sammut Dblpsxclaudesammut}
+Efficient Learning of Logic Programs with Non-determinant, Non-discriminating Literals | Boonserm Kijsirikul {Boonserm Kijsirikul Dblpkxboonsermkijsirikul}; Masayuki Numao {Masayuki Numao Dblphbxbffg}; Masamichi Shimura {Masamichi Shimura Dblpihxebad}
+Learning Search Control Rules for Planning: An Inductive Approach | Christopher Leckie {Christopher Leckie Dblphdxbbdj}; Ingrid Zukerman {Ingrid Zukerman Dblpzxingridzukerman}
+Learning Constrained Atoms | C. David Page Jr. {David Page Dblppxdavidpage}; Alan M. Frisch {Alan M. Frisch Dblpfbxgahh}
+A Knowledge-intensive Approach to Learning Relational Concepts | Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}; Clifford Brunk {Clifford Brunk Dblpcfxefaa}; Glenn Silverstein {Glenn Silverstein Dblpfixfabc}
+The Consistent Concept Axiom | Zhaogang Qian {Zhaogang Qian Dblpcfxfgdf}; Keki B. Irani {Keki B. Irani Dblpixkekibirani}
+Determinate Literals in Inductive Logic Programming | J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}
+First-Order Theory Revision | Bradley L. Richards {Bradley L. Richards Dblpadxfc}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Completeness for Inductive Procedures | Céline Rouveirol {Céline Rouveirol Dblprxcelinerouveirol}
+Constraints on Predicate Invention | Rüdiger Wirth {Rüdiger Wirth Dblpjaxgddb}; Paul O'Rorke {Paul O'Rorke Dblpcaxgcdj}
+Revising Relational Domain Theories | James Wogulis {James Wogulis Dblpfixfjaf}
+Learning Stochastic Motifs from Genetic Sequences | Kenji Yamanishi {Kenji Yamanishi Dblpiixfehj}; Akihiko Konagaya {Akihiko Konagaya Dblpeixbaai}
+Refinement of Approximate Reasoning-based Controllers by Reinforcement Learning | Hamid R. Berenji {Hamid R. Berenji Dblpaixficd}
+Improving Learning Using Causality and Abduction | Marco Botta {Marco Botta Dblpjaxfecg}; S. Ravotto {S. Ravotto Dblphexeiff}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}; S. B. Sperotto {S. B. Sperotto Dblpaexbbah}
+The DUCTOR: A Theory Revision System for Propositional Domains | Timothy Cain {Timothy Cain Dblpacxdeib}
+The Generality of Overgenerality | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Probabilistic Evaluating of Bias for Learning Systems | Marie desJardins {Marie desJardins Dblpjhxbijd}
+Incremental Refinement of Approximate Domain Theories | Ronen Feldman {Ronen Feldman Dblpfxronenfeldman}; Alberto M. Segre {Alberto Maria Segre Dblpcaaxhjcd}; Moshe Koppel {Moshe Koppel Dblpkxmoshekoppel}
+An Enhancer for Reactive Plans | Diana F. Gordon {Diana F. Gordon Dblpsxdianafspears}
+A Hybrid Approach to Guaranteed Effective Control Strategies | Jonathan Gratch {Jonathan Gratch Dblphbxdjbb}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Revision Cost for Theory Refinement | Rei Hamakawa {Rei Hamakawa Dblpggxceid}
+Revision of Reduced Theories | Xiaofeng Ling {Xiaofeng Ling Dblpbaxdfhg}; Marco Valtorta {Marco Valtorta Dblpffxbggf}
+Refining Domain Theories Expressed as Finite-State Automata | Richard Maclin {Richard Maclin Dblpghxhaag}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+A Smallest Generalization Step Strategy | Claire Nedellec {Claire Nedellec Dblpcdxegha}
+Improving Shared Rules in Multiple Category Domain Theories | Dirk Ourston {Dirk Ourston Dblpagxfdab}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Discovering Regularities from Large Knowledge Bases | Wei-Min Shen {Wei-Min Shen Dblpbcxbee}
+Learning with Incrutable Theories | Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}
+A Method for Multistrategy Task-Adaptive Learning Based on Plausible Justifications | Gheorghe Tecuci {Gheorghe Tecuci Dblpacxdbji}; Ryszard S. Michalski {Ryszard S. Michalski Dblphcxghba}
+Using Background Knowledge in Concept Formation | Kevin Thompson {Kevin Thompson Dblpjbxeifjyb}; Pat Langley {Pat Langley Dblplxpatlangley}; Wayne Iba {Wayne Iba Dblpiexbhga}
+A Study of How Domain Knowledge Improves Knowledge-Based Learning Systems | Bradley L. Whitehall {Bradley L. Whitehall Dblpbixcgd}; Stephen C. Y. Lu {Stephen C. Y. Lu Dblpgixcefd}
+Is it a Pocket or a Purse? Tighly Coupled Theory and Data Driven Learing | Edward J. Wisniewski {Edward J. Wisniewski Dblpjexgcfi}; Douglas L. Medin {Douglas L. Medin Dblphcxcifh}
+Identifying Cost Effective Boundaries of Operationality | Jungsoon P. Yoo {Jungsoon P. Yoo Dblpgcxdghe}; Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}
+Machine Learning in Engineering Automation | Steve A. Chien {Steve A. Chien Dblpcxsteveachien}; Bradley L. Whitehall {Bradley L. Whitehall Dblpbixcgd}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}; Richard J. Doyle {Richard J. Doyle Dblpbaxbbjh}; Brian Falkenhainer {Brian Falkenhainer Dblpjaxfbdc}; James Garrett {James Garrett Dblpjcxfjbj}; Stephen C. Y. Lu {Stephen C. Y. Lu Dblpgixcefd}
+Noise-Resistant Classification | Leonid V. Belyaev {Leonid V. Belyaev Dblpaixjfa}; Loretta P. Falcone {Loretta P. Falcone Dblpgexdcih}
+Comparing Stochastic Planning to the Acquisition of Increasingly Permissive Plans | Scott W. Bennett {Scott W. Bennett Dblphexbieh}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Conceptual Clustering and Exploratory Data Analysis | Gautam Biswas {Gautam Biswas Dblpbfxgcec}; Jerry B. Weinberg {Jerry B. Weinberg Dblpecxffbh}; Qian Yang {Qian Yang Dblpbfxdbjj}; Glenn R. Koller {Glenn R. Koller Dblpcaxeeje}
+Megainduction: A Test Flight | Jason Catlett {Jason Catlett Dblpfgxcgha}
+Knowledge Compilation to Speed Up Numerical Optimization | Giuseppe Cerbone {Giuseppe Cerbone Dblpibxgabc}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+Model Revision: A Theory of Incremental Model Learning | Ashok K. Goel {Ashok K. Goel Dblpgxashokkgoel}
+Learning Analytical Knowledge About VLSI-Design from Observation | Jürgen Herrmann {Jürgen Herrmann Dblpfdxbdah}
+Continous Conceptual Set Covering: Learning Robot Operators From Examples | Carl Myers Kadie {Carl Myers Kadie Dblpeexchaf}
+Machine Learning for Nondestructive Evaluation | Paul O'Rorke {Paul O'Rorke Dblpcaxgcdj}; Steven Morris {Steven Morris Dblpgcxgiga}; Michael Amirfathi {Michael Amirfathi Dblpiexccjc}; William E. Bond {William E. Bond Dblpbjxfij}; Daniel C. St. Clair {Daniel C. St. Clair Dblpibxecdi}
+Improving Recognition Effectiveness of Noisy Texture Concepts | Peter Pachowicz {Peter Pachowicz Dblppxpeterwpachowicz}; Jerzy W. Bala {Jerzy W. Bala Dblpdhxbacg}
+Knowledge-Based Equation Discovery in Engineering Domains | R. Bharat Rao {R. Bharat Rao Dblpdhxfddh}; Stephen C. Y. Lu {Stephen C. Y. Lu Dblpgixcefd}; Robert E. Stepp {Robert E. Stepp Dblpiaxbbad}
+Design Integrated Learning Systems for Engineering Design | Yoram Reich {Yoram Reich Dblpggxbggi}
+Database Consistency via Inductive Learning | Jeffrey C. Schlimmer {Jeffrey C. Schlimmer Dblpsxjeffreycschlimmer}
+AIMS: An Adaptive Interactive Modeling System for Supporting Engineering Decision Making | David K. Tcheng {David K. Tcheng Dblphcxddj}; Bruce L. Lambert {Bruce L. Lambert Dblpcixfbdj}; Stephen C. Y. Lu {Stephen C. Y. Lu Dblpgixcefd}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Decision Tree Induction of 3-D Manufacturing Features | Larry Watanabe {Larry Watanabe Dblpjexebhg}; Sudhakar Yerramareddy {Sudhakar Yerramareddy Dblpadxcdhe}
+Knowledge Acquisition Combining Analytical and Empirrcal Techniques | Mario Martín {Mario Martín Dblpbgjxfgbd}; Ramon Sangüesa {Ramon Sangüesa Dblpsxramonsanguesa}; Ulises Cortés {Ulises Cortés Dblpgdxcjdd}

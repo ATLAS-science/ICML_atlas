@@ -1,0 +1,51 @@
+# ICML 1997
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Feature Engineering and Classifier Selection: A Case Study in Venusian Volcano Detection | Lars Asker {Lars Asker Dblpfaxefii}; Richard Maclin {Richard Maclin Dblpghxhaag}
+Robot Learning From Demonstration | Christopher G. Atkeson {Christopher G. Atkeson Dblpffxbaac}; Stefan Schaal {Stefan Schaal Dblpdcxdjfc}
+On Learning From Multi-Instance Examples: Empirical Evaluation of a Theoretical Approach | Peter Auer {Peter Auer Dblpecxcdjc}
+Using Optimal Dependency-Trees for Combinational Optimization | Shumeet Baluja {Shumeet Baluja Dblphixeeeh}; Scott Davies {Scott Davies Dblpdgxeacf}
+The Canonical Distortion Measure for Vector Quantization and Function Approximation | Jonathan Baxter {Jonathan Baxter Dblpggxfhca}
+FONN: Combining First Order Logic with Connectionist Learning | Marco Botta {Marco Botta Dblpjaxfecg}; Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}; Roberto Piola {Roberto Piola Dblpahxchfc}
+Improving Minority Class Prediction Using Case-Specific Feature Weights | Claire Cardie {Claire Cardie Dblpcxclairecardie}; Nicholas Nowe {Nicholas Nowe Dblpbdxgaci}
+A Comparative Study of Inductive Logic Programming Methods for Software Fault Prediction | William W. Cohen {William W. Cohen Dblpcxwwcohen}; Premkumar T. Devanbu {Premkumar T. Devanbu Dblpdxpremkumartdevanbu}
+Learning Symbolic Prototypes | Piew Datta {Piew Datta Dblpafxdahb}; Dennis F. Kibler {Dennis F. Kibler Dblpkxdennisfkibler}
+PAC Learning with Constant-Partition Classification Noise and Applications to Decision Tree Induction | Scott E. Decatur {Scott E. Decatur Dblpdcxcdce}
+Efficient Feature Selection in Conceptual Clustering | Mark Devaney {Mark Devaney Dblpjdxecca}; Ashwin Ram {Ashwin Ram Dblprxashwinram}
+Knowledge Acquisition form Examples Vis Multiple Models | Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Improving Regressors using Boosting Techniques | Harris Drucker {Harris Drucker Dblpccxgecf}
+Expected Mistake Bound Model for On-Line Reinforcement Learning | Claude-Nicolas Fiechter {Claude-Nicolas Fiechter Dblpfexdgbd}
+Learning Belief Networks in the Presence of Missing Values and Hidden Variables | Nir Friedman {Nir Friedman Dblpigxcej}
+Probabilistic Linear Tree | João Gama {João Gama Dblpgxjgama}
+A Probabilistic Analysis of the Rocchio Algorithm with TFIDF for Text Categorization | Thorsten Joachims {Thorsten Joachims Dblpjxthorstenjoachims}
+Reinforcement Learning in POMDPs with Function Approximation | Hajime Kimura {Hajime Kimura Dblpjixbide}; Kazuteru Miyazaki {Kazuteru Miyazaki Dblpdexecab}; Shigenobu Kobayashi {Shigenobu Kobayashi Dblpfexgfbj}
+Option Decision Trees with Majority Votes | Ron Kohavi {Ron Kohavi Dblpkxronkohavi}; Clayton Kunz {Clayton Kunz Dblpggxbbgc}
+Hierarchically Classifying Documents Using Very Few Words | Daphne Koller {Daphne Koller Dblpkxdaphnekoller}; Mehran Sahami {Mehran Sahami Dblpjgxeib}
+Addressing the Curse of Imbalanced Training Sets: One-Sided Selection | Miroslav Kubat {Miroslav Kubat Dblpiixcbaf}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}
+Automatic Rule Acquisition for Spelling Correction | Lidia Mangu {Lidia Mangu Dblpiaxdfj}; Eric Brill {Eric Brill Dblpbixdghh}
+Pessimistic decision tree pruning based Continuous-time | Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}
+Pruning Adaptive Boosting | Dragos D. Margineantu {Dragos D. Margineantu Dblpdexfdfg}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+On the Decomposition of Polychotomies into Dichotomies | Eddy Mayoraz {Eddy Mayoraz Dblpdcxbce}; Miguel Moreira {Miguel Moreira Dblpdbxeafe}
+ARCCHNID: Adaptive Retrieval Agents Choosing Heuristic Neighborhoods | Filippo Menczer {Filippo Menczer Dblphjxdafg}
+Efficient Locally Weighted Polynomial Regression Predictions | Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}; Jeff G. Schneider {Jeff G. Schneider Dblpdixceh}; Kan Deng {Kan Deng Dblpcbxcfbb}
+Preventing "Overfitting" of Cross-Validation Data | Andrew Y. Ng {Andrew Y. Ng Dblpnxandrewyng}
+The Effects of Training Set Size on Decision Tree Complexity | Tim Oates {Tim Oates Dblpdexdice}; David D. Jensen {David D. Jensen Dblpdixici}
+The Effective Size of a Neural Network: A Principal Component Approach | David W. Opitz {David W. Opitz Dblpjfxbfdb}
+Exponentiated Gradient Methods for Reinforcement Learning | Doina Precup {Doina Precup Dblppxdoinaprecup}; Richard S. Sutton {Richard S. Sutton Dblpeixgaha}
+Learning Goal-Decomposition Rules using Exercises | Chandra Reddy {Chandra Reddy Dblpfhxjdh}; Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}
+Learning String Edit Distance | Eric Sven Ristad {Eric Sven Ristad Dblpcaxbcai}; Peter N. Yianilos {Peter N. Yianilos Dblpdaxbhb}
+An adaptation of Relief for attribute estimation in regression | Marko Robnik-Sikonja {Marko Robnik-Sikonja Dblpchxdjaf}; Igor Kononenko {Igor Kononenko Dblpecxdajj}
+Predicting Multiprocessor Memory Access Patterns with Learning Models | Majd F. Sakr {Majd F. Sakr Dblpgbxjahj}; Steven P. Levitan {Steven P. Levitan Dblpicxfchb}; Donald M. Chiarulli {Donald M. Chiarulli Dblpcgxbdbc}; Bill G. Horne {Bill G. Horne Dblpifxehif}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}
+Using output codes to boost multiclass learning problems | Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}
+Boosting the margin: A new explanation for the effectiveness of voting methods | Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}; Yoav Freund {Yoav Freund Dblpfxyoavfreund}; Peter Barlett {Peter Barlett Dblphdxcgad}; Wee Sun Lee {Wee Sun Lee Dblpigxbeji}
+Why Experimentation can be better than "Perfect Guidance" | Tobias Scheffer {Tobias Scheffer Dblpsxtobiasscheffer}; Russell Greiner {Russell Greiner Dblpgxrussellgreiner}; Christian Darken {Christian Darken Dblpfjxijcg}
+Characterizing the generalization performance of model selection strategies | Dale Schuurmans {Dale Schuurmans Dblpjgxggga}; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar}; Dean P. Foster {Dean P. Foster Dblpiexfiga}
+A Bayesian Approach to Model Learning in Non-Markovian Environments | Nobuo Suematsu {Nobuo Suematsu Dblpcbxgecg}; Akira Hayashi {Akira Hayashi Dblphbxbhfa}; Shigang Li {Shigang Li Dblpcexgbhiyb}
+Hierarchical Explanation-Based Reinforcement Learning | Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+Stacking Bagged and Dagged Models | Kai Ming Ting {Kai Ming Ting Dblpdfxdahe}; Ian H. Witten {Ian H. Witten Dblpwxianhwitten}
+Declarative Bias in Equation Discovery | Ljupco Todorovski {Ljupco Todorovski Dblpacxcieh}; Saso Dzeroski {Saso Dzeroski Dblpdxsasodzeroski}
+Functional Models for Regression Tree Leaves | Luís Torgo {Luís Torgo Dblpgaxbbfd}
+Integrating Feature Construction with Multiple Classifiers in Decision Tree Induction | Ricardo Vilalta {Ricardo Vilalta Dblpvxricardovilalta}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Instance Pruning Techniques | D. Randall Wilson {D. Randall Wilson Dblpafxeiji}; Tony R. Martinez {Tony R. Martinez Dblpiixghhg}
+A Comparative Study on Feature Selection in Text Categorization | Yiming Yang {Yiming Yang Dblpcfxbgggyc}; Jan O. Pedersen {Jan O. Pedersen Dblppxjanopedersen}
+Machine Learning by Function Decomposition | Blaz Zupan {Blaz Zupan Dblpzxblazzupan}; Marko Bohanec {Marko Bohanec Dblpaaxgiia}; Ivan Bratko {Ivan Bratko Dblpbxivanbratko}; Janez Demsar {Janez Demsar Dblpjexdgfj}
