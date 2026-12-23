@@ -1,0 +1,94 @@
+# ICML 1996
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://icml.cc/Conferences/1996/Sched.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 66 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Invited Talks | 
+@invited Statistical Theory of Generalization (Abstract) | Vladimir Vapnik {Vladimir Vapnik Dblpdbxgeie}
+@invited Data Mining and Machine Learning (Abstract) | Heikki Mannila {Heikki Mannila Dblpmxhmannila}
+@invited Reinforcement Learning in Factories: The Auton Project (Abstract) | Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}
+@session Plenary Session (Thursday 9:00-10:00) | 
+Discretizing Continuous Attributes While Learning Bayesian Networks | Nir Friedman {Nir Friedman Dblpigxcej}; Moisés Goldszmidt {Moisés Goldszmidt Dblpdhxbcii}
+Theoretical Analysis of the Nearest Neighbor Classifier in Noisy Domains | Seishi Okamoto {Seishi Okamoto Dblpiixfijd}; Nobuhiro Yugami {Nobuhiro Yugami Dblpeaxbjec}
+@session Plenary Session (Thursday 11:30-13:00) | 
+Experiments with a New Boosting Algorithm | Yoav Freund {Yoav Freund Dblpfxyoavfreund}; Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}
+Applying the Waek Learning Framework to Understand and Improve C4.5 | Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}; Michael J. Kearns {Michael J. Kearns Dblphixgifi}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}
+Toward a Model of Mind as a Laissez-Faire Economy of Idiots | Eric B. Baum {Eric B. Baum Dblpifxggea}
+@session Parallel Session A (Thursday 14:30-16:00) | 
+Delaying the Choice of Bias: A Disjunctive Version Space Approach | Michèle Sebag {Michèle Sebag Dblpsxmichelesebag}
+Learning Relational Concepts with Decision Trees | Peter Geibel {Peter Geibel Dblpbaxbhhe}; Fritz Wysotzki {Fritz Wysotzki Dblpgjxefhf}
+Relational Instance-Based Learning | Werner Emde {Werner Emde Dblpihxgfeh}; Dietrich Wettschereck {Dietrich Wettschereck Dblpwxdwettschereck}
+@session Parallel Session B (Thursday 14:30-16:00) | 
+Algorithms and Applications for Multitask Learning | Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+Discovering Structure in Multiple Learning Tasks: The TC Algorithm | Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}; Joseph O'Sullivan {Joseph O'Sullivan Dblpiixbibd}
+Searching for Structure in Multiple Streams of Data | Tim Oates {Tim Oates Dblpdexdice}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+@session Parallel Session C (Thursday 14:30-16:00) | 
+Applying the Multiple Cause Mixture Model to Text Categorization | Mehran Sahami {Mehran Sahami Dblpjgxeib}; Marti A. Hearst {Marti A. Hearst Dblphxmartiahearst}; Eric Saund {Eric Saund Dblpfbxbgig}
+Learning Word Association Norms Using Tree Cut Pair Models | Naoki Abe {Naoki Abe Dblpiixgeif}; Hang Li {Hang Li Dblpidxffgaybb}
+Causal Discovery via MML | Chris S. Wallace {Chris S. Wallace Dblpigxcijj}; Kevin B. Korb {Kevin B. Korb Dblpjhxdbjf}; Honghua Dai {Honghua Dai Dblpdxhonghuadai}
+@session Parallel Session A (Thursday 16:30-17:30) | 
+Background Knowledge in GA-based Concept Learning | Jukka Hekanaho {Jukka Hekanaho Dblpjjxgda}
+An Advanced Evolution Should Not Repeat its Past Errors | Caroline Ravise {Caroline Ravise Dblpdhxdaij}; Michèle Sebag {Michèle Sebag Dblpsxmichelesebag}
+@session Parallel Session B (Thursday 16:30-17:30) | 
+Representing and Learning Quality-Improving Search Control Knowledge | M. Alicia Pérez {M. Alicia Pérez Dblpfexegad}
+Experimental Knowledge Acquisition for Planning | Kang Soo Tae {Kang Soo Tae Dblpgexcfdg}; Diane J. Cook {Diane J. Cook Dblpcxdianejcook}
+@session Parallel Session C (Thursday 16:30-17:30) | 
+Representation Changes for Efficient Learning in Structural Domains | Jean-Daniel Zucker {Jean-Daniel Zucker Dblphixcehi}; Jean-Gabriel Ganascia {Jean-Gabriel Ganascia Dblpgxjgganascia}
+Analogy Access by Mapping Spreading and Abstraction in Large, Multifunctional Knowledge Bases | Davide Roverso {Davide Roverso Dblpdgxdefi}
+@session Plenary Session (Friday 9:00-10:00) | 
+The Characterisation of Predictive Accuracy and Decision Combination | Kai Ming Ting {Kai Ming Ting Dblpdfxdahe}
+Learning Goal Oriented Bayesian Networks for Telecommunications Risk Management | Kazuo J. Ezawa {Kazuo J. Ezawa Dblpajxehfc}; Moninder Singh {Moninder Singh Dblpbbxbcig}; Steven W. Norton {Steven W. Norton Dblpfdxcefh}
+@session Parallel Session A (Friday 11:30-13:00) | 
+Solving POMDPs with Levin Search and EIRA | Marco A. Wiering {Marco A. Wiering Dblpfhxcfgf}; Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+Sensitive Discount Optimality: Unifying Discounted and Average Reward Reinforcement Learning | Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}
+A Convergent Reinforcement Learning Algorithm in the Continuous Case: The Finite-Element Reinforcement Learning | Rémi Munos {Rémi Munos Dblpgjxgibf}
+@session Parallel Session B (Friday 11:30-13:00) | 
+Recognition and Exploitation of Contextual CLues via Incremental Meta-Learning | Gerhard Widmer {Gerhard Widmer Dblpwxgerhardwidmer}
+On-Line Portfolio Selection Using Multiplicative Updates | David P. Helmbold {David P. Helmbold Dblpbaxbafi}; Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}; Yoram Singer {Yoram Singer Dblpsxyoramsinger}; Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+Learning Radial Basis Function Networks On-line | Enrico Blanzieri {Enrico Blanzieri Dblpfbxfijb}; Patrick Katenkamp {Patrick Katenkamp Dblphhxbagce}
+@session Parallel Session C (Friday 11:30-13:00) | 
+Bias Plus Variance Decomposition for Zero-One Loss Functions | Ron Kohavi {Ron Kohavi Dblpkxronkohavi}; David H. Wolpert {David H. Wolpert Dblpwxdavidwolpert}
+Nonparametric Statistical Methods for Experimental Evaluations of Speedup Learning | Geoffrey J. Gordon {Geoffrey J. Gordon Dblpebxeih}; Alberto Maria Segre {Alberto Maria Segre Dblpcaaxhjcd}
+Non Mean Square Error Criteria for the Training of Learning Machines | Marco Saerens {Marco Saerens Dblpjhxfeh}
+@session Parallel Session A (Friday 14:30-16:00) | 
+Scaling Up Average Reward Reinforcement Learning by Approximating the Domain Models and the Value Function | Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}; DoKyeong Ok {DoKyeong Ok Dblpbbxbhdc}
+Learning Evaluation Functions for Large Acyclic Domains | Justin A. Boyan {Justin A. Boyan Dblpdcxgae}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}
+Residual Q-Learning Applied to Visual Attention | Cesar Bandera {Cesar Bandera Dblpccxfhbc}; Francisco J. Vico {Francisco J. Vico Dblpbexfgce}; José Manuel Bravo {José Manuel Bravo Dblpjjxegfg}; Mance E. Harmon {Mance E. Harmon Dblpddxchcj}; Leemon C. Baird III {Leemon C. Baird III Dblpbxlcbaird}
+@session Parallel Session B (Friday 14:30-16:00) | 
+Simplified Support Vector Decision Rules | Christopher J. C. Burges {Christopher J. C. Burges Dblpbxchristopherjcburges}
+Exploiting the Omission of Irrelevant Data | Russell Greiner {Russell Greiner Dblpgxrussellgreiner}; Adam J. Grove {Adam J. Grove Dblpicxbcfg}; Alexander Kogan {Alexander Kogan Dblpdixefai}
+Improving the Efficiency of Knowledge Base Refinement | Leonardo Carbonara {Leonardo Carbonara Dblpccxchgi}; Derek H. Sleeman {Derek H. Sleeman Dblpsxderekhsleeman}
+@session Parallel Session C (Friday 14:30-16:00) | 
+A Theoretical and Empirical Study of a Noise-Tolerant Algorithm to Learn Geormetric Patterns | Sally A. Goldman {Sally A. Goldman Dblpfixgdei}; Stephen D. Scott {Stephen D. Scott Dblpcexejcg}
+On the Learnability of the Uncomputable | Richard H. Lathrop {Richard H. Lathrop Dblplxrhlathrop}
+Negative Robust Learning Results from Horn Claus Programs | Pascal Jappy {Pascal Jappy Dblpabxdifd}; Richard Nock {Richard Nock Dblpnxrichardnock}; Olivier Gascuel {Olivier Gascuel Dblpiaxfdge}
+@session Parallel Session A (Friday 16:30-18:00) | 
+Second Tier for Decision Trees | Miroslav Kubat {Miroslav Kubat Dblpiixcbaf}
+Non-Linear Decision Trees - NDT | Andreas Ittner {Andreas Ittner Dblpehxfbcb}; Michael Schlosser {Michael Schlosser Dblpfgxebjbyc}
+Constructive Induction Using Fragmentary Knowledge | Steven K. Donoho {Steven K. Donoho Dblpchxdiii}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+@session Parallel Session B (Friday 16:30-18:00) | 
+Speeding-up Nearest Neighbour Memories: The Template Tree Case Memory Organisation | Stephan Grolimund {Stephan Grolimund Dblpijxgd}; Jean-Gabriel Ganascia {Jean-Gabriel Ganascia Dblpgxjgganascia}
+K Nearest Neighbor Classification on Feature Projections | Aynur Akkus {Aynur Akkus Dblpehxdcef}; H. Altay Güvenir {H. Altay Güvenir Dblpghxcjhe}
+Prababilistic Instance-Based Learning | Henry Tirri {Henry Tirri Dblptxhenrytirri}; Petri Kontkanen {Petri Kontkanen Dblpkxpetrikontkanen}; Petri Myllymäki {Petri Myllymäki Dblpmxpmyllymaki}
+@session Parallel Session C (Friday 16:30-18:00) | 
+Learning Bayesian Belief Networks Based on the Minimum Description Length Principle: An Efficient Algorithm Using the B & B Technique | Joe Suzuki {Joe Suzuki Dblpehxgbjd}
+Efficient Learning of Selective Bayesian Network Classifiers | Moninder Singh {Moninder Singh Dblpbbxbcig}; Gregory M. Provan {Gregory M. Provan Dblpibxcije}
+Approximate Value Trees in Structured Dynamic Programming | Craig Boutilier {Craig Boutilier Dblpbaxdebb}; Richard Dearden {Richard Dearden Dblpjhxbjhj}
+@session Plenary Session (Saturday 9:00-10:00) | 
+Learning Active Classifiers | Russell Greiner {Russell Greiner Dblpgxrussellgreiner}; Adam J. Grove {Adam J. Grove Dblpicxbcfg}; Dan Roth {Dan Roth Dblprxdanroth}
+Passive Distance Learning for Robot Navigation | Sven Koenig {Sven Koenig Dblpkxsvenkoenig}; Reid G. Simmons {Reid G. Simmons Dblpsxreidgsimmons}
+@session Plenary Session (Saturday 11:30-13:00) | 
+Learning Despite Concept Variation by Finding Structure in Attribute-based Data | Eduardo Pérez {Eduardo Pérez Dblpeixebfb}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Unsupervised Learning Using MML | Jonathan J. Oliver {Jonathan J. Oliver Dblpahxgdha}; Rohan A. Baxter {Rohan A. Baxter Dblpbxrohanabaxter}; Chris S. Wallace {Chris S. Wallace Dblpigxcijj}
+Applying Winnow to Context-Sensitive Spelling Correction | Andrew R. Golding {Andrew Golding Dblpebxcjje}; Dan Roth {Dan Roth Dblprxdanroth}
+@session Parallel Session A (Saturday 14:30-16:00) | 
+Theory-guided Empirical Speedup Learning of Goal Decomposition Rules | Chandra Reddy {Chandra Reddy Dblpfhxjdh}; Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}; Silvana Roncagliolo {Silvana Roncagliolo Dblpccxfjbb}
+Identifying the Information Contained in a Flawed Theory | Sean P. Engelson {Sean P. Engelson Dblpaxshlomoargamon}; Moshe Koppel {Moshe Koppel Dblpkxmoshekoppel}
+Theory-Guideed Induction of Logic Programs by Inference of Regular Languages | Henrik Boström {Henrik Boström Dblpdjxgghe}
+@session Parallel Session B (Saturday 14:30-16:00) | 
+A Generalized Reinforcement-Learning Model: Convergence and Applications | Michael L. Littman {Michael L. Littman Dblplxmllittman}; Csaba Szepesvári {Csaba Szepesvári Dblpgcxfgh}
+Actual Return Reinforcement Learning versus Temporal Differences: Some Theoretical and Experimental Results | Mark D. Pendrith {Mark D. Pendrith Dblpejxcdg}; Malcolm R. K. Ryan {Malcolm R. K. Ryan Dblpeaxbcfyb}
+On-Line Adaptation of a Signal Predistorter through Dual Reinforcement Learning | Patrick Goetz {Patrick Goetz Dblpdixdaeg}; Shailesh Kumar {Shailesh Kumar Dblpcaxfbdh}; Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}
+@session Parallel Session C (Saturday 14:30-16:00) | 
+Beyond Independence: Conditions for the Optimality of the Simple Bayesian Classifier | Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+Toward Optimal Feature Selection | Daphne Koller {Daphne Koller Dblpkxdaphnekoller}; Mehran Sahami {Mehran Sahami Dblpjgxeib}
+A Probabilistic Approach to Feature Selection - A Filter Solution | Huan Liu {Huan Liu Dblpjcxdajyb}; Rudy Setiono {Rudy Setiono Dblpcbxbhcj}

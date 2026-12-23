@@ -1,0 +1,47 @@
+# ICML 1993
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The Evolution of Gennetic Algorithms: Towards Massive Parallelism | Shumeet Baluja {Shumeet Baluja Dblphixeeeh}
+ÉLÉNA: A Bottom-Up Learning Method | Pierre Brézellec {Pierre Brézellec Dblpjaxbjgf}; Henry Soldano {Henry Soldano Dblpcdxfibj}
+Automatic Algorith/Model Class Selection | Carla E. Brodley {Carla E. Brodley Dblpcexbjeb}
+Using Decision Trees to Improve Case-Based Learning | Claire Cardie {Claire Cardie Dblpcxclairecardie}
+GALOIS: An Order-Theoretic Approach to Conceptual Clustering | Claudio Carpineto {Claudio Carpineto Dblpjcxfcbf}; Giovanni Romano {Giovanni Romano Dblpchxebgyc}
+Multitask Learning: A Knowledge-Based Source of Inductive Bias | Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+Using Qualitative Models to Guide Inductive Learning | Peter Clark {Peter Clark Dblpdexbbie}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}
+Automating Path Analysis for Building Causal Models from Data | Paul R. Cohen {Paul R. Cohen Dblpfjxiea}; Adam Carlson {Adam Carlson Dblpibxeeic}; Lisa Ballesteros {Lisa Ballesteros Dblpggxeehd}; Adam St. Amant {Adam St. Amant Dblpgixfhid}
+Constructing Hidden Variables in Bayesian Networks via Conceptual Clustering | Dennis Connolly {Dennis Connolly Dblphjxdbjh}
+Learning Symbolic Rules Using Artificial Neural Networks | Mark W. Craven {Mark W. Craven Dblpcbcxhiai}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+Small Disjuncts in Action: Learning to Diagnose Errors in the Local Loop of the Telephone Network | Andrea Pohoreckyj Danyluk {Andrea Pohoreckyj Danyluk Dblpihxebgc}; Foster J. Provost {Foster J. Provost Dblppxfosterjprovost}
+Concept Sharing: A Means to Improve Multi-Concept Learning | Piew Datta {Piew Datta Dblpafxdahb}; Dennis F. Kibler {Dennis F. Kibler Dblpkxdennisfkibler}
+Discovering Dynamics | Saso Dzeroski {Saso Dzeroski Dblpdxsasodzeroski}; Ljupco Todorovski {Ljupco Todorovski Dblpacxcieh}
+Synthesis of Abstraction Hierarchies for Constraint Satisfaction by Clustering Approximately Equivalent Objects | Thomas Ellman {Thomas Ellman Dblpdfxcdai}
+SKICAT: A Machine Learning System for Automated Cataloging of Large Scale Sky Surveys | Usama M. Fayyad {Usama M. Fayyad Dblpfxusamamfayyad}; Nicholas Weir {Nicholas Weir Dblpjaxgfac}; S. George Djorgovski {S. George Djorgovski Dblpejxfhdi}
+Learning From Entailment: An Application to Propositional Horn Sentences | Michael Frazier {Michael Frazier Dblpadxejgc}; Leonard Pitt {Leonard Pitt Dblphgxehib}
+Efficient Domain-Independent Experimentation | Yolanda Gil {Yolanda Gil Dblpiixcgig}
+Learning Search Control Knowledge for Deep Space Network Scheduling | Jonathan Gratch {Jonathan Gratch Dblphbxdjbb}; Steve A. Chien {Steve A. Chien Dblpcxsteveachien}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Learning Procedures from Interactive Natural Language Instructions | Scott B. Huffman {Scott B. Huffman Dblpaixcghi}; John E. Laird {John E. Laird Dblplxjohnelaird}
+Generalization under Implication by Recursive Anti-unification | Peter Idestam-Almquist {Peter Idestam-Almquist Dblpjixccgh}
+Supervised Learning and Divide-and-Conquer: A Statistical Approach | Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}; Robert A. Jacobs {Robert A. Jacobs Dblpdcxgdi}
+Hierarchical Learning in Stochastic Domains: Preliminary Results | Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}
+Constraining Learning with Search Control | Jihie Kim {Jihie Kim Dblpaixech}; Paul S. Rosenbloom {Paul S. Rosenbloom Dblphfxbjf}
+Scaling Up Reinforcement Learning for Robot Control | Long Ji Lin {Long Ji Lin Dblpgjxgdhj}
+Overcoming Incomplete Perception with Utile Distinction Memory | R. Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Explanation Based Learning: A Comparison of Symbolic and Neural Network Approaches | Tom M. Mitchell {Tom M. Mitchell Dblpibxbega}; Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}
+Combinatorial Optimization in Inductive Concept Learning | Dunja Mladenic {Dunja Mladenic Dblpmxdunjamladenic}
+Decision Theoretic Subsampling for Induction on Large Databases | Ron Musick {Ron Musick Dblpcixbajf}; Jason Catlett {Jason Catlett Dblpfgxcgha}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+Learning DNF Via Probabilistic Evidence Combination | Steven W. Norton {Steven W. Norton Dblpfdxcefh}; Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}
+Explaining and Generalizing Diagnostic Decisions | Paul O'Rorke {Paul O'Rorke Dblpcaxgcdj}; Yousri El Fattah {Yousri El Fattah Dblpbixheb}; Margaret Elliott {Margaret Elliott Dblpicxcfi}
+Combining Instance-Based and Model-Based Learning | J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}
+Data Mining of Subjective Agricultural Data | R. Bharat Rao {R. Bharat Rao Dblpdhxfddh}; Thomas B. Voigt {Thomas B. Voigt Dblpibxdgdb}; Thomas W. Fermanian {Thomas W. Fermanian Dblpcjxfgdi}
+Lookahead Feature Construction for Learning Hard Concepts | Harish Ragavan {Harish Ragavan Dblpghxdbbj}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Adaptive NeuroControl: How Black Box and Simple can it be | Jean-Michel Renders {Jean-Michel Renders Dblpjfxfdag}; Hugues Bersini {Hugues Bersini Dblpgjxdfac}; Marco Saerens {Marco Saerens Dblpjhxfeh}
+An SE-tree based Characterization of the Induction Problem | Ron Rymon {Ron Rymon Dblpjaxfhef}
+Density-Adaptive Learning and Forgetting | Marcos Salganicoff {Marcos Salganicoff Dblphcxcehj}
+Efficiently Inducing Determinations: A Complete and Systematic Search Algorithm that Uses Optimal Pruning | Jeffrey C. Schlimmer {Jeffrey C. Schlimmer Dblpsxjeffreycschlimmer}
+Compiling Bayesian Networks into Neural Networks | Eddie Schwalb {Eddie Schwalb Dblphcxfhjb}
+A Reinforcement Learning Method for Maximizing Undiscounted Rewards | Anton Schwartz {Anton Schwartz Dblpchxdadd}
+ATM Scheduling with Queuing Dely Predictions | Daniel B. Schwartz {Daniel B. Schwartz Dblphexcibg}
+Online Learning with Random Representations | Richard S. Sutton {Richard S. Sutton Dblpeixgaha}; Steven D. Whitehead {Steven D. Whitehead Dblpiixfdhf}
+Learning from Queries and Examples with Tree-structured Bias | Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}
+Multi-Agent Reinforcement Learning: Independent versus Cooperative Agents | Ming Tan {Ming Tan Dblpcfxbbfa}
+Better Learners Use Analogical Problem Solving Sparingly | Kurt VanLehn {Kurt VanLehn Dblpbfxfhbi}; Randolph M. Jones {Randolph M. Jones Dblpejxecad}

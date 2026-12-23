@@ -1,0 +1,150 @@
+{
+ "year": 2020,
+ "source": "https://icml.cc/virtual/2020/calendar",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Test of Time Award: Gaussian Process Optimization in the Bandit Settings: No Regret and Experimental Design",
+     "authors": [
+      "Niranjan Srinivas {Niranjan Srinivas Dblpidxhggb}",
+      "Andreas Krause {Andreas Krause Dblpihxbidbyb}",
+      "Sham Kakade {Sham M. Kakade Dblpsxsmkakade}",
+      "Matthias Seeger {Matthias W. Seeger Dblpedxfidc}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Doing Some Good with Machine Learning",
+     "authors": [
+      "Lester Mackey {Lester Mackey Dblpafxcjgb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Human and Machine Learning for Assistive Autonomy",
+     "authors": [
+      "Brenna Argall {Brenna D. Argall Dblpbixbejc}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Quantum Machine Learning : Prospects and Challenges",
+     "authors": [
+      "Iordanis Kerenidis {Iordanis Kerenidis Dblpbjxdja}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Learning with Signal Processing",
+     "authors": [
+      "Arno Solin {Arno Solin Dblpjixbbccf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Representation Learning Without Labels",
+     "authors": [
+      "S. M. Ali Eslami {S. M. Ali Eslami Dblpbbhxeieh}",
+      "Irina Higgins {Irina Higgins Dblpbffxhegb}",
+      "Danilo J. Rezende {Danilo Jimenez Rezende Dblpdbxbbbah}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Learning for Healthcare: Challenges, Methods, Frontiers",
+     "authors": [
+      "Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Parameter-free Online Optimization",
+     "authors": [
+      "Francesco Orabona {Francesco Orabona Dblpiaxdhja}",
+      "Ashok Cutkosky {Ashok Cutkosky Dblpbjbxghcf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Epidemiology and Machine Learning",
+     "authors": [
+      "Elaine Nsoesie {Elaine O. Nsoesie Dblpbeexgcdi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Advances in High-Dimensional Robust Statistics",
+     "authors": [
+      "Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Causal Reinforcement Learning",
+     "authors": [
+      "Elias Bareinboim {Elias Bareinboim Dblpifxjaaf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Model-Based Methods in Reinforcement Learning",
+     "authors": [
+      "Igor Mordatch {Igor Mordatch Dblpcbxbh}",
+      "Jessica Hamrick {Jessica B. Hamrick Dblpbffxbiif}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Bayesian Deep Learning and a Probabilistic Perspective of Model Construction",
+     "authors": [
+      "Andrew Wilson {Andrew Gordon Wilson Dblpgfxbaefd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Submodular Optimization: From Discrete to Continuous and Back",
+     "authors": [
+      "Hamed Hassani {Hamed Hassani Dblphdxejie}",
+      "Amin Karbasi {Amin Karbasi Dblpejxhebb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpafxcjgb": "05/2961",
+  "Dblpbbhxeieh": "117/4847",
+  "Dblpbeexgcdi": "144/6238",
+  "Dblpbffxbiif": "155/1885",
+  "Dblpbffxhegb": "155/7461",
+  "Dblpbixbejc": "18/1492",
+  "Dblpbjbxghcf": "191/6725",
+  "Dblpbjxdja": "19/390",
+  "Dblpcbxbh": "21/17",
+  "Dblpdbxbbbah": "31/11107",
+  "Dblpdxiliasdiakonikolas": "d/IliasDiakonikolas",
+  "Dblpedxfidc": "43/5832",
+  "Dblpejxhebb": "49/7411",
+  "Dblpgfxbaefd": "65/10453",
+  "Dblphdxejie": "73/4984",
+  "Dblpiaxdhja": "80/3790",
+  "Dblpidxhggb": "83/7661",
+  "Dblpifxjaaf": "85/9005",
+  "Dblpihxbidbyb": "87/1831-1",
+  "Dblpjixbbccf": "98/11225",
+  "Dblpsxmihaelavanderschaar": "s/MihaelavanderSchaar",
+  "Dblpsxsmkakade": "s/SMKakade"
+ }
+}

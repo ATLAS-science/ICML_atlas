@@ -1,0 +1,748 @@
+{
+ "year": 2002,
+ "source": "https://icml.cc/Conferences/2002/handout.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Invited talk (joint with COLT)",
+     "authors": [
+      "Christos Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Invited talk (joint with ILP)",
+     "authors": [
+      "Saso Dzeroski {Saso Dzeroski Dblpdxsasodzeroski}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Invited talk",
+     "authors": [
+      "Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ensemble Learners (Wednesday 10:30am)",
+   "chairs": [
+    "Patricia Riddle {Patricia J. Riddle Dblpbixcjbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Is Combining Classifiers Better than Selecting the Best One",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Decomposition of Ensemble Loss for Predicting Ensemble Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cranking: Combining Rankings Using Conditional Probability Models on Permutations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active + Semi-supervised Learning = Robust Multi-View Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hierarchical Reinforcement Learning (Wednesday 10:30am)",
+   "chairs": [
+    "Tom Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discovering Hierarchy in Reinforcement Learning with HEXQ",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PolicyBlocks: An Algorithm for Creating Useful Macro-Actions in Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Abstract Models of Behaviours to Automatically Generate Reinforcement Learning Hierarchies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-based Hierarchical Average-reward Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Text Learning (Wednesday 10:30am)",
+   "chairs": [
+    "Ian Witten {Ian H. Witten Dblpwxianhwitten}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning word normalization using word suffix and context from unlabeled data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Statistical Approach to Personal Name Extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IEMS - The Intelligent Email Sorter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Labeled and Unlabeled Data for MultiClass Text Categorization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Decision Trees (Wednesday 2:00pm)",
+   "chairs": [
+    "Ross Quinlan {Ross Quinlan Dblpdfbxhacb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Minimum Training Error Discretization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Decision Trees Using the Area Under the ROC Curve",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Analysis of Functional Trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement/Robot Learning (Wednesday 2:00pm)",
+   "chairs": [
+    "Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hierarchically Optimal Average Reward Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Action Refinement in Reinforcement Learning by Probability Smoothing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Spatial and Temporal Correlation for Navigation in a 2-Dimensional Continuous World",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Text Learning (Wednesday 2:00pm)",
+   "chairs": [
+    "Dunja Mladenic {Dunja Mladenic Dblpmxdunjamladenic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Partially Supervised Classification of Text Documents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Syllables and other String Kernel Extensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Boosted Maximum Entropy Model for Learning Text Chunking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Decision Trees (Wednesday 4:00pm)",
+   "chairs": [
+    "Mike Cameron-Jones {R. Mike Cameron-Jones Dblpcxrmcameronjones}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Classification Value Grouping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding an Optimal Gain-Ratio Subset-Split Test for a Set-Valued Attribute in Decision Tree Induction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive View Validation: A First Step Towards Automatic View Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning (Wednesday 4:00pm)",
+   "chairs": [
+    "Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable Internal-State Policy-Gradient Methods for POMDPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An epsilon-Optimal Grid-Based Algorithm for Partially Observable Markov Decision Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Existence of Fixed Points for Q-Learning and Sarsa in Partially Observable Domains",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Mining (Wednesday 4:00pm)",
+   "chairs": [
+    "Marko Grobelnik {Marko Grobelnik Dblpdgxghfh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Unlabelled Data for Text Classification through Addition of Cluster Parameters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Instance-level Constraints to Space-Level Constraints: Making the Most of Prior Knowledge in Data Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mining Both Positive and Negative Association Rules",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Support Vector Machines (Thursday 10:30am)",
+   "chairs": [
+    "Alex Smola {Alexander J. Smola Dblpsxalexanderjsmola}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Anytime Interval-Valued Outputs for Kernel Machines: Fast Support Vector Machine Classification via Distance Geometry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Instance Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kernels for Semi-Structured Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast Dual Algorithm for Kernel Logistic Regression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Behavioural Cloning / Scientific Discovery (Thursday 10:30am)",
+   "chairs": [
+    "Pat Langley {Pat Langley Dblplxpatlangley}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning and Shaping: Encouraging Intended Behaviors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separating Skills from Preference: Using Learning to Program by Reward",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Fly by Controlling Dynamic Instabilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Qualitative reverse engineering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theory (Thursday 10:30am)",
+   "chairs": [
+    "John Case {John Case Dblpcxjohncase}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sufficient Dimensionality Reduction - A novel Analysis Method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Trainig Set and Test Set Bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning k-Reversible Context-Free Grammars from Positive Structural Examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On generalization bounds, projection profile, and margin distribution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cost Sensitive Learning (Thursday 2:00pm)",
+   "chairs": [
+    "Rob Holte {Robert C. Holte Dblphxrobertholte}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Alternate Objective Function for Markovian Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Issues in Classifier Evaluation using Optimal Cost Curves",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pruning Improves Heuristic Search for Cost-Sensitive Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scientific Discovery / Reinforcement Learning (Thursday 2:00pm)",
+   "chairs": [
+    "Ivan Bratko {Ivan Bratko Dblpbxivanbratko}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Inducing Process Models from Continuous Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrating Experimentation and Guidance in Relational Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximately Optimal Approximate Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bayesian Methods (Thursday 2:00pm)",
+   "chairs": [
+    "Chengqi Zhang {Chengqi Zhang Dblphbxjge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Non-Disjoint Discretization for Naive-Bayes Classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Univariate Polynomial Inference by Monte Carlo Message Length Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Share Distributed Probabilistic Beliefs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Unsupervised Learning (Thursday 4:00pm)",
+   "chairs": [
+    "Eibe Frank {Eibe Frank Dblpfxeibefrank}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Semi-supervised Clustering by Seeding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Relations Among Concepts to Acquire Weakly Labeled Training Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interpreting and Extending Classical Agglomerative Clustering Algorithms using a Model-Based approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning (Thursday 4:00pm)",
+   "chairs": [
+    "Mark Pendrith {Mark D. Pendrith Dblpejxcdg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Competitive Analysis of the Explore/Exploit Tradeoff",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigating the Maximum Likelihood Alternative to TD(lambda)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coordinated Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bayesian Methods (Thursday 4:00pm)",
+   "chairs": [
+    "Geoff Webb {Geoffrey I. Webb Dblpwxgeoffreyiwebb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Markov Chain Monte Carlo Sampling using Direct Search Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exact model averaging with naive Bayesian classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MMIHMM: Maximum Mutual Information Hidden Markov Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ensemble Learners (Friday 10:30am)",
+   "chairs": [
+    "Bernhard Pfahringer {Bernhard Pfahringer Dblpbaxbea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Incorporating Prior Knowledge into Boosting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Auction Price Uncertainty Using Boosting-based Conditional Density Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to Make Stacking Better and Faster While Also Taking Care of an Unknown Weakness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards \"Large Margin\" Speech Recognizers by Boosting and Discriminative Training",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Feature Selection (Friday 10:30am)",
+   "chairs": [
+    "Hiroshi Motoda {Hiroshi Motoda Dblpaixgfcf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Refining the Wrapper Approach - Smoothed Error Estimates for Feature Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Selection with Selective Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized Variable Elimination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Feature Selection via Multiclass Variable Memory Markov Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Inductive Logic Programming (Friday 10:30am)",
+   "chairs": [
+    "John Lloyd {John Lloyd Dblpjaxcgi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Feature Subset Selection and Inductive Logic Programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constraint-based Learning of Long Relational Concepts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph-Based Relational Concept Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Descriptive Induction through Subgroup Discovery: A Case Study in a Medical Domain",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Support Vector Machines (Friday 2:00pm)",
+   "chairs": [
+    "Peter Flach {Peter Flach Dblpifxdfii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Statistical Behavior and Consistency of Support Vector Machines, Boosting, and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Perceptron Algorithm with Uneven Margins",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning the Kernel Matrix with Semi-Definite Programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bayesian Methods (Friday 2:00pm)",
+   "chairs": [
+    "David Dowe {David Dowe Dblpcbdxdaeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparse Bayesian Learning for Regression and Classification using Markov Chain Monte Carlo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling for Optimal Probability Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Representational Upper Bounds of Bayesian Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Feature Selection / Reinforcement Learning (Friday 2:00pm)",
+   "chairs": [
+    "Paul Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linkage and Autocorrelation Cause Feature Selection Bias in Relational Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithm-Directed Exploration for Model-Based Reinforcement Learning in Factored MDPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Necessary Condition of Convergence for Reinforcement Learning with Function Approximation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Support Vector Machines / Reinforcement Learning (Friday 4:00pm)",
+   "chairs": [
+    "Alan Blair"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diffusion Kernels on Graphs and Other Discrete Input Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning from Scarce Experience",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Rule Learning (Friday 4:00pm)",
+   "chairs": [
+    "Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Decision Rules by Randomized Iterative Local Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transformation-Based Regression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications (Friday 4:00pm)",
+   "chairs": [
+    "David Stirling {David Stirling Dblpgdxbgig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stock Trading System Using Reinforcement Learning with Cooperative Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Content-Based Image Retrieval Using Multiple-Instance Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Bayesian Kernel Methods",
+     "authors": [
+      "Alexander J. Smola {Alexander J. Smola Dblpsxalexanderjsmola}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Inside WEKA - and Beyond the Book",
+     "authors": [
+      "Ian H. Witten {Ian H. Witten Dblpwxianhwitten}",
+      "Eibe Frank {Eibe Frank Dblpfxeibefrank}",
+      "Bernhard Pfahringer {Bernhard Pfahringer Dblpbaxbea}",
+      "Mark Hall {Mark A. Hall Dblphxmarkahall}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Introduction to Minimum Length Encoding Inference",
+     "authors": [
+      "David Dowe {David Dowe Dblpcbdxdaeh}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaixgfcf": "08/6525",
+  "Dblpbaxbea": "10/140",
+  "Dblpbixcjbf": "18/2915",
+  "Dblpbxivanbratko": "b/IvanBratko",
+  "Dblpcbdxdaeh": "213/3047",
+  "Dblpcxjohncase": "c/JohnCase",
+  "Dblpcxrmcameronjones": "c/RMCameronJones",
+  "Dblpdfbxhacb": "351/7021",
+  "Dblpdgxghfh": "36/6757",
+  "Dblpdxsasodzeroski": "d/SasoDzeroski",
+  "Dblpdxtgdietterich": "d/TGDietterich",
+  "Dblpecxedhf": "42/4375",
+  "Dblpejxcdg": "49/236",
+  "Dblpfxeibefrank": "f/EibeFrank",
+  "Dblpgdxbgig": "63/1686",
+  "Dblphbxjge": "71/964",
+  "Dblphxmarkahall": "h/MarkAHall",
+  "Dblphxrobertholte": "h/RobertHolte",
+  "Dblpifxdfii": "85/3588",
+  "Dblpjaxcgi": "90/268",
+  "Dblpjhxdieh": "97/3847",
+  "Dblplxpatlangley": "l/PatLangley",
+  "Dblpmxdunjamladenic": "m/DunjaMladenic",
+  "Dblpmxraymondjmooney": "m/RaymondJMooney",
+  "Dblppxchpapadimitriou": "p/CHPapadimitriou",
+  "Dblpsxalexanderjsmola": "s/AlexanderJSmola",
+  "Dblptxsebastianthrun": "t/SebastianThrun",
+  "Dblpuxpauleutgoff": "u/PaulEUtgoff",
+  "Dblpwxgeoffreyiwebb": "w/GeoffreyIWebb",
+  "Dblpwxianhwitten": "w/IanHWitten"
+ }
+}

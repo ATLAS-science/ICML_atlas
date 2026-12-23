@@ -1,0 +1,52 @@
+# Machine Learning Workshop 1988 (the later ICML)
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Using a Generalization Hierarchy to Learn from Examples | Randy Kerber {Randy Kerber Dblpfbxccjg}
+Tuning Rule-Based Systems to Their Environments | Hans Tallis {Hans Tallis Dblpaexdjhd}
+On Asking the Right Questions | Brent J. Krawchuk {Brent J. Krawchuk Dblpabxcee}; Ian H. Witten {Ian H. Witten Dblpwxianhwitten}
+Concept Simplification and Prediction Accuracy | Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}; Jeffrey C. Schlimmer {Jeffrey C. Schlimmer Dblpsxjeffreycschlimmer}
+Learning Graph Models of Shape | Jakub Segen {Jakub Segen Dblpjixeiec}
+Learning Categorical Decision Criteria in Biomedical Domains | Kent A. Spackman {Kent A. Spackman Dblpabxeeeh}
+Conceptual Clumping of Binary Vectors with Occam's Razor | Jakub Segen {Jakub Segen Dblpjixeiec}
+AutoClass: A Bayesian Classification System | Peter C. Cheeseman {Peter C. Cheeseman Dblpbbxghgc}; James Kelly {James Kelly Dblpdcxchbf}; Matthew Self {Matthew Self Dblpbjxfibi}; John C. Stutz {John C. Stutz Dblpedxddjh}; Will Taylor {Will Taylor Dblpifxfbid}; Don Freeman {Don Freeman Dblpdexehid}
+Incremental Multiple Concept Learning Using Experiments | Klaus P. Gross {Klaus P. Gross Dblpihxefgb}
+Trading Off Simplicity and Coverage in Incremental concept Learning | Wayne Iba {Wayne Iba Dblpiexbhga}; James Wogulis {James Wogulis Dblpfixfjaf}; Pat Langley {Pat Langley Dblplxpatlangley}
+Deferred Commitment in UNIMEM: Waiting to Learn | Michael Lebowitz {Michael Lebowitz Dblpegxgfig}
+Experiments on the Costs and Benefits of Windowing in ID3 | Jarryl Wirth {Jarryl Wirth Dblpghxcfbb}; Jason Catlett {Jason Catlett Dblpfgxcgha}
+Improved Decision Trees: A Generalized Version of ID3 | Jie Cheng {Jie Cheng Dblpjaxbefh}; Usama M. Fayyad {Usama M. Fayyad Dblpfxusamamfayyad}; Keki B. Irani {Keki B. Irani Dblpixkekibirani}; Zhaogang Qian {Zhaogang Qian Dblpcfxfgdf}
+ID5: An Incremental ID3 | Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}
+Using Weighted Networks to Represent Classification Knowledge in Noisy Domains | Ming Tan {Ming Tan Dblpcfxbbfa}; Larry J. Eshelman {Larry J. Eshelman Dblpcbxggcb}
+An Empirical Comparison of Genetic and Decision-Tree Classifiers | J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}
+Population Size in classifier Systems | George G. Robertson {George G. Robertson Dblprxggrobertson}
+Representation and Hidden Bias: Gray vs. Binary Coding for Genetic Algorithms | Rich Caruana {Rich Caruana Dblpcxrichcaruana}; J. David Schaffer {J. David Schaffer Dblpefxcddg}
+Classifier Systems with Hamming Weights | Lawrence Davis {Lawrence Davis Dblpebxiff}; David K. Young {David K. Young Dblpjhxbihc}
+Midgard: A Genetic Approach to Adaptive Load Balancing for Distributed Systems | Adrian V. Sannier II {Adrian V. Sannier II Dblpacxdbad}; Erik D. Goodman {Erik D. Goodman Dblpfgxcefa}
+Some Interesting Properties of a Connectionist Inductive Learning System | Edward J. Wisniewski {Edward J. Wisniewski Dblpjexgcfi}; James A. Anderson {James A. Anderson Dblphexbfei}
+Competitive Reinforcement Learning | Kenton J. Lynne {Kenton J. Lynne Dblpaaxefcb}
+Connectionist Learning of Expert Backgammon Evaluations | Gerald Tesauro {Gerald Tesauro Dblpgixcbjh}
+Building and Using Mental Models in a Sensory-Motor Domain | Bartlett W. Mel {Bartlett W. Mel Dblpejxdagj}
+Reasoning about Operationality for Explanation-Based Learning | Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}
+Boundaries of Operationality | Michael S. Braverman {Michael S. Braverman Dblpacxhgi}; Stuart J. Russell {Stuart Russell Dblprxsjrussell}
+On the Tractability of Learning from Incomplete Theories | Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}; Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}
+Active Explanation Reduction: An Approach to the Multiple Explanations Problem | Shankar A. Rajamoney {Shankar A. Rajamoney Dblpghxdaic}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Generalizing Number and Learning from Multiple Examples in Explanation Based Learning | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Generalizing the Order of Operators in Macro-Operators | Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Using Experience-Based Learning in Game Playing | Kenneth A. De Jong {Kenneth A. De Jong Dblpdhxdjjh}; Alan C. Schultz {Alan C. Schultz Dblphixcda}
+Integrated Learning with Incorrect and Incomplete Theories | Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+An Approach Based on Integrated Learning to Generating Stories | Claudio Carpineto {Claudio Carpineto Dblpjcxfcbf}
+A Knowledge Intensive Approach to Concept Induction | Francesco Bergadano {Francesco Bergadano Dblpdhxbiaa}; Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}
+Learning to Program by Examining and Modifying Cases | Robert S. Williams {Robert S. Williams Dblphfxfhdi}
+Theory Discovery and the Hypothesis Language | Kevin T. Kelly {Kevin T. Kelly Dblpaaxfhg}
+Machine Invention of First Order Predicates by Inverting Resolution | Stephen H. Muggleton {Stephen H. Muggleton Dblpmxstephenmuggleton}; Wray L. Buntine {Wray L. Buntine Dblphcxdiif}
+The Interdependencies of Theory Formation, Revision, and Experimentation | Brian Falkenhainer {Brian Falkenhainer Dblpjaxfbdc}; Shankar A. Rajamoney {Shankar A. Rajamoney Dblpghxdaic}
+A Hill-Climbing Approach to Machine Discovery | Donald Rose {Donald Rose Dblpjjxdgad}; Pat Langley {Pat Langley Dblplxpatlangley}
+Reduction: A Practical Mechanism of Searching for Regularity in Data | Yi-Hua Wu {Yi-Hua Wu Dblpjdxbjii}
+Extending the Valiant Learning Model | Jonathan Amsterdam {Jonathan Amsterdam Dblpcfxgdcg}
+Learning Systems of First-Order Rules | Nicolas Helft {Nicolas Helft Dblpbjxbdfg}
+Two New Frameworks for Learning | Balas K. Natarajan {Balas K. Natarajan Dblpnxbknatarajan}; Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}
+Hypothesis Filtering: A Practical Approach to Reliable Learning | Oren Etzioni {Oren Etzioni Dblpexoetzioni}
+Diffy-S: Learning Robot Operator Schemata from Examples | Carl Myers Kadie {Carl Myers Kadie Dblpeexchaf}
+Experimental Results from an Evaluation of Algorithms that Learn to Control Dynamic Systems | Claude Sammut {Claude Sammut Dblpsxclaudesammut}
+Utilizing Experience for Improving the Tactical Manager | Michael D. Erickson {Michael D. Erickson Dblpdexdjec}; Jan M. Zytkow {Jan M. Zytkow Dblpgdxgcbf}
+Some Chunks Are Expensive | Milind Tambe {Milind Tambe Dblpghxcggh}; Allen Newell {Allen Newell Dblpabxejeg}
+The Role of Forgetting in Learning | Shaul Markovitch {Shaul Markovitch Dblpmxshaulmarkovitch}; Paul D. Scott {Paul D. Scott Dblphgxgfbe}

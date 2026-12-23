@@ -1,0 +1,1171 @@
+{
+ "year": 2010,
+ "source": "https://icml.cc/Conferences/2010/program_withpapers.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Never-Ending Learning",
+     "authors": [
+      "Tom Mitchell {Tom M. Mitchell Dblpibxbega}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Invited talk",
+     "authors": [
+      "Duncan Watts {Duncan J. Watts Dblpwxduncanjwatts}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Genes, Chromatin, and Transcription",
+     "authors": [
+      "Nir Friedman {Nir Friedman Dblpigxcej}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Guest lecture: the backward induction algorithm",
+     "authors": [
+      "Robert Aumann {Robert J. Aumann Dblpaxrobertjaumann}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Topic Models and Matrix Factorization (Tue 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spherical Topic Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conditional Topic Random Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Language-based Approach to Measuring Scholarly Impact",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mixed Membership Matrix Factorization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning 1 (Tue 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Least-Squares Policy Iteration: Bias-Variance Trade-off in Control Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finite-Sample Analysis of LSTD",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convergence of Least Squares Temporal Difference Methods Under General Conditions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Should one compute the Temporal Difference fix point or minimize the Bellman Residual? The unified oblique projection view",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ensemble Methods (Tue 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast boosting using adversarial bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting for Regression Transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supervised Aggregation of Classifiers using Artificial Prediction Markets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting Classifiers with Tightened L0-Relaxation Penalties",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Statistical Relational Learning (Tue 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Probabilistic Backward and Forward Reasoning in Stochastic Relational Worlds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Learning for Networked Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Markov Logic Networks Using Structural Motifs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bottom-Up Learning of Markov Network Structure",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Large-Scale Learning and Optimization (Tue 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A fast natural Newton method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A scalable trust-region algorithm with application to mixed-norm regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Making Large-Scale Nyström Approximation Possible",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gaussian Covariance and Scalable Variational Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matrix Factorization and Recommendation (Tue 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implicit Regularization in Variational Bayesian Matrix Factorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Nonparametric Matrix Factorization for Recorded Music",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simple Algorithm for Nuclear Norm Regularized Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transfer Learning for Collective Link Prediction in Multiple Heterogenous Domains",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning 2 (Tue 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximate Predictive Representations of Partially Observable Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructing States for Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Temporal Difference Bayesian Model Averaging: A Bayesian Perspective on Adapting Lambda",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Multi-Task Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep Learning 1 (Tue 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3D Convolutional Neural Networks for Human Action Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep networks for robust visual recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosted Backpropagation Learning for Training Deep Modular Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep learning via Hessian-free optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-Task and Transfer Learning (Tue 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Active Learning for Multi-Task Adaptive Filtering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tree-Guided Group Lasso for Multi-Task Regression with Structured Sparsity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OTL: A Framework of Online Transfer Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ranking and Preference Learning (Tue 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Label Ranking under Ambiguous Supervision for Learning Semantic Correspondences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Label Ranking Methods based on the Plackett-Luce Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Metric Learning to Rank",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Hierarchical Riffle Independent Groupings from Rankings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Latent-Variable Models (Tue 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The IBP Compound Dirichlet Process and its Application to Focused Topic Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Forgetting Counts: Constant Memory Inference for a Dependent Hierarchical Pitman-Yor Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Stick-Breaking Construction of the Beta Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distance dependent Chinese restaurant processes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning 3 (Tue 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generalizing Apprenticeship Learning across Hypothesis Classes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Off-Policy Learning Control with Function Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Reinforcement Learning with Multiple Reward Functions for Randomized Controlled Trial Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Internal Rewards Mitigate Agent Boundedness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep Learning 2 (Tue 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Restricted Boltzmann Machines are Hard to Approximately Evaluate or Simulate",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Supervised t-Distributed Embedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rectified Linear Units Improve Restricted Boltzmann Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Deep Boltzmann Machines using Adaptive MCMC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Structured Output Learning (Tue 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Structured Output Learning with Indirect Supervision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Tree Conditional Random Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Efficiently with Approximate Inference via Dual Losses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dimensionality Reduction 1 (Tue 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Estimation of (near) low-rank matrices with noise and high-dimensional scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A DC Programming Approach for Sparse Eigenvalue Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast Augmented Lagrangian Algorithm for Learning Low-Rank Matrices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Sparse Nonparametric Conditional Covariance Selection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper: Hilbert Space Embeddings of Hidden Markov Models (Wed 08.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hilbert Space Embeddings of Hidden Markov Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Clustering (Wed 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding Planted Partitions in Nearly Linear Time using Arrested Spectral Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Total Variation, Cheeger Cuts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power Iteration Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Graph Mode Seeking by Graph Shift",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning 4 (Wed 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analysis of a Classification-based Policy Iteration Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonparametric Return Distribution Approximation for Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inverse Optimal Control with Linearly-Solvable MDPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Selection Using Regularization in Approximate Linear Programs for Markov Decision Processes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Risk estimation and Cost-sensitive Learning (Wed 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Risk minimization, probability elicitation, and cost-sensitive SVMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One-sided Support Vector Regression for Multiclass Cost-sensitive Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Risk Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Risk Stratification in Clinical Datasets: Identifying Patients at Risk of Rare Outcomes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Kernels (Wed 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two-Stage Learning Kernel Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Neighborhood Subgraph Pairwise Distance Kernel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On learning with kernels for unordered pairs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalization Bounds for Learning Kernels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dimensionality Reduction 2 (Wed 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Local Minima Embedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Projection Penalties: Dimension Reduction without Loss",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Elastic Embedding Algorithm for Dimensionality Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Transformation-Based Dimensionality Reduction to Feature Selection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Application Paper: (Wed 14.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling Transfer Learning in Human Categorization with the Hierarchical Dirichlet Process",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Applications 1 (Wed 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Web-Scale Bayesian Click-Through rate Prediction for Sponsored Search Advertising in Microsoft's Bing Search Engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting Large-Scale System Problems by Mining Console Logs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Role of Machine Learning in Business Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Clustering 1 (Wed 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Translation-invariant Wishart-Dirichlet Process for Clustering Distance Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variable Selection in Model-Based Clustering: To Do or To Facilitate",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonparametric Information Theoretic Clustering Algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Causal Inference (Wed 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Temporal Causal Graphs for Relational Time-Series Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Causal filter selection in microarray data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Telling cause from effect based on high-dimensional observations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Interaction via the Principle of Maximum Causal Entropy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Large Margin Methods (Wed 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Margin Perceptron with Unlearning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Class Pegasos on a Budget",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COFFIN: A Computational Framework for Linear SVMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Formulations for Handling Uncertainty in Kernel Matrices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compact Representations (Wed 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Fast Approximations of Sparse Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Submodular Dictionary Selection for Sparse Representation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proximal Methods for Sparse Hierarchical Dictionary Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Projection Learning for Hashing with Compact Codes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Student Paper: On the Consistency of Ranking Algorithms (Thu 08.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Consistency of Ranking Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphical Models (Thu 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Heterogeneous Continuous Dynamic Bayesian Networks with Flexible Structure and Inter-Time Segment Information Sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous-Time Belief Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Data-Independence for Fast Belief-Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerated dual decomposition for MAP inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Clustering 2 (Thu 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multiple Non-Redundant Spectral Clustering Views",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mining Clustering Dimensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing Clusterings in Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Subspace Segmentation by Low-Rank Representation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Feature and Kernel Selection (Thu 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simple and Efficient Multiple Kernel Learning by Group Lasso",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Streaming Feature Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Selection as a One-Player Game",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Sparse SVM for Feature Selection on Very High Dimensional Datasets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning Theory (Thu 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Learning with Partially Observed Attributes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Interaction between Norm and Dimensionality: Multiple Regimes in Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Analysis of the Convergence of Graph Laplacians",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Exploration and Feature Construction (Thu 10.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Selection of Multiple Bandit Arms: Theory and Practice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-based reinforcement learning with nearly tight exploration complexity bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Theoretical Analysis of Feature Pooling in Visual Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Local Coordinate Coding using Local Tangents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Applications 2 (Thu 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Music Plus One and Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Climbing the Tower of Babel: Unsupervised Multilingual Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FAB-MAP: Appearance-Based Place Recognition and Mapping using a Learned Visual Vocabulary Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Latent Variable Models for Object Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semi-Supervised Learning 1 (Thu 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Large Graph Construction for Scalable Semi-Supervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiscale Wavelets on Trees, Graphs and High Dimensional Data: Theory and Applications to Semi Supervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Performance Semi-Supervised Learning using Discriminatively Constrained Generative Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotic Analysis of Generative Semi-Supervised Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Gaussian Processes (Thu 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparse Gaussian Process Regression via L1 Penalization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Surrogating the surrogate: accelerating Gaussian-process-based global optimization with a mixture cross-entropy algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gaussian Processes Multiple Instance Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gaussian Process Optimization in the Bandit Setting: No Regret and Experimental Design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Learning (Thu 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Prediction with Privacy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implicit Online Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Learning for Group Lasso",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Spanning Trees and the Prediction of Weighted Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-Agent Learning (Thu 13.30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-agent Learning Experiments on Repeated Matrix Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classes of Multiagent Q-learning Dynamics with epsilon-greedy Exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiagent Inductive Learning: an Argumentation-based Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convergence, Targeted Optimality, and Safety in Multiagent Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphical Models and Bayesian Methods (Thu 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Particle Filtered MCMC-MLE with Connections to Contrastive Divergence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Local Contrastive Objectives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Task Learning of Gaussian Graphical Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Programs: A Hierarchical Bayesian Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semi-Supervised Learning 2 (Thu 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cognitive Models of Test-Item Effects in Human Category Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Analysis of Co-Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning from Noisy Side Information by Generalized Maximum Entropy Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SVM Classifier Estimation from Group Probabilities",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Time-Series Analysis (Thu 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application of Machine Learning To Epileptic Seizure Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamical Products of Experts for Modeling Financial Time Series",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gaussian Process Change Point Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning the Linear Dynamical System with ASOS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online and Active Learning (Thu 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Budgeted Distribution Learning of Belief Net Parameters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive Submodular Set Cover",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning optimally diverse rankings over large document collections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Budgeted Nonparametric Learning from Data Streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-Label and Multi-Instance Learning (Thu 15.40)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Conditional Random Field for Multiple-Instance Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large Scale Max-Margin Multi-Label Classification with Priors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayes Optimal Multilabel Classification via Probabilistic Classifier Chains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graded Multilabel Classification: The Ordinal Case",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Geometric Tools for Identifying Structure in Large Social and Information Networks",
+     "authors": [
+      "Michael W. Mahoney {Michael W. Mahoney Dblpbaxgjhi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Domain Adaptation",
+     "authors": [
+      "Hal Daumé III {Hal Daumé III Dblphhxcifg}",
+      "John Blitzer {John Blitzer Dblpeixcbgd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Sparse Modeling: Theory, Algorithms and Applications",
+     "authors": [
+      "Irina Rish {Irina Rish Dblprxirinarish}",
+      "Genady Grabarnik {Genady Grabarnik Dblpbjxfafg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Learning through Exploration",
+     "authors": [
+      "Alina Beygelzimer {Alina Beygelzimer Dblpchxbgid}",
+      "John Langford {John Langford Dblphhxeeii}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Metric Learning",
+     "authors": [
+      "Brian Kulis {Brian Kulis Dblpedxdhdc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Privacy-preserving Data Mining",
+     "authors": [
+      "Stan Matwin {Stan Matwin Dblpmxstanmatwin}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Stochastic Optimization for Machine Learning",
+     "authors": [
+      "Nathan Srebro {Nathan Srebro Dblpfaxdgdd}",
+      "Ambuj Tewari {Ambuj Tewari Dblpcexfgh}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxrobertjaumann": "a/RobertJAumann",
+  "Dblpbaxgjhi": "10/6978",
+  "Dblpbjxfafg": "19/5056",
+  "Dblpcexfgh": "24/567",
+  "Dblpchxbgid": "27/1683",
+  "Dblpedxdhdc": "43/3732",
+  "Dblpeixcbgd": "48/2163",
+  "Dblpfaxdgdd": "50/3633",
+  "Dblphhxcifg": "77/2856",
+  "Dblphhxeeii": "77/4488",
+  "Dblpibxbega": "81/1460",
+  "Dblpigxcej": "86/249",
+  "Dblpmxstanmatwin": "m/StanMatwin",
+  "Dblprxirinarish": "r/IrinaRish",
+  "Dblpwxduncanjwatts": "w/DuncanJWatts"
+ }
+}

@@ -1,0 +1,48 @@
+# ICML 1994
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A New Method for Predicting Protein Secondary Structures Based on Stochastic Tree Grammars | Naoki Abe {Naoki Abe Dblpiixgeif}; Hiroshi Mamitsuka {Hiroshi Mamitsuka Dblpfjxcaib}
+Learning Recursive Relations with Randomly Selected Small Training Sets | David W. Aha {David W. Aha Dblpcfxffh}; Stephane Lapointe {Stephane Lapointe Dblpjixhgg}; Charles X. Ling {Charles X. Ling Dblpjjxeagc}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}
+Improving Accuracy of Incorrect Domain Theories | Lars Asker {Lars Asker Dblpfaxefii}
+Greedy Attribute Selection | Rich Caruana {Rich Caruana Dblpcxrichcaruana}; Dayne Freitag {Dayne Freitag Dblpiaxcche}
+Using Sampling and Queries to Extract Rules from Trained Neural Networks | Mark W. Craven {Mark W. Craven Dblpcbcxhiai}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+The Generate, Test, and Explain Discovery System Architecture | Michael de la Maza {Michael de la Maza Dblphdxggc}
+Boosting and Other Machine Learning Algorithms | Harris Drucker {Harris Drucker Dblpccxgecf}; Corinna Cortes {Corinna Cortes Dblphhxfhid}; Lawrence D. Jackel {Lawrence D. Jackel Dblpahxeee}; Yann LeCun {Yann LeCun Dblplxyannlecun}; Vladimir Vapnik {Vladimir Vapnik Dblpdbxgeie}
+In Defense of C4.5: Notes in Learning One-Level Decision Trees | Tapio Elomaa {Tapio Elomaa Dblpibxgfd}
+Incremental Reduced Error Pruning | Johannes Fürnkranz {Johannes Fürnkranz Dblpfxjohannesfurnkranz}; Gerhard Widmer {Gerhard Widmer Dblpwxgerhardwidmer}
+An Incremental Learning Approach for Completable Planning | Melinda T. Gervasio {Melinda T. Gervasio Dblpdexehcf}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Learning by Experimentation: Incremental Refinement of Incomplete Planning Domains | Yolanda Gil {Yolanda Gil Dblpiixcgig}
+Learning Disjunctive Concepts by Means of Genetic Algorithms | Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}; Floriano Zini {Floriano Zini Dblpbixcidb}
+Consideration of Risk in Reinforcement Learning | Matthias Heger {Matthias Heger Dblpidxfgca}
+Rule Induction for Semantic Query Optimization | Chun-Nan Hsu {Chun-Nan Hsu Dblphxchunnanhsu}; Craig A. Knoblock {Craig A. Knoblock Dblpkxcaknoblock}
+Irrelevant Features and the Subset Selection Problem | George H. John {George H. John Dblpicxgiae}; Ron Kohavi {Ron Kohavi Dblpkxronkohavi}; Karl Pfleger {Karl Pfleger Dblpgjxfcih}
+An Efficient Subsumption Algorithm for Inductive Logic Programming | Jörg-Uwe Kietz {Jörg-Uwe Kietz Dblpicxdhdi}; Marcus Lübbe {Marcus Lübbe Dblpcgxffgj}
+Getting the Most from Flawed Theories | Moshe Koppel {Moshe Koppel Dblpkxmoshekoppel}; Alberto Maria Segre {Alberto Maria Segre Dblpcaaxhjcd}; Ronen Feldman {Ronen Feldman Dblpfxronenfeldman}
+Heterogeneous Uncertainty Sampling for Supervised Learning | David D. Lewis {David D. Lewis Dblplxdaviddlewis}; Jason Catlett {Jason Catlett Dblpfgxcgha}
+Markov Games as a Framework for Multi-Agent Reinforcement Learning | Michael L. Littman {Michael L. Littman Dblplxmllittman}
+To Discount or Not to Discount in Reinforcement Learning: A Case Study Comparing R Learning and Q Learning | Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}
+Comparing Methods for Refining Certainty-Factor Rule-Bases | J. Jeffrey Mahoney {J. Jeffrey Mahoney Dblpdjxgfbg}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Reward Functions for Accelerated Learning | Maja J. Mataric {Maja J. Mataric Dblpdhxfcbg}
+Efficient Algorithms for Minimizing Cross Validation Error | Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}; Mary S. Lee {Mary S. Lee Dblpdhxeiea}
+Revision of Production System Rule-Bases | Patrick M. Murphy {Patrick M. Murphy Dblpijxbbh}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+Using Genetic Search to Refine Knowledge-based Neural Networks | David W. Opitz {David W. Opitz Dblpjfxbfdb}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+Reducing Misclassification Costs | Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}; Christopher J. Merz {Christopher J. Merz Dblpaaxedii}; Patrick M. Murphy {Patrick M. Murphy Dblpijxbbh}; Kamal M. Ali {Kamal M. Ali Dblpifxfade}; Timothy Hume {Timothy Hume Dblpaaxbjfc}; Clifford Brunk {Clifford Brunk Dblpcfxefaa}
+Incremental Multi-Step Q-Learning | Jing Peng {Jing Peng Dblpafxeddd}; Ronald J. Williams {Ronald J. Williams Dblpgdxdgdc}
+The Minimum Description Length Principle and Categorical Theories | J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}
+Towards a Better Understanding of Memory-based Reasoning Systems | John Rachlin {John Rachlin Dblpbixfbdc}; Simon Kasif {Simon Kasif Dblpkxsimonkasif}; Steven Salzberg {Steven Salzberg Dblpsxstevensalzberg}; David W. Aha {David W. Aha Dblpcfxffh}
+Hierarchical Self-Organization in Genetic programming | Justinian P. Rosca {Justinian P. Rosca Dblpidxfdfg}; Dana H. Ballard {Dana H. Ballard Dblpgixgecj}
+A Conservation Law for Generalization Performance | Cullen Schaffer {Cullen Schaffer Dblpgjxiie}
+On the Worst-Case Analysis of Temporal-Difference Learning Algorithms | Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}; Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+A Constraint-based Induction Algorithm in FOL | Michèle Sebag {Michèle Sebag Dblpsxmichelesebag}
+Learning Without State-Estimation in Partially Observable Markovian Decision Processes | Satinder P. Singh {Satinder Singh Dblpajxdafi}; Tommi S. Jaakkola {Tommi S. Jaakkola Dblpjxtommijaakkola}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+Prototype and Feature Selection by Sampling and Random Mutation Hill Climbing Algorithms | David B. Skalak {David B. Skalak Dblpgcxbejd}
+A Bayesian Framework to Integrate Symbolic and Neural Learning | Irina Tchoumatchenko {Irina Tchoumatchenko Dblpeixcbfd}; Jean-Gabriel Ganascia {Jean-Gabriel Ganascia Dblpgxjgganascia}
+A Modular Q-Learning Architecture for Manipulator Task Decomposition | Chen-Khong Tham {Chen-Khong Tham Dblpaixef}; Richard W. Prager {Richard W. Prager Dblpdfxcjhg}
+An Improved Algorithm for Incremental Induction of Decision Trees | Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}
+A Powerful Heuristic for the Discovery of Complex Patterned Behaviour | Raúl E. Valdés-Pérez {Raúl E. Valdés-Pérez Dblpcaxcdie}; Aurora Pérez {Aurora Pérez Dblpacxegdd}
+Small Sample Decision tree Pruning | Sholom M. Weiss {Sholom M. Weiss Dblpwxsholommweiss}; Nitin Indurkhya {Nitin Indurkhya Dblpijxdcgd}
+Combining Top-down and Bottom-up Techniques in Inductive Logic Programming | John M. Zelle {John M. Zelle Dblpafxgacb}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}; Joshua B. Konvisser {Joshua B. Konvisser Dblpijxid}
+Selective Reformulation of Examples in Concept Learning | Jean-Daniel Zucker {Jean-Daniel Zucker Dblphixcehi}; Jean-Gabriel Ganascia {Jean-Gabriel Ganascia Dblpgxjgganascia}
+A Statistical Approach to Decision Tree Modeling | Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+Bayesian Inductive Logic Programming | Stephen H. Muggleton {Stephen H. Muggleton Dblpmxstephenmuggleton}
+Frequencies vs. Biases: Machine Learning Problems in Natural Language Processing - Abstract | Fernando C. N. Pereira {Fernando C. N. Pereira Dblppxfernandocnpereira}

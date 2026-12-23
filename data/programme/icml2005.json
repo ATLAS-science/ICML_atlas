@@ -1,0 +1,956 @@
+{
+ "year": 2005,
+ "source": "https://icml.cc/Conferences/2005/ICML_agenda.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Dirichlet Processes, Chinese Restaurant Processes, and all that",
+     "authors": [
+      "Michael Jordan {Michael I. Jordan Dblpjxmichaelijordan}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Privacy and background Knowledge",
+     "authors": [
+      "Johannes Gehrke {Johannes Gehrke Dblpgxjohannesgehrke}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Why Computers Need to Learn About Music (joint with ILP 2005)",
+     "authors": [
+      "Gerhard Widmer {Gerhard Widmer Dblpwxgerhardwidmer}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Best Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A support vector method for multivariate performance measures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal sensor placements in Gaussian processes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic Approaches 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient discriminative learning of Bayesian network classifier via boosted augmented naive Bayes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative versus generative parameter and structure learning of Bayesian network classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning class-discriminative dynamic Bayesian networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Harmonic mixtures: combining mixture models and graph-based methods for inductive and scalable semi-supervised learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A causal approach to hierarchical decomposition of factored MDPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying useful subgoals in reinforcement learning by local graph partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning predictive state representations in dynamical systems without reset",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning predictive representations from a history",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Decision Tree Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tempering for Bayesian C&RT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalized skewing for functions with continuous and nominal attributes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Why skewing works: learning difficult Boolean functions with greedy tree learners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Closed-form dual perturb and combine for tree-based models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dimensionality Reduction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Supervised dimensionality reduction using mixture models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical and computational analysis of locality preserving projection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large margin non-linear embedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Independent subspace analysis using geodesic spanning trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic Approaches 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Computational aspects of Bayesian partition models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchic Bayesian models for kernel learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expectation maximization algorithms for conditional likelihoods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compact approximations to Bayesian predictive distributions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploration and apprenticeship learning in reinforcement learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian sparse sampling for on-line reward optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounded real-time dynamic programming: RTDP with monotone upper bounds and performance guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finite time bounds for sampling based fitted value iteration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning and Bioinformatics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New kernels for protein structural motif discovery and function classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large scale genomic sequence SVM classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting protein folds with structural repeats using a chain graph model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-class protein fold recognition using adaptive codes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Gaussian Processes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Gaussian processes from multiple tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preference learning with Gaussian processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heteroscedastic Gaussian process regression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphed Based Data",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Semi-supervised graph clustering: a kernel approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning from labeled and unlabeled data on a directed graph",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online learning over graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal assignment kernels for attributed molecular graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ensemble Methods 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ensembles of biased classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experimental comparison between bagging and Monte Carlo ensemble classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A practical generalization of Fourier-based learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using additive expert ensembles to cope with concept drift",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A graphical model for chord progressions embedded in a psychoacoustic space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting probability distributions for surf height using an ensemble of mixture density networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A brain computer interface with online feedback based on magnetoencephalography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning strategies for story comprehension: a reinforcement learning approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning and Vision 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Non-negative tensor factorization with applications to statistics and computer vision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Q-learning of sequential attention for visual object recognition from informative local descriptors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Object correspondence as a machine learning problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive learning of mappings from visual percepts to actions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Kernel Methods and SVMs 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Explanation-Augmented SVM: an approach to incorporating domain knowledge into SVM learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New approaches to support vector ordinal regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predictive low-rank decomposition for kernel methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The cross entropy method for classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphical Models for Text, Language and Web",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "2D Conditional Random Fields for Web information extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting syntactic, semantic and lexical regularities in language modeling via directed Markov random fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integer linear programming inference for conditional random fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active learning for Hidden Markov Models: objective functions and algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reinforcement learning with Gaussian processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proto-value functions: developmental reinforcement learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TD(lambda) networks: temporal-difference networks with eligibility traces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to compete, compromise, and cooperate in repeated general-sum games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Feature Selection and Dimensionality Reduction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Action respecting embedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multimodal oriented discriminant analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalized LARS as an effective feature selection tool for text classification with SVMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online feature selection for pixel classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning from Structured Data",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Weighted decomposition kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning structured prediction models: a large margin approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning as search optimization: approximate large margin methods for structured prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Propagating distributions on a hypergraph by dual information regularization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PAC-Bayes risk bounds for sample-compressed Gibbs classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Error bounds for correlation clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A comparison of tight generalization error bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Error limiting reductions between classification tasks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probability Estimation and Ranking",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Predicting good probabilities with supervised learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Naive Bayes models for probability estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Augmenting naive Bayes for ranking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to rank using gradient descent",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scientific Discovery, Meta-Learning and Instance-Based Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New d-separation identification results for learning continuous latent variable models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing overfitting in process model induction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting relative performance of classifiers from samples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast condensed nearest neighbor rule",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-Instance Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-instance tree learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supervised versus multiple instance learning: an empirical comparison",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ROC Analysis",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing abstaining classifiers using ROC analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ROC confidence bands: an empirical evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Logistic Regressions",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Incomplete-data classification using logistic regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logistic regression with an auxiliary data source",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning and Vision 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linear Asymmetric Classifier for cascade detectors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variational Bayesian image modelling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Kernel Methods and SVMs 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implicit surface modelling as an eigenvalue problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building Sparse Large Margin Classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adapting two-class support vector classification methods to many class problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An efficient method for simplifying support vector machines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement and Agent Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hedged learning: regret-minimization with learning experts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic preferences in multi-criteria reinforcement learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning approximate preconditions for methods in hierarchical plans",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recycling data for multi-agent learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Clustering",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust one-class clustering using hybrid global and local search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-way distributional clustering via pairwise interactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing clusterings: an axiomatic view",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian hierarchical clustering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Text Classification and Information Extraction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning hierarchical multi-category text classification models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A model for handling approximate, noisy or incomplete labeling in text classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating machine learning for information extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learn to weight terms in information retrieval using category information",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Kernel Methods and SVMs 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Supervised clustering with support vector machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Healing the relevance vector machine through augmentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dirichlet Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dirichlet enhanced relational learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling word burstiness using the Dirichlet distribution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Dirichlet model for document classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning in Bioinformatics and Robotics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning discontinuities with products-of-sigmoids for switching between local models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active learning for sampling in time-series experiments with application to gene expression analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised evidence integration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distances and Measures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A new Mallows distance based metric for comparing clusterings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating and computing density based distance metrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A martingale framework for concept change detection in time-varying data streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Kernel Methods and SVMs",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A general regression technique for learning transductions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond the point cloud: from transductive to semi-supervised learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast maximum margin matrix factorization for collaborative prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning and Robotics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coarticulation: an approach for generating concurrent plans in Markov decision processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recognition and reproduction of gestures using a probabilistic framework combining PCA, ICA and HMM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High speed obstacle avoidance using monocular vision and reinforcement learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Manifolds and Dimensionality Reduction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analysis and extension of spectral methods for nonlinear dimensionality reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering through ranking on manifolds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intrinsic dimensionality estimation of submanifolds in Rd",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Inductive Logic Programming Track (joint with ILP 2005)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning first-order probabilistic models with combining rules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning the structure of Markov logic networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ensemble Methods and Output Codes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A smoothed boosting algorithm using probabilistic output codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unifying the error-correcting and output-code AdaBoost within the margin framework",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning - Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A theoretical analysis of Model-Based Interval Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relating reinforcement learning performance to classification performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scalability",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast inference and learning in large-state-space HMMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Core Vector Regression for very large regression problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Statistical Relational Learning (joint with ILP 2005)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining model-based and instance-based learning for first order regression",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgxjohannesgehrke": "g/JohannesGehrke",
+  "Dblpjxmichaelijordan": "j/MichaelIJordan",
+  "Dblpwxgerhardwidmer": "w/GerhardWidmer"
+ }
+}

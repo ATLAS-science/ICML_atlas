@@ -1,0 +1,74 @@
+# ICML 1995
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+On-line Learning of Binary Lexical Relations Using Two-dimensional Weighted Majority Algorithms | Naoki Abe {Naoki Abe Dblpiixgeif}; Hang Li {Hang Li Dblpidxffgaybb}; Atsuyoshi Nakamura {Atsuyoshi Nakamura Dblpgexgeih}
+On Handling Tree-Structured Attributed in Decision Tree Learning | Hussein Almuallim {Hussein Almuallim Dblpgjxdaec}; Yasuhiro Akiba {Yasuhiro Akiba Dblpbgxebf}; Shigeo Kaneda {Shigeo Kaneda Dblphcxccfa}
+Theory and Applications of Agnostic PAC-Learning with Small Decision Trees | Peter Auer {Peter Auer Dblpecxcdjc}; Robert C. Holte {Robert C. Holte Dblphxrobertholte}; Wolfgang Maass {Wolfgang Maass Dblpmxwolfgangmaass}
+Residual Algorithms: Reinforcement Learning with Function Approximation | Leemon C. Baird III {Leemon C. Baird III Dblpbxlcbaird}
+Removing the Genetics from the Standard Genetic Algorithm | Shumeet Baluja {Shumeet Baluja Dblphixeeeh}; Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+Inductive Learning of Reactive Action Models | Scott Benson {Scott Benson Dblpidxdii}
+Visualizing High-Dimensional Structure with the Incremental Grid Growing Neural Network | Justine Blackmore {Justine Blackmore Dblpidxdgcc}; Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}
+Empirical Support for Winnow and Weighted-Majority Based Algorithms: Results on a Calendar Scheduling Domain | Avrim Blum {Avrim Blum Dblpbxavrimblum}
+Automatic Selection of Split Criterion during Tree Growing Based on Node Location | Carla E. Brodley {Carla E. Brodley Dblpcexbjeb}
+A Lexical Based Semantic Bias for Theory Revision | Clifford Brunk {Clifford Brunk Dblpcfxefaa}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+A Comparative Evaluation of Voting and Meta-learning on Partitioned Data | Philip K. Chan {Philip K. Chan Dblpcbxbjhf}; Salvatore J. Stolfo {Salvatore J. Stolfo Dblpsxsalvatorejstolfo}
+Fast and Efficient Reinforcement Learning with Truncated Temporal Differences | Pawel Cichosz {Pawel Cichosz Dblpcxpawelcichosz}; Jan J. Mulawka {Jan J. Mulawka Dblphixcjce}
+K*: An Instance-based Learner Using and Entropic Distance Measure | John G. Cleary {John G. Cleary Dblpcxjohngcleary}; Leonard E. Trigg {Leonard E. Trigg Dblptxletrigg}
+Fast Effective Rule Induction | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Text Categorization and Relational Learning | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Protein Folding: Symbolic Refinement Competes with Neural Networks | Susan Craw {Susan Craw Dblpfcxccig}; Paul Hutton {Paul Hutton Dblpjcxgieh}
+A Bayesian Analysis of Algorithms for Learning Finite Functions | James Cussens {James Cussens Dblpjhxbeea}
+Committee-Based Sampling For Training Probabilistic Classifiers | Ido Dagan {Ido Dagan Dblpjfxcie}; Sean P. Engelson {Sean P. Engelson Dblpaxshlomoargamon}
+Learning Prototypical Concept Descriptions | Piew Datta {Piew Datta Dblpafxdahb}; Dennis F. Kibler {Dennis F. Kibler Dblpkxdennisfkibler}
+A Case Study of Explanation-Based Control | Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Explanation-Based Learning and Reinforcement Learning: A Unified View | Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}; Nicholas S. Flann {Nicholas S. Flann Dblpfxnicholassflann}
+Lessons from Theory Revision Applied to Constructive Induction | Steven K. Donoho {Steven K. Donoho Dblpchxdiii}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Supervised and Unsupervised Discretization of Continuous Features | James Dougherty {James Dougherty Dblphexbhcg}; Ron Kohavi {Ron Kohavi Dblpkxronkohavi}; Mehran Sahami {Mehran Sahami Dblpjgxeib}
+Bounds on the Classification Error of the Nearest Neighbor Rule | John A. Drakopoulos {John A. Drakopoulos Dblpbaxbic}
+Q-Learning for Bandit Problems | Michael O. Duff {Michael O. Duff Dblpcdxdhad}
+Distilling Reliable Information From Unreliable Theories | Sean P. Engelson {Sean P. Engelson Dblpaxshlomoargamon}; Moshe Koppel {Moshe Koppel Dblpkxmoshekoppel}
+A Quantitative Study of Hypothesis Selection | Philip W. L. Fong {Philip W. L. Fong Dblpfxphilipwlfong}
+Learning Proof Heuristics by Adaptive Parameters | Matthias Fuchs {Matthias Fuchs Dblpbaxeff}
+Efficient Algorithms for Finding Multi-way Splits for Decision Trees | Truxton Fulton {Truxton Fulton Dblphhxfhcf}; Simon Kasif {Simon Kasif Dblpkxsimonkasif}; Steven Salzberg {Steven Salzberg Dblpsxstevensalzberg}
+Ant-Q: A Reinforcement Learning Approach to the Traveling Salesman Problem | Luca Maria Gambardella {Luca Maria Gambardella Dblpbgxciif}; Marco Dorigo {Marco Dorigo Dblpdxmarcodorigo}
+Stable Function Approximation in Dynamic Programming | Geoffrey J. Gordon {Geoffrey J. Gordon Dblpebxeih}
+The Challenge of Revising an Impure Theory | Russell Greiner {Russell Greiner Dblpgxrussellgreiner}
+Symbiosis in Multimodal Concept Learning | Jukka Hekanaho {Jukka Hekanaho Dblpjjxgda}
+Tracking the Best Expert | Mark Herbster {Mark Herbster Dblphgxgjhj}; Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+Reinforcement Learning by Stochastic Hill Climbing on Discounted Reward | Hajime Kimura {Hajime Kimura Dblpjixbide}; Masayuki Yamamura {Masayuki Yamamura Dblphexcccf}; Shigenobu Kobayashi {Shigenobu Kobayashi Dblpfexgfbj}
+Automatic Parameter Selection by Minimizing Estimated Error | Ron Kohavi {Ron Kohavi Dblpkxronkohavi}; George H. John {George H. John Dblpicxgiae}
+Error-Correcting Output Coding Corrects Bias and Variance | Eun Bae Kong {Eun Bae Kong Dblpcgxbhi}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+Learning to Make Rent-to-Buy Decisions with Systems Applications | P. Krishnan {P. Krishnan Dblphdxddbd}; Philip M. Long {Philip M. Long Dblpggxfchf}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+NewsWeeder: Learning to Filter Netnews | Ken Lang {Ken Lang Dblpgjxcec}
+Hill Climbing Beats Genetic Search on a Boolean Circuit Synthesis Problem of Koza's | Kevin J. Lang {Kevin J. Lang Dblpghxejii}
+Case-Based Acquisition of Place Knowledge | Pat Langley {Pat Langley Dblplxpatlangley}; Karl Pfleger {Karl Pfleger Dblpgjxfcih}
+Comparing Several Linear-threshold Learning Algorithms on Tasks Involving Superfluous Attributes | Nick Littlestone {Nick Littlestone Dblpabxeeje}
+Learning Policies for Partially Observable Environments: Scaling Up | Michael L. Littman {Michael L. Littman Dblplxmllittman}; Anthony R. Cassandra {Anthony R. Cassandra Dblpggxebfh}; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}
+Increasing the Performance and Consistency of Classification Trees by Using the Accuracy Criterion at the Leaves | David J. Lubinsky {David J. Lubinsky Dblpfexghaj}
+Efficient Learning with Virtual Threshold Gates | Wolfgang Maass {Wolfgang Maass Dblpmxwolfgangmaass}; Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+Instance-Based Utile Distinctions for Reinforcement Learning with Hidden State | R. Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Efficient Learning from Delayed Rewards through Symbiotic Evolution | David E. Moriarty {David E. Moriarty Dblpjbxejjd}; Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}
+Free to Choose: Investigating the Sample Complexity of Active Learning of Real Valued Functions | Partha Niyogi {Partha Niyogi Dblpcaxfddj}
+On Learning Decision Committees | Richard Nock {Richard Nock Dblpnxrichardnock}; Olivier Gascuel {Olivier Gascuel Dblpiaxfdge}
+Inferring Reduced Ordered Decision Graphs of Minimum Description Length | Arlindo L. Oliveira {Arlindo L. Oliveira Dblpoxarlindololiveira}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+On Pruning and Averaging Decision Trees | Jonathan J. Oliver {Jonathan J. Oliver Dblpahxgdha}; David J. Hand {David J. Hand Dblpgfxdhcb}
+Efficient Memory-Based Dynamic Programming | Jing Peng {Jing Peng Dblpafxeddd}
+Using Multidimensional Projection to Find Relations | Eduardo Pérez {Eduardo Pérez Dblpeixebfb}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Compression-Based Discretization of Continuous Attributes | Bernhard Pfahringer {Bernhard Pfahringer Dblpbaxbea}
+MDL and Categorical Theories (Continued) | J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}
+For Every Generalization Action, Is There Really an Equal and Opposite Reaction? | R. Bharat Rao {R. Bharat Rao Dblpdhxfddh}; Diana F. Gordon {Diana F. Gordon Dblpsxdianafspears}; William M. Spears {William M. Spears Dblpsxwilliammspears}
+Active Exploration and Learning in real-Valued Spaces using Multi-Armed Bandit Allocation Indices | Marcos Salganicoff {Marcos Salganicoff Dblphcxcehj}; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar}
+Discovering Solutions with Low Kolmogorov Complexity and High Generalization Capability | Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+A Comparison of Induction Algorithms for Selective and non-Selective Bayesian Classifiers | Moninder Singh {Moninder Singh Dblpbbxbcig}; Gregory M. Provan {Gregory M. Provan Dblpibxcije}
+Retrofitting Decision Tree Classifiers Using Kernel Density Estimation | Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}; Alexander G. Gray {Alexander G. Gray Dblpifxbba}; Usama M. Fayyad {Usama M. Fayyad Dblpfxusamamfayyad}
+Automatic Speaker Recognition: An Application of Machine Learning | Brett Squires {Brett Squires Dblpddxfjbi}; Claude Sammut {Claude Sammut Dblpsxclaudesammut}
+An Inductive Learning Approach to Prognostic Prediction | W. Nick Street {W. Nick Street Dblpibxdjaj}; Olvi L. Mangasarian {Olvi L. Mangasarian Dblpmxolvilmangasarian}; William H. Wolberg {William H. Wolberg Dblpigxgcig}
+TD Models: Modeling the World at a Mixture of Time Scales | Richard S. Sutton {Richard S. Sutton Dblpeixgaha}
+Learning Collection Fusion Strategies for Information Retrieval | Geoffrey G. Towell {Geoffrey G. Towell Dblpgcxchcc}; Ellen M. Voorhees {Ellen M. Voorhees Dblpgaxdhfd}; Narendra Kumar Gupta {Narendra Kumar Gupta Dblpicxiii}; Ben Johnson-Laird {Ben Johnson-Laird Dblpbbxbifg}
+Learning by Observation and Practice: An Incremental Approach for Planning Operator Acquisition | Xuemei Wang {Xuemei Wang Dblpgdxffce}
+Learning with Rare Cases and Small Disjuncts | Gary M. Weiss {Gary M. Weiss Dblpdhxbaba}
+Horizonal Generalization | David H. Wolpert {David H. Wolpert Dblpwxdavidwolpert}
+Learning Hierarchies from Ambiguous Natural Language Data | Takefumi Yamazaki {Takefumi Yamazaki Dblpcfxfgf}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}; Christopher J. Merz {Christopher J. Merz Dblpaaxedii}
+Machine Learning and Information Retrieval (Abstract) | W. Bruce Croft {W. Bruce Croft Dblpcxwbrucecroft}
+Learning With Bayesian Networks (Abstract) | David Heckerman {David Heckerman Dblphxdavidheckerman}
+Learning for Automotive Collision Avoidance and Autonomous Control | Dean Pomerleau {Dean Pomerleau Dblpiaxddia}

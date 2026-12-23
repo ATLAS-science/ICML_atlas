@@ -1,0 +1,566 @@
+{
+ "year": 1998,
+ "source": "https://icml.cc/Conferences/1998/schedule.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Reinforcement Learning: How Far Can It Go? (joint with COLT and UAI)",
+     "authors": [
+      "Rich Sutton {Richard S. Sutton Dblpeixgaha}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learning Agents for Uncertain Environments (joint with COLT and UAI)",
+     "authors": [
+      "Stuart Russell {Stuart Russell Dblprxsjrussell}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Crossing the Chasm: From Academic Machine Learning to Commercial Data Mining",
+     "authors": [
+      "Ron Kohavi {Ron Kohavi Dblpkxronkohavi}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Conditional Independence: A Structural Framework for Uncertainty (joint with COLT and UAI)",
+     "authors": [
+      "Philip Dawid {A. Philip Dawid Dblpgfxffie}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "2.5 Millennia of Directed Graphs (banquet talk)",
+     "authors": [
+      "David Spiegelhalter {David J. Spiegelhalter Dblpicxbbfe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel (joint with COLT and UAI)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Current Issues and Open Problems",
+     "authors": [
+      "Thomas Dietterich {Thomas G. Dietterich Dblpdxtgdietterich} [organizer]",
+      "David Heckerman {David Heckerman Dblphxdavidheckerman} [organizer]",
+      "Michael Kearns {Michael J. Kearns Dblphixgifi} [organizer]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Track I (Fri 10:00-11:40)",
+   "chairs": [
+    "Gerald DeJong {Gerald DeJong Dblpahxbcjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Text Classification by Shrinkage in a Hierarchy of Classes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Collaborative Information Filters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collaborative Filtering Using Weighted Majority Prediction Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning a Language-Independent Representation for Terms from a Partially Aligned Corpus",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track II (Fri 10:00-11:40)",
+   "chairs": [
+    "Andrew Moore {Andrew W. Moore Dblpjfxcchjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Analysis of Direct Reinforcement Learning in Non-Markovian Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Reinforcement Learning in Polynominal Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Learning Rate Analysis of Reinforcement Learning Algorithms in Finite-Horizon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-criteria Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track I (Fri 1:30-3:10)",
+   "chairs": [
+    "Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multiagent Reinforcement Learning: Theoretical Framework and an Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The MAXQ Method for Hierarchical Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intra-Option Learning about Temporally Abstract Actions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relational Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track II (Fri 1:30-3:10)",
+   "chairs": [
+    "David Aha {David W. Aha Dblpcfxffh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Classification Using Phi-Machines and Constructive Function Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Feature Selection: Learning with Exponentially Many Irrelevant Features as Training Examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Selection via Concave Minimization and Support Vector Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Refining Initial Points for K-Means Clustering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track I (Fri 3:30-5:10)",
+   "chairs": [
+    "Claude Sammut {Claude Sammut Dblpsxclaudesammut}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning First-Order Acyclic Horn Programs from Entailment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Top-Down Induction of Clustering Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multistrategy Learning for Information Extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structural Machine Learning with Galois Lattice and Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track II (Fri 3:30-5:10)",
+   "chairs": [
+    "Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bayesian Network Classification with Continuous Attributes: Getting the Best of Both Discretization and Parametric Fitting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Theory Refinement of Bayesian Networks with Hidden Variables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Learning for Approximation in Stochastic Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Resonance with Adaptive Fuzzy Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track I (Sat 10:00-11:40)",
+   "chairs": [
+    "Pedro Domingos {Pedro Domingos Dblpcfjxjjcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Efficient Boosting Algorithm for Combining Preferences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Classifiers Are Large Margin Hyperplanes in a Hilbert Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Nearest Neighbor Classifiers Through Multiple Feature Subsets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local Cascade Generalization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track II (Sat 10:00-11:40)",
+   "chairs": [
+    "Foster Provost {Foster J. Provost Dblppxfosterjprovost}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Heading in the Right Direction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Well-Behaved Borgs, Bolos, and Berserkers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Locate an Object in 3D Space from a Sequence of Camera Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple-Instance Learning for Natural Scene Classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track I (Sat 1:30-3:10)",
+   "chairs": [
+    "Richard Caruana {Rich Caruana Dblpcxrichcaruana}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RL-TOPS: An Architecture for Modularity and Re-Use in Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving a Huge Number of Similar Tasks: A Combination of Multi-Task Learning and a Hierarchical Bayesian Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Supra-Classifier Architecture for Scalable Knowledge Reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Neural Network Model for Prognostic Prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track II (Sat 1:30-3:10)",
+   "chairs": [
+    "Nir Friedman {Nir Friedman Dblpigxcej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Query Learning Strategies Using Boosting and Bagging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Employing EM and Pool-Based Active Learning for Text Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Q2: Memory-Based Active Learning for Optimizing Noisy Continuous Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finite-Time Regret Bounds for the Multiarmed Bandit Problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track III (Sat 1:30-3:10)",
+   "chairs": [
+    "Diana Gordon {Diana Gordon Dblpcdcxhaca}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evolving Structured Programs with Hierarchical Instructions and Skip Nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Genetic Programming and Deductive-Inductive Learning: A Multi-Strategy Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coevolutionary Learning: A Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Experimental Evaluation of Coevolutive Concept Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track I (Sat 3:30-4:20)",
+   "chairs": [
+    "Michael Littman {Michael L. Littman Dblplxmllittman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Eligibility Traces to Find the Best Memoryless Policy in Partially Observable Markov Decision Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Analysis of Actor/Critic Algorithms Using Eligibility Traces: Reinforcement Learning with Imperfect Value Function",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track II (Sat 3:30-4:20)",
+   "chairs": [
+    "Dale Schuurmans {Dale Schuurmans Dblpjgxggga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Kernel-Adatron Algorithm: A Fast and Simple Learning Procedure for Support Vector Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ridge Regression Learning Algorithm in Dual Variables",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track III (Sat 3:30-4:20)",
+   "chairs": [
+    "Richard Maclin {Richard Maclin Dblpghxhaag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Teaching an Agent to Test Students",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Case Study in the Use of Theory Revision in Requirements Validation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track I (Sun 10:00-11:40)",
+   "chairs": [
+    "Satinder Singh {Satinder Singh Dblpajxdafi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "KnightCap: A Chess Programm That Learns by Combining TD(lambda) with Game-Tree Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Drive a Bicycle Using Reinforcement Learning and Shaping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Value Function Based Production Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Sorting and Decision Trees with POMDPs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track II (Sun 10:00-11:40)",
+   "chairs": [
+    "Ivan Bratko {Ivan Bratko Dblpbxivanbratko}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Power of Decision Lists",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast, Bottom-Up Decision Tree Pruning Algorithm with Near-Optimal Generalization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Accurate Rule Sets Without Global Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using a Permutation Test for Attribute Selection in Decision Trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track I (Sun 1:30-3:10)",
+   "chairs": [
+    "Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Case against Accuracy Estimation for Comparing Induction Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Randomized ANOVA Procedure for Comparing Performance Curves",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Process-Oriented Heuristic for Model Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Problem with Noise and Small Disjuncts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Track II (Sun 1:30-3:10)",
+   "chairs": [
+    "Celine Rouveirol {Céline Rouveirol Dblprxcelinerouveirol}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Investigation of Transformation-Based Learning in Discourse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Information-Theoretic Definition of Similarity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning the Grammar of Dance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Segmentation of Continuous Trajectories with Invariance to Nonlinear Warpings of Time",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpahxbcjj": "07/1299",
+  "Dblpajxdafi": "09/3058",
+  "Dblpbxivanbratko": "b/IvanBratko",
+  "Dblpcdcxhaca": "232/7020",
+  "Dblpcfjxjjcc": "259/9922",
+  "Dblpcfxffh": "25/557",
+  "Dblpcxrichcaruana": "c/RichCaruana",
+  "Dblpdxtgdietterich": "d/TGDietterich",
+  "Dblpecxedhf": "42/4375",
+  "Dblpeixgaha": "48/6070",
+  "Dblpgfxffie": "65/5584",
+  "Dblpghxhaag": "67/7006",
+  "Dblphixgifi": "78/6858",
+  "Dblphxdavidheckerman": "h/DavidHeckerman",
+  "Dblpicxbbfe": "82/1154",
+  "Dblpigxcej": "86/249",
+  "Dblpjfxcchjyb": "95/2279-1",
+  "Dblpjgxggga": "96/6660",
+  "Dblpjhxdieh": "97/3847",
+  "Dblpkxronkohavi": "k/RonKohavi",
+  "Dblplxmllittman": "l/MLLittman",
+  "Dblppxfosterjprovost": "p/FosterJProvost",
+  "Dblprxcelinerouveirol": "r/CelineRouveirol",
+  "Dblprxsjrussell": "r/SJRussell",
+  "Dblpsxclaudesammut": "s/ClaudeSammut",
+  "Dblptxsebastianthrun": "t/SebastianThrun"
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "year": 1996,
+ "source": "https://icml.cc/Conferences/1996/Sched.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Statistical Theory of Generalization (Abstract)",
+     "authors": [
+      "Vladimir Vapnik {Vladimir Vapnik Dblpdbxgeie}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Data Mining and Machine Learning (Abstract)",
+     "authors": [
+      "Heikki Mannila {Heikki Mannila Dblpmxhmannila}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Reinforcement Learning in Factories: The Auton Project (Abstract)",
+     "authors": [
+      "Andrew Moore {Andrew W. Moore Dblpjfxcchjyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plenary Session (Thursday 9:00-10:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discretizing Continuous Attributes While Learning Bayesian Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Theoretical Analysis of the Nearest Neighbor Classifier in Noisy Domains",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Plenary Session (Thursday 11:30-13:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Experiments with a New Boosting Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying the Waek Learning Framework to Understand and Improve C4.5",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward a Model of Mind as a Laissez-Faire Economy of Idiots",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session A (Thursday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delaying the Choice of Bias: A Disjunctive Version Space Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Relational Concepts with Decision Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relational Instance-Based Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session B (Thursday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithms and Applications for Multitask Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discovering Structure in Multiple Learning Tasks: The TC Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Searching for Structure in Multiple Streams of Data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session C (Thursday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Applying the Multiple Cause Mixture Model to Text Categorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Word Association Norms Using Tree Cut Pair Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Causal Discovery via MML",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session A (Thursday 16:30-17:30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Background Knowledge in GA-based Concept Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Advanced Evolution Should Not Repeat its Past Errors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session B (Thursday 16:30-17:30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Representing and Learning Quality-Improving Search Control Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experimental Knowledge Acquisition for Planning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session C (Thursday 16:30-17:30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Representation Changes for Efficient Learning in Structural Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analogy Access by Mapping Spreading and Abstraction in Large, Multifunctional Knowledge Bases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Plenary Session (Friday 9:00-10:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Characterisation of Predictive Accuracy and Decision Combination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Goal Oriented Bayesian Networks for Telecommunications Risk Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session A (Friday 11:30-13:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Solving POMDPs with Levin Search and EIRA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sensitive Discount Optimality: Unifying Discounted and Average Reward Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Convergent Reinforcement Learning Algorithm in the Continuous Case: The Finite-Element Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session B (Friday 11:30-13:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Recognition and Exploitation of Contextual CLues via Incremental Meta-Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-Line Portfolio Selection Using Multiplicative Updates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Radial Basis Function Networks On-line",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session C (Friday 11:30-13:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bias Plus Variance Decomposition for Zero-One Loss Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonparametric Statistical Methods for Experimental Evaluations of Speedup Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non Mean Square Error Criteria for the Training of Learning Machines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session A (Friday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling Up Average Reward Reinforcement Learning by Approximating the Domain Models and the Value Function",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Evaluation Functions for Large Acyclic Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Residual Q-Learning Applied to Visual Attention",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session B (Friday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simplified Support Vector Decision Rules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting the Omission of Irrelevant Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the Efficiency of Knowledge Base Refinement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session C (Friday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Theoretical and Empirical Study of a Noise-Tolerant Algorithm to Learn Geormetric Patterns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Learnability of the Uncomputable",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Negative Robust Learning Results from Horn Claus Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session A (Friday 16:30-18:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Second Tier for Decision Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Linear Decision Trees - NDT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructive Induction Using Fragmentary Knowledge",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session B (Friday 16:30-18:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Speeding-up Nearest Neighbour Memories: The Template Tree Case Memory Organisation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "K Nearest Neighbor Classification on Feature Projections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prababilistic Instance-Based Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session C (Friday 16:30-18:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Bayesian Belief Networks Based on the Minimum Description Length Principle: An Efficient Algorithm Using the B & B Technique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Learning of Selective Bayesian Network Classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate Value Trees in Structured Dynamic Programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Plenary Session (Saturday 9:00-10:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Active Classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Passive Distance Learning for Robot Navigation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Plenary Session (Saturday 11:30-13:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Despite Concept Variation by Finding Structure in Attribute-based Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Learning Using MML",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying Winnow to Context-Sensitive Spelling Correction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session A (Saturday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Theory-guided Empirical Speedup Learning of Goal Decomposition Rules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying the Information Contained in a Flawed Theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Theory-Guideed Induction of Logic Programs by Inference of Regular Languages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session B (Saturday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Generalized Reinforcement-Learning Model: Convergence and Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Actual Return Reinforcement Learning versus Temporal Differences: Some Theoretical and Experimental Results",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-Line Adaptation of a Signal Predistorter through Dual Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Session C (Saturday 14:30-16:00)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Beyond Independence: Conditions for the Optimality of the Simple Bayesian Classifier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Optimal Feature Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Approach to Feature Selection - A Filter Solution",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdbxgeie": "31/6484",
+  "Dblpjfxcchjyb": "95/2279-1",
+  "Dblpmxhmannila": "m/HMannila"
+ }
+}

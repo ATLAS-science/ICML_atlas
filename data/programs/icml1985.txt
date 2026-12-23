@@ -1,0 +1,80 @@
+# Machine Learning Workshop 1985 (the later ICML)
+# source: https://doi.org/10.1007/978-1-4613-2279-5 (read 2026-12-23): 77 works that dblp lacks (data/sources/extra-icml.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Judge: A Case-based Reasoning System | William M. Bain {William M. Bain Dblpdbjxcegj}
+Changing Language while Learning Recursive Descriptions from Examples | Ranan B. Banerji {Ranan B. Banerji Dblpabxbfhb}
+Learning by Disjunctive Spanning | Gary L. Bradshaw {Gary Bradshaw Dblpjgxedjg}
+Transfer of Knowledge Between Teaching and Learning Systems | Pavel Brazdil {Pavel Brazdil Dblpbexcfda}
+Some Approaches to Knowledge Acquisition | Bruce G. Buchanan {Bruce G. Buchanan Dblpbxbgbuchanan}
+Analogical Learning with Multiple Models | Mark H. Burstein {Mark H. Burstein Dblpbcxhdh}
+The World Modelers Project: Objectives and Simulator Architecture | Jaime G. Carbonell {Jaime G. Carbonell Dblpfgxddjf}; Greg Hood {Greg Hood Dblpcaxcbbj}
+The Acquisition of Procedural Knowledge through Inductive Learning | Kaihu Chen {Kaihu Chen Dblpjfxfhhh}
+Learning Static Evaluation Functions by Linear Regression | Jens Christensen {Jens Christensen Dblpgixegjh}
+Plan Invention and Plan Transformation | Gregg C. Collins {Gregg C. Collins Dblpbcixihei}
+A Brief Overview of Explanatory Schema Acquisition | Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+The EG Project: Recent Progress | Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+Learning Causal Relations | Richard J. Doyle {Richard J. Doyle Dblpbaxbbjh}
+Functional Properties and Concept Formation | J. Daniel Easterlin
+Explanation-Based Learning in Logic Circuit Design | Thomas Ellman {Thomas Ellman Dblpdfxcdai}
+A Proposed Method of Conceptual Clustering for Structured and Decomposable Objects | Douglas Fisher {Douglas Fisher Dblpigxbjbe}
+Exploiting Functional Vocabularies to Learn Structural Descriptions | Nicholas S. Flann {Nicholas S. Flann Dblpfxnicholassflann}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+Combining Numeric and Symbolic Learning Techniques | Richard H. Granger {Richard Granger Dblpgxrichardgranger}; Jeffrey C. Schlimmer {Jeffrey C. Schlimmer Dblpsxjeffreycschlimmer}
+Learning by Understanding Analogies | Russell Greiner {Russell Greiner Dblpgxrussellgreiner}
+Analogical Reasoning in the Context of Acquiring Problem Solving Expertise | Rogers Hall {Rogers Hall Dblpcgxchic}
+Planning and Learning in a Design Domain: The Problems Plan Interactions | Kristian J. Hammond {Kristian J. Hammond Dblpdaxbgec}
+Inference of Incorrect Operators | Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}; Derek Sleeman {Derek H. Sleeman Dblpsxderekhsleeman}
+A Conceptual Framework for Concept Identification | Robert C. Holte {Robert C. Holte Dblphxrobertholte}
+Neural Modeling as one Approach to Machine Learning | Greg Hood {Greg Hood Dblpcaxcbbj}
+Steps Toward Building a Dynamic Memory | Larry Hunter {Lawrence Hunter Dblphxlawrencehunter}
+Learning by Composition | Glenn A. Iba {Glenn A. Iba Dblpidxecf}
+Knowledge Acquisition: Investigations and General Principles | Gary S. Kahn {Gary S. Kahn Dblpfexbhei}
+Purpose-Directed Analogy: A Summary of Current Research | Smadar Kedar {Smadar Kedar Dblpghxggjg}
+Development of a Framework for Contextual Concept Learning | Richard M. Keller {Richard M. Keller Dblpeexgbf}
+On Safely Ignoring Hypotheses | Kevin T. Kelly {Kevin T. Kelly Dblpaaxfhg}
+A Model of Acquiring Problem Solving Expertise | Dennis Kibler {Dennis F. Kibler Dblpkxdennisfkibler}; Rogers P. Hall {Rogers Hall Dblpcgxchic}
+Another Learning Problem: Symbolic Process Prediction | Heedong Ko {Heedong Ko Dblpifxdjcd}
+Learning at LRI Orsay | Yves Kodratoff {Yves Kodratoff Dblpkxykodratoff}
+Coper: A Methodology for Learning Invariant Functional Descriptions | Mieczyslaw M. Kokar {Mieczyslaw M. Kokar Dblpbcxefjj}
+Using Experience as a Guide for Problem Solving | Janet L. Kolodner {Janet L. Kolodner Dblpkxjlkolodner}; Robert L. Simpson {Robert L. Simpson Dblpeexcebc}
+Heuristics as Invariants and its Application to Learning | Richard E. Korf {Richard E. Korf Dblpbixcbci}
+Components of Learning in a Reactive Environment | Pat Langley {Pat Langley Dblplxpatlangley}; Dennis Kibler {Dennis F. Kibler Dblpkxdennisfkibler}; Richard Granger {Richard Granger Dblpgxrichardgranger}
+The Development of Structures Through Interaction | Robert W. Lawler {Robert W. Lawler Dblpbgxeejd}
+Complex Learning Environments: Hierarchies and the Use of Explanation | Michael Lebowitz {Michael Lebowitz Dblpegxgfig}
+Prediction and Control in an Active Environment | Alan J. MacDonald {Alan J. MacDonald Dblpcaxcigc}
+Better Information Retrieval Through Linguistic Sophistication | Michael L. Mauldin {Michael L. Mauldin Dblpcdxbbgf}
+Machine Learning Research in the Artificial Intelligence Laboratory at Illinois | Ryszard S. Michalski {Ryszard S. Michalski Dblphcxghba}
+Overview of the Prodigy Learning Apprentice | Steven Minton {Steven Minton Dblpmxsminton}
+A Learning Apprentice System for VLSI Design | Tom M. Mitchell {Tom M. Mitchell Dblpibxbega}; Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}; Louis I. Steinberg {Louis I. Steinberg Dblpsxlouisisteinberg}
+Generalizing Explanations of Narratives into Schemata | Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Why are Design Derivations Hard to Replay? | Jack Mostow {Jack Mostow Dblpmxjackmostow}
+An Architecture for Experiential Learning | Michael C. Mozer {Michael C. Mozer Dblpmxmichaelcmozer}; Klaus P. Gross {Klaus P. Gross Dblpihxefgb}
+Knowledge Extraction Through Learning from Examples | Igor Mozetic {Igor Mozetic Dblpffxciec}
+Learning Concepts with a Prototype-Based Model for Concept Representation | Donna J. Nagel
+Recent Progress on the Mathematician’s Apprentice Project | Paul O'Rorke {Paul O'Rorke Dblpcaxgcdj}
+Acquiring Domain Knowledge from Fragments of Advice | Bruce W. Porter {Bruce W. Porter Dblphexbahh}; Ray Bareiss {E. Ray Bareiss Dblpfgxi}; Adam Farquhar {Adam Farquhar Dblpgbxdgbi}
+Calm: Contestation for Argumentative Learning Machine | Joël Quinqueton {Joël Quinqueton Dblpeaxeeif}; Jean Sallantin {Jean Sallantin Dblpbixfghi}
+Directed Experimentation for Theory Revision and Conceptual Knowledge Acquisition | Shankar A. Rajamoney {Shankar A. Rajamoney Dblpghxdaic}
+Goal-free Learning by Analogy | Alain Rappaport
+A Scientific Approach To Practical Induction | Larry Rendell {Larry A. Rendell Dblprxlarendell}
+Exploring Shifts of Representation | Patricia J. Riddle {Patricia J. Riddle Dblpbixcjbf}
+Current Research on Learning in Soar | Paul S. Rosenbloom {Paul S. Rosenbloom Dblphfxbjf}; John E. Laird {John E. Laird Dblplxjohnelaird}; Allen Newell {Allen Newell Dblpabxejeg}; Andrew Golding {Andrew Golding Dblpebxcjje}; Amy Unruh {Amy Unruh Dblpcexeggh}
+Learning Concepts in a Complex Robot World | Claude Sammut {Claude Sammut Dblpsxclaudesammut}; David Hume {David Hume Dblpjcxbcf}
+Learning Evaluation Functions | Patricia A. Schooley
+Learning from Data with Errors | Jakub Segen {Jakub Segen Dblpjixeiec}
+Explanation-Based Manipulator Learning | Alberto Maria Segre {Alberto Maria Segre Dblpcaaxhjcd}
+Learning Classical Physics | Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+Views and Causality in Discovery: Modelling Human Induction | Jeff Shrager {Jeff Shrager Dblphhxdehc}
+Learning Control Information | Bernard Silver {Bernard Silver Dblpaexdbag}
+An Investigation of the Nature of Mathematical Discovery | Michael H. Sims {Michael H. Sims Dblpiixfjah}
+Learning How to Reach a Goal: A Strategy for the Multiple Classes Classification Problem | Henri Soldano; Hélène Pigot {Hélène Pigot Dblpjdxdbad}
+Conceptual Clustering of Structured Objects | Robert E. Stepp {Robert E. Stepp Dblpiaxbbad}
+Learning in Intractable Domains | Prasad V. Tadepalli {Prasad Tadepalli Dblpecxedhf}
+On Compiling Explainable Models of a Design Domain | Christopher Tong {Christopher Tong Dblpggxehif}
+What can be Learned? | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+Learning Heuristic Rules from Deep Reasoning | Walter Van de Velde {Walter Van de Velde Dblpcfxccba}
+Learning a Domain Theory by Completing Explanations | Kurt VanLehn {Kurt VanLehn Dblpbfxfhbi}
+Learning Implementation Rules with Operating-Conditions Depending on Internal Structures in VLSI Design | Masanobu Watanabe {Masanobu Watanabe Dblphdxdiga}
+Overview of the Odysseus Learning Apprentice | David C. Wilkins {David C. Wilkins Dblpidxhfe}; William J. Clancey {William J. Clancey Dblpjixbjhi}; Bruce G. Buchanan {Bruce G. Buchanan Dblpbxbgbuchanan}
+Learning from Exceptions in Databases | Keith E. Williamson {Keith E. Williamson Dblpdfxbhac}
+Learning Apprentice Systems Research at Schlumberger | Howard Winston {Howard Winston Dblpbicxdfce}; Reid Smith {Reid Smith Dblpcjgxggbj}; Michael Kleyn {Michael Kleyn Dblpaexfghf}; Tom M. Mitchell {Tom M. Mitchell Dblpibxbega}; Bruce G. Buchanan {Bruce G. Buchanan Dblpbxbgbuchanan}
+Language Acquisition: Learning Phrases in Context | Uri Zernik {Uri Zernik Dblpjdxbbef}; Michael Dyer {Michael Dyer Dblpdaxcebg}

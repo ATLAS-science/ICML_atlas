@@ -1,0 +1,66 @@
+# Machine Learning Workshop 1992 (the later ICML)
+# source: https://dblp.org/db/conf/icml/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://www.crossref.org/ (read 2026-12-23): 2 works that dblp lacks (data/sources/extra-icml.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Generalizing from Case studies: A Case Study | David W. Aha {David W. Aha Dblpcfxffh}
+On Learning More Concepts | Hussein Almuallim {Hussein Almuallim Dblpgjxdaec}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+The Principal Axes Method for Constructive Induction | Jerzy W. Bala {Jerzy W. Bala Dblpdhxbacg}; Ryszard S. Michalski {Ryszard S. Michalski Dblphcxghba}; Janusz Wnek {Janusz Wnek Dblpebxdiai}
+Learning by Incomplete Explanations of Failures in Recursive Domains | Neeraj Bhatnagar {Neeraj Bhatnagar Dblpfhxbihd}
+Learning by Incomplete Explanation-Based Learning | Neeraj Bhatnagar {Neeraj Bhatnagar Dblpfhxbihd}
+Trading Off Consistency and Efficiency in version-Space Induction | Claudio Carpineto {Claudio Carpineto Dblpjcxfcbf}
+Peepholing: Choosing Attributes Efficiently for Megainduction | Jason Catlett {Jason Catlett Dblpfgxcgha}
+Improving Path Planning with Learning | Pang C. Chen {Pang C. Chen Dblpcdxcadd}
+The Right Representation for Discovery: Finding the Conservation of Momentum | Peter C.-H. Cheng {Peter C.-H. Cheng Dblpcaxbbfc}; Herbert A. Simon {Herbert A. Simon Dblpbgxgagf}
+Learning to Predict in Uncertain Continuous Tasks | Alan D. Christiansen {Alan D. Christiansen Dblphhxdfca}
+Lazy Partial Evaluation: An Integration of Explanation-Based Generalization and Partial Evaluation | Peter Clark {Peter Clark Dblpdexbbie}; Robert C. Holte {Robert C. Holte Dblphxrobertholte}
+A Teaching Method for Reinforcement Learning | Jeffery A. Clouse {Jeffery A. Clouse Dblpjcxcabc}; Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}
+Compiling Prior Knowledge Into an Explicit Bias | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Spatial Analogy and Subsumption | Darrell Conklin {Darrell Conklin Dblpifxbeih}; Janice I. Glasgow {Janice I. Glasgow Dblpgxjaniceiglasgow}
+Learning to Satisfy Conjunctive Goals | Timothy M. Converse {Timothy M. Converse Dblpedxigj}; Kristian J. Hammond {Kristian J. Hammond Dblpdaxbgec}
+Multistrategy Learning with Introspective Meta-Explanations | Michael T. Cox {Michael T. Cox Dblpdbxbhfi}; Ashwin Ram {Ashwin Ram Dblprxashwinram}
+An Asymptotic Analysis of Speedup Learning | Oren Etzioni {Oren Etzioni Dblpexoetzioni}
+Why EBL Produces Overly-Specific Knowledge: A Critique of the PRODIGY Approaches | Oren Etzioni {Oren Etzioni Dblpexoetzioni}; Steven Minton {Steven Minton Dblpmxsminton}
+Automatic Feature Generation for Problem Solving Systems | Tom Fawcett {Tom Fawcett Dblpfxtomfawcett}; Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}
+Towards Inductive Generalization in Higher Order Logic | Cao Feng {Cao Feng Dblpcgxbadi}; Stephen H. Muggleton {Stephen H. Muggleton Dblpmxstephenmuggleton}
+Ordering Effects in Clustering | Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}; Ling Xu {Ling Xu Dblpbgxffg}; Nazih Zard {Nazih Zard Dblphfxcdif}
+Learning Structured Concepts Using Genetic Algorithms | Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}; Claudio Sale {Claudio Sale Dblpehxcaeb}
+An Analysis of Learning to Plan as a Search Problem | Jonathan Gratch {Jonathan Gratch Dblphbxdjbb}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+An Approach to Anytime Learning | John J. Grefenstette {John J. Grefenstette Dblphbxfaig}; Connie Loggia Ramsey {Connie Loggia Ramsey Dblpbfxebch}
+Artificial Universes - Towards a Systematic Approach to Evaluation Algorithms which Learn form Examples | Ray J. Hickey {Ray J. Hickey Dblphxrayjhickey}
+Average Case Analysis of Learning kappa-CNF Concepts | Daniel S. Hirschberg {Daniel S. Hirschberg Dblphxdanielshirschberg}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+The MENTLE Approach to Learning Heuristics for the Control of Logic Programs | Elizabeth I. Hogger {Elizabeth I. Hogger Dblpfjxdieb}; Krysia Broda {Krysia Broda Dblpbbxgddf}
+Fuzzy Substructure Discovery | Lawrence B. Holder {Lawrence B. Holder Dblphxlawrencebholder}; Diane J. Cook {Diane J. Cook Dblpcxdianejcook}; Horst Bunke {Horst Bunke Dblpbxhorstbunke}
+Efficient Classification of Massive, Unsegmented Datastreams | Lawrence Hunter {Lawrence Hunter Dblphxlawrencehunter}; Nomi L. Harris {Nomi L. Harris Dblpicxebjg}; David J. States {David J. States Dblpsxdavidjstates}
+Induction of One-Level Decision Trees | Wayne Iba {Wayne Iba Dblpiexbhga}; Pat Langley {Pat Langley Dblplxpatlangley}
+Combining Competition and Cooperation in Supervised Inductive Learning | Cezary Z. Janikow {Cezary Z. Janikow Dblpajxbjdb}
+A Practical Approach to Feature Selection | Kenji Kira {Kenji Kira Dblpfdxdafe}; Larry A. Rendell {Larry A. Rendell Dblprxlarendell}
+Learning as Optimization: Stochastic Generation of Multiple Knowledge | Igor Kononenko {Igor Kononenko Dblpecxdajj}; Matevz Kovacic {Matevz Kovacic Dblpdcxfjjd}
+Dynamic Optimization | Philip Laird {Philip Laird Dblpaaxbeeh}
+Sub-unification: A Tool for Efficient Induction of Recursive Programs | Stephane Lapointe {Stephane Lapointe Dblpjixhgg}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}
+Augmenting and Efficiently Utilizing Domain Theory in Explanation-Based Natural Language Acquisition | Rey-Long Liu {Rey-Long Liu Dblpffxcaid}; Von-Wun Soo {Von-Wun Soo Dblpafxfigh}
+Enhancing Transfer in Reinforcement Learning by Building Stochastic Models of Robot Actions | Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}
+THOUGHT: An Integrated Learning System for Acquiring Knowledge Structure | Chengjiang Mao {Chengjiang Mao Dblpegxfced}
+An Approach to Concept Learning Based on Term Generalization | Zdravko Markov {Zdravko Markov Dblpcjxbh}
+Using Transitional Proximity for Faster Reinforcement Learning | R. Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+NFDT: A System that Learns Flexible Concepts Based on Decision Trees for Numerical Attributes | Thierry Van de Merckt {Thierry Van de Merckt Dblpifxfied}
+A Symbolic Algorithm for Computing Coefficients' Accuracy in Regression | Marjorie Moulet {Marjorie Moulet Dblpbfxdea}
+Compression, Significance, and Accuracy | Stephen H. Muggleton {Stephen H. Muggleton Dblpmxstephenmuggleton}; Ashwin Srinivasan {Ashwin Srinivasan Dblphfxgjdayb}; Michael Bain {Michael Bain Dblpafxgfb}
+Guiding Example Acquisition by Generating Scenarios | Yves Niquil {Yves Niquil Dblpbdxebhc}
+Constructive Induction Using a Non-Greedy Strategy for Feature Selection | Arlindo L. Oliveira {Arlindo L. Oliveira Dblpoxarlindololiveira}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+Training Second-Order Recurrent Neural Networks using Hints | Christian W. Omlin {Christian W. Omlin Dblpcfxcdjc}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}
+DYNAMIC: A New Role for Training Problems in EBL | M. Alicia Pérez {M. Alicia Pérez Dblpfexegad}; Oren Etzioni {Oren Etzioni Dblpexoetzioni}
+A Framework for Discovering Discrete Event Models | Ashvin Radiya {Ashvin Radiya Dblpbhxhai}; Jan M. Zytkow {Jan M. Zytkow Dblpgdxgcbf}
+Learning Episodes for Optimization | David Ruby {David Ruby Dblpijxbjba}; Dennis F. Kibler {Dennis F. Kibler Dblpkxdennisfkibler}
+Learning to Fly | Claude Sammut {Claude Sammut Dblpsxclaudesammut}; Scott Hurst {Scott Hurst Dblpdaxhda}; Dana Kedzier {Dana Kedzier Dblpaixchgc}; Donald Michie {Donald Michie Dblpecxcccf}
+Deconstructing the Digit Recognition Problem | Cullen Schaffer {Cullen Schaffer Dblpgjxiie}
+On Combining Multiple Speedup Techniques | Alberto Maria Segre {Alberto Maria Segre Dblpcaaxhjcd}
+Scaling Reinforcement Learning Algorithms by Learning Variable Temporal Resolution Models | Satinder P. Singh {Satinder Singh Dblpajxdafi}
+Detecting Novel Classes with Applications to Fault Diagnosis | Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}; Jeff Mellstrom {Jeff Mellstrom Dblpdjxbbea}
+Measuring Utility and the Design of Provably Good EBL Algorithms | Devika Subramanian {Devika Subramanian Dblpjjxffah}; Scott B. Hunter {Scott B. Hunter Dblpfhxcgic}
+Refining a Relational Theory with Multiple Faults in the Concept and Subconcepts | Somkiat Tangkitvanich {Somkiat Tangkitvanich Dblpggxdcjc}; Masamichi Shimura {Masamichi Shimura Dblpihxebad}
+Cooperation in Knowledge Base Refinement | Gheorghe Tecuci {Gheorghe Tecuci Dblpacxdbji}
+Temporal Difference Learning of Backgammon Strategy | Gerald Tesauro {Gerald Tesauro Dblpgixcbjh}
+AGIL: Solving the Exploration Versus Exploration Dilemma in a single Classifier System Applied to Simulated Robotics | Gilles Venturini {Gilles Venturini Dblpvxgventurini}
+Conceptual Clustering with Systematic Missing Values | Jerry B. Weinberg {Jerry B. Weinberg Dblpecxffbh}; Gautam Biswas {Gautam Biswas Dblpbfxgcec}; Glenn R. Koller {Glenn R. Koller Dblpcaxeeje}
+Selecting Typical Instances in Instance-Based Learning | Jianping Zhang {Jianping Zhang Dblpadxcfeiyd}
+The First Phase of Real-World Discovery: Determining Repeatability and Error of Experiments | Jan M. Zytkow {Jan M. Zytkow Dblpgdxgcbf}; Jieming Zhu {Jieming Zhu Dblpbaxchbh}; Robert Zembowicz {Robert Zembowicz Dblpbjxceab}
