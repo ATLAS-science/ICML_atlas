@@ -1,0 +1,18 @@
+# CodML 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3508 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Cooperative SGD: A Unified Framework for the Design and Analysis of Communication-Efficient SGD Algorithms | Jianyu Wang {Jianyu Wang Dblpjixgiaf}; Gauri Joshi {Gauri Joshi Dblpbbjxdihc}
+Locality Driven Coded Computation | Michael Rudow {Michael Rudow Dblpbidxegjb}; Rashmi Vinayak {Rashmi Vinayak Dblpeaxhbbd}; Venkat Guruswami
+CodeNet: Training Large-Scale Neural Networks in Presence of Soft-Errors | Sanghamitra Dutta {Sanghamitra Dutta Dblpbfexggfd}; Ziqian Bai {Ziqian Bai Dblpccexjhii}; Tze Meng Low {Tze Meng Low Dblpddxgdhi}; Pulkit Grover {Pulkit Grover Dblpfexfgcg}
+Reliable Clustering with Redundant Data Assignment | Venkat Gandikota; Arya Mazumdar {Arya Mazumdar Dblphhxgafa}; Ankit Singh Rawat {Ankit Singh Rawat Dblpgjxihgb}
+OverSketched Newton: Fast Convex Optimization for Serverless Systems | Vipul Gupta {Vipul Gupta Dblphhxbidb}; Swanand Kadhe {Swanand Kadhe Dblpbhxjhbf}; Thomas Courtade; Michael Mahoney {Michael Mahoney Dblpbecxgefj}; Kannan Ramchandran {Kannan Ramchandran Dblpfdxfhgf}
+Secure Coded Multi-Party Computation for Massive Matrices with Adversarial Nodes," Seyed Reza | Mohammad Ali Maddah-Ali {Mohammad Ali Maddah-Ali Dblpbixdhcf}; Mohammad Reza Aref {Mohammad Reza Aref Dblpjbxeidi}
+@session Talks and panels |
+@invited Lagrange Coded Computing: Optimal Design for Resilient, Secure, and Private Distributed Learning | Salman Avestimehr {Salman Avestimehr Dblpgdxbjeg}
+@invited Exploiting redundancy for efficient processing of DNNs and beyond | Vivienne Sze {Vivienne Sze Dblpejxdcaj}
+@invited Resilient ML inference via coded computation: A learning-based approach | Rashmi Vinayak {Rashmi Vinayak Dblpeaxhbbd}
+@invited A case for coded computing on elastic compute | Markus Weimer {Markus Weimer Dblpijxgfac}
+@invited Coding Theory for Distributed Learning | Alex Dimakis {Alex Dimakis Dblpbjxfaaa}
+@invited Distributed deep learning system building at IBM: Scale-up and Scale-out case studies | Wei Zhang
+@session Organizers |
+@talk Organizing committee | Viveck Cadambe {Viveck Cadambe Dblpfdxffad} [organizer]; Pulkit Grover {Pulkit Grover Dblpfexfgcg} [organizer]; Dimitris Papailiopoulos {Dimitris Papailiopoulos Dblphhxdee} [organizer]; Gauri Joshi {Gauri Joshi Dblpbbjxdihc} [organizer]

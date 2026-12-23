@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Developing Optimal Causal Cyber-Defence Agents via Cyber Security Simulation,Alex Andrew; Joshua Collyer; Neil Dhir,,,ml4cyber2022.txt
+1,2022,paper,Learning Security Strategies through Game Play and Optimal Stopping,Kim Hammar; Rolf Stadler,,,ml4cyber2022.txt
+1,2022,paper,Adversarial Cheap Talk,Christopher Lu; Timon Willi; Alistair Letcher; Jakob Foerster,,,ml4cyber2022.txt
+1,2022,paper,A High Fidelity Cybersecurity Dataset for Attack Modeling,Craig Laprade; Benjamin Bowman; H. Howie Huang,,,ml4cyber2022.txt
+1,2022,paper,Low-Loss Subspace Compression for Clean Gains against Multi-Agent Backdoor Attacks,Siddhartha Datta; Nigel Shadbolt,,,ml4cyber2022.txt
+1,2022,paper,Robustness Evaluation of Deep Unsupervised Learning Algorithms for Intrusion Detection Systems,DJeff KANDA NKASHAMA; Arian Soltani; Jean-Charles Verdier; Marc Frappier; Pierre Martin Tardif; Froduald Kabanza,,,ml4cyber2022.txt
+1,2022,paper,Fixed Points in Cyber Space: Rethinking Optimal Evasion Attacks in the Age of AI-NIDS,Christian Schroeder; Yongchao Huang; Phil Torr; Martin Strohmeier,,,ml4cyber2022.txt
+1,2022,paper,Hypergraph Topological Features for Autoencoder-Based Intrusion Detection for Cybersecurity Data,William Kay; Sinan Aksoy; Molly Baird; Daniel Best; Helen Jenne; Cliff Joslyn; Christopher Potvin; Gregory Henselman-Petrusek; Garret Seppala; Stephen Young; Emilie Purvine,,,ml4cyber2022.txt
+1,2022,paper,Exploiting and Defending Against the Approximate Linearity of Apple’s NeuralHash,Kevin Meng; Jagdeep S Bhatia,,,ml4cyber2022.txt
+1,2022,paper,Reducing Exploitability with Population Based Training,Pavel Czempin; Adam Gleave,,,ml4cyber2022.txt
+1,2022,paper,"Using Machine Learning to Infer Plausible and Undetected Cyber Threat, Vulnerability and Mitigation Relationships",Erik Hemberg; Ashwin Srinivasan; Nick Rutar; Una-May O'Reilly,,,ml4cyber2022.txt
+1,2022,paper,An Artificial Intelligence-Enabled Framework for Optimizing the Dynamic Cyber Vulnerability Management Process,Soumyadeep Hore; Ankit Shah; Nathaniel Bastian,,,ml4cyber2022.txt
+1,2022,paper,Detecting Anomalies in Encrypted EV Charging Control Protocol Using a Hybrid LSTM Autoencoder-OCSVM Model,Kristine Arthur-Durett; Thomas Carroll; Grace McNally,,,ml4cyber2022.txt
+1,2022,paper,CyberEnt: Extracting Domain Specific Entities from Cybersecurity Text,Casey Hanks; Michael Maiden; Priyanka Ranade; Tim Finin; Anupam Joshi,,,ml4cyber2022.txt
+1,2022,paper,Benchmark Data Sets,Vance Wong; Hyrum Anderson; Jamie Thorpe; Jeffrey A. Nichols; Benoit Hamelin; Jelena Mirkovic,,,ml4cyber2022.txt
+1,2022,paper,A Case Study of Real-World Kernel Exploitation,Michael Wang; Joseph Ravichandran,,,ml4cyber2022.txt
+1,2022,session,Talks and panels,,,,ml4cyber2022.txt
+1,2022,talk,Artificial Adversarial Intelligence,Una-May O'Reilly,Talks and panels,,ml4cyber2022.txt
+1,2022,talk,Cyber 101 for Data Scientists and Mathematicians,Emilie Purvine,Talks and panels,,ml4cyber2022.txt
+1,2022,talk,ACD-G: Enhancing Autonomous Cyber Defence Agent Generalisation Through Graph Embedded Network Representation,Joshua Collyer,Talks and panels,,ml4cyber2022.txt
+1,2022,talk,A Practitioner Perspective on ML for Cybersecurity,Josiah Dykstra,Talks and panels,,ml4cyber2022.txt
+1,2022,session,Organizers,,,,ml4cyber2022.txt
+1,2022,talk,Organizing committee,John Emanuello (organizer); Andy Applebaum (organizer); William Arbaugh (organizer); Jack Davidson (organizer); Joseph Edappully (organizer); H. Howie Huang (organizer); Andrew Golczynski (organizer); Nicole Nichols (organizer); Tejas Patel (organizer); Ahmad Ridley (organizer); Vance Wong (organizer),Organizers,,ml4cyber2022.txt

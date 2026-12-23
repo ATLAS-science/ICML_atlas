@@ -1,0 +1,24 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:john-shawe-taylor-dblpfjxeb,John Shawe-Taylor,,1,0,0,0,0,1,0,2011,2011,2011,4,1,high,one spelling of the name
+name:anna-choromanska-dblpffxbbdfc,Anna Choromanska,,1,0,0,0,0,0,0,2011,2011,2011,1,4,high,one spelling of the name
+name:chris-lovell-dblpdgxihdb,Chris Lovell,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:christophe-salperwyck-dblpaexbgei,Christophe Salperwyck,,1,0,0,0,0,0,0,2011,2011,2011,1,5,high,one spelling of the name
+name:claire-monteleoni-dblpbcxbagh,Claire Monteleoni,,1,0,0,0,0,0,0,2011,2011,2011,1,4,high,one spelling of the name
+name:francois-laviolette-dblpcjxhbi,François Laviolette,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:gareth-l-jones-dblpigxbaadbyb,Gareth L. Jones,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:john-langford-dblphhxeeii,John Langford,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:jeremie-mary-dblpbhxdbia,Jérémie Mary,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:klaus-peter-zauner-dblpjhxbgbg,Klaus-Peter Zauner,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:lihong-li-dblplxlihongli,Lihong Li,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:nicolo-cesa-bianchi-dblpcxnicolocesabianchi,Nicolò Cesa-Bianchi,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:olivier-nicol-dblpgixjacd,Olivier Nicol,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:peter-auer-dblpecxcdjc,Peter Auer,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:philippe-preux-dblpbgxeidf,Philippe Preux,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:steve-r-gunn-dblpfixcijf,Steve R. Gunn,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:taesup-moon-dblpafxeaie,Taesup Moon,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:tanguy-urvoy-dblpbhxfiib,Tanguy Urvoy,,1,0,0,0,0,0,0,2011,2011,2011,1,5,high,one spelling of the name
+name:wei-chu-dblpffxfffj,Wei Chu,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:xuanhui-wang-dblpghxcggb,Xuanhui Wang,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:yevgeny-seldin-dblpdexdj,Yevgeny Seldin,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:dorota-glowacka-dblpicxjdib,Dorota Glowacka,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:louis-dorard-dblpaixifhh,Louis Dorard,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"

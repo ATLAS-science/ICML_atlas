@@ -1,0 +1,23 @@
+# Settings of the AdaptFM atlas. It has no repository of its own: it lives in
+# the folder adaptfm/ of this conference atlas, and its page is docs/adaptfm/
+# (build: ATLAS_SUB=adaptfm). Made by tools/import_workshops.py.
+id: adaptfm
+short: "AdaptFM"
+name: "Resource-Adaptive Foundation Model Inference"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/adaptfm/
+intro: >-
+  Every circle is a person who took part in AdaptFM (Resource-Adaptive Foundation Model Inference).
+  It is about big models that spend as much work as there is power for.
+  It was held together with ICML, the International Conference on Machine Learning (2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

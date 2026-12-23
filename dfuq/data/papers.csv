@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Multi Split Conformal Prediction (Spotlight #10),Aldo Solari; Vera Djordjilovic,,,dfuq2021.txt
+1,2021,paper,MAPIE: Model Agnostic Prediction Interval Estimator (Spotlight #12),Vianney Taquet; Gregoire Martinon; Nicolas J-B Brunel,,,dfuq2021.txt
+1,2021,paper,Exact Optimization of Conformal Predictors via Incremental and Decremental Learning (Spotlight #13),Giovanni Cherubin; Konstantinos Chatzikokolakis; Martin Jaggi,,,dfuq2021.txt
+1,2021,paper,LOOD: Localization-based Uncertainty Estimation for Medical Imaging (Spotlight #14),Yiyou Sun; Sharon Li,,,dfuq2021.txt
+1,2021,session,Talks and panels,,,,dfuq2021.txt
+1,2021,talk,Few-Shot Conformal Prediction with Auxiliary Tasks (Spotlight #1),Adam Fisch,Talks and panels,,dfuq2021.txt
+1,2021,talk,"Online Multivalid Learning: Means, Moments, and Prediction Intervals (Spotlight #2)",Christopher Jung,Talks and panels,,dfuq2021.txt
+1,2021,talk,Nested Conformal Prediction Sets for Classification with Applications to Probation Data (Spotlight #3),Richard Berk,Talks and panels,,dfuq2021.txt
+1,2021,talk,Aleatoric and epistemic uncertainty in machine learning: an introduction to concepts and methods (Spotlight #4),Eyke Hüllermeier,Talks and panels,,dfuq2021.txt
+1,2021,talk,Bayes-optimal prediction with frequentist coverage control (Spotlight #5),Peter Hoff,Talks and panels,,dfuq2021.txt
+1,2021,talk,Empirical Frequentist Coverage of Deep Learning Uncertainty Quantification Procedures (Spotlight #6),Benjamin Kompa,Talks and panels,,dfuq2021.txt
+1,2021,talk,Top-label calibration (Spotlight #7),Chirag Gupta,Talks and panels,,dfuq2021.txt
+1,2021,talk,Understanding the Under-Coverage Bias in Uncertainty Estimation (Spotlight #8),Yu Bai,Talks and panels,,dfuq2021.txt
+1,2021,talk,A Conformal Approach for Functional Prediction Bands (Spotlight #9),Matteo Fontana,Talks and panels,,dfuq2021.txt
+1,2021,talk,Robust Validation: Confident Predictions Even When Distributions Shift (Spotlight #11),Suyash Gupta,Talks and panels,,dfuq2021.txt
+1,2021,talk,Calibrating Predictions to Decisions: A Novel Approach to Multi-Class Calibration (Spotlight #15),Shengjia Zhao,Talks and panels,,dfuq2021.txt
+1,2021,talk,Talk,Kilian Q Weinberger,Talks and panels,,dfuq2021.txt
+1,2021,talk,Talk,Emmanuel J Candes,Talks and panels,,dfuq2021.txt
+1,2021,session,Organizers,,,,dfuq2021.txt
+1,2021,talk,Organizing committee,Anastasios Angelopoulos (organizer); Stephen Bates (organizer); Sharon Li (organizer); Aaditya Ramdas (organizer); Ryan Tibshirani (organizer),Organizers,,dfuq2021.txt
+2,2022,session,Talks and panels,,,,dfuq2022.txt
+2,2022,talk,Michael I. Jordan: Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control,Michael Jordan,Talks and panels,,dfuq2022.txt
+2,2022,session,Organizers,,,,dfuq2022.txt
+2,2022,talk,Organizing committee,Anastasios Angelopoulos (organizer); Stephen Bates (organizer); Yixuan Li (organizer); Ryan Tibshirani (organizer); Aaditya Ramdas (organizer),Organizers,,dfuq2022.txt

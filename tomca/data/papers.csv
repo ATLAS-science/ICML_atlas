@@ -1,0 +1,30 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Emergent deception and skepticism via theory of mind,Lion Schulz; Nitay Alon; Jeffrey Rosenschein; Peter Dayan,,,tomca2023.txt
+1,2023,paper,"Between prudence and paranoia: Theory of Mind gone right, and wrong",Nitay Alon; Lion Schulz; Peter Dayan; Joseph Barnby,,,tomca2023.txt
+1,2023,paper,Language Models are Pragmatic Speakers,Khanh Nguyen,,,tomca2023.txt
+1,2023,paper,Discovering User Types: Characterization of User Traits by Task-Specific Behaviors in Reinforcement Learning,Lars L. Ankile; Brian Ham; Kevin Mao; Eura Nofshin; Siddharth Swaroop; Finale Doshi-Velez; Weiwei Pan,,,tomca2023.txt
+1,2023,paper,Do LLMs selectively encode the goal of an agent's reach?,Laura Ruis; Arduin Findeis; Herbie Bradley; Hossein A. Rahmani; Kyoung Whan Choe; Edward Grefenstette; Tim Rocktäschel,,,tomca2023.txt
+1,2023,paper,[Empirical paper track] Deciphering Enemies in the Darkness through Modeling and Examination of Knowledge in Reconnaissance Blind Chess,Robin Stöhr; Shuai Wang,,,tomca2023.txt
+1,2023,paper,The SocialAI School: Insights from Developmental Psychology Towards Artificial Socio-Cultural Agents,Grgur Kovač; Rémy Portelas; Peter F Dominey; Pierre-Yves Oudeyer,,,tomca2023.txt
+1,2023,paper,Preference Proxies: Evaluating Large Language Models in capturing Human Preferences in Human-AI Tasks,Mudit Verma; Siddhant Bhambri; Subbarao Kambhampati,,,tomca2023.txt
+1,2023,paper,Inferring the Goals of Communicating Agents from Actions and Instructions,Lance Ying; Tan Zhi-Xuan; Vikash Mansinghka; Josh Tenenbaum,,,tomca2023.txt
+1,2023,paper,Theory of Mind as Intrinsic Motivation for Multi-Agent Reinforcement Learning,Ini Oguntola; Joseph Campbell; Simon Stepputtis; Katia Sycara,,,tomca2023.txt
+1,2023,paper,The Neuro-Symbolic Inverse Planning Engine (NIPE): Modeling probabilistic social inferences from linguistic inputs,Lance Ying; Katie Collins; Megan Wei; Cedegao Zhang; Tan Zhi-Xuan; Adrian Weller; Josh Tenenbaum; Lionel Wong,,,tomca2023.txt
+1,2023,paper,Hi-ToM: A Benchmark for Evaluating Higher-Order Theory of Mind Reasoning in Large Language Models,Yinghui He; Yufan Wu; Yulong Chen; Naihao Deng,,,tomca2023.txt
+1,2023,paper,EPITOME: Experimental Protocol Inventory for Theory Of Mind Evaluation,Cameron Jones; Sean Trott; Ben Bergen,,,tomca2023.txt
+1,2023,paper,Robust Inverse Reinforcement Learning Through Bayesian Theory of Mind,Ran Wei; Siliang Zeng; Chenliang Li; Alfredo Garcia; Anthony McDonald; Mingyi Hong,,,tomca2023.txt
+1,2023,paper,"Define, Evaluate, and Improve Task-Oriented Cognitive Capabilities for Instruction Generation Models",Lingjun Zhao; Khanh Nguyen; Hal Daumé,,,tomca2023.txt
+1,2023,paper,Towards a better Rational Speech Act framework for context-aware modeling of metaphor understanding,Gaia Carenini; Luca Bischetti; Walter Schaeken; Valentina Bambini,,,tomca2023.txt
+1,2023,paper,Minding Language Models' (Lack of) Theory of Mind: A Plug-and-Play Multi-Character Belief Tracker,Melanie Sclar; Sachin Kumar; Peter West; Alane Suhr; Yejin Choi; Yulia Tsvetkov,,,tomca2023.txt
+1,2023,paper,Comparing the Evaluation and Production of Loophole Behavior in Children and Large Language Models,Sonia Murthy; Sophie Bridgers; Kiera Parece; Elena Glassman; Tomer Ullman,,,tomca2023.txt
+1,2023,paper,Inferring the Future by Imagining the Past,Kartik Chandra; Tony Chen; Tzu-Mao Li; Jonathan Ragan-Kelley; Josh Tenenbaum,,,tomca2023.txt
+1,2023,paper,Iterative Machine Teaching for Black-box Markov Learners,Chaoqi Wang; Sandra Zilles; Adish Singla; Yuxin Chen,,,tomca2023.txt
+1,2023,paper,How To Make Social Decisions in a Heterogeneous Society?,Dongsu Lee; Minhae Kwon,,,tomca2023.txt
+1,2023,paper,MindDial: Belief Dynamics Tracking with Theory-of-Mind Modeling for Neural Dialogue Generation,Shuwen Qiu; Song-Chun Zhu; Zilong Zheng,,,tomca2023.txt
+1,2023,session,Talks and panels,,,,tomca2023.txt
+1,2023,talk,Talk,Maarten Sap,Talks and panels,,tomca2023.txt
+1,2023,talk,Talk,Noga Zaslavsky,Talks and panels,,tomca2023.txt
+1,2023,talk,Talk,Mark Ho,Talks and panels,,tomca2023.txt
+1,2023,talk,Talk,Jan-Philipp Fränken,Talks and panels,,tomca2023.txt
+1,2023,session,Organizers,,,,tomca2023.txt
+1,2023,talk,Organizing committee,Hao Zhu (organizer); Jennifer Hu (organizer); Hyunwoo Kim (organizer); Alane Suhr (organizer); Saujas Vaduguru (organizer); Chenghao Yang (organizer); Pei Zhou (organizer); Xuhui Zhou (organizer),Organizers,,tomca2023.txt

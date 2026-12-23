@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Learning Deep Temporal Representations for fMRI Brain Decoding,Orhan Firat; Emre Aksan; Ilke Öztekin; Fatos T. Yarman-Vural,,,mlmmi2015.txt
+1,2015,paper,Discriminative Dimensionality Reduction for Patch-Based Label Fusion,Gerard Sanroma; Oualid M. Benkarim; Gemma Piella; Guorong Wu; Xiaofeng Zhu; Dinggang Shen; Miguel Ángel González Ballester,,,mlmmi2015.txt
+1,2015,paper,Transfer Learning for Prostate Cancer Mapping Based on Multicentric MR Imaging Databases,Rahaf Aljundi; Jérôme Lehaire; Fabrice Prost-Boucle; Olivier Rouvière; Carole Lartizien,,,mlmmi2015.txt
+1,2015,paper,Automatic Brain Localization in Fetal MRI Using Superpixel Graphs,Amir Alansary; Matthew C. H. Lee; Kevin Keraudren; Bernhard Kainz; Christina Malamateniou; Mary A. Rutherford; Joseph V. Hajnal; Ben Glocker; Daniel Rueckert,,,mlmmi2015.txt
+1,2015,paper,Improving MRI Brain Image Classification with Anatomical Regional Kernels,Jonathan Young; Alex F. Mendelson; Manuel Jorge Cardoso; Marc Modat; John Ashburner; Sébastien Ourselin,,,mlmmi2015.txt
+1,2015,paper,Retrospective Motion Correction of Magnitude-Input MR Images,Alexander Loktyushin; Christian J. Schuler; Klaus Scheffler; Bernhard Schölkopf,,,mlmmi2015.txt
+1,2015,paper,A Graph Based Classification Method for Multiple Sclerosis Clinical Forms Using Support Vector Machine,Claudio Stamile; Gabriel Kocevar; Salem Hannoun; Françoise Durand-Dubief; Dominique Sappey-Marinier,,,mlmmi2015.txt
+1,2015,paper,Classification of Alzheimer's Disease Using Discriminant Manifolds of Hippocampus Shapes,Mahsa Shakeri; Herve Lombaert; Samuel Kadoury,,,mlmmi2015.txt
+1,2015,paper,Modelling Non-stationary and Non-separable Spatio-Temporal Changes in Neurodegeneration via Gaussian Process Convolution,Marco Lorenzi; Gabriel Ziegler; Daniel C. Alexander; Sébastien Ourselin,,,mlmmi2015.txt
+1,2015,paper,Feature-Space Transformation Improves Supervised Segmentation Across Scanners,Annegreet van Opbroek; Hakim C. Achterberg; Marleen de Bruijne,,,mlmmi2015.txt
+1,2015,session,Organizers,,,,mlmmi2015.txt
+1,2015,talk,Organizing committee,Kanwal K. Bhatia (organizer); Herve Lombaert (organizer),Organizers,,mlmmi2015.txt

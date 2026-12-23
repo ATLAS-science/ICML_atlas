@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Triple Jump Linear SVM,Han-Shen Huang; Chun-Nan Hsu,,,largescale2008.txt
+1,2008,session,Talks and panels,,,,largescale2008.txt
+1,2008,invited,Talk,Ronan Collobert,Talks and panels,,largescale2008.txt
+1,2008,invited,Talk,Chih-Jen Lin,Talks and panels,,largescale2008.txt
+1,2008,talk,AV SVM,Jochen Garcke,Talks and panels,,largescale2008.txt
+1,2008,talk,liblinear,Hsiang-Fu Yu,Talks and panels,,largescale2008.txt
+1,2008,talk,Parallel Decision Tree,Yossi Richter,Talks and panels,,largescale2008.txt
+1,2008,talk,SDM SVM L1 and L2,S. Sathiya Keerthi,Talks and panels,,largescale2008.txt
+1,2008,talk,Averaging of Selective Naive Bayes Classifiers,Marc Boullé,Talks and panels,,largescale2008.txt
+1,2008,talk,"SGD-QN, LaRank",Antoine Bordes,Talks and panels,,largescale2008.txt

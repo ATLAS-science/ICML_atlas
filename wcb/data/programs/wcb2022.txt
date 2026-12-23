@@ -1,0 +1,27 @@
+# WCB 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13464 (read 2026-12-23)
+Generative power of a protein language model trained on multiple sequence alignments | Damiano Sgarbossa {Damiano Sgarbossa Dblpdbhxfgea}; Umberto Lupo {Umberto Lupo Dblpcgcxdgja}; Anne-Florence Bitbol {Anne-Florence Bitbol Dblpbffxdehf}
+RITA: a Study on Scaling Up Generative Protein Sequence Models | Daniel Hesslow {Daniel Hesslow Dblpciexjaje}; Niccoló Zanichelli {Niccoló Zanichelli Dblpdcaxfbjd}; Pascal Notin {Pascal Notin Dblpchaxjadc}; Iacopo Poli {Iacopo Poli Dblpccaxeccj}; Debora S. Marks {Debora Marks Dblphhxfaaj}
+COEM: Cross-Modal Embedding for MetaCell Identification | Haiyi Mao {Haiyi Mao Dblpbiixbbga}; Minxue Jia {Minxue Jia Dblpdcexfaeh}
+EquiBind: Geometric Deep Learning for Drug Binding Structure Prediction | Hannes Stärk {Hannes Stärk Dblpdaaxegch}; Octavian Ganea {Octavian Ganea Dblpbgixicec}; Lagnajit Pattanaik {Lagnajit Pattanaik Dblpciaxaehf}; Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Tommi S. Jaakkola {Tommi S. Jaakkola Dblpjxtommijaakkola}
+@session Talks and panels |
+@talk Learning Batch-Invariant Representations with Domain Adaptation in Large Scale Proteomics Data | Amir Alavi {Amir Alavi Dblpbjjxbdhe}
+@talk Towards a Common Coordinate Framework: Alignment of Spatially Resolved Omics Data | Jean Fan {Jean Fan Dblpchaxffac}
+@talk BayesTME: A reference-free Bayesian method for end-to-end analysis of spatial transcriptomic data | Haoran Zhang
+@talk Learning to rank metabolites across datasets | Sophie Jaro
+@talk 7-UP: generating in silico CODEX from a small set of immunofluorescence markers | James Zou
+@talk RTfold: RNA secondary structure prediction using deep learning with domain inductive bias | Jongho Jung {Jongho Jung Dblpfcxbbbia}
+@talk A Deep Learning Framework for Estimating Cell-specific Kinetic Rates of RNA Velocity | Haotian Cui {Haotian Cui Dblpcagxhafb}
+@talk Probabilistic basis decomposition for characterizing temporal dynamics of gene expression | Achille Nazaret {Achille Nazaret Dblpcebxejie}
+@talk SNVformer: An Attention-based Deep Neural Network for GWAS Data | Kieran Elmes {Kieran Elmes Dblpcidxgegg}
+@talk Extracting Part of Signal Representation from Direct RNA Squiggle for Modification Detection | Christopher Hendra
+@talk A mechanistic probabilistic model of genomic compartments | Hagai Kariti
+@talk TCR-BERT: learning the grammar of T-cell receptors for flexible antigen-binding analyses | Kevin Wu {Kevin Wu Dblpdbxbaifd}
+@talk Interpretable RNA Foundation Model from Unannotated Data for Highly Accurate RNA Structure and Function Predictions | Yu Li
+@talk Assessing the utility of genomic deep learning models for disease-relevant variant effect prediction | Pooja Kathail {Pooja Kathail Dblpdhexhjae}
+@talk Molecular Fingerprints Are a Simple Yet Effective Solution to the Drug–Drug Interaction Problem | Yanan Long {Yanan Long Dblpdaaxebac}
+@talk DIISCO: Dynamic Intercellular Interactions in Single Cell transcriptOmics | Cameron Park {Cameron Park Dblpdhgxijgd}
+@talk SPACE-GM: geometric deep learning of disease-associated microenvironments from multiplex spatial protein profiles | Zhenqin Wu {Zhenqin Wu Dblpbjixbcge}
+@panel ML for drug discovery | Mohammed AlQuraishi {Mohammed AlQuraishi Dblpbhcxabfb}; Elana Fertig; Patrick Schwab {Patrick Schwab Dblpbfcxjdhi}; Neeha Zaidi {Neeha Zaidi Dblpedbxbabh}; Pascal Notin {Pascal Notin Dblpchaxjadc}
+@session Organizers |
+@talk Organizing committee | Cassandra Burdziak {Cassandra Burdziak Dblpcdgxgadj} [organizer]; Yubin Xie {Yubin Xie Dblpabxjjaa} [organizer]; Amine Remita [organizer]; Mauricio Tec {Mauricio Tec Dblpcefxbfih} [organizer]; Achille O R Nazaret {Achille Nazaret Dblpcebxejie} [organizer]; Pascal Notin {Pascal Notin Dblpchaxjadc} [organizer]; Mafalda Dias {Mafalda Dias Dblpdcbxbgja} [organizer]; Steffan Paul [organizer]; Cameron Park {Cameron Park Dblpdhgxijgd} [organizer]; Dana Pe'er {Dana Pe'er Dblpdhxgjgg} [organizer]; Debora Marks {Debora Marks Dblphhxfaaj} [organizer]; Alexander Anderson {Alexander Anderson Dblpbjbxdifi} [organizer]; Elham Azizi {Elham Azizi Dblpbegxaeje} [organizer]; Abdoulaye Baniré Diallo {Abdoulaye Baniré Diallo Dblpbbxbehi} [organizer]; Wesley Tansey {Wesley Tansey Dblpcdxgcje} [organizer]; Julia Vogt {Julia Vogt Dblpbdxiebc} [organizer]; Sandhya Prabhakaran {Sandhya Prabhakaran Dblpjexiebb} [organizer]

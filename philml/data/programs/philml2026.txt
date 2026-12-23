@@ -1,0 +1,72 @@
+# Philosophy Meets ML 2026, held with ICML 2026
+# source: https://icml.cc/virtual/2026/workshop/54060 (read 2026-12-23)
+Getting Monosemantic About Monosemanticity | Kola Ayonrinde {Kola Ayonrinde Dblpdjaxfcac}; Raphaël Millière {Raphaël Millière Dblpdcaxddja}
+Before Normative and Moral Alignment: Causal Contract Faithfulness as a Precondition for Trustworthy AI | Amine M'Charrak {Amine M'Charrak Dblpddaxdafj}; Thong Pham {Thong Pham Dblpbjjxcahj}; Thomas Lukasiewicz {Thomas Lukasiewicz Dblplxthomaslukasiewicz}; Yuxiao Dong {Yuxiao Dong Dblpbhxjcgh}; Shohei Shimizu {Shohei Shimizu Dblpahxeffc}
+The Concept of Representation in ML: Beyond Plato and Aristotle | Gilad Landau {Gilad Landau Dblpdiaxefha}; Aviv Keren {Aviv Keren Dblpcfbxdbad}
+A Definition of Good Explanations and the Challenges Explaining LLM Outputs | Louis Mahon {Louis Mahon Dblpcebxabfd}; Elliot Ford {Elliot Ford Dblpcafxjbaa}; Callum Hackett {Callum Hackett Dblpedjxjdgc}
+Why Sampling Is Not Choosing: Intentionality, Agency, and Moral Responsibility in Large Language Models | Joseph Keshet {Joseph Keshet Dblpefxeefb}
+When Do Transformer Components Compose? Validating a Log-Pool Decomposition Criterion | Junyu Ren {Junyu Ren Dblpdcbxjech}; Su Hyeong Lee {Su Hyeong Lee Dblpdgixgceh}; Risi Kondor {Risi Kondor Dblpjaxigj}
+Can LLMs Navigate Beliefs and Facts? Depends on How You Phrase It | Quang Minh Nguyen {Quang Minh Nguyen Dblpbhxgaaa}; Luis Frentzen Salim {Luis Frentzen Salim Dblpechxheih}
+Proleptic Epistemology for Societal Impacts of AGI | Priyansh Singhal {Priyansh Singhal Dblpeagxeddj}; Sandeep Kumar {Sandeep Kumar Dblpagxfeeb}; Piyush Joshi {Piyush Joshi Dblpbebxagje}
+DeepSWIP: Single-World Counterfactual Semantics for DeepProbLog | Saimun Habib {Saimun Habib Dblpedcxiicc}; Vaishak Belle {Vaishak Belle Dblpfcxfha}; Fengxiang He {Fengxiang He Dblpccfxegic}
+Towards Automated Evaluation of Socio-Technical Harms in LLMs: A Normative Taxonomy and Multi-Turn Red-Teaming Framework | Byeongho Lee {Byeongho Lee Dblpcjexgcgb}; Hyundeuk Cheon {Hyundeuk Cheon Dblpdejxghgf}
+Self-Reports Do Not Identify Self-Models: An Identifiability Test for Counterfactual Reports | Phongsakon Mark Konrad {Phongsakon Mark Konrad Dblpebhxeech}; Toygar Tanyel {Toygar Tanyel Dblpdeixgebi}; Serkan Ayvaz {Serkan Ayvaz Dblpbgdxfebe}
+Can Standard MARL Metrics Distinguish Communicative from Strategic Action? | Majid Ghasemi {Majid Ghasemi Dblpcgjxfieb}; Mark Crowley {Mark Crowley Dblpbexffaayb}
+Lifted Representation Hypothesis in Language Models | Bumjin Park {Bumjin Park Dblpchdxgege}; Jaesik Choi {Jaesik Choi Dblpbdxbeac}
+Noticing the Watcher: LLM Agents Can Infer CoT Monitoring from Blocking Feedback | Thomas Jiralerspong {Thomas Jiralerspong Dblpddaxefjf}; Flemming Kondrup {Flemming Kondrup Dblpddaxdjac}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Privileged Self-Access Matters for Introspection in AI | Siyuan Song {Siyuan Song Dblpccgxdfje}; Harvey Lederman {Harvey Lederman Dblpbicxcaci}; Jennifer Hu {Jennifer Hu Dblpcbhxbigc}; Kyle Mahowald {Kyle Mahowald Dblpdixbbbjg}
+Unsafe Consensus in Diagnostic Deliberation | Yuting Yan {Yuting Yan Dblpcbjxgbbb}; Yinghao Fu {Yinghao Fu Dblpdhjxgdbh}; Haozhou Gao; Tianjian Zhang {Tianjian Zhang Dblpbjaxgfaa}; Aoxi Liu {Aoxi Liu Dblpecjxcajb}; Shuang Li {Shuang Li Dblpedxgcjeyc}
+Reliability, Faithfulness, and the Limits of Post-hoc Explanations of Opaque Scientific Models | Nick Oh {Nick Oh Dblpdhgxidjf}; Helen Jin {Helen Jin Dblpcjexjjgg}
+Online Boundary-Aware Memory for Case-Based Reasoning Agents | Zheng Dong {Zheng Dong Dblpchxbcah}; Luming Shang {Luming Shang Dblpcbjxbhei}
+Dignity as Answerability: How World-Model AI Reframes Human Moral Standing | Junghoon Justin Park {Junghoon Justin Park Dblpeahxjeeg}; Jiook Cha {Jiook Cha Dblpbfhxfhcf}
+Talk | Leonard Engmann {Leonard Engmann Dblpedjxiiej}; Christian M Adriano {Christian M Adriano Dblpfaxdicb}; Holger Giese {Holger Giese Dblpbdxbdei}
+Efficient Counterfactual Reasoning in ProbLog via Single-World Intervention Programs | Saimun Habib {Saimun Habib Dblpedcxiicc}; Vaishak Belle {Vaishak Belle Dblpfcxfha}; Fengxiang He {Fengxiang He Dblpccfxegic}
+AI Review Is a Systemic Risk to Peer Review: Toward a Blockchain-Supported Claim-Level Ledger for Accountability | Yibo Miao {Yibo Miao Dblpddcxagjj}; Yichi Zhang {Yichi Zhang Dblpigxhafeybc}; Yinpeng Dong {Yinpeng Dong Dblpbidxajia}
+Where Does Prediction Error Come From When the Data Is Perfect? A Decomposition of the Model–World Gap in Predictive Uncertainty | Johanna Einsiedler {Johanna Einsiedler Dblpchjxdcfb}; Rosa Lavelle-Hill {Rosa Lavelle-Hill Dblpcihxegjb}; Constantin T Wiegand
+Vision-Language Asymmetry in Bistable Image Captioning | Arohan Agate {Arohan Agate Dblpedjxgfbe}
+Procedural Generalization: A Resource-Sensitive Account of Knowing-How | Tomer Galanti {Tomer Galanti Dblpbjixbeja}; Saharsh Koganti {Saharsh Koganti Dblpedhxhceh}; Priyadarsi Mishra {Priyadarsi Mishra Dblpebjxgjbj}; Pierfrancesco Beneventano {Pierfrancesco Beneventano Dblpciaxdddi}
+Fair Learning with Biased Labels: When Observed Accuracy Is the Wrong Target | Heng-Chien Liou {Heng-Chien Liou Dblpcgdxhehh}; I-Hsiang Wang
+On the Detectability of LLM-Generated Text: What Exactly Is LLM-Generated Text? | Mingmeng Geng {Mingmeng Geng Dblpdhfxdajf}; Thierry Poibeau {Thierry Poibeau Dblpajxehae}
+Reconciling Causality and Non-Equilibrium Thermodynamics with Hamiltonian Causal Models | Dario Rancati {Dario Rancati Dblpdigxhjgd}; Max Welling {Max Welling Dblpbgxccig}; Francesco Locatello {Francesco Locatello Dblpbjfxgahe}
+Savage Without Monotonicity | Shuo L Liu {Shuo L Liu Dblpahxghhd}; Jingni Yang {Jingni Yang Dblpceaxgidd}
+Explanations are a Means to an End: Decision Theoretic Explanation Evaluation | Ziyang Guo {Ziyang Guo Dblpbidxbfff}; Berk Ustun {Berk Ustun Dblpbdixffif}; Jessica Hullman {Jessica Hullman Dblpiexjfed}
+AI Wellbeing: Measuring and Improving the Functional Pleasure and Pain of AIs | Richard Ren {Richard Ren Dblpddfxibjf}; Kunyang Li {Kunyang Li Dblpbhjxbabbyb}; Mantas Mazeika {Mantas Mazeika Dblpcbfxeeeh}; Wenyu Zhang {Wenyu Zhang Dblpbcxfd}; Yury Orlovskiy {Yury Orlovskiy Dblpdgfxddag}; Rishub Tamirisa {Rishub Tamirisa Dblpdfaxaddh}; Wenjie Mo; Thuy Dung Nguyen {Thuy Dung Nguyen Dblpdgxgbhe}; Long Phan {Long Phan Dblpcibxggjc}; Steven Basart {Steven Basart Dblpcefxcfeh}; Austin Meek {Austin Meek Dblpddbxhbjj}; Aditya Mehta {Aditya Mehta Dblpcajxbffa}; Oliver Ingebretsen {Oliver Ingebretsen Dblpecaxebcb}; Alice Blair {Alice Blair Dblpecaxeiab}; Brianna Adewinmbi; Vy Phan {Vy Phan Dblpddbxaiha}; Alice Gatti {Alice Gatti Dblpcijxhfdb}; Adam Khoja {Adam Khoja Dblpdhcxaaja}; Jason Hausenloy {Jason Hausenloy Dblpdfjxaech}; Devin Kim {Devin Kim Dblpedhxjgce}; Dan Hendrycks {Dan Hendrycks Dblpbicxcfae}
+Beyond Accuracy: Epistemic Justification in Trustworthy Machine Learning | Poojak Patel; Maneth Perera; Kaustubh Bukkapatnam
+Articulate Intuition or Genuine Analysis? Benchmarking Epistemic Reliability in LLM-as-a-Judge Peer Review | Nuo Chen; Bingsheng He {Bingsheng He Dblphxbingshenghe}
+On Epistemic Diversity in Large Language Models | Elisabeth Kirsten {Elisabeth Kirsten Dblpdhcxbehf}; Nicole C Krämer {Nicole C Krämer Dblpggxfbch}; Muhammad Bilal Zafar {Muhammad Bilal Zafar Dblpbdgxhjhd}
+Constituting What Counts: A Phenomenological Approach to Human-AI Ontological Translation | Prerna Luthra {Prerna Luthra Dblpebixcbcg}; Manojshyaam C J
+Operative Contexts: Belief Revision and Memory in Agentic AI | Emma Cabale {Emma Cabale Dblpdjjxecic}; Selina Guter; Philippe Beraud; Philippe Limantour
+@session Talks and panels |
+@talk Surrogate Metric Evaluation is a Causal Inference Problem | Naftali Weinberger {Naftali Weinberger Dblpbedxhjdj}
+@talk 75 years of Turing’s AGI | Mikhail Belkin {Mikhail Belkin Dblpebxcddh}
+@talk A Bayesian epistemology for LLM evaluation | Raphaël Millière {Raphaël Millière Dblpdcaxddja}
+@talk Thinking about humans in the era of AI | Been Kim {Been Kim Dblphhxidgf}
+@talk Reasoning” models, philosophy of inference, and artificial epistemic agency | Cameron Buckner {Cameron Buckner Dblpdcxbihb}
+@talk (How) Does Accountability Require Understanding ML Models? | Alice C.W. Huang {Alice C.W. Huang Dblpeefxfbdg}
+@talk A Relativistic Perspective of Reliability in Machine Learning | Rajeev Verma {Rajeev Verma Dblpigxddcc}
+@talk Uncertainty as Perceptual Testimony in Vision-Language Models | Ahmad A. Rushdi {Ahmad A. Rushdi Dblpbifxcghc}
+@talk Belief Without Justification: Sycophancy as a Single-Layer Truth–Compliance Tension in LLMs | Valentin NOËL {Valentin NOËL Dblpddbxgifa}
+@talk Reality and Practice: A Relational Reading of the Platonic Representation Hypothesis | Sebastian Schmon {Sebastian Schmon Dblpcecxddce}
+@talk Towards Formalizing Skepticism of Autoregressive Language Models: A Taxonomy in the Language of the Theory of Computation | Michael Guerzhoy {Michael Guerzhoy Dblpgexhgjg}
+@talk Epistemic Misalignment in Human-AI Systems: A Four-Quadrant Taxonomy of Uncertainty | Mayank Kejriwal {Mayank Kejriwal Dblpbcexcbch}
+@talk Interpretability Should Prioritise Use-Inspired Basic Research for AI Safety | Kola Ayonrinde {Kola Ayonrinde Dblpdjaxfcac}
+@talk Explanation for Whom? Hospitable Interpretability for Machine Learning | Abutalib Namazov {Abutalib Namazov Dblpedjxjddj}
+@talk Explaining What Machine Learning Learns through Explainable AI | Jinyeong Gim
+@talk Reliable for Whom? Directional Reliability in AI-Mediated Political Dialogue | Jaeyoun You {Jaeyoun You Dblpcjcxgcic}
+@talk Trust as Predictive Precision: Reliability and Influence in Representation Alignment | Hidenori Tanaka {Hidenori Tanaka Dblpfexfige}
+@talk The Hawk Effect: Why We Need a Two-Dimensional Measure of Machine Intelligence | Fryderyk Kuzma
+@talk Factuality Beyond Reference in LLMs | Thierry Poibeau {Thierry Poibeau Dblpajxehae}
+@talk Trustworthiness and co-cognition in artificial intelligence systems | Silvère Gangloff {Silvère Gangloff Dblpbhgxfdfg}
+@talk Do LLMs Really Represent the World? A Challenge from Teleosemantics | Eliot Du Sordet
+@talk Mistakes as Epistemic Signatures: An Efficiency-Modulated Cumulative Error Framework for Comparison and Diagnosis of AI Errors | Darshini N
+@talk The Wrong Question? Artificial Consciousness and the Politics of AI Agency | Thierry Poibeau {Thierry Poibeau Dblpajxehae}
+@talk An Evolutionary Epistemology of Post-Training | Nicholas Clark {Nicholas Clark Dblpcicxfbdd}
+@talk Counterfactuals Without Worlds: When ML Counterfactual Explanations Are Ill-Posed | Muhammet A Yagiz
+@talk Measuring the Ruler: Reading Benchmark Saturation as Evidence | Sebastian Schmon {Sebastian Schmon Dblpcecxddce}
+@talk The Opacity of Descent: Optimization, Epistemic Asymmetry, and the Semantics of Convergence in Deep Learning | Mahdi Ghaznavi {Mahdi Ghaznavi Dblpdgexaehb}
+@talk Fictionalism about Personas: Folk Psychology as an Interpretability Strategy | Weiming Sheng {Weiming Sheng Dblpecjxddji}
+@talk Talk | Junyu Ren {Junyu Ren Dblpdcbxjech}
+@talk Explanation in an Emerging Science of Large Language Models | James Ming Liang Ang
+@panel Panel discussion | Been Kim {Been Kim Dblphhxidgf}; Alice C.W. Huang {Alice C.W. Huang Dblpeefxfbdg}; Mikhail Belkin {Mikhail Belkin Dblpebxcddh}; Raphaël Millière {Raphaël Millière Dblpdcaxddja}; Naftali Weinberger {Naftali Weinberger Dblpbedxhjdj}; Cameron Buckner {Cameron Buckner Dblpdcxbihb}
+@session Organizers |
+@talk Organizing committee | Junhyung Park {Junhyung Park Dblpihxcebh} [organizer]; Fanny Yang {Fanny Yang Dblpbcgxeifc} [organizer]; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj} [organizer]; Konstantin Genin {Konstantin Genin Dblpbfaxfbac} [organizer]; Thomas Icard {Thomas Icard Dblpdcxicbj} [organizer]; Vincent Fortuin {Vincent Fortuin Dblpcbixheij} [organizer]; Jaesik Choi {Jaesik Choi Dblpbdxbeac} [organizer]

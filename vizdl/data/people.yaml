@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:been-kim-dblphhxidgf, dblp: "77/8365"}
+  - {id: name:benjamin-j-lengerich-dblpcadxicba, dblp: "203/8210"}
+  - {id: name:biye-jiang-dblpbddxaech, dblp: "133/0427"}
+  - {id: name:bolei-zhou-dblpegxiagg, dblp: "46/8066"}
+  - {id: name:cinjon-resnick-dblpbjjxbjdf, dblp: "199/1935"}
+  - {id: name:cong-xie-dblpbdaxabac, dblp: "130/0102"}
+  - {id: name:david-gifford-dblpgxdavidkgifford, dblp: "g/DavidKGifford"}
+  - {id: name:dhruv-batra-dblpghxgfig, dblp: "67/6586"}
+  - {id: name:eric-xing-dblpdgxdiff, dblp: "36/3855"}
+  - {id: name:ge-liu-dblpbccxbffe, dblp: "122/1554"}
+  - {id: name:john-canny-dblpdfjxefia, dblp: "359/4580"}
+  - {id: name:junyan-zhu-dblpecxghgb, dblp: "42/6761"}
+  - {id: name:klaus-mueller-dblpcgxgeje, dblp: "26/6494"}
+  - {id: name:manuela-veloso-dblpvxmanuelamveloso, dblp: "v/ManuelaMVeloso"}
+  - {id: name:nathan-hodas-dblpdaixbbda, dblp: "308/1130"}
+  - {id: name:nicolas-pugeault-dblpdfxbdei, dblp: "35/1348"}
+  - {id: name:nikhil-thorat-dblpbjaxhcda, dblp: "190/7230"}
+  - {id: name:phillip-isola-dblpdgxjjii, dblp: "36/9988"}
+  - {id: name:pierre-andrews-dblpegxdjda, dblp: "46/3930"}
+  - {id: name:polo-chau-dblpbaxcgha, dblp: "10/2670"}
+  - {id: name:sandeep-konam-dblpbfexifda, dblp: "154/8530"}
+  - {id: name:sen-he-dblpbggxeeghyb, dblp: "166/4467-1"}
+  - {id: name:shenghui-cheng-dblpbbjxdccd, dblp: "119/3223"}
+  - {id: name:stephanie-rosenthal-dblpccxebij, dblp: "22/4189"}
+  - {id: name:wen-zhong-dblphbxgcbc, dblp: "71/6212"}
+  - {id: name:xiangmin-fan-dblpbgaxecic, dblp: "160/4282"}
+  - {id: name:zain-shah-dblpbiixgcfc, dblp: "188/6252"}

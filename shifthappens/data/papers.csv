@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,When does dough become a bagel?Analyzing the remaining mistakes on ImageNet,Vijay Vasudevan; Benjamin Caine; Raphael Gontijo Lopes; Sara Fridovich-Keil; Rebecca Roelofs,,,shifthappens2022.txt
+1,2022,paper,MetaShift: A Dataset of Datasets for Evaluating Contextual Distribution Shifts,Weixin Liang; Xinyu Yang; James Zou,,,shifthappens2022.txt
+1,2022,paper,OOD-CV: A Benchmark for Robustness to Individual Nuisances in Real-World Out-of-Distribution Shifts,Bingchen Zhao; Shaozuo Yu; Wufei Ma; Mingxin Yu; Shenxiao Mei; Angtian Wang; Ju He; Alan Yuille; Adam Kortylewski,,,shifthappens2022.txt
+1,2022,paper,Wild-Time: A Benchmark of in-the-Wild Distribution Shift over Time,Huaxiu Yao; Caroline Choi; Yoonho Lee; Pang Wei Koh; Chelsea Finn,,,shifthappens2022.txt
+1,2022,paper,"Growing ObjectNet: Adding speech, VQA, occlusion, and measuring dataset difficulty",David Mayo; David Lu; Chris Zhang; Jesse Cummings; Xinyu Lin; Boris Katz; James Glass; Andrei Barbu,,,shifthappens2022.txt
+1,2022,paper,Classifiers Should Do Well Even on Their Worst Classes,Julian Bitterwolf; Alexander Meinke; Valentyn Boreiko; Matthias Hein,,,shifthappens2022.txt
+1,2022,paper,Towards Systematic Robustness for Scalable Visual Recognition,Mohamed Omran; Bernt Schiele,,,shifthappens2022.txt
+1,2022,paper,Lost in Translation: Modern Image Classifiers still degrade even under simple Translations,Leander Kurscheidt; Matthias Hein,,,shifthappens2022.txt
+1,2022,paper,Evaluating Model Robustness to Patch Perturbations,Jindong Gu; Volker Tresp; Yao Qin,,,shifthappens2022.txt
+1,2022,paper,ImageNet-Cartoon and ImageNet-Drawing: two domain shift datasets for ImageNet,Tiago Salvador; Adam Oberman,,,shifthappens2022.txt
+1,2022,paper,CCC: Continuously Changing Corruptions,Ori Press; Steffen Schneider; Matthias Kuemmerer; Matthias Bethge,,,shifthappens2022.txt
+1,2022,paper,SI-Score,Jessica Yung; Rob Romijnders; Alexander Kolesnikov; Lucas Beyer; Josip Djolonga; Neil Houlsby; Sylvain Gelly; Mario Lucic; Xiaohua Zhai,,,shifthappens2022.txt
+1,2022,paper,ImageNet-D: A new challenging robustness dataset inspired by domain adaptation,Evgenia Rusak; Steffen Schneider; Peter V Gehler; Oliver Bringmann; Wieland Brendel; Matthias Bethge,,,shifthappens2022.txt
+1,2022,paper,The Semantic Shift Benchmark,Sagar Vaze; Kai Han; Andrea Vedaldi; Andrew Zisserman,,,shifthappens2022.txt
+1,2022,paper,3D Common Corruptions for Object Recognition,Oguzhan Fatih Kar; Teresa Yeo; Amir Zamir,,,shifthappens2022.txt
+1,2022,paper,ImageNet-Patch: A Dataset for Benchmarking Machine Learning Robustness against Adversarial Patches,Maura Pintor; Daniele Angioni; Angelo Sotgiu; Luca Demetrio; Ambra Demontis; Battista Biggio; Fabio Roli,,,shifthappens2022.txt
+1,2022,session,Talks and panels,,,,shifthappens2022.txt
+1,2022,invited,Talk,Aleksander Madry,Talks and panels,,shifthappens2022.txt
+1,2022,invited,Talk,Chelsea Finn,Talks and panels,,shifthappens2022.txt
+1,2022,invited,Talk,Alexei Efros,Talks and panels,,shifthappens2022.txt
+1,2022,talk,Community presentation 1: Robust Vision Challenge,Adam Kortylewski,Talks and panels,,shifthappens2022.txt
+1,2022,talk,Community presentation 2: Challenge on Out-of-Distribution Generalization in Computer Vision,Adam Kortylewski,Talks and panels,,shifthappens2022.txt
+1,2022,talk,Community presentation 3: Shifts Challenge 2.0,Andrey Malinin,Talks and panels,,shifthappens2022.txt
+1,2022,panel,Panel discussion,Steffen Schneider; Aleksander Madry; Alexei Efros; Chelsea Finn; Soheil Feizi,Talks and panels,,shifthappens2022.txt
+1,2022,session,Organizers,,,,shifthappens2022.txt
+1,2022,talk,Organizing committee,Roland S. Zimmermann (organizer); Julian Bitterwolf (organizer); Evgenia Rusak (organizer); Steffen Schneider (organizer); Matthias Bethge (organizer); Wieland Brendel (organizer); Matthias Hein (organizer),Organizers,,shifthappens2022.txt

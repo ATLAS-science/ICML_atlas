@@ -1,0 +1,239 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Make Still Further Progress: Chain of Thoughts for Tabular Data Leaderboard,Si-Yang Liu; Qile Zhou; Han-Jia Ye,,,fmsd2025.txt
+1,2025,paper,CLEAR: Contextual Logic-based Explanations for Anomaly Reasoning,Vikash Sharma; Vipul Joshi; Anurag Tripathi; Mayank Jauhari; Amir Raza,,,fmsd2025.txt
+1,2025,paper,Towards Benchmarking Foundation Models for Tabular Data With Text,Martin Mráz; Breenda Das; Anshul Gupta; Lennart Purucker; Frank Hutter,,,fmsd2025.txt
+1,2025,paper,Calibration Properties of Time Series Foundation Models,Coen Adler; Yuxin Chang; Samar Abdi; Padhraic Smyth,,,fmsd2025.txt
+1,2025,paper,TabPFN Unleashed: A Scalable and Effective Solution to Tabular Classification Problems,Si-Yang Liu; Han-Jia Ye,,,fmsd2025.txt
+1,2025,paper,"Query, Don’t Train: Privacy-Preserving Tabular Prediction from EHR Data via SQL Queries",Josefa Stoisser; Marc Martell; Kaspar Märtens; Lawrence Phillips; Stephen Town; Rory Donovan-Maiye; Julien Fauqueur,,,fmsd2025.txt
+1,2025,paper,Efficient Table Generation for Zero-Shot Column Type Annotation,Ehsan Hoseinzade; Ke Wang,,,fmsd2025.txt
+1,2025,paper,GATS: A Time-Series Dataset for Addressing General Aviation Flight Safety,Charles Duong; Aidan LaBella; Pak Iong Long; Nathan DePiero; Aditya Iyer; Elise Carman; Randall Balestriero; Travis Desell,,,fmsd2025.txt
+1,2025,paper,Foundation models for time series forecasting and policy evaluation in infectious disease epidemics: a modelling study,Suprabhath Kalahasti; Benjamin Faucher; boxuan wang; Claudio Ascione; Federico Baldo; Eugenio Valdano,,,fmsd2025.txt
+1,2025,paper,State-Space Models for Tabular Prior-Data Fitted Networks,Felix Koch; Marcel Wever; Fabian Raisch; Benjamin Tischler,,,fmsd2025.txt
+1,2025,paper,Do You Really Need Public Data? Surrogate Public Data for Differential Privacy on Tabular Data,Shlomi Hod; Lucas Rosenblatt; Julia Stoyanovich,,,fmsd2025.txt
+1,2025,paper,GIT-BO: High-Dimensional Bayesian Optimization with Tabular Foundation Models,Rosen Yu; Cyril Picard; Faez Ahmed,,,fmsd2025.txt
+1,2025,paper,Two-Stage Contrastive Language Electrocardiogram Pre-training for Fine-Grained Waveform Features,Haitao Li; che liu; Zhengyao Ding; Ziyi Liu; Zhengxing Huang,,,fmsd2025.txt
+1,2025,paper,G1: Teaching LLMs to Reason on Graphs with Reinforcement Learning,Xiaojun Guo; Ang Li; Yifei Wang; Stefanie Jegelka; Yisen Wang,,,fmsd2025.txt
+1,2025,paper,Speaking Numbers to LLMs: Multi-Wavelet Number Embeddings for Time Series Forecasting,Defu Cao; Zijie Lei; Jiao Sun; Yan Liu,,,fmsd2025.txt
+1,2025,paper,Are Time Series Foundation Models Ready for Zero-Shot Forecasting?,Yunkai Zhang; Qi Zeng; Yawen Zhang; Zhijie Xu; Ming Zheng; Chongyang Gao; Muyan Jiang; Zeyu Zheng,,,fmsd2025.txt
+1,2025,paper,Instruction Tuning of Large Language Models for Tabular Data Generation—in One Day,Milad Abdollahzadeh; Abdul Raheem; Zilong Zhao; Uzair Javaid; Kevin Yee; Venkata Abhishek Nalam; Tram Truong-Huu; Biplab Sikdar,,,fmsd2025.txt
+1,2025,paper,Multivariate Calibration is Performative: A Perspective on Pitfalls and Progress,Sofian Zalouk; Charles Marx; Syrine Belakaria; Chris De Sa; Stefano Ermon,,,fmsd2025.txt
+1,2025,paper,Eliciting Numerical Predictive Distributions of LLMs Without Auto-Regression,Julianna Piskorz; Katarzyna Kobalczyk; Mihaela van der Schaar,,,fmsd2025.txt
+1,2025,paper,Toward Scientific Foundation Models for Aquatic Ecosystems,Abhilash Neog; Medha Sawhney; Kazi Sajeed Mehrab; Sepideh Fatemi; Mary Lofton; Amartya Dutta; Aanish Pradhan; Bennett McAfee; Emma Marchisin; Robert Ladwig; Arka Daw; Cayelan C. Carey; Paul Hanson; Anuj Karpatne,,,fmsd2025.txt
+1,2025,paper,Towards Synthetic Data for Fine-tuning Tabular Foundation Models,Magnus Bühler; Lennart Purucker; Frank Hutter,,,fmsd2025.txt
+1,2025,paper,Self-Imputation and Cross-Variable Learning Improve Water Quality Prediction with Sparse Data,Xiaofeng Liu; Xiaobo Xia; Xuechen Zhang; Mohna Chakraborty; Xiyuan Chang; Kuai Fang; William Currie; Samet Oymak,,,fmsd2025.txt
+1,2025,paper,In-context Pre-trained Time-Series Foundation Models adapt to Unseen Tasks,Shangqing Xu; Harshavardhan Kamarthi; Haoxin Liu; B. Aditya Prakash,,,fmsd2025.txt
+1,2025,paper,Theoretical Insights into In-context Learning with Unlabeled Data,Yingcong Li; Xiangyu Chang; Muti Kara; Xiaofeng Liu; Amit Roy-Chowdhury; Samet Oymak,,,fmsd2025.txt
+1,2025,paper,Toto: An Open Time Series Foundation Model Optimized for Observability,Ben Cohen; Emaad Khwaja; Youssef Doubli; Salahidine Lemaachi; Chris Lettieri; Charles Masson; Hugo Miccinilli; Elise Ramé; Qiqi Ren; Afshin Rostamizadeh; Jean du Terrail; Anna-Monica Toon; Kan Wang; Stephan Xie; Zongzhe Xu; Viktoriya Zhukova; David Asker; Ameet Talwalkar; Othmane Abou-Amal,,,fmsd2025.txt
+1,2025,paper,Assessing the Robustness of Tabular Prior-Data Fitted Network Classifier,Ali Nawaz; Amir Ahmad; Shehroz Khan,,,fmsd2025.txt
+1,2025,paper,TiRex: Zero-Shot Forecasting Across Long and Short Horizons,Andreas Auer; Patrick Podest; Daniel Klotz; Sebastian Böck; Günter Klambauer; Sepp Hochreiter,,,fmsd2025.txt
+1,2025,paper,Foundation Models for Clinical Records at Health System Scale,Haresh Rengaraj Rajamohan; Xiang Gao; Weicheng Zhu; Shih-Lun Huang; Long Chen; Kyunghyun Cho; Cem Deniz; Narges Razavian,,,fmsd2025.txt
+1,2025,paper,Towards Generalizable Multimodal ECG Representation Learning with LLM-extracted Clinical Entities,Mingsheng Cai; Jiuming Jiang; Wenhao Huang; che liu; Rossella Arcucci,,,fmsd2025.txt
+1,2025,paper,W-LSTMix: A Hybrid Modular Forecasting Framework for Trend and Pattern Learning in Short-Term Load Forecasting,SHIVAM DWIVEDI; Anuj Kumar; Harish Kumar Saravanan; Pandarasamy Arjunan,,,fmsd2025.txt
+1,2025,paper,GeoGrid-Bench: Can Foundation Models Understand Multimodal Gridded Geo-Spatial Data?,Bowen Jiang; Yangxinyu Xie; Xiaomeng Wang; Jiashu HE; John Hutchison; Jordan Branham; Camillo Taylor; Tanwi Mallick,,,fmsd2025.txt
+1,2025,paper,"Filter, Augment, Forecast: Online Data Selection for Robust Time Series Forecasting",Ege Onur Taga; Halil Alperen Gozeten; Kutay Tire; Rahul Dalvi; Reinhard Heckel; Samet Oymak,,,fmsd2025.txt
+1,2025,paper,Multivariate de Bruijn Graphs: A Symbolic Graph Framework for Time Series Forecasting,Mert Cakiroglu; Idil Altun; HASAN KURBAN; Elham buxton; Mehmet Dalkilic,,,fmsd2025.txt
+1,2025,paper,Leveraging Linguistic Concepts for Structured Data Extraction,Ahmed Nabhan; Suleiman Khan,,,fmsd2025.txt
+1,2025,paper,Talk,Frederike Lübeck; Jonas Wildberger; Frederik Träuble; Maximilian Mordig; Sergios Gatidis; Andreas Krause; Bernhard Schölkopf,,,fmsd2025.txt
+1,2025,paper,Random Initialization Can’t Catch Up: The Advantage of Language Model Transfer for Time Series Forecasting,Roland Riachi; Kashif Rasul; Arjun Ashok; Prateek Humane; Alexis Roger; Andrew Williams; Yuriy Nevmyvaka; Irina Rish,,,fmsd2025.txt
+1,2025,paper,LUNA: Efficient and Topology-Agnostic Foundation Model for EEG Signal Analysis,Berkay Döner; Thorir Ingolfsson; Luca Benini; Yawei Li,,,fmsd2025.txt
+1,2025,paper,RECoRD: A Multi-Agent LLM Framework for Reverse Engineering Codebase to Relational Diagram,Yuan Xue; Xiaoyu Lu; Yunfei Bai; Hoiyi Ng; Yunan Liu,,,fmsd2025.txt
+1,2025,paper,Dual Adaptation of Time-Series Foundation Models for Financial Forecasting,Fatemeh Chitsaz; Saman Haratizadeh,,,fmsd2025.txt
+1,2025,paper,TabRep: Training Tabular Diffusion Models with a Simple and Effective Continuous Representation,Jacob Si; Zijing Ou; Mike Qu; Zhengrui Xiang; Yingzhen Li,,,fmsd2025.txt
+1,2025,paper,CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data only,Shifeng Xie; Vasilii Feofanov; Marius Alonso; Ambroise Odonnat; Jianfeng Zhang; Ievgen Redko,,,fmsd2025.txt
+1,2025,paper,Towards Interpretable Time Series Foundation Models,Matthieu Boileau; Philippe Helluy; Jérémy Pawlus; Svitlana Vyetrenko,,,fmsd2025.txt
+1,2025,paper,AdaRec: Adaptive Recommendation with LLMs via Narrative Profiling and Dual-Channel Reasoning,Meiyun Wang; Charin Polpanumas,,,fmsd2025.txt
+1,2025,paper,DriMM: Drilling Multimodal Model for Time-Series and Text in the Era of Large Models,Sebastiaan Buiting; Soumyadipta Sengupta; Abdallah Benzine; Amine EL KHAIR; Imane Khaouja; Youssef Tamaazousti,,,fmsd2025.txt
+1,2025,paper,ConTextTab: A Semantics-Aware Tabular In-Context Learner,Marco Spinaci; Marek Polewczyk; Maximilian Schambach; Sam Thelin,,,fmsd2025.txt
+1,2025,paper,Rethinking Description Length: A TabPFN-Based Approximation of Bayesian Mixture Codes,Afiq Aswadi; Susan Wei; Ria Jeffrey,,,fmsd2025.txt
+1,2025,paper,Do Large Foundation Models Improve Time Series Segmentation? An Industrial Case Study in Oil and Gas Drilling,Imane Khaouja; Amine EL KHAIR; Abdallah Benzine; Sebastiaan Buiting; Soumyadipta Sengupta; Youssef Tamaazousti,,,fmsd2025.txt
+1,2025,paper,Do-PFN: In-Context Learning for Causal Effect Estimation,Jake Robertson; Arik Reuter; Siyuan Guo; Noah Hollmann; Frank Hutter; Bernhard Schölkopf,,,fmsd2025.txt
+1,2025,paper,LEAD - Framework for efficient time-series anomaly detection on large scale data using LLMs,Akash Chandrayan; Amir ZIDI; Matthew Reimherr; Anis Mjirda; Abhinav Pradhan,,,fmsd2025.txt
+1,2025,paper,Learning What Matters First: Sequential Adaptation of Time Series Foundation Models for Robust Financial Forecasting,Fatemeh Chitsaz; Saman Haratizadeh,,,fmsd2025.txt
+1,2025,paper,Exploring Relational Database Foundation Models from a Graph Perspective,Yanbo Wang; Xiyuan Wang; Quan Gan; Minjie Wang; Qibin Yang; David Wipf; Muhan Zhang,,,fmsd2025.txt
+1,2025,paper,One-Run Privacy Auditing for Structured Generative and Foundation Models,Rishav Chourasia; Zilong Zhao; Uzair Javaid,,,fmsd2025.txt
+1,2025,paper,"Lights Out, Tabs On: Advancing Row-Column Encoding for Tabular LLMs",Yi-Kai Zhang; Huai-Hong Yin; Xin Li; Haoyu Cao; Yinsong Liu; Deqiang Jiang; Xing Sun; De-Chuan Zhan; Han-Jia Ye,,,fmsd2025.txt
+1,2025,paper,Early Stopping Tabular In-Context Learning,Jaris Küken; Lennart Purucker; Frank Hutter,,,fmsd2025.txt
+1,2025,paper,Towards a Multi-Modal Foundation Model for Inertial Confinement Fusion: Combining Structured Data and Diagnostic Images,Michael Jones; Bogdan Kustowski,,,fmsd2025.txt
+1,2025,paper,Mantis: Lightweight Calibrated Foundation Model for User-Friendly Time Series Classification,Vasilii Feofanov; Marius Alonso; Songkang Wen; Romain Ilbert; Hongbo Guo; Malik TIOMOKO; Lujia Pan; Jianfeng Zhang; Ievgen Redko,,,fmsd2025.txt
+1,2025,paper,FoMo-0D: A Foundation Model for Zero-shot Outlier Detection,Yuchen Shen; Haomin Wen; Leman Akoglu,,,fmsd2025.txt
+1,2025,paper,Real-TabPFN: Improving Tabular Foundation Models via Continued Pre-training With Real-World Data,Anurag Garg; Muhammad Ali; Noah Hollmann; Lennart Purucker; Samuel Gabriel Müller; Frank Hutter,,,fmsd2025.txt
+1,2025,paper,Soft Contrastive Learning for Irregular Multivariate Time Series,Junghoon Lim; Seunghan Lee; Taeyoung Park,,,fmsd2025.txt
+1,2025,paper,Towards Fair In-Context Learning with Tabular Foundation Models,Patrik Kenfack; Samira Ebrahimi Kahou; Ulrich Aïvodji,,,fmsd2025.txt
+1,2025,paper,Causal Foundation Models: Disentangling Physics from Instrument Properties,Jeroen Audenaert; Daniel Muthukrishna; Paul Gregory; David W. Hogg; V Villar,,,fmsd2025.txt
+1,2025,paper,Explore the Time Series Forecasting Potential of TabPFN Leveraging the Intrinsic Periodicity of Data,Sibo Cai; Xi Sun; Hui Zhong,,,fmsd2025.txt
+1,2025,paper,Simulation-Pretrained Foundation Models for Domain-General Astronomical Time Series Tasks with Minimal Labeled Data,Rithwik Gupta; Daniel Muthukrishna,,,fmsd2025.txt
+1,2025,paper,MORPHEUS : A Foundation Model for Multivariate Time Series Forecasting,Prathamesh Patil; Amit Varshney; Manoj Cherukumalli; Harsh Deshpande; Leonard Eun; Dushyant Sahoo; Naren Chittar,,,fmsd2025.txt
+1,2025,paper,TabReason: A Reinforcement Learning-Enhanced Reasoning LLM for Explainable Tabular Data Prediction,Tommy M. Xu; Andy Zhang; Xiangyu Sun; Lauren Zung; Hossein Hajimirsadeghi; Greg Mori,,,fmsd2025.txt
+1,2025,paper,Improving Treatment Effect Estimation with LLM-Based Data Augmentation,Nicolas Huynh; Julianna Piskorz; Jeroen Berrevoets; Max Ruiz Luyten; Mihaela van der Schaar,,,fmsd2025.txt
+1,2025,paper,TimePoint: Accelerated Time Series Alignment via Self-Supervised Keypoint and Descriptor Learning,Ron Shapira Weber; shahar benishay; Andrey Lavrinenko; Shahaf E. Finder; Oren Freifeld,,,fmsd2025.txt
+1,2025,paper,LLM Agents Struggle at Time Series Machine Learning Engineering,Yifu Cai; Xinyu Li; Mononito Goswami; Michal Wilinski; Gus Welter; Artur Dubrawski,,,fmsd2025.txt
+1,2025,session,Talks and panels,,,,fmsd2025.txt
+1,2025,talk,Gateformer: Advancing Multivariate Time Series Forecasting via Temporal and Variate-Wise Attention with Gated Representations,Yu-Hsiang Lan,Talks and panels,,fmsd2025.txt
+1,2025,talk,"Photoplethysmography, Foundation Models, Hypertension and Diabetes",George Searle,Talks and panels,,fmsd2025.txt
+1,2025,session,Organizers,,,,fmsd2025.txt
+1,2025,talk,Organizing committee,Nick Erickson (organizer); Xiyuan Zhang (organizer); Abdul Fatir Ansari (organizer); Boran Han (organizer); Mononito Goswami (organizer); Samuel Gabriel Müller (organizer); Lennart Purucker (organizer); Yuyang Wang (organizer); Christos Faloutsos (organizer); Michael Mahoney (organizer),Organizers,,fmsd2025.txt
+2,2026,paper,SurvivalPFN: Amortizing Survival Prediction via In-Context Bayesian Inference,Shi-ang Qi; Vahid Balazadeh; Michael Cooper; Russell Greiner; Rahul G. Krishnan,,,fmsd2026.txt
+2,2026,paper,HEPA: A Self-Supervised Horizon-Conditioned Event Predictive Architecture for Time Series,Jonas Petersen; Gian-Alessandro Lombardi; Riccardo Maggioni; Camilla Mazzoleni; Federico Martelli; Philipp C Petersen,,,fmsd2026.txt
+2,2026,paper,Foundations without Fundamentals: Zero-Shot Blind Spots in Time Series FMs,Nafiseh Ghoroghchian; Roc Zhang; Shuyi Han; Alex Labach; George Stein,,,fmsd2026.txt
+2,2026,paper,Dataset Inference for Data Provenance and Privacy Auditing in Tabular Foundation Models,Dariush Wahdany; Jesse Cresswell; Naiqing Guan; Atiyeh Ashari; Franziska Boenisch; Adam Dziedzic,,,fmsd2026.txt
+2,2026,paper,"Nixtla - What Is a Good Forecast? Reflections on Accuracy, Architectures, and Incentives",Max Mergenthaler Canseco; Cristian Challu,,,fmsd2026.txt
+2,2026,paper,TimeCopilot - Agentic Forecasting: Scaling Time Series Foundation Models in Practice,Azul Garza; Renée Rosillo,,,fmsd2026.txt
+2,2026,paper,Latent Instructions as Context Surrogates: Enhancing Frozen Time Series Forecasters with Instance-Adaptive Prompts,Zehao Xiao; Shifeng Xie; Lei ZAN; Malik TIOMOKO; Jianfeng Zhang; Lujia Pan; zhang keli; Ievgen Redko,,,fmsd2026.txt
+2,2026,paper,Images as Tables: In-Context Learning with TabPFN for Low-Data Detection of AI-Generated Images,Jan P Walter; Shashank Agnihotri; Margret Keuper,,,fmsd2026.txt
+2,2026,paper,Training Fair Tabular Foundation Models,Patrik Kenfack; Jesse Cresswell; Anthony Caterini; Samira Ebrahimi Kahou; Ulrich Aïvodji,,,fmsd2026.txt
+2,2026,paper,Bounded Context Management for Tabular Foundation Models on Stream Learning,Jinmo Lee; Doyun Choi; Moongi Choi; Jaemin Yoo,,,fmsd2026.txt
+2,2026,paper,Multimodal Structured Foundation Models for Noisy Documents: A 110M Encoder Where Structure Matches Scale on Clinical Key--Value Generation,Yingyun Li; Haiyang Qian,,,fmsd2026.txt
+2,2026,paper,On the Application of Time-Series Foundation Models for Detecting Long-Context Anomalies in Industrial Control Systems,Alexa Lowe; Clement Fung; Lujo Bauer,,,fmsd2026.txt
+2,2026,paper,SOHET: Sequence Of Heterogeneous Events Transformer with Self-Supervised Pre-Training,Kees Jan de Vries; Mustafa Radha; Mathijs de Jong,,,fmsd2026.txt
+2,2026,paper,"Mix, Don’t Pick: Why Synthetic Corpus Composition Matters for Time Series Foundation Model Pretraining",Aaryan Nagpal; Debdeep Sanyal; Dhruv Kumar; Murari Mandal; Saurabh Deshpande,,,fmsd2026.txt
+2,2026,paper,MEG-GPT-2: A Generative Foundation Model for MEG with Structured Neural Representations,SungJun Cho; Chetan Gohil; ʻŌiwi Parker Jones; Mark Woolrich,,,fmsd2026.txt
+2,2026,paper,Behavioral Proxy Conditioning for Financial Stress Scenario Generation with a Pretrained Diffusion Model,Elena Kuular; Junsuk Choe,,,fmsd2026.txt
+2,2026,paper,PerturbPFN: Probing the Limits of Synthetic Priors in Perturbation Modelling,Yuche Gao; Jose Miguel Hernandez-Lobato; Siyuan Guo,,,fmsd2026.txt
+2,2026,paper,Feature Space Translation Framework for Cross-Device Alignment and Derivation of Clinically Relevant Retinal Biomarkers from Foundation Model Embeddings,Sparsh Rastogi; Akshat Bakshi; Sriharisesh Jidugu; Imran Razzak; Jatin Bedi; Sahil Thakur,,,fmsd2026.txt
+2,2026,paper,Parameter-Free Encoders Remain Viable for RDB Foundation Models,Linjie Xu; David Wipf,,,fmsd2026.txt
+2,2026,paper,VLM-Guided Noisy Label Detection for Structured Network Traffic in Low-Resource IDS,Yuha Jeon; Myung-Sun Baek,,,fmsd2026.txt
+2,2026,paper,Structured Physical Attributes Enable Efficient Foundation Models for Land-Surface Prediction,Nicholas Kraabel; Jiangtao Liu; Yuchen Bian; Daniel Kifer; Chaopeng Shen,,,fmsd2026.txt
+2,2026,paper,OphthaDT: Generative Digital Twins for Forecasting Visual Acuity Trajectories in Ophthalmology,Pietro Belligoli; Nikita Makarov; Sayedali Shetab Boushehri; Fabian Schmich; Raul Rodriguez-Esteban; Michael Menden,,,fmsd2026.txt
+2,2026,paper,Nonlinear RNNs as a Compute Shortcut for Time Series Foundation Models,Levente Zolyomi; David Stap; Sebastian Böck; Günter Klambauer; Sepp Hochreiter,,,fmsd2026.txt
+2,2026,paper,A Foundation Model Approach to Particle Accelerator Operational Data,Mahindra Rautela; Alexander Scheinker,,,fmsd2026.txt
+2,2026,paper,ReGeN: Reference-Guided Synthetic Multivariate Time Series Generation for Forecasting,Moulik Gupta; Aaditya Jain; Dhruv Kumar; Murari Mandal; Saurabh Deshpande,,,fmsd2026.txt
+2,2026,paper,Benchmarking Attention for Tabular Foundation Models,Maximilian Schambach; Clemens Biehl; Sam Thelin,,,fmsd2026.txt
+2,2026,paper,Online Test-Time Adaptation in Tabular Data with Minimal High-Certainty Samples,Mingming Zhang; Zhiqing Xiao; Junbo Zhao,,,fmsd2026.txt
+2,2026,paper,Beyond Accuracy: Toward Trustworthy Tabular Foundation Models in Industrial Applications,Johannes von Keler; Matthias Woehrle; Jan Achterhold; Mark Schillinger; Maria Lyssenko; Luiz Ricardo Douat,,,fmsd2026.txt
+2,2026,paper,MulTaBench: Benchmarking Multimodal Tabular Learning with Text and Image,Alan Arazi; Eilam Shapira; Shoham Grunblat; Mor Ventura; Elad Hoffer; Gioia Blayer; David Holzmüller; Lennart Purucker; Gael Varoquaux; Frank Hutter; Roi Reichart,,,fmsd2026.txt
+2,2026,paper,When Forecasting Fails: Overcoming Temporal Correlation Shift in Time Series,Chen Shao; Zhenyi Zhu; Tobias Käfer,,,fmsd2026.txt
+2,2026,paper,Realistic Evaluation of TabPFN v2.5 in Open Environments,Zijian Cheng; Ziyi Jia; Lan-Zhe Guo,,,fmsd2026.txt
+2,2026,paper,Agentic Data Intelligence for General Tabular Modeling,Jun-Peng Jiang; An-Yang Ji; Jia-Yi Zhu; Han-Jia Ye,,,fmsd2026.txt
+2,2026,paper,TabPFN-TSRA: Retrieval-Augmented TabPFN for Time-Series Forecasting,Zijian Tang; Ying Zhang; Zhenjun Liu; Sibo Cai; Shibin Yue; Meili Zhang,,,fmsd2026.txt
+2,2026,paper,CausalTab: Pretraining Across Causal Environments for Tabular Causal Discovery,Zi-Rong Li; Si-Yang Liu; Tian-Zuo Wang; Han-Jia Ye,,,fmsd2026.txt
+2,2026,paper,LLM-Guided Hard Negative Mining for Structured Product Data Matching,Manoj Chandrashekar Rao; Mohammed Abraar; Raj Dandekar; Prathamesh Dinesh Joshi; Rajat Dandekar; Sreedath Panat,,,fmsd2026.txt
+2,2026,paper,Large-Scale Pretraining unlocks Few-Shot Prediction for Relational Data,Rishabh Ranjan; Vignesh Kothapalli; Harshvardhan Agarwal; Charilaos Kanatsoulis; Roshan R Upendra; Tom Palczewski; Carlos Guestrin; Jure Leskovec,,,fmsd2026.txt
+2,2026,paper,Context-Aware Learning Curve Extrapolation with Prior-Data Fitted Networks,Cheng Yan; Steven Adriaensen; Tom Viering,,,fmsd2026.txt
+2,2026,paper,Temporal Feature Extractors in EEG Foundation Models: A Controlled Comparison Including a Pretrained Time-Series Model,Ayşe Betül Yüce; Chris J Leffler; Sarun Varghese; Myra Spiliopoulou; Sebastian Stober,,,fmsd2026.txt
+2,2026,paper,In-Context Learning Under Regime Change,Carson Dudley; Xiaofeng Liu; Samet Oymak; Yutong Bi,,,fmsd2026.txt
+2,2026,paper,SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection,Amir Raza; Mayank Jauhari; Vikash Sharma; Vipul Joshi; Boris Oreshkin; Anurag Tripathi,,,fmsd2026.txt
+2,2026,paper,Synthetic Causal Priors for In-Context Time-Series Classification,Hao-Run Cai; Han-Jia Ye,,,fmsd2026.txt
+2,2026,paper,Pocket Foundation Models: Distilling TFMs into CPU-Ready GBDTs,Aditya Tanna; Nassim Bouarour; Mohamed Bouadi; Vinay k Sankarapu; Pratinav Seth,,,fmsd2026.txt
+2,2026,paper,Context Window Failures in Relational Foundation Models,Denis Correa; Francisco Galuppo Azevedo,,,fmsd2026.txt
+2,2026,paper,SurvPFN: Towards Foundation Models for Survival Predictions,Samuel Böhm; Lennart Purucker; Frank Hutter; Pascal Schlosser,,,fmsd2026.txt
+2,2026,paper,Tabular Foundation Models Are Effectively Shallow,Irene Cannistraci; Julia Vogt,,,fmsd2026.txt
+2,2026,paper,Foundation Models for Partial Causal Identification,Alexis Bellot; Anish Dhir,,,fmsd2026.txt
+2,2026,paper,Towards Continuous-time Causal Foundation Models,Dennis Thumm; Ruben Wiedemann; Ying Chen,,,fmsd2026.txt
+2,2026,paper,Text-Attention Guided In-Context Forecasting for Multimodal Time Series Prediction,Yuyan Guo; Mingzhe Zhang; Vishwesh Ramanathan; Maryam Motamedi; Nafiseh Ghoroghchian; Shuyi Han; Alex Labach; Anthony Caterini; Yi Sui,,,fmsd2026.txt
+2,2026,paper,Benchmarking Multimodal Clinical Foundation Models to Reveal Significant Demographic Disparities,Milan Mohan; Saketh Lingisetty; Umar Ahmad; Avi Kumar; Shankar Harikrishnan; Sanjana Chamarty; Kevin Zhu,,,fmsd2026.txt
+2,2026,paper,Reverso: Efficient Time Series Foundation Models for Zero-shot Forecasting,Xinghong Fu; Yanhong Li; GEORGIOS PAPAIOANNOU; Yoon Kim,,,fmsd2026.txt
+2,2026,paper,FlexTab: Towards a Flexible Encoder-Decoder Architecture for Tabular In-Context Learning,Marek Polewczyk; Maximilian Schambach; Marco Spinaci; Sam Thelin; Johannes Höhne,,,fmsd2026.txt
+2,2026,paper,When Simpler ICL Outperforms Pretrained Tabular Foundation Models for RNA Editing,Ran Eisenberg; Efraim Rahamim; Erez Levanon; Ofir Lindenbaum,,,fmsd2026.txt
+2,2026,paper,TARPA: Retrieval Priors for Time-Series Foundation Models on Audience Retention,Dmitriy Petukhov; Nikolai Kharchevnikov; Leon Useinov; Sviatoslav A Stumpf; Valeriia Efimova,,,fmsd2026.txt
+2,2026,paper,When Data Is Scarce: The Strength of the Prior in Tabular Foundation Models,Florian van Leeuwen; Sara van Erp,,,fmsd2026.txt
+2,2026,paper,Polynomial Input Preconditioning for Zero-Shot Time Series Forecasting,Jerry Han; Alex Kawaja; Benjamin Cole; Elad Hazan,,,fmsd2026.txt
+2,2026,paper,Dr-CiK: A Testbed for Foresight-Driven Agents,Yihong Tang; Andrew Williams; Arjun Ashok; Vincent Zheng; Lijun Sun; Alexandre Drouin; Issam Laradji; Étienne Marcotte; Valentina Zantedeschi,,,fmsd2026.txt
+2,2026,paper,Towards Pretraining Text Encoders for TabPFN,Mustafa Tajjar; Alexander Tobias Pfefferle; Lennart Purucker; Frank Hutter,,,fmsd2026.txt
+2,2026,paper,FactoryNet: A Large-Scale Dataset toward Industrial Time-Series Foundation Models,Karim Othman; Jonas Petersen; Matei C Ignuta-Ciuncanu; Camilla Mazzoleni; Federico Martelli; Gian-Alessandro Lombardi; Riccardo Maggioni; Philipp C Petersen,,,fmsd2026.txt
+2,2026,paper,TradeFM: A Generative Foundation Model for Trade-flow and Market Microstructure,Srijan Sood; Maxime Kawawa-Beaudan; Daniel Borrajo; Manuela Veloso,,,fmsd2026.txt
+2,2026,paper,Bootstrap-Conditioned Action Selection with Tabular Foundation Models,Devansh Gupta; Shiv Tavker; Suchitra Sathyanarayana; Dmitry Efimov; Gitanjali Bhutani; Boris Oreshkin,,,fmsd2026.txt
+2,2026,paper,Can LLMs Use Relational Transformer Embeddings?,Francisco Galuppo Azevedo; Clarissa L Loures,,,fmsd2026.txt
+2,2026,paper,TabDPT-Turbo: Efficient In-Context Learning for Tabular Prediction,Rasa Hosseinzadeh; Alex Labach; Zexin Xue; Shuyi Han; Valentin Thomas; Anthony Caterini,,,fmsd2026.txt
+2,2026,paper,HICL-TBI: Hyperbolic In-Context Learning for Traumatic Brain Injury Outcome Prediction,Thai Khanh Nguyen; Thanh-Hai Tran,,,fmsd2026.txt
+2,2026,paper,Covariance-Aware Transformers for Quadratic Programming and Decision Making,Kutay Tire; Zhang; Ege Onur Taga; Samet Oymak,,,fmsd2026.txt
+2,2026,paper,Talk,Ankush Mishra; Sebastiaan Buiting; Soumyadipta Sengupta; Abdallah Benzine,,,fmsd2026.txt
+2,2026,paper,Graph In-Context Operator Networks for Generalizable Spatiotemporal Prediction,Chenghan Wu; Zongmin Yu; Boai Sun; Liu Yang,,,fmsd2026.txt
+2,2026,paper,"Foundation Models for Sparse, Multi-Relational Risk Prediction in Global Supply Chains",Ruohong Li; George Pu; James Nordlund; Prasanth Meiyappan,,,fmsd2026.txt
+2,2026,paper,Are Time Series Foundation Models Ready for Oil and Gas Drilling Anomaly Detection?,Soumyadipta Sengupta; Abdallah Benzine; Sebastiaan Buiting; Ankush Mishra,,,fmsd2026.txt
+2,2026,paper,Retrieval-Augmented Foundation Model Enhances Risk Prediction Using Electronic Health Records,Saeed Shurrab; Mariam Al-Omari; Dana E Samad; Farah E. Shamout,,,fmsd2026.txt
+2,2026,paper,Causal Foundation Models Perform Better without Post-treatment Variables,Junha Ham; Deokgyu Kim; Doeun Kim; Serjin Kim; Sanghack Lee,,,fmsd2026.txt
+2,2026,paper,Inducing Causal Order through Tabular In-Context Learning,Sascha Xu; Sarah Mameche; Jilles Vreeken,,,fmsd2026.txt
+2,2026,paper,Auditing and Fixing Economic Validity in Tabular Foundation Models for Discrete Choice,Yingshuo Wang; Xian Sun; Yanhang Li; Zhichao Fan; Zexin Zhuang,,,fmsd2026.txt
+2,2026,paper,"Statistically Indistinguishable, Operationally Distinct: A Formal Barrier for Tabular Foundation Models",Tassilo Klein; Johannes Hoffart,,,fmsd2026.txt
+2,2026,paper,Mutual Information-Guided Corruption for Improved Self-Supervised Representation Learning in Tabular Data,Michael Lawson; Emerald Sy; Kehui Zhang; Raymond H Chan; Kannie W Chan; Rosa Chan,,,fmsd2026.txt
+2,2026,paper,Time series Foundation Models based on Physics-Informed Synthetic Histories for Cold-Start Photovoltaic Forecasting,Lorenzo Longarini; Alessandro Rongoni; Simone Silenzi; Emanuele Frontoni; Riccardo Rosati,,,fmsd2026.txt
+2,2026,paper,"Adapt the Data, Not the Model: Input-Space Adaptation for Frozen Time-Series Predictors",Omer Gotfrid; Dvir Aran; Barak Gahtan; Alex Bronstein,,,fmsd2026.txt
+2,2026,paper,\plurel-to-\rdbpfn: Schema-Guided Synthetic Relational Pretraining,Mohammad S Abolhasani; Viswanath Ganapathy,,,fmsd2026.txt
+2,2026,paper,Hierarchical Synthetic Tabular Data Generation: A Hybrid Top-Down and Bottom-Up Framework,Junfeng Nie; Alvin Jin; Xiaohui Chen,,,fmsd2026.txt
+2,2026,paper,A Generative Foundation Model for Heterogeneous Tabular Data,Xiangjian Jiang; Mingxuan Liu; Nikola Simidjievski; Tassilo Klein; Mateja Jamnik,,,fmsd2026.txt
+2,2026,paper,Language Pretraining Gives Structured Forecasters a Sequential Prior,Zhenghan Tai; Alexis Roger; Prateek Humane; Gwen Legate; Andrei Mircea; Vasilii Feofanov; Irina Rish,,,fmsd2026.txt
+2,2026,paper,What You Pretrain On Matters: Synthetic Task Distributions Determine Tabular Foundation Model Quality,Mohamed Bouadi; Nassim Bouarour; Shivam Dubey; Varun Kulkarni; Aditya Tanna; Vinay k Sankarapu,,,fmsd2026.txt
+2,2026,paper,Speedrunning Tabular Foundation Model Pretraining,Salih Bora Öztürk; Alexander Tobias Pfefferle; Frank Hutter,,,fmsd2026.txt
+2,2026,paper,Enhancing Tabular Learners with Context-Aware Semantic Embeddings,Günther Schindler; Maximilian Schambach; Johannes Höhne,,,fmsd2026.txt
+2,2026,paper,TabPATE: Differentially Private Tabular In-Context Learning Without Public Data,Dariush Wahdany; Matthew Jagielski; Jesse Cresswell; Adam Dziedzic; Franziska Boenisch,,,fmsd2026.txt
+2,2026,paper,Inspectable Tabular Foundation Models via In-Context Kernel Learning,Ratmir Miftachov; Bruno Charron; Simon Valentin,,,fmsd2026.txt
+2,2026,paper,Exploring Differences Between Tabular Enterprise Data and Public Benchmarks,Myung Jun Kim; Maximilian Schambach; Frank Essenberger; Andre Sres; Johannes Höhne,,,fmsd2026.txt
+2,2026,paper,TFM-Retouche: A Lightweight Input-Space Adapter for Tabular Foundation Models,Duong Nguyen; Mohammed Jawhar; Nicolas CHESNEAU,,,fmsd2026.txt
+2,2026,paper,Towards Benchmarking Time Series Foundation Models on Native Scientific Data,Lewis ODonnell; Arinbjörn Kolbeinsson; Benedikt Kolbeinsson; Marc Deisenroth,,,fmsd2026.txt
+2,2026,paper,AME-TS: Anchored Mixture-of-Experts for Time Series Forecasting,Rui Wang; Renhao Xue; Ray Razi; Huan Song; Hannah R Marlowe,,,fmsd2026.txt
+2,2026,paper,BALMS: Benchmarking Agentic LLMs for Mental Health Sensing,Yu Y Wu; Arvind Pillai; Yuliang Chen; Sudarshan Regmi; Tess Z Griffin; Michael V Heinz; Lisa Marsch; Nicholas C Jacobson; Andrew Campbell,,,fmsd2026.txt
+2,2026,paper,FairOpt-PFN: Amortized Counterfactual Fairness with Optimal Fair Targets,Enes Hasani; Jake Robertson; Frank Hutter,,,fmsd2026.txt
+2,2026,paper,Semantics or Structure? Auditing Text Sensitivity in Multimodal Time-Series Forecasting,Karthik Sridhar; Atharva Gupta; Nishant Pradhan; Murari Mandal; Dhruv Kumar; Saurabh Deshpande,,,fmsd2026.txt
+2,2026,paper,Benchmarking Tabular Foundation Models for Churn Prediction,Sobhan Seyedzadeh; Mostafa Karimi,,,fmsd2026.txt
+2,2026,paper,SymboLLM-FE: LLM Accelerated Symbolic Regression for Automated Feature Engineering,Zijian Cheng; Ziyi Jia; Zhi Zhou; Yu-Feng Li; Lan-Zhe Guo,,,fmsd2026.txt
+2,2026,paper,Where Computation Lives Inside TabPFN: Causal Localisation of Attention Head Function,Atharva Gupta; Dhruv Kumar; Murari Mandal; Saurabh Deshpande,,,fmsd2026.txt
+2,2026,paper,Latent Chain-of-Thought Improves Structured-Data Transformers,Carson Dudley; Samet Oymak,,,fmsd2026.txt
+2,2026,paper,Frozen LLM Column Embeddings Are Strong Baselines for Column Type Annotation,Ehsan Hoseinzade; Ke Wang,,,fmsd2026.txt
+2,2026,paper,Optimizing Pre-Training of Tabular Foundation Models by Shaping Geometry,Humzah Merchant; Sriniketh Vangaru; Randall Balestriero,,,fmsd2026.txt
+2,2026,paper,Beyond Task-Specific Classifiers: In-Context Inference for Time Series Classification Foundation Models,Juntao Fang; Shifeng Xie; Shengbin Nie; Yuhui Ling; Yuming Liu; Zijian Li; zhang keli; Lujia Pan; Themis Palpanas; Ruichu Cai,,,fmsd2026.txt
+2,2026,paper,Can Tabular Foundation Models Predict Algorithm Runtime Distributions?,Hagverdi Ibrahimli; Steven Adriaensen,,,fmsd2026.txt
+2,2026,paper,Towards Evaluating Data Priors for Tabular Foundation Models,Zeynep Türkmen; Kürşat Kaya; Alexander Tobias Pfefferle; Frank Hutter,,,fmsd2026.txt
+2,2026,paper,A Causal Foundation Model for Structure and Outcome Prediction,Max Zhu; Martino Mansoldo; Chinghao Wang; Stefan Groha,,,fmsd2026.txt
+2,2026,paper,Grounded Time-Series Anomaly Detection with Compact Multimodal Models and Preference Optimization,Werner Laemlin; Svitlana Vyetrenko,,,fmsd2026.txt
+2,2026,paper,A Multi-Agent Pipeline for Source-Grounded Synthetic Note Generation from Longitudinal Structured EHR,Nina Fatehi; Reihaneh Hassanzadeh; Meysam Ghaffari; Animesh Agarwal; Carlos Morato,,,fmsd2026.txt
+2,2026,paper,Ensembling Tabular Foundation Models: A Diversity Ceiling and a Calibration Trap,Aditya Tanna; Yash J Desai; Pratinav Seth; Mohamed Bouadi; Nassim Bouarour; Vinay k Sankarapu,,,fmsd2026.txt
+2,2026,paper,HGR-TabE: Universal Tabular Embeddings via Maximal Correlation Alignment,Niharika D'Souza; Liane Vogel; Kavitha Srinivas; Sola Shirai; Oktie Hassanzadeh; Horst Samulowitz,,,fmsd2026.txt
+2,2026,paper,Lookahead Automated Feature Engineering for Tabular Prediction via Kaggle-Guided Knowledge Transfer,Si-Yang Liu; Zong-Da Li; Chenming Xu; Han Li; Rui-Qiao Chen; Han-Jia Ye,,,fmsd2026.txt
+2,2026,paper,Revisiting Metafeatures to Explain Model Differences on Tabular Data,Markus Herre; Andrej Tschalzev; Sascha Marton; Christian Bartelt,,,fmsd2026.txt
+2,2026,paper,Evolutionary Feature Engineering for Structured Data,Ege Onur Taga; Yilin Zhuang; Muhammed Emrullah Ildiz; Petros Mol; Abhimanyu Das; Karthik Duraisamy; Samet Oymak,,,fmsd2026.txt
+2,2026,paper,Causal Foundation Models with Continuous Treatments,Christopher Stith; Medha Barath; Vahid Balazadeh; Jesse Cresswell; Rahul G. Krishnan,,,fmsd2026.txt
+2,2026,paper,AtmoBench: A Large-Scale Multi-Region Benchmark for Air Quality Forecasting with Time Series Foundation Models,Rishi Bharadwaj; Manik Gupta; Pandarasamy Arjunan,,,fmsd2026.txt
+2,2026,paper,Causal Foundation Models for Time Series based on Prior-Data fitted Networks,Dennis Thumm; Arik Reuter; Jake Robertson; Shi Bin Hoo; Adrian Weller; Frank Hutter; Ying Chen; Bernhard Schölkopf,,,fmsd2026.txt
+2,2026,paper,Emergent Temporal Reasoning: Distilling Chain-of-Thought for Zero-Shot Combinatorial Generalization,Jérémy Pawlus; Philippe Helluy; Svitlana Vyetrenko,,,fmsd2026.txt
+2,2026,paper,Implicit Reward Alignment For Training Causally-Coherent Tabular Data Generators,Matea Gjika; Giuseppe Iannone; Luca Sfragara; Pavithra Harsha; Georgia Perakis,,,fmsd2026.txt
+2,2026,paper,GITCO: Gated Inference-Time Context Optimization in TSFMs,Manya Pandey; Dhruv Kumar; Murari Mandal; Saurabh Deshpande,,,fmsd2026.txt
+2,2026,paper,A Causal DAG Prior for Synthetic Time-Series Classification Datasets,Franco Martino ORourke; Ana Trisovic; Dimitris Bertsimas,,,fmsd2026.txt
+2,2026,paper,Do Tabular Foundation Models Learn Rules or Memorize Exemplars?,Amir Rezaei Balef; Mykhailo Koshil; Behzad Nourani-Koliji; Katharina Eggensperger,,,fmsd2026.txt
+2,2026,paper,SCBench: A Testbed for Causal Inference with Time Series Panel Data,Megan Richards; Saeyoung Rho; Kyunghyun Cho,,,fmsd2026.txt
+2,2026,paper,PRAGMA: A Foundation Model for Banking Event Sequences,Maxim Ostroukhov; Ruslan Mikhailov; Vladimir Iashin; Artem Sokolov; Andrei Akshonov; Vitaly Protasov; Dmitrii Beloborodov; Vince Mullin; Roman Enzmann; Georgios Kolovos; Jason Renders; Pavel Nesterov; Anton Repushko,,,fmsd2026.txt
+2,2026,paper,Correcting Class Imbalance in Prior-Data Fitted Networks for Tabular Classification,Samuel McDowell; Nathan Stromberg; Lalitha Sankar,,,fmsd2026.txt
+2,2026,paper,Probing Clinical Concepts in an EHR Foundation Model via Sparse Autoencoders,Shashank Yadav; David M Routman; Andrew Y. K. Foong,,,fmsd2026.txt
+2,2026,paper,Learned Sequence Representations over Raw Credit Events for Credit-Abuse Scoring,Tianming Zhou; Jiarui Xu; Nitesh Kumar; Alexander Statnikov,,,fmsd2026.txt
+2,2026,paper,Impact-Driven Event Covariates for Time-Series Foundation Models,Elham Alipour; xiaoli zhang; Boyang Jin,,,fmsd2026.txt
+2,2026,paper,Evaluating System 1 vs. 2 Reasoning Approaches for Zero-Shot Time Series Forecasting: A Benchmark and Insights,Haoxin Liu; Zhiyuan Zhao; Shiduo Li; B. Aditya Prakash,,,fmsd2026.txt
+2,2026,paper,Are Tabular Foundation Model Rankings Reliable? A Generalizability Theory Analysis of RelBench and DBInfer,Dinesh Katupputhur Ramprasath; Tom Palczewski; Joe Meyer; Roshan R Upendra; Minghua Li,,,fmsd2026.txt
+2,2026,paper,Probing Memorization of Tabular In-Context Learning,Francesco Capano; Jonas Böhler,,,fmsd2026.txt
+2,2026,paper,Benchmarking Time Series Foundation Models for Electricity Price Forecasting,Zhenghua Pan; Ahmed Aziz Ezzat,,,fmsd2026.txt
+2,2026,paper,On the Uncertainty in Prior-Data Fitted Network Pretraining,Manuel Hülskamp; Julius Kobialka; Emanuel Sommer; David Rügamer,,,fmsd2026.txt
+2,2026,paper,Signature-Kernel Based Evaluation Metrics for Robust Probabilistic and Tail-Event Forecasting,Benjamin Redhead; Thomas Lee; Peng Gu; Víctor Elvira; Amos Storkey,,,fmsd2026.txt
+2,2026,paper,RAD-TFM: Robust and Domain-Adapted Tabular Foundation Models,Matthew Peroni; Franck Le; Vadim Sheinin,,,fmsd2026.txt
+2,2026,paper,Lost in Aggregation: How Benchmarks Overlook Irreplaceable Model Strengths,Andrej Tschalzev; Stefan Lüdtke; Heiner Stuckenschmidt; Christian Bartelt,,,fmsd2026.txt
+2,2026,paper,TSQueryBench: LLM-as-a-Judge for Time-Series Explanations,Preetham Sivalingam; Murari Mandal; Dhruv Kumar; Saurabh Deshpande,,,fmsd2026.txt
+2,2026,paper,Towards Effective LLM Reasoning for Time Series Classification,Jiahui Zhou; Dan Li; Wenjie Feng; Lin Li; Jian Lou; See-Kiong Ng,,,fmsd2026.txt
+2,2026,paper,Beyond Average Leaderboards: When Explicit Graph Priors Help Tabular Foundation Models,Franck Le; Keith Grueneberg; Erich M Nahum; Vadim Sheinin,,,fmsd2026.txt
+2,2026,paper,TiViT: Time Series Representations for Classification Lie Hidden in Pretrained Vision Transformers,Simon Roschmann; Quentin Bouniot; Vasilii Feofanov; Ievgen Redko; Zeynep Akata,,,fmsd2026.txt
+2,2026,paper,DataSynK: Causal-Symbolic EHR Synthesis for Tabular Foundation Models in Low-Resource Settings,Eduarda Chagas; Roberta Viola; Juarez Monteiro; Francisco Galuppo Azevedo; Saulo F Saturnino; Adriano Veloso,,,fmsd2026.txt
+2,2026,paper,TableFactory: Generating Semantically Linked Tabular Data via Multi-Agent Behavioral Simulation,Mingxuan Liu; Xiangjian Jiang; Johannes Hoffart; Tassilo Klein,,,fmsd2026.txt
+2,2026,paper,APEX: A Network-Native Time-Series Foundation Model for Forecasting and Anomaly Detection for Wireless Edge Operations,Swadhin Pradhan; Niloo Bahadori; Peiman Amini,,,fmsd2026.txt
+2,2026,paper,Bayesian Tabular Few-shot Learning with Causal Information,Ole Ossen; Jake Robertson; Arik Reuter; Magnus Bühler; Lennart Purucker; Frank Hutter,,,fmsd2026.txt
+2,2026,paper,Learning to Cool: State Space Models for Smarter Automobile AC Systems,Forrest Felsch; Sam Mikhak; Taehyung Wang,,,fmsd2026.txt
+2,2026,paper,Staying Alive: Uncensored Survival Analysis with Tabular Foundation Models,Mariana Vargas Vieyra,,,fmsd2026.txt
+2,2026,paper,EveryQuery: Zero-Shot Clinical Prediction via Task-Conditioned Pretraining,Payal Chandak; Gregory Kondas; Isaac S Kohane; Matthew McDermott,,,fmsd2026.txt
+2,2026,paper,Memory Efficient Tabular Foundation Models,Shuting Luo; Monika M Kanaan; Cameron Gordon; Anna Leontjeva; Simon Lucey,,,fmsd2026.txt
+2,2026,paper,Should LLMs Explain Every Time-Series Alert? A Reliability-Routed Audit for Structured Data Monitoring,WANG Yibo; Shuai Wang; Zhang Ting; Huang Runqing; Tsin H Koo; Zhiqiang Cao,,,fmsd2026.txt
+2,2026,session,Talks and panels,,,,fmsd2026.txt
+2,2026,invited,Multimodal Time-Series Foundation Models,Abhimanyu Das,Talks and panels,,fmsd2026.txt
+2,2026,invited,Scaling and Understanding Models for (Scientific) Tabular Data,Katharina Eggensperger,Talks and panels,,fmsd2026.txt
+2,2026,invited,TabICLv2: Advancing Open Tabular Foundation Models,David Holzmüller,Talks and panels,,fmsd2026.txt
+2,2026,talk,AWS - Chronos-2: From Univariate to Universal Forecasting,Oleksandr Shchur,Talks and panels,,fmsd2026.txt
+2,2026,talk,SAP - The Idiosyncrasies of Enterprise Data – the SAP Experience,Sam Thelin,Talks and panels,,fmsd2026.txt
+2,2026,talk,Layer6 - TabDPT: Public Research and Enterprise Impact at TD,Alex Labach,Talks and panels,,fmsd2026.txt
+2,2026,talk,Prior Labs - Moving from Tensors to Systems in Tabular Foundation Models,Noah Hollmann,Talks and panels,,fmsd2026.txt
+2,2026,talk,Fundamental - What LLMs Learn (and Don't) from Tables,Kevin Scaman,Talks and panels,,fmsd2026.txt
+2,2026,talk,StableAI - Unleashing Structured-Data Modeling Capability for Generalist Intelligence,Xingxuan Zhang,Talks and panels,,fmsd2026.txt
+2,2026,talk,Yandex - Tabular Deep Learning: an Industry Researcher’s Perspective,Yury Gorishniy,Talks and panels,,fmsd2026.txt
+2,2026,talk,Biological Hallucinations in Time-Series Foundation Models: A Benchmark on High-Frequency Neural Waveforms,Calvin H Cho,Talks and panels,,fmsd2026.txt
+2,2026,talk,Forecasting Food Inflation in Real Time with Tabular Foundation Models,Mason Linsky,Talks and panels,,fmsd2026.txt
+2,2026,talk,Multi-Task Multimodal Fusion with Tabular Foundation Models for Pertussis Booster Response Prediction,Divya Sitani,Talks and panels,,fmsd2026.txt
+2,2026,talk,Localized TabICLv2: Scaling Tabular In-Context Learning through k-NN,Beimnet B Guta,Talks and panels,,fmsd2026.txt
+2,2026,talk,Objective and data-driven Bayesian inference using TabPFN models,Elias Chaibub Neto,Talks and panels,,fmsd2026.txt
+2,2026,talk,Recall Residualisation: Decontaminating Foundation-Model Evaluation on Public Time-Series Benchmarks,Anany Kotawala,Talks and panels,,fmsd2026.txt
+2,2026,talk,TEMPO: Time Series Understanding via Discrete Tokenization,Riccardo Maggioni,Talks and panels,,fmsd2026.txt
+2,2026,talk,Next-Token Prediction Enables Scalable Learning of Sleep Physiology,Jonathan Carter,Talks and panels,,fmsd2026.txt
+2,2026,session,Organizers,,,,fmsd2026.txt
+2,2026,talk,Organizing committee,Nick Erickson (organizer); Xiyuan Zhang (organizer); Mononito Goswami (organizer); Lennart Purucker (organizer); Boran Han (organizer); Maximilian Schambach (organizer); Arjun Ashok (organizer); Rajat Sen (organizer),Organizers,,fmsd2026.txt

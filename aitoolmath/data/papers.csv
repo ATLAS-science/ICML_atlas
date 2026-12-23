@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,A Human-guided AI approach for Symbolic Cumulant Calculation,Bingye Yang; Jiashun Jin; Yumou Qiu,,,aitoolmath2026.txt
+1,2026,paper,Library Before Proof: Making LLM-Generated Rocq Usable by Mathematicians,Guillaume Baudart; Marc Lelarge,,,aitoolmath2026.txt
+1,2026,paper,Causal AI Scientist: Towards End-to-End Causal Inference with Large Language Models,Sawal Acharya; Rahul Shrestha; Jacob Emmerson; Vishal Verma; Devansh Bhardwaj; Samuel Simko; Punya Pandey; Anahita Haghighat; Yongjin Yang; Dominik Janzing; Mrinmaya Sachan; Bernhard Schölkopf; Zhijing Jin,,,aitoolmath2026.txt
+1,2026,paper,Peppy: An AI-Assisted Workflow for Tight Convergence Analysis of Optimization Algorithms,Jaewook J Suh; TaeHo Yoon; Edward Duc Hien Nguyen; Bicheng Ying; Shiqian Ma,,,aitoolmath2026.txt
+1,2026,paper,AIBuildAI: An AI Agent for Automatically Building AI Models,Ruiyi Zhang; Peijia Qin; Qi Cao; Li Zhang; Pengtao Xie,,,aitoolmath2026.txt
+1,2026,paper,SIA-W: Self-Improving Agents with Test-Time Weight Updates,Prannay Hebbar; Samuel Verboomen; Selvam Palanimalai; Yogendra Manawat; Kunal Bhatia; Vignesh Baskaran,,,aitoolmath2026.txt
+1,2026,paper,Reasoning Is More Than the Model: Harness-Aware Evaluation of Agents on Verifiable Reasoning Tasks,Zhanke Zhou; Zongze Li; Weikai Huang; Xuan Li; Chentao Cao; Xiao Feng; Xiangyu Lu; Jinbo Hu; Menghan Lu; Yi Xie; Nico Pelleriti; Shiyang Liu; Max Zimmer; Brando Miranda; Jiangchao Yao; Bo Liu; Sanmi Koyejo; Sebastian Pokutta; Bo Han,,,aitoolmath2026.txt
+1,2026,paper,Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs,Alexander Panfilov; Peter Romov; Igor Shilov; Yves-Alexandre de Montjoye; Jonas Geiping; Maksym Andriushchenko,,,aitoolmath2026.txt
+1,2026,paper,Agent-Native Research Artifacts: A Reproducible Workflow for AI-Assisted Research,Jiachen Liu; Jiaxin Pei; Jintao Huang; Chenglei Si; Ao Qu; Robert Tang; Runyu Lu; Lichang Chen; Xiaoyan Bai; Haizhong Zheng; Shirui Chen; Zhiyang Chen; Haojie Ye; Yujuan Fu; Zexue He; Zijian Jin; Zhenyu Zhang; Shangquan Sun; Maestro Harmon; Dianzhuo Wang; Qian-Ze Zhu; Jiachen Sun; Mingyuan Wu; Baoyu Zhou; Chenyu You; Shijian Lu; Yiming Qiu; Fan Lai; Yuan Yuan; Yao Li; Junyuan Hong; Ruihao Zhu; Beidi Chen; Alex Pentland; Ang Chen; Mosharaf Chowdhury; Zechen Zhang,,,aitoolmath2026.txt
+1,2026,paper,AutoCircuit: Agentic Pareto Front Exploration for Analog Circuit Designs,Doyun Kim; Rajath Salegame; Lars Holdijk; Jan O Ernst,,,aitoolmath2026.txt
+1,2026,paper,Lacuna: A Research Map for Machine Learning Problem Formulation,Martin Weiss; Alejandro Hernandez Artiles; Yacine Mkhinini; Miles Q Li; Christopher Pal; Hugo Larochelle; Nasim Rahaman,,,aitoolmath2026.txt
+1,2026,paper,CRAFT: Counterexample-guided Repair And Falsification of Theorems in ML and Optimization,Yirui Liu; Jiayu Qin; Penghang Liu; Jian Chen,,,aitoolmath2026.txt
+1,2026,paper,Conformal Risk Control for AI-Assisted Mathematical Derivations: A Workflow with Finite-Sample Correctness Guarantees,Siddharth Karuturi; Kaustubh Bukkapatnam; Laksh Patel,,,aitoolmath2026.txt
+1,2026,paper,The Interaction Tax: Communication Erases Diversity in Multi-Agent Teams,Eunhyung Ann; Haokun Liu; Chenhao Tan,,,aitoolmath2026.txt
+1,2026,paper,Continuous Knowledge Metabolism: Generating Scientific Hypotheses from Evolving Literature,Jinkai Tao; Yubo Wang; Xiaoyu Liu; Menglin Yang,,,aitoolmath2026.txt
+1,2026,paper,AlphaApollo: A System for Deep Agentic Reasoning,Zhanke Zhou; Chentao Cao; Xiao Feng; Xuan Li; Zongze Li; Xiangyu Lu; Jiangchao Yao; Weikai Huang; Tian Cheng; Jianghangfan Zhang; Tangyu Jiang; Linrui Xu; Yiming Zheng; Brando Miranda; Tongliang Liu; Sanmi Koyejo; Masashi Sugiyama; Bo Han,,,aitoolmath2026.txt
+1,2026,paper,Adaptive Proxy Evaluation for Autonomously Improving ML Agents,Vignesh Baskaran; Prannay Hebbar; Samuel Verboomen; Alesia Ivanova; Selvam Palanimalai; Kunal Bhatia; Yogendra Manawat,,,aitoolmath2026.txt
+1,2026,paper,Can Large Language Models Truly Forget Scientific Claims? A Systematic Evaluation of Claim Level Unlearning,Snigdha Paul; Manasi Patwardhan; Arman Cohan,,,aitoolmath2026.txt
+1,2026,paper,BRIDGE: Building Representations in Domain-Guided Verified Program Synthesis,Robert Joseph George; Carson Eisenach; Udaya Ghai; Dominique Perrault-Joncas; Anima Anandkumar; Dean Foster,,,aitoolmath2026.txt
+1,2026,paper,Open-Ended Task Discovery via Bayesian Optimization,Yuki Takezawa; Masaki Adachi,,,aitoolmath2026.txt
+1,2026,paper,Socrates: Structured Questioning Unlocks Latent Knowledge in AI Research Agents,Damir Vrabac; Prannay Hebbar; Yogendra Manawat; Selvam Palanimalai; Samuel Verboomen; Gurusha Juneja; Kunal Bhatia; Vignesh Baskaran,,,aitoolmath2026.txt
+1,2026,paper,Accelerating Hyperparameter Tuning for YOLO-Based Endangered Sea Turtle Classification via an LLM-Agent Recommendation,Jong Won Baek; gwonyul Jo; Taewan Goo,,,aitoolmath2026.txt
+1,2026,paper,Atelier: A Human-Owned Protocol for Auditable AI-Assisted Research,Yuchong Geng; YUCHEN LU,,,aitoolmath2026.txt
+1,2026,paper,QuantumQUBO Agent: Automating Quadratic Unconstrained Binary Optimization (QUBO) Formulation Generation from Natural Language,Niloy Kumar Mondal; Md Rizwan Parvez,,,aitoolmath2026.txt
+1,2026,paper,Finding Simple Proofs for First-Order Optimization,Daniel Berg Thomsen; Manu Upadhyaya; Baptiste Goujaud; Aymeric Dieuleveut; Adrien Taylor,,,aitoolmath2026.txt
+1,2026,paper,Counting Cycles with AI,Jiashun Jin; Tracy Ke; Bingcheng Sui; Zhenggang Wang,,,aitoolmath2026.txt
+1,2026,paper,JAXBench: Benchmarking Autonomous TPU Kernel Optimization,Arya Tschand; Charles Hong; Julian Walker; Shengnan Cai; Shangkun Wang; Suvinay Subramanian; Sundar Dev; Vijay Janapa Reddi; Amir Yazdanbakhsh; Sethuraman Sankaran,,,aitoolmath2026.txt
+1,2026,paper,Negative Knowledge as Failure-aware Shared Memory for AutoResearch,Hanchun Wang,,,aitoolmath2026.txt
+1,2026,paper,"Read, Grep, and Synthesize: Diagnosing Cross-Domain Seed Exposure for LLM Research Ideation",Yunju Choi; Min Song,,,aitoolmath2026.txt
+1,2026,paper,The Agentic Researcher: A Practical Guide to AI-Assisted Research in Mathematics and Machine Learning,Max Zimmer; Nico Pelleriti; Christophe Roux; Sebastian Pokutta,,,aitoolmath2026.txt
+1,2026,paper,GoodPoint: Learning Constructive Scientific Paper Feedback from Author Responses,Jimin Mun; Chani Jung; Xuhui Zhou; Maarten Sap; Hyunwoo Kim,,,aitoolmath2026.txt
+1,2026,paper,Human-AI Hybrid Mathematical Discovery Workflow: Unifying Ramanujan's 17 Series for $\boldsymbol{\frac{1}{\pi}}$,Michael Shalyt; Elyasheev Leibtag; Shachar Weinbaum; Ido Kaminer,,,aitoolmath2026.txt
+1,2026,paper,Agent-Based Auditing of Mathematical Proofs in Research Papers,Hieu N Nguyen; Rui Zhang,,,aitoolmath2026.txt
+1,2026,paper,Structured Debate: Human research after superhuman AI,Niloofar Mireshghallah; Ludwig Schmidt,,,aitoolmath2026.txt
+1,2026,session,Talks and panels,,,,aitoolmath2026.txt
+1,2026,talk,The Role of AI in Mathematical (Re)search,Sergei Gukov,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,Can We Accelerate Formal Mathematics with AI?,Rémy Degenne,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,Agentic AI for Mathematical Research,Tim Gehrunger,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,Talk,Niao He,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,From 46 Heterogeneous Star Catalogs to One Unified Age Database: An AI-Assisted Curation Workflow,Yi Yang,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,Accelerating mathematical research with language models: A case study of an interaction with GPT-5-Pro on a convex analysis problem,Adil Salim,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,A Prompting Workflow and a Use Case in Mathematical Statistics,Edgar Dobriban,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,QUIT: A Human-in-the-Loop Platform for AI Research Automation,Xinchen Han,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,An Auditable Harness for AI-Assisted Lean Formalization: Pilot Logs from Finite Differential Privacy,Bright Liu,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,Beyond Autonomy: Human-AI Collaboration in Science,Diyi Yang,Talks and panels,,aitoolmath2026.txt
+1,2026,talk,Recent Progress on AI for Math,Mehtaab Sawhney,Talks and panels,,aitoolmath2026.txt
+1,2026,session,Organizers,,,,aitoolmath2026.txt
+1,2026,talk,Organizing committee,Dmitriy Drusvyatskiy (organizer); Mikhail Belkin (organizer); Edgar Dobriban (organizer); Fanny Yang (organizer); Qingsong Wang (organizer),Organizers,,aitoolmath2026.txt

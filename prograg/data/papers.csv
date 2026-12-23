@@ -1,0 +1,37 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Learning to Discover Abstractions for LLM Reasoning,Yuxiao Qu; Anikait Singh; Yoonho Lee; Amrith Setlur; Russ Salakhutdinov; Chelsea Finn; Aviral Kumar,,,prograg2025.txt
+1,2025,paper,Weak-for-Strong: Training Weak Meta-Agent to Harness Strong Executors,Fan Nie; Lan Feng; Haotian Ye; Weixin Liang; Pan Lu; Huaxiu Yao; Alexandre Alahi; James Zou,,,prograg2025.txt
+1,2025,paper,InstructFlow: Adaptive Symbolic Constraint-Guided Code Generation for Long-Horizon Planning,Haotian Chi; Zeyu Feng; Yueming LYU; Chengqi Zheng; Linbo Luo; Yew Soon ONG; Ivor Tsang; Hechang Chen; Yi Chang; Haiyan Yin,,,prograg2025.txt
+1,2025,paper,Optimizing Agentic Architectures for Cybersecurity Tasks with Trace,Anish Chaudhuri; Prerit Choudhary; Max Piasevoli; Shannon Xiao; Allen Nie,,,prograg2025.txt
+1,2025,paper,Large Language Models Can Think and Act Probabilistically,Kou Misaki; Takuya Akiba,,,prograg2025.txt
+1,2025,paper,Learned Representations Enhance Multi Agent Path Planning,Marius Captari; Herke van Hoof,,,prograg2025.txt
+1,2025,paper,EditLord: Learning Code Transformation Rules for Code Editing,Weichen Li; Albert Jan; Baishakhi Ray; Junfeng Yang; Chengzhi Mao; Kexin Pei,,,prograg2025.txt
+1,2025,paper,Sketch-Plan-Generalize : Learning and Planning with Neuro-Symbolic Programmatic Representations for Inductive Spatial Concepts,Namasivayam Kalithasan; Sachit Sachdeva; Himanshu Gaurav Singh; Vishal Bindal; Arnav Tuli; Gurarmaan Panjeta; Harsh Vora; Divyanshu Agarwal; Rohan Paul; Parag Singla,,,prograg2025.txt
+1,2025,paper,Making LLMs Program Interpreters via Execution Trace Chain of Thought,Koshi Eguchi; Takuya Akiba,,,prograg2025.txt
+1,2025,paper,Leveraging Learned Programmatic Facts for Enhanced LLM Agent Planning and World Modeling,Samuel Holt; Max Ruiz Luyten; Thomas Pouplin; Mihaela van der Schaar,,,prograg2025.txt
+1,2025,paper,Discovering Logic-Informed Intrinsic Rewards to Explain Human Policies,Chengzhi Cao; Yinghao Fu; Chao Yang; Shuang Li,,,prograg2025.txt
+1,2025,paper,Leveraging LLM-based sentiment analysis for portfolio optimization with proximal policy optimization,Kemal Kirtac; Guido Germano,,,prograg2025.txt
+1,2025,paper,ReasonRec: A Reasoning-Augmented Multimodal Agent for Unified Recommendation,Yihua Zhang; Xi Liu; Xihuan Zeng; Mingfu Liang; Jiyan Yang; Rong Jin; Wen-Yen Chen; Yiping Han; Bo Long; Huayu Li; Buyun Zhang; Liang Luo; Sijia Liu; Tianlong Chen,,,prograg2025.txt
+1,2025,paper,Inefficiencies of Meta Agents for Agent Design,Batu El; Mert Yuksekgonul; James Zou,,,prograg2025.txt
+1,2025,paper,PDL: Declarative Representation of Agentic Prompting Patterns,Mandana Vaziri; Louis Mandel; Martin Hirzel; Anca Sailer; Yuji Watanabe; Hirokuni Kitahara,,,prograg2025.txt
+1,2025,paper,Scalable Gameplay AI through Composition of LLM-Generated Heuristics,Danrui Li; Sen Zhang; Mubbasir Kapadia,,,prograg2025.txt
+1,2025,paper,Learning Game-Playing Agents with Generative Code Optimization,Zhiyi Kuang; Ryan Rong; YuCheng Yuan; Allen Nie,,,prograg2025.txt
+1,2025,paper,Zero-Shot Instruction Following in RL via Structured LTL Representations,Mattia Giuri; Mathias Jackermeier; Alessandro Abate,,,prograg2025.txt
+1,2025,paper,Searching Latent Program Spaces,Matthew Macfarlane; Clément Bonnet,,,prograg2025.txt
+1,2025,paper,Interpretable Reward Modeling with Active Concept Bottlenecks,Sonia Laguna; Katarzyna Kobalczyk; Julia Vogt; Mihaela van der Schaar,,,prograg2025.txt
+1,2025,paper,Time to Impeach LLM-as-a-Judge: Programs are the Future of Evaluation,Tzu-Heng Huang; Harit Vishwakarma; Frederic Sala,,,prograg2025.txt
+1,2025,paper,Afterburner: Reinforcement Learning Facilitates Self-Improving Code Efficiency Optimization,Mingzhe Du; Anh Tuan Luu; Yue Liu; Yuhao QING; Dong HUANG; Xinyi He; Qian Liu; Zejun MA; See-Kiong Ng,,,prograg2025.txt
+1,2025,paper,How Robust Reinforcement Learning Enables Courier-Friendly Route Planning for Last-Mile Delivery?,Ziying Jia; Zeyu Dong; Miao Yin; Sihong He,,,prograg2025.txt
+1,2025,paper,DyPO: Dynamic Policy Optimization for Multi-Turn Interactive Reasoning,Xiao Feng; Bo Han; Zhanke Zhou; Jiaqi Fan; Jiangchao Yao; Ka Li; Dahai Yu; Michael Ng,,,prograg2025.txt
+1,2025,paper,Improving Parallel Program Performance with LLM Optimizers via Agent-System Interfaces,Anjiang Wei; Allen Nie; Thiago Teixeira; Rohan Yadav; Wonchan Lee; Ke Wang; Alex Aiken,,,prograg2025.txt
+1,2025,paper,FormulaCode: Evaluating Agentic Superoptimization on Large Codebases,Atharva Sehgal; James Hou; Swarat Chaudhuri; Jennifer Sun; Yisong Yue,,,prograg2025.txt
+1,2025,paper,Lifelong Experience Abstraction and Planning,Peiqi Liu; Jiayuan Mao; Leslie Kaelbling; Josh Tenenbaum,,,prograg2025.txt
+1,2025,session,Talks and panels,,,,prograg2025.txt
+1,2025,invited,Embodied planning as Program Synthesis,Animesh Garg,Talks and panels,,prograg2025.txt
+1,2025,invited,Leveraging Programmatic Structure in Reinforcement Learning,Amy Zhang,Talks and panels,,prograg2025.txt
+1,2025,invited,Large Language Models and Computation,Dale Schuurmans,Talks and panels,,prograg2025.txt
+1,2025,invited,"Programmatic Reward Models: Exploiting Reward Function Structure to Help Agents Learn, Plan, and Remember",Sheila McIlraith,Talks and panels,,prograg2025.txt
+1,2025,invited,Foundation Reward Models for Robot Learning,Jason Ma,Talks and panels,,prograg2025.txt
+1,2025,invited,What language does VLAs ponder in?,Wenhao Yu,Talks and panels,,prograg2025.txt
+1,2025,session,Organizers,,,,prograg2025.txt
+1,2025,talk,Organizing committee,Shao-Hua Sun (organizer); Levi Lelis (organizer); Xinyun Chen (organizer); Shreyas Kapur (organizer); Jiayuan Mao (organizer); Ching-An Cheng (organizer); Anqi Li (organizer); Kuang-Huei Lee (organizer); Leslie Kaelbling (organizer),Organizers,,prograg2025.txt

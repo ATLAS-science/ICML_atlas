@@ -1,0 +1,44 @@
+# Neglected Assumptions 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8349 (read 2026-12-23)
+Hölder Bounds for Sensitivity Analysis in Causal Reasoning | Serge Assaad {Serge Assaad Dblpcghxffcc}; Shuxi Zeng {Shuxi Zeng Dblpcghxfdfe}; Henry Pfister {Henry Pfister Dblpjcxgfae}; Fan Li {Fan Li Dblphdxcdh}; Lawrence Carin {Lawrence Carin Dblpcdxcbgi}
+Causal Gradient Boosting: Boosted Instrumental Variables Regression | Edvard Bakhitov {Edvard Bakhitov Dblpdcexdegb}; Amandeep Singh
+Strategic Instrumental Variable Regression: Recovering Causal Relationships From Strategic Responses | Keegan Harris {Keegan Harris Dblpcjexfaee}; Dung Ngo {Dung Ngo Dblpcjgxidhj}; Logan Stapleton {Logan Stapleton Dblpcebxjhid}; Hoda Heidari {Hoda Heidari Dblpahxjdhh}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Deep Causal Inequalities: Demand Estimation in Differentiated Products Markets | Edvard Bakhitov {Edvard Bakhitov Dblpdcexdegb}; Amandeep Singh; Jiding Zhang {Jiding Zhang Dblpcjhxedaf}
+Causal Inference Struggles with Agency on Online Platforms | Smitha Milli {Smitha Milli Dblpbifxhgch}; Luca Belli {Luca Belli Dblpbcexaagi}; Moritz Hardt {Moritz Hardt Dblpcgxegid}
+Variational Causal Networks: Approximate Bayesian Inference over Causal Structures | Yashas Annadani {Yashas Annadani Dblpbjaxhebb}; Jonas Rothfuss {Jonas Rothfuss Dblpcbdxhdbj}; Alexandre Lacoste {Alexandre Lacoste Dblpfjxgcdj}; Nino Scherrer {Nino Scherrer Dblpcjfxabji}; Anirudh Goyal {Anirudh Goyal Dblpbhcxbadj}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Stefan Bauer {Stefan Bauer Dblpefxjbba}
+Optimal transport for causal discovery | Ruibo Tu {Ruibo Tu Dblpccdxeebh}; Kun Zhang {Kun Zhang Dblpjgxdbbfyb}; Hedvig Kjellström {Hedvig Kjellström Dblpkxhedvigkjellstrom}; Cheng Zhang {Cheng Zhang Dblpicxgdieyf}
+Doing Great at Estimating CATE? On the Neglected Assumptions in Benchmark Comparisons of Treatment Effect Estimators | Alicia Curth {Alicia Curth Dblpcgbxiage}; Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+Under-exploring in Bandits with Confounded Data | Nihal Sharma {Nihal Sharma Dblpcfjxagdc}; Soumya Basu {Soumya Basu Dblpbfdxadbiyb}; Karthikeyan Shanmugam {Karthikeyan Shanmugam Dblpgfxgcheyb}; Sanjay Shakkottai {Sanjay Shakkottai Dblpgbxefjg}
+The Adaptive Doubly Robust Estimator for Policy Evaluation in Adaptive Experiments | Masahiro Kato {Masahiro Kato Dblpidxfgia}; Shota Yasui {Shota Yasui Dblpcchxchde}; Kenichiro McAlinn {Kenichiro McAlinn Dblpcifxgehf}
+Causal-BALD: Deep Bayesian Active Learning of Outcomes to Infer Treatment-Effects from Observational Data | Andrew Jesson {Andrew Jesson Dblpcafxdehh}; Panagiotis Tigas {Panagiotis Tigas Dblpbfjxhcee}; Joost van Amersfoort {Joost van Amersfoort Dblpcedxdgbg}; Andreas Kirsch {Andreas Kirsch Dblpfgxcjbeyc}; Uri Shalit {Uri Shalit Dblpihxhaej}; Yarin Gal {Yarin Gal Dblpghxjahg}
+VICAUSE: Simultaneous missing value imputation and causal discovery | Pablo Morales-Alvarez {Pablo Morales-Alvarez Dblpcahxhffg}; Angus Lamb {Angus Lamb Dblpchaxjjch}; Simon Woodhead {Simon Woodhead Dblpfcxbaifeyc}; Simon Pyton Jones; Miltiadis Allamanis {Miltiadis Allamanis Dblpbcbxejed}; Cheng Zhang {Cheng Zhang Dblpicxgdieyf}
+Typing assumptions improve identification in causal discovery | Philippe Brouillard {Philippe Brouillard Dblpcecxhjci}; Perouz Taslakian {Perouz Taslakian Dblpfcxbiej}; Alexandre Lacoste {Alexandre Lacoste Dblpfjxgcdj}; Sébastien Lachapelle {Sébastien Lachapelle Dblpccexaaia}; Alexandre Drouin {Alexandre Drouin Dblpbbhxdigb}
+Understanding the Role of Prognostic Factors and Effect Modifiers in Heterogeneity of Treatment Effect using a Within-Subjects Analysis of Variance | Rianne Schouten; Mykola Pechenizkiy {Mykola Pechenizkiy Dblpdhxegej}
+Discovering Latent Causal Variables via Mechanism Sparsity: A New Principle for Nonlinear ICA | Sébastien Lachapelle {Sébastien Lachapelle Dblpccexaaia}; Pau Rodriguez {Pau Rodriguez Dblpbjaxhhdf}; Remi Le Priol {Remi Le Priol Dblpbjjxgdcf}; Alexandre Lacoste {Alexandre Lacoste Dblpfjxgcdj}
+Bayesian Inference for Partial Identification of Multiple Treatment Effects | Alexander Franks {Alexander Franks Dblpcbfxibga}; Jiajing Zheng {Jiajing Zheng Dblpdcaxgfib}
+DRTCI: Learning Disentangled Representations for Temporal Causal Inference | Garima Gupta {Garima Gupta Dblpddxgeb}; Lovekesh Vig {Lovekesh Vig Dblpbgxeffj}; Gautam Shroff {Gautam Shroff Dblpfexdcgf}
+Data-Driven Exclusion Criteria for Instrumental Variables | Tong Liu; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}; Konrad Kording {Konrad Kording Dblpjdxchce}
+A Topological Perspective on Causal Inference | Duligur Ibeling {Duligur Ibeling Dblpccaxdcge}; Thomas Icard {Thomas Icard Dblpdcxicbj}
+Scalable Algorithms for Nonlinear Causal Inference | Gokul Swamy {Gokul Swamy Dblpdbxbbfajyb}; Sanjiban Choudhury {Sanjiban Choudhury Dblpbdfxicah}; James Bagnell {James Bagnell Dblpgfxcacb}; Steven Wu {Steven Wu Dblpbdhxidfa}
+DoWhy: Addressing Challenges in Expressing and Validating Causal Assumptions | Amit Sharma {Amit Sharma Dblphcxcfeayh}; Vasilis Syrgkanis {Vasilis Syrgkanis Dblpdcxiica}; cheng zhang {Cheng Zhang Dblpicxgdieyf}; Emre Kiciman {Emre Kiciman Dblpijxbcgd}
+On formalizing causal off-policy sequential decision-making | Sonali Parbhoo {Sonali Parbhoo Dblpbgjxjibc}; Shalmali Joshi {Shalmali Joshi Dblpbhdxcjba}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+Lie interventions in complex systems with cycles | Michel Besserve {Michel Besserve Dblphbxfbb}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+A Survey on Deep Learning of Potential Outcomes From a Social Science Perspective | Bernard Koch {Bernard Koch Dblpcejxcfhe}; Niki Kilbertus {Niki Kilbertus Dblpcacxbjgg}
+@session Talks and panels |
+@invited Talk | Noam Barda {Noam Barda Dblpciixjahd}; Noa Dagan {Noa Dagan Dblpciixjggf}
+@invited Talk | Lina Montoya
+@invited Talk | Lihua Lei {Lihua Lei Dblpicxhhcb}; Avi Feller {Avi Feller Dblpbjexcebi}
+@invited Talk | Frederick Eberhardt {Frederick Eberhardt Dblphjxdfdh}
+@invited Talk | Margarita Moreno-Betancur {Margarita Moreno-Betancur Dblpcjfxjbce}
+@invited Talk | Daniel Malinsky {Daniel Malinsky Dblpbiexegad}
+@talk Nonparametric identification is not enough, but randomized controlled trials are | Theo Saarinen {Theo Saarinen Dblpddbxfgic}
+@talk Randomization does not imply unconfoundedness | Fredrik Savje {Fredrik Savje Dblpcfcxfihd}
+@talk Models, identifiability, and estimability in causal inference | Oliver Maclaren
+@talk Leveraging molecular negative controls for effect estimation in non-randomized human health and disease studies: a demonstrative simulation study | Jon Huang {Jon Huang Dblpeaixhdhh}
+@talk On the Distinction Between ``Conditional Average Treatment Effects'' (CATE) and ``Individual Treatment Effects'' (ITE) Under Ignorability Assumptions | Brian Vegetabile
+@talk Signal Manipulation and the Causal Status of Race | Naftali Weinberger {Naftali Weinberger Dblpbedxhjdj}
+@talk Nonparametric identification is not enough, but randomized controlled trials are | P Aronow
+@talk When Can We Achieve Small Error in Observational Causal Inference? | David Bruns-Smith {David Bruns-Smith Dblpbjbxafdd}
+@talk Statistical Decidability in Confounded, Linear Non-Gaussian Models | Konstantin Genin {Konstantin Genin Dblpbfaxfbac}
+@session Organizers |
+@talk Organizing committee | Niki Kilbertus {Niki Kilbertus Dblpcacxbjgg} [organizer]; Lily Hu {Lily Hu Dblpbjexffhg} [organizer]; Laura Balzer {Laura Balzer Dblpbiaxbaid} [organizer]; Uri Shalit {Uri Shalit Dblpihxhaej} [organizer]; Alexander D'Amour {Alexander D'Amour Dblpcajxeijc} [organizer]; Razieh Nabi {Razieh Nabi Dblpcbixgjej} [organizer]

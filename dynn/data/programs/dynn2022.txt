@@ -1,0 +1,45 @@
+# DyNN 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13451 (read 2026-12-23)
+Does Continual Learning Equally Forget All Parameters? | Haiyan Zhao {Haiyan Zhao Dblpcdxcgee}; Tianyi Zhou {Tianyi Zhou Dblpiixicafyb}; Guodong Long {Guodong Long Dblpdexbaaij}; Jing Jiang {Jing Jiang Dblpgixbjheyc}; Chengqi Zhang {Chengqi Zhang Dblphbxjge}
+PA-GNN: Parameter-Adaptive Graph Neural Networks | Yuxin Yang {Yuxin Yang Dblpbegxjfgbyba}; Yitao Liang {Yitao Liang Dblpbhdxejgj}; Muhan Zhang {Muhan Zhang Dblpbfhxffbi}
+Triangular Dropout: Variable Network Width without Retraining | Ted Staley {Ted Staley Dblpccixbfia}; Jared Markowitz {Jared Markowitz Dblpcadxdahc}
+A Theoretical View on Sparsely Activated Networks | Cenk Baykal {Cenk Baykal Dblpbfbxjdej}; Nishanth Dikkala {Nishanth Dikkala Dblpbdixiajc}; Rina Panigrahy {Rina Panigrahy Dblppxrinapanigrahy}; Cyrus Rashtchian {Cyrus Rashtchian Dblpgjxigba}; Xin Wang {Xin Wang Dblpbaxfgdaybbg}
+The Spike Gating Flow: A Hierarchical Structure Based Spiking Neural Network for Spatiotemporal Computing | Zihao Zhao {Zihao Zhao Dblpgdxjgbd}; Yanhong Wang {Yanhong Wang Dblpibxbabeg}; Qiaosha Zou {Qiaosha Zou Dblpcdxbadaa}; Xiaoan Wang {Xiaoan Wang Dblpdccxaehe}; C.-J. Richard Shi; Junwen Luo {Junwen Luo Dblpjbxbaddj}
+Back to the Source: Test-Time Diffusion-Driven Adaptation | Jin Gao {Jin Gao Dblpbdxbgfd}; Jialing Zhang {Jialing Zhang Dblpcaixaghj}; Xihui Liu {Xihui Liu Dblpbiexdjbb}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}; Evan Shelhamer {Evan Shelhamer Dblpbfaxgfeb}; Dequan Wang {Dequan Wang Dblpbgixehbb}
+Dynamic Split Computing for Efficient Deep Edge Intelligence | Arian Bakhtiarnia {Arian Bakhtiarnia Dblpcjaxhcfh}; Nemanja Milosevic {Nemanja Milosevic Dblpbaxbahei}; Qi Zhang {Qi Zhang Dblpfcxdcdybd}; Dragana Bajovic {Dragana Bajovic Dblpjgxibcj}; Alexandros Iosifidis {Alexandros Iosifidis Dblpabxjfdj}
+Learning Modularity for Generalizable Robotic Behaviors | Corban Rivera {Corban Rivera Dblpcbjxhicd}; Chace Ashcraft {Chace Ashcraft Dblpbjexgejh}; Katie Popek; Edward Staley {Edward Staley Dblpdjcxggie}; Kapil Katyal {Kapil Katyal Dblpdhgxaicd}
+Inductive Biases for Object-Centric Representations in the Presence of Complex Textures | Samuele Papa {Samuele Papa Dblpcjgxdhac}; Ole Winther {Ole Winther Dblpdgxbfgi}; Andrea Dittadi {Andrea Dittadi Dblpbidxbhgi}
+Noisy Heuristics NAS: A Network Morphism based Neural Architecture Search using Heuristics | Suman Sapkota {Suman Sapkota Dblpcjcxicej}; Binod Bhattarai {Binod Bhattarai Dblpbchxabab}
+FLOWGEN: Fast and slow graph generation | Aman Madaan {Aman Madaan Dblpbdixbaed}; Yiming Yang {Yiming Yang Dblpcfxbgggyc}
+Fault-Tolerant Collaborative Inference through the Edge-PRUNE Framework | Jani Boutellier {Jani Boutellier Dblphixgcba}; Bo Tan {Bo Tan Dblpjjxgbgdyd}; Jari Nurmi {Jari Nurmi Dblpdgxgfcj}
+Vote for Nearest Neighbors Meta-Pruning of Self-Supervised Networks | Haiyan Zhao {Haiyan Zhao Dblpcdxcgee}; Tianyi Zhou; Guodong Long {Guodong Long Dblpdexbaaij}; Jing Jiang {Jing Jiang Dblpgixbjheyc}; Chengqi Zhang {Chengqi Zhang Dblphbxjge}
+A Product of Experts Approach to Early-Exit Ensembles | James Allingham {James Allingham Dblpcfixahja}; Eric Nalisnick {Eric Nalisnick Dblpbdgxeafh}
+Neural Architecture Search with Loss Flatness-aware Measure | Joonhyun Jeong {Joonhyun Jeong Dblpcedxhadb}; Joonsang Yu {Joonsang Yu Dblpbiaxdgjd}; Dongyoon Han {Dongyoon Han Dblpbfbxiihg}; YoungJoon Yoo {YoungJoon Yoo Dblpbegxeadb}
+Is a Modular Architecture Enough? | Sarthak Mittal {Sarthak Mittal Dblpccixichf}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Guillaume Lajoie {Guillaume Lajoie Dblpdbxbadie}
+Parameter efficient dendritic-tree neurons outperform perceptrons | Ziwen Han {Ziwen Han Dblpdbfxacgg}; Evgeniya Gorobets {Evgeniya Gorobets Dblpdcdxhejg}; Pan Chen {Pan Chen Dblpeaxibhe}
+Single, Practical and Fast Dynamic Truncation Kernel Multiplication | Lianke Qin {Lianke Qin Dblpcedxcagi}; Somdeb Sarkhel {Somdeb Sarkhel Dblpbdixffid}; Zhao Song {Zhao Song Dblphgxeafbyc}; Danyang Zhuo {Danyang Zhuo Dblpbfbxhfdh}
+Confident Adaptive Language Modeling | Tal Schuster {Tal Schuster Dblpbjaxhejb}; Adam Fisch {Adam Fisch Dblpbicxccbb}; Jai Gupta {Jai Gupta Dblpbfexghihyb}; Mostafa Dehghani {Mostafa Dehghani Dblpbcfxeagc}; Dara Bahri {Dara Bahri Dblpcdbxhgfg}; Vinh Tran {Vinh Tran Dblphhxciifyc}; Yi Tay {Yi Tay Dblpbiixgdfa}; Don Metzler {Don Metzler Dblpjfxcchc}
+Provable Hierarchical Lifelong Learning with a Sketch-based Modular Architecture | ZIHAO DENG {ZIHAO DENG Dblpbiixgbhd}; Zee Fryer {Zee Fryer Dblpdajxhbdb}; Brendan Juba {Brendan Juba Dblpgcxgahj}; Rina Panigrahy {Rina Panigrahy Dblppxrinapanigrahy}; Xin Wang {Xin Wang Dblpbaxfgdaybbg}
+SnapStar Algorithm: a new way to ensemble Neural Networks | Sergey Zinchenko {Sergey Zinchenko Dblpdccxadia}; Dmitry Lishudi {Dmitry Lishudi Dblpdccxafec}
+HARNAS: Neural Architecture Search Jointly Optimizing for Hardware Efficiency and Adversarial Robustness of Convolutional and Capsule Networks | Alberto Marchisio {Alberto Marchisio Dblpccixbggd}; Vojtech Mrazek {Vojtech Mrazek Dblpbfhxbdha}; Andrea Massa {Andrea Massa Dblphjxfjed}; Beatrice Bussolino {Beatrice Bussolino Dblpcebxhcff}; Maurizio Martina {Maurizio Martina Dblpcgxdabe}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}
+Just-in-Time Sparsity: Learning Dynamic Sparsity Schedules | Chiratidzo Matowe; Arnu Pretorius {Arnu Pretorius Dblpbiixedgi}; Benjamin Rosman {Benjamin Rosman Dblpefxefjb}; Sara Hooker {Sara Hooker Dblpcbaxcgbb}
+FedHeN: Federated Learning in Heterogeneous Networks | Durmus Alp Emre Acar {Durmus Alp Emre Acar Dblpcecxdddi}; Venkatesh Saligrama {Venkatesh Saligrama Dblpghxehcb}
+APP: Anytime Progressive Pruning | Diganta Misra {Diganta Misra Dblpcdcxddee}; Bharat Runwal {Bharat Runwal Dblpdbhxgjec}; Tianlong Chen {Tianlong Chen Dblpgixbafhfyb}; Zhangyang “Atlas” Wang {Zhangyang “Atlas” Wang Dblpbbjxeacg}; Irina Rish {Irina Rish Dblprxirinarish}
+Deep Policy Generators | Francesco Faccio {Francesco Faccio Dblpcchxdcbe}; Vincent Herrmann {Vincent Herrmann Dblpceixiggd}; Aditya Ramesh {Aditya Ramesh Dblpfixbadff}; Louis Kirsch {Louis Kirsch Dblpcacxcdhj}; Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+Connectivity Properties of Neural Networks Under Performance-Resources Trade-off | Aleksandra I. Nowak {Aleksandra I. Nowak Dblpdexbabagyb}; Romuald A. Janik {Romuald A. Janik Dblpcejxffdg}
+Supernet Training for Federated Image Classification | Taehyeon Kim {Taehyeon Kim Dblpcdhxaacayb}; Se-Young Yun {Se-Young Yun Dblpcdxiigc}
+Achieving High TinyML Accuracy through Selective Cloud Interactions | Anil Kag {Anil Kag Dblpcbdxjbdc}; Igor Fedorov {Igor Fedorov Dblpbhfxbfec}; Aditya Gangrade {Aditya Gangrade Dblpcahxicea}; Paul Whatmough {Paul Whatmough Dblpihxjedc}; Venkatesh Saligrama {Venkatesh Saligrama Dblpghxehcb}
+Slimmable Quantum Federated Learning | Won Joon Yun {Won Joon Yun Dblpchexgjjj}; Jae Pyoung Kim {Jae Pyoung Kim Dblpdbexhbgd}; Soyi Jung {Soyi Jung Dblpcadxjgdi}; Jihong Park {Jihong Park Dblpbdgxfgaj}; Mehdi Bennis {Mehdi Bennis Dblpajxdgcf}; Joongheon Kim {Joongheon Kim Dblpgjxejhh}
+Play It Cool: Dynamic Shifting Prevents Thermal Throttling | Yang Zhou {Yang Zhou Dblpahxefia}; Feng Liang {Feng Liang Dblpfexgicb}; Ting-Wu Chin {Ting-Wu Chin Dblpbjjxigda}; Diana Marculescu {Diana Marculescu Dblpfjxchbf}
+Efficient Sparsely Activated Transformers | Salar Latifi {Salar Latifi Dblpcfcxiagd}; Saurav Muralidharan {Saurav Muralidharan Dblpdbxidjf}; Michael Garland {Michael Garland Dblpgaxdhih}
+@session Talks and panels |
+@talk Spatially and Temporally Adaptive Neural Networks | Gao Huang {Gao Huang Dblpbcaxcgihyb}
+@talk Where to look next ? Different strategies for image exploration under partial observability | Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic}
+@talk Incorporating Dynamic Structures into Pre-trained Language Models | Xuanjing Huang {Xuanjing Huang Dblpafxghdfyb}
+@talk Dynamic neural networks: Present and Future | Neil Houlsby {Neil Houlsby Dblpjbxbaggj}
+@talk Organizing memories for generalization in complementary learning systems | Weinan Sun {Weinan Sun Dblpebdxehaj}
+@talk Dynamic Transformer Networks | Amanuel Mersha {Amanuel Mersha Dblpcggxbabf}
+@talk Deriving modular inductive biases from the principle of independent mechanisms | Francesco Locatello {Francesco Locatello Dblpbjfxgahe}
+@talk Sparse Relational Reasoning with Object-centric Representations | Alex Spies
+@session Organizers |
+@talk Organizing committee | Tomasz Trzcinski {Tomasz Trzcinski Dblpafxbbeai} [organizer]; marco levorato {marco levorato Dblpehxcdig} [organizer]; Simone Scardapane {Simone Scardapane Dblpbeexcbie} [organizer]; Bradley McDanel {Bradley McDanel Dblpbgdxhdgg} [organizer]; Andrea Banino {Andrea Banino Dblpbjaxhfdg} [organizer]; Carlos Riquelme Ruiz {Carlos Riquelme Ruiz Dblpbecxcfjc} [organizer]

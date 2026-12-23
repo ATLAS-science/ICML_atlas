@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Bad Global Minima Exist and SGD Can Reach Them,Shengchao Liu; Dimitris S. Papailiopoulos; Dimitris Achlioptas,,,dlphen2019.txt
+1,2019,paper,"Deconstructing Lottery Tickets: Zeros, Signs, and the Supermask",Hattie Zhou; Janice Lan; Rosanne Liu; Jason Yosinski,,,dlphen2019.txt
+1,2019,paper,On the Convex Behavior of Deep Neural Networks in Relation to the Layers' Width,Etai Littwin; Lior Wolf,,,dlphen2019.txt
+1,2019,session,Talks and panels,,,,dlphen2019.txt
+1,2019,invited,Intriguing phenomena in training and generalization dynamics of deep networks,Andrew Saxe,Talks and panels,,dlphen2019.txt
+1,2019,invited,Talk,Olga Russakovsky,Talks and panels,,dlphen2019.txt
+1,2019,talk,Optimization’s Untold Gift to Learning: Implicit Regularization,Nati Srebro,Talks and panels,,dlphen2019.txt
+1,2019,talk,Are all layers created equal? -- Studies on how neural networks represent functions,Chiyuan Zhang,Talks and panels,,dlphen2019.txt
+1,2019,talk,Reverse engineering neuroscience and cognitive science principles,Aude Oliva,Talks and panels,,dlphen2019.txt
+1,2019,panel,Panel discussion,Kevin Murphy; Nati Srebro; Aude Oliva; Andrew Saxe; Ali Rahimi,Talks and panels,,dlphen2019.txt
+1,2019,session,Organizers,,,,dlphen2019.txt
+1,2019,talk,Organizing committee,Hanie Sedghi (organizer); Samy Bengio (organizer); Kenji Hata (organizer); Aleksander Madry (organizer); Ari Morcos (organizer); Behnam Neyshabur (organizer); Maithra Raghu (organizer); Ali Rahimi (organizer); Ludwig Schmidt (organizer); Ying Xiao (organizer),Organizers,,dlphen2019.txt

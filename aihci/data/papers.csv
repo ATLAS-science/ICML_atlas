@@ -1,0 +1,64 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Designing interactions with AI to support the scientific peer review process,Lu Sun; Stone Tao; Junjie Hu; Steven Dow,,,aihci2023.txt
+1,2023,paper,Discovering User Types: Characterization of User Traits by Task-Specific Behaviors in Reinforcement Learning,Lars L. Ankile; Brian Ham; Kevin Mao; Eura Shin; Siddharth Swaroop; Finale Doshi-Velez; Weiwei Pan,,,aihci2023.txt
+1,2023,paper,Exploring Open Domain Image Super-Resolution through Text,Kanchana Vaishnavi Gandikota; Paramanand Chandramouli,,,aihci2023.txt
+1,2023,paper,An Interactive Human-Machine Learning Interface for Collecting and Learning from Complex Annotations,Jonathan Erskine; Raul Santos-Rodriguez; Alexander Hepburn; Matt Clifford,,,aihci2023.txt
+1,2023,paper,Exploring Mobile UI Layout Generation using Large Language Models Guided by UI Grammar,Yuwen Lu; Ziang Tong; Anthea Zhao; Chengzhi Zhang; Toby Li,,,aihci2023.txt
+1,2023,paper,Do Users Write More Insecure Code with AI Assistants?,Neil Perry; Megha Srivastava; Deepak Kumar; Dan Boneh,,,aihci2023.txt
+1,2023,paper,Give Weight to Human Reactions: Optimizing Complementary AI in Practical Human-AI Teams,Hasan Amin; Zhuoran Lu; Ming Yin,,,aihci2023.txt
+1,2023,paper,Adaptive interventions for both accuracy and time in AI-assisted human decision making,Siddharth Swaroop; Zana Buçinca; Krzysztof Gajos; Finale Doshi-Velez,,,aihci2023.txt
+1,2023,paper,Iterative Disambiguation: Towards LLM-Supported Programming and System Design,J.D. Zamfirescu-Pereira; Bjorn Hartmann,,,aihci2023.txt
+1,2023,paper,HateXplain2.0: An Explainable Hate Speech Detection Framework Utilizing Subjective Projection from Contextual Knowledge Space to Disjoint Concept Space,Md Fahim; Md Shihab Shahriar; Sabik Irbaz; Syed Ishtiaque Ahmed; Mohammad Ruhul Amin,,,aihci2023.txt
+1,2023,paper,Active Reinforcement Learning from Demonstration in Continuous Action Spaces,Ming-Hsin Chen; Si-An Chen; Hsuan-Tien Lin,,,aihci2023.txt
+1,2023,paper,SAP-sLDA: An Interpretable Interface for Exploring Unstructured Text,Charumathi Badrinath; Weiwei Pan; Finale Doshi-Velez,,,aihci2023.txt
+1,2023,paper,Mobile UI Understanding using Vision-Language Models with a Focus,Gang Li; Yang Li,,,aihci2023.txt
+1,2023,paper,Demystifying the Role of Feedback in GPT Self-Repair for Code Generation,Theo X. Olausson; Jeevana Priya Inala; Chenglong Wang; Jianfeng Gao; Armando Solar-Lezama,,,aihci2023.txt
+1,2023,paper,Semi-supervised Concept Bottleneck Models,Jeeon Bae; Sungbin Shin; Namhoon Lee,,,aihci2023.txt
+1,2023,paper,Towards Mitigating Spurious Correlations in Image Classifiers with Simple Yes-no Feedback,Seongmin Lee; Ali Payani; Polo Chau,,,aihci2023.txt
+1,2023,paper,Mitigating Label Bias via Decoupled Confident Learning,Yunyi Li; Maria De-Arteaga; Maytal Saar-Tsechansky,,,aihci2023.txt
+1,2023,paper,"Towards Semantically-Aware UI Design Tools: Design, Implementation and Evaluation of Semantic Grouping Guidelines",Peitong Duan; Bjorn Hartmann; Karina Nguyen; Yang Li; Marti Hearst; Meredith Morris,,,aihci2023.txt
+1,2023,paper,Interactively Optimizing Layout Transfer for Vector Graphics,Jeremy Warner; Shuyao Zhou; Bjorn Hartmann,,,aihci2023.txt
+1,2023,paper,Prediction without Preclusion Recourse Verification with Reachable Sets,Avni Kothari; Bogdan Kulynych; Lily Weng; Berk Ustun,,,aihci2023.txt
+1,2023,paper,Unsupervised Learning of Distributional Properties can Supplement Human Labeling and Increase Active Learning Efficiency in Anomaly Detection,Jaturong Kongmanee; Mark Chignell; Khilan Jerath; Abhay Raman,,,aihci2023.txt
+1,2023,paper,Are Good Explainers Secretly Human-in-the-Loop Active Learners?,Emma Thuong Nguyen; Abhishek Ghose,,,aihci2023.txt
+1,2023,paper,Personalized Prediction of Recurrent Stress Events Using Self-Supervised Learning on Multimodal Time-Series Data,Tanvir Islam; Peter Washington,,,aihci2023.txt
+1,2023,paper,Human-in-the-Loop Out-of-Distribution Detection with False Positive Rate Control,Harit Vishwakarma; Heguang Lin; Ramya Vinayak,,,aihci2023.txt
+1,2023,paper,ConvGenVisMo: Evaluation of conversational generative vision models,Narjes Nikzad Khasmakhi; Meysam Asgari-chenaghlu; Nabiha Asghar; Philipp Schaer; Dietlind Zühlke,,,aihci2023.txt
+1,2023,paper,ConceptEvo: Interpreting Concept Evolution in Deep Learning Training,Haekyu Park; Seongmin Lee; Benjamin Hoover; Austin Wright; Omar Shaikh; Rahul Duggal; Nilaksh Das; Kevin Li; Judy Hoffman; Polo Chau,,,aihci2023.txt
+1,2023,paper,Partial Label Learning meets Active Learning: Enhancing Annotation Efficiency through Binary Questioning,Shivangana Rawat; Chaitanya Devaguptapu; Vineeth N Balasubramanian,,,aihci2023.txt
+1,2023,paper,A More Robust Baseline for Active Learning by Injecting Randomness to Uncertainty Sampling,Po-Yi Lu; Chun-Liang Li; Hsuan-Tien Lin,,,aihci2023.txt
+1,2023,paper,Dissenting Explanations: Leveraging Disagreement to Reduce Model Overreliance,Omer Reingold; Judy Hanwen Shen; Aditi Talati,,,aihci2023.txt
+1,2023,paper,Co-creating a globally interpretable model with human input,Rahul Nair,,,aihci2023.txt
+1,2023,paper,Creating a Bias-Free Dataset of Food Delivery App Reviews with Data Poisoning Attacks,Hyunmin Lee; SeungYoung Oh; JinHyun Han; Hyunggu Jung,,,aihci2023.txt
+1,2023,paper,Toward Model Selection Through Measuring Dataset Similarity on TensorFlow Hub,SeungYoung Oh; Hyunmin Lee; JinHyun Han; Hyunggu Jung,,,aihci2023.txt
+1,2023,paper,LayerDiffusion: Layered Controlled Image Editing with Diffusion Models,Pengzhi Li; Qinxuan Huang; Yikang Ding; Zhiheng Li,,,aihci2023.txt
+1,2023,paper,The corrupting influence of AI as a boss or Counterparty,Hal Ashton; Matija Franklin,,,aihci2023.txt
+1,2023,paper,Participatory Personalization in Classification,Hailey Joren; Chirag Nagpal; Katherine Heller; Berk Ustun,,,aihci2023.txt
+1,2023,paper,Black-Box Batch Active Learning for Regression,Andreas Kirsch,,,aihci2023.txt
+1,2023,paper,Ada-TTA: Towards Adaptive High-Quality Text-to-Talking Avatar Synthesis,Zhenhui Ye; Ziyue Jiang; Yi Ren; Jinglin Liu; Chen Zhang; Xiang Yin; Zejun MA; Zhou Zhao,,,aihci2023.txt
+1,2023,paper,PromptCrafter: Crafting Text-to-Image Prompt through Mixed-Initiative Dialogue with LLM,Seungho Baek; Hyerin Im; Jiseung Ryu; Ju Hyeong Park; Tak Yeon Lee,,,aihci2023.txt
+1,2023,paper,Designing Decision Support Systems Using Counterfactual Prediction Sets,Eleni Straitouri; Manuel Gomez-Rodriguez,,,aihci2023.txt
+1,2023,paper,Crowdsourced Clustering via Active Querying: Practical Algorithm with Theoretical Guarantees,Yi Chen; Ramya Vinayak; Babak Hassibi,,,aihci2023.txt
+1,2023,paper,Large Language Models as a Proxy For Human Evaluation in Assessing the Comprehensibility of Disordered Speech Transcription,Katrin Tomanek; Jimmy Tobin; Subhashini Venugopalan; Richard Cave; Katie Seaver; Rus Heywood; Jordan Green,,,aihci2023.txt
+1,2023,paper,Rethinking Model Evaluation as Narrowing the Socio-Technical Gap,Q. Vera Liao; Ziang Xiao,,,aihci2023.txt
+1,2023,paper,Neuro-Symbolic Models of Human Moral Judgment: LLMs as Automatic Feature Extractors,joseph kwon; Sydney Levine; Josh Tenenbaum,,,aihci2023.txt
+1,2023,paper,Towards Never-ending Learning of User Interfaces,Jason Wu; Rebecca Krosnick; Eldon Schoop; Amanda Swearngin; Jeffrey Bigham; Jeffrey Nichols,,,aihci2023.txt
+1,2023,paper,CHILLI: A data context-aware perturbation method for XAI,Saif Anwar; Nathan Griffiths; Abhir BHALERAO; Thomas Popham; Mark Bell,,,aihci2023.txt
+1,2023,paper,Computational Approaches for App-to-App Retrieval and Design Consistency Check,Seokhyeon Park; Wonjae Kim; Young-Ho Kim; Jinwook Seo,,,aihci2023.txt
+1,2023,paper,Language Models can Solve Computer Tasks,Geunwoo Kim; Pierre Baldi; Stephen Mcaleer,,,aihci2023.txt
+1,2023,paper,"Designing Data: Proactive Data Collection and Iteration for Machine Learning Using Reflexive Planning, Monitoring, and Density Estimation",Aspen Hopkins; Fred Hohman; Luca Zappella; Dominik Moritz; Xavi Suau,,,aihci2023.txt
+1,2023,paper,Breadcrumbs to the Goal: Goal-Conditioned Exploration from Human-in-the-loop feedback,Marcel Torne Villasevil; Max Balsells I Pamies; Zihan Wang; Samedh Desai; Tao Chen; Pulkit Agrawal; Abhishek Gupta,,,aihci2023.txt
+1,2023,paper,Human-Aligned Calibration for AI-Assisted Decision Making,Nina Corvelo Benz; Manuel Gomez-Rodriguez,,,aihci2023.txt
+1,2023,paper,How Can AI Reason Your Character?,Dongsu Lee; Minhae Kwon,,,aihci2023.txt
+1,2023,paper,State trajectory abstraction and visualization method for explainability in reinforcement learning,Yoshiki Takagi; roderick tabalba; Jason Leigh,,,aihci2023.txt
+1,2023,paper,LeetPrompt: Leveraging Collective Human Intelligence to Study LLMs,Sebastin Santy; Ayana Bharadwaj; Sahith Dambekodi; Alex Albert; Cathy Yuan; Ranjay Krishna,,,aihci2023.txt
+1,2023,paper,Uncertainty Fingerprints: Interpreting Model Decisions with Human Conceptual Hierarchies,Angie Boggust; Hendrik Strobelt; Arvind Satyanarayan,,,aihci2023.txt
+1,2023,paper,Adaptive User-centered Neuro-symbolic Learning for Multimodal Interaction with Autonomous Systems,Amr Gomaa; Michael Feld,,,aihci2023.txt
+1,2023,paper,Workflow Discovery from Dialogues in the Low Data Regime,Amine El Hattami; Issam Laradji; Stefania Raimondo; David Vazquez; Pau Rodriguez; Christopher Pal,,,aihci2023.txt
+1,2023,paper,Informed Novelty Detection in Sequential Data by Per-Cluster Modeling,Linara Adilova; Siming Chen; Michael Kamp,,,aihci2023.txt
+1,2023,paper,How vulnerable are doctors to unsafe hallucinatory AI suggestions? A framework for evaluation of safety in clinical human-AI cooperation,Paul Festor; Myura Nagendran; Anthony Gordon; Matthieu Komorowski; Aldo Faisal,,,aihci2023.txt
+1,2023,paper,feather - a Python SDK to share and deploy models,Nihir Vedd; Paul Riga,,,aihci2023.txt
+1,2023,session,Talks and panels,,,,aihci2023.txt
+1,2023,talk,Symbiotic Co-Creation with AI,Ninon Lizé Masclef,Talks and panels,,aihci2023.txt
+1,2023,session,Organizers,,,,aihci2023.txt
+1,2023,talk,Organizing committee,Yang Li (organizer); Ranjay Krishna (organizer); Helena Vasconcelos (organizer); Bryan Wang (organizer); Forrest Huang (organizer),Organizers,,aihci2023.txt

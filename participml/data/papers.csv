@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,participml2020.txt
+1,2020,talk,AI’s Contradiction: King’s Radical Revolution in Values,Tawana Petty,Talks and panels,,participml2020.txt
+1,2020,talk,What does it mean for ML to be trustworthy?,Nicolas Papernot,Talks and panels,,participml2020.txt
+1,2020,talk,Turning the tables on Facebook: How we audit Facebook using their own marketing tools,Piotr Sapiezynski,Talks and panels,,participml2020.txt
+1,2020,talk,Affected Community Perspectives on Algorithmic Decision-Making in Child Welfare Services,Alexandra Chouldechova,Talks and panels,,participml2020.txt
+1,2020,talk,Actionable Recourse in Machine Learning,Berk Ustun,Talks and panels,,participml2020.txt
+1,2020,talk,Beyond Fairness and Ethics: Towards Agency and Shifting Power,Jamelle Watson-Daniels,Talks and panels,,participml2020.txt
+1,2020,panel,Panel discussion,Deborah Raji; Tawana Petty; Nicolas Papernot; Piotr Sapiezynski; Aleksandra Korolova,Talks and panels,,participml2020.txt
+1,2020,panel,Panel discussion,Deborah Raji; Berk Ustun; Alexandra Chouldechova; Jamelle Watson-Daniels,Talks and panels,,participml2020.txt
+1,2020,session,Organizers,,,,participml2020.txt
+1,2020,talk,Organizing committee,Angela Zhou (organizer); David Madras (organizer); Deborah Raji (organizer); Smitha Milli (organizer); Bogdan Kulynych (organizer); Richard Zemel (organizer),Organizers,,participml2020.txt

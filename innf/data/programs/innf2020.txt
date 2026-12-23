@@ -1,0 +1,13 @@
+# INNF+ 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5742 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Unifying VAEs and Flows | Max Welling {Max Welling Dblpbgxccig}
+@invited Detecting Distribution Shift with Deep Generative Models | Eric Nalisnick {Eric Nalisnick Dblpbdgxeafh}
+@invited Representational limitations of invertible models | Emilien Dupont {Emilien Dupont Dblpcbixffjc}
+@invited Divergence Measures in Variational Inference and How to Choose Them | Cheng Zhang
+@invited Adversarial Learning of Prescribed Generative Models | Adji Bousso Dieng {Adji Bousso Dieng Dblpbiixgehi}
+@invited Likelihood Models for Science | Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc}
+@invited Flows in Probabilistic Modeling & Inference | Martin Jankowiak {Martin Jankowiak Dblpbegxeejf}
+@session Organizers |
+@talk Organizing committee | Chin-Wei Huang {Chin-Wei Huang Dblpihxhedb} [organizer]; David Krueger {David Krueger Dblpbecxcheb} [organizer]; Rianne Van den Berg {Rianne Van den Berg Dblpbjixbahh} [organizer]; George Papamakarios {George Papamakarios Dblpbgjxjhhb} [organizer]; Chris Cremer {Chris Cremer Dblpcbdxhfeg} [organizer]; Ricky T. Q. Chen {Ricky T. Q. Chen Dblpccixggji} [organizer]; Danilo J. Rezende {Danilo J. Rezende Dblpdbxbbbah} [organizer]

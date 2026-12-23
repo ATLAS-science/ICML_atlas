@@ -1,0 +1,80 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,"Generalization on the Unseen, Logic Reasoning and Degree Curriculum",Emmanuel Abbe; Samy Bengio; Aryo Lotfi; Kevin Rizk,,,klr2023.txt
+1,2023,paper,SQA3D: Situated Question Answering in 3D Scenes,Xiaojian Ma; Silong Yong; Zilong Zheng; Qing Li; Yitao Liang; Song-Chun Zhu; Siyuan Huang,,,klr2023.txt
+1,2023,paper,Retrieval-Augmented Multimodal Language Modeling,Michihiro Yasunaga; Armen Aghajanyan; Weijia Shi; Rich James; Jure Leskovec; Percy Liang; Mike Lewis; Luke Zettlemoyer; Wen-tau Yih,,,klr2023.txt
+1,2023,paper,On the Aggregation of Rules for Knowledge Graph Completion,Patrick Betz; Stefan Lüdtke; Christian Meilicke; Heiner Stuckenschmidt,,,klr2023.txt
+1,2023,paper,Large Language Model Programs,Imanol Schlag; Sainbayar Sukhbaatar; Asli Celikyilmaz; Wen-tau Yih; Jason Weston; Jürgen Schmidhuber; Xian Li,,,klr2023.txt
+1,2023,paper,LeanDojo: Theorem Proving with Retrieval-Augmented Language Models,Kaiyu Yang; Aidan Swope; Alexander Gu; Rahul Chalamala; Shixing Yu; Saad Godil; Ryan Prenger; Animashree Anandkumar,,,klr2023.txt
+1,2023,paper,Semantically Adversarial Scene Generation with Explicit Knowledge Guidance for Autonomous Driving,Wenhao Ding; Haohong Lin; Bo Li; Ding Zhao,,,klr2023.txt
+1,2023,paper,Towards true discovery of the differential equations,Alexander Hvatov; Roman Titov,,,klr2023.txt
+1,2023,paper,VAEL: Bridging Variational Autoencoders and Probabilistic Logic Programming,Eleonora Misino; Giuseppe Marra; Emanuele Sansone,,,klr2023.txt
+1,2023,paper,Explanatory Learning: Towards Artificial Scientific Discovery,Antonio Norelli; Giorgio Mariani; Luca Moschella; Andrea Santilli; Giambattista Parascandolo; Simone Melzi; Emanuele Rodola,,,klr2023.txt
+1,2023,paper,A*Net: A Scalable Path-based Reasoning Approach for Knowledge Graphs,Zhaocheng Zhu; Xinyu Yuan; Mikhail Galkin; Louis-Pascal Xhonneux; Ming Zhang; Maxime Gazeau; Jian Tang,,,klr2023.txt
+1,2023,paper,"Neuro-Symbolic Continual Learning: Knowledge, Reasoning Shortcuts and Concept Rehearsal",Emanuele Marconato; Gianpaolo Bontempo; ELISA FICARRA; Simone Calderara; Andrea Passerini; Stefano Teso,,,klr2023.txt
+1,2023,paper,DiversiGATE: A Comprehensive Framework for Reliable Large Language Models,Shima Imani; Ali Beyram; Harsh Shrivastava,,,klr2023.txt
+1,2023,paper,OC-NMN: Object-centric Compositional Neural Module Network for Generative Visual Analogical Reasoning,Rim Assouel; Pau Rodriguez; Perouz Taslakian; David Vazquez; Yoshua Bengio,,,klr2023.txt
+1,2023,paper,"Look, Remember and Reason: Visual Reasoning with Grounded Rationales",Apratim Bhattacharyya; Sunny Panchal; Reza Pourreza; Pulkit Madan; Mingu Lee; Roland Memisevic,,,klr2023.txt
+1,2023,paper,"Describe, Explain, Plan and Select: Interactive Planning with LLMs Enables Open-World Multi-Task Agents",Zihao Wang; Shaofei Cai; Guanzhou Chen; Anji Liu; Xiaojian Ma; Yitao Liang,,,klr2023.txt
+1,2023,paper,Recursive Algorithmic Reasoning,Dulhan Jayalath; Jonas Jürß; Petar Veličković,,,klr2023.txt
+1,2023,paper,"EXPLAIN, AGREE and LEARN: A Recipe for Scalable Neural-Symbolic Learning",Victor Verreet; Lennert De Smet; Emanuele Sansone,,,klr2023.txt
+1,2023,paper,Semantic Conditioning at Inference : Improving Neural-based Systems with Logical Background Knowledge,Arthur Ledaguenel; Céline Hudelot; Mostepha Khouadjia,,,klr2023.txt
+1,2023,paper,Continuous-Discrete Message Passing for Graph Logic Reasoning,Cristóbal Corvalán Morbiducci; Francesco Alesiani; Markus Zopf,,,klr2023.txt
+1,2023,paper,Testing the General Deductive Reasoning Capacity of Large Language Models Using OOD Examples,Abulhair Saparov; Richard Yuanzhe Pang; Vishakh Padmakumar; Nitish Joshi; Seyed Mehran Kazemi; Najoung Kim; He He,,,klr2023.txt
+1,2023,paper,Evidence of Meaning in Language Models Trained on Programs,Charles Jin; Martin Rinard,,,klr2023.txt
+1,2023,paper,Neurosymbolic AI for Reasoning on Biomedical Knowledge Graphs,Lauren Nicole DeLong; Ramon Fernández Mir; Zonglin Ji; Fiona Niamh Coulter Smith; Jacques D. Fleuriot,,,klr2023.txt
+1,2023,paper,Neural Priority Queues for GNNs,Rishabh Jain; Petar Veličković; Pietro Lió,,,klr2023.txt
+1,2023,paper,Exposing Attention Glitches with Flip-Flop Language Modeling,Bingbin Liu; Jordan Ash; Surbhi Goel; Akshay Krishnamurthy; Cyril Zhang,,,klr2023.txt
+1,2023,paper,Does End-to-End Visual Pretraining Help Reasoning?,Chen Sun; Calvin Luo; Xingyi Zhou; Anurag Arnab; Cordelia Schmid,,,klr2023.txt
+1,2023,paper,On the Planning Abilities of Large Language Models - A Critical Investigation,Karthik Valmeekam; Matthew Marquez; Sarath Sreedharan; Subbarao Kambhampati,,,klr2023.txt
+1,2023,paper,Leveraging Pre-trained Large Language Models to Construct and Utilize World Models for Model-based Task Planning,Lin Guan; Karthik Valmeekam; Sarath Sreedharan; Subbarao Kambhampati,,,klr2023.txt
+1,2023,paper,On The Ability of Transformers To Learn Recursive Patterns,Dylan Zhang; Curt Tigges; Talia Ringer; Stella Biderman; Maxim Raginsky,,,klr2023.txt
+1,2023,paper,Reasoning Ability Emerges in Large Language Models as Aggregation of Reasoning Paths,Xinyi Wang; William Wang,,,klr2023.txt
+1,2023,paper,Exploring the Impact of Disentangling Extraction and Reasoning in Multi-hop Spatial Reasoning,Roshanak Mirzaee; Parisa Kordjamshidi,,,klr2023.txt
+1,2023,paper,"Plan, Eliminate, and Track --- Language Models are Good Teachers for Embodied Agents",Yue Wu; So Yeon Min; Yonatan Bisk; Ruslan Salakhutdinov; Amos Azaria; Yuanzhi Li; Tom Mitchell; Shrimai Prabhumoye,,,klr2023.txt
+1,2023,paper,SPRING: Studying Papers and Reasoning to play Games,Yue Wu; Shrimai Prabhumoye; So Yeon Min; Yonatan Bisk; Ruslan Salakhutdinov; Amos Azaria; Tom Mitchell; Yuanzhi Li,,,klr2023.txt
+1,2023,paper,Not All Neuro-Symbolic Concepts Are Created Equal: Analysis and Mitigation of Reasoning Shortcuts,Emanuele Marconato; Stefano Teso; Antonio Vergari; Andrea Passerini,,,klr2023.txt
+1,2023,paper,Parallel Algorithms Align with Neural Execution,Valerie Engelmayer; Dobrik Georgiev; Petar Veličković,,,klr2023.txt
+1,2023,paper,Learning and Leveraging Verifiers to Improve Planning Capabilities of Pre-trained Language Models,Daman Arora; Subbarao Kambhampati,,,klr2023.txt
+1,2023,paper,Latent Space Representations of Neural Algorithmic Reasoners,Vladimir V. Mirjanić; Razvan Pascanu; Petar Veličković,,,klr2023.txt
+1,2023,paper,Addressing Descrepancies in Semantic and Visual Alignment in Neural Networks,Natalie Abreu; Nathan Vaska; Victoria Helus,,,klr2023.txt
+1,2023,paper,Evaluating the Capabilities of Multi-modal Reasoning Models with Synthetic Task Data,Nathan Vaska; Victoria Helus,,,klr2023.txt
+1,2023,paper,Towards More Likely Models for AI Planning,Turgay Caglar; sirine belhaj; Tathagata Chakraborti; Michael Katz; Sarath Sreedharan,,,klr2023.txt
+1,2023,paper,A Pseudo-Semantic Loss for Deep Generative Models with Logical Constraints,Kareem Ahmed; Kai-Wei Chang; Guy Van den Broeck,,,klr2023.txt
+1,2023,paper,Asynchronous Algorithmic Alignment with Cocycles,Andrew Dudzik; Tamara von Glehn; Razvan Pascanu; Petar Veličković,,,klr2023.txt
+1,2023,paper,Learning with Explanation Constraints,Rattana Pukdee; Dylan Sam; Nina Balcan; Pradeep Ravikumar,,,klr2023.txt
+1,2023,paper,BoardgameQA: Natural Language Reasoning with Contradictory Information,Seyed Mehran Kazemi; Quan Yuan; Deepti Bhatia; Najoung Kim; Xin Xu; Vaiva Imbrasaite; Deepak Ramachandran,,,klr2023.txt
+1,2023,paper,"Invalid Logic, Equivalent Gains: The Bizarreness of Reasoning in Language Model Prompting",Rylan Schaeffer; Kateryna Pistunova; Samar Khanna; Sarthak Consul; Sanmi Koyejo,,,klr2023.txt
+1,2023,paper,(Un)interpretability of Transformers: a case study with Dyck grammars,Kaiyue Wen; Yuchen Li; Bingbin Liu; Andrej Risteski,,,klr2023.txt
+1,2023,paper,dPASP: A Comprehensive Differentiable Probabilistic Answer Set Programming Environment For Neurosymbolic Learning and Reasoning,Renato Geh; Jonas Goncalves; Igor Silveira; Denis D Maua; Fabio Cozman,,,klr2023.txt
+1,2023,paper,Building One-class Detector for Anything: Open-vocabulary Zero-shot OOD Detection Using Text-image Models,Yunhao Ge; Jie Ren; Jiaping Zhao; Kaifeng Chen; Andrew Gallagher; Laurent Itti; Balaji Lakshminarayanan,,,klr2023.txt
+1,2023,paper,Bayesian Neural Networks with Domain Knowledge,Dylan Sam; Rattana Pukdee; Daniel Jeong; Yewon Byun; Zico Kolter,,,klr2023.txt
+1,2023,paper,Disaster Occurrence Detection through GNN Models using Disaster Knowledge Graphs,Seonhyeong Kim; Irshad Khan; Young-Woo Kwon,,,klr2023.txt
+1,2023,paper,Chain of Thought Empowers Transformers to Solve Inherently Serial Problems,Zhiyuan Li; Hong Liu; Denny Zhou; Tengyu Ma,,,klr2023.txt
+1,2023,paper,Open Visual Knowledge Extraction via Relation-Oriented Multimodality Model Prompting,Hejie Cui; Xinyu Fang; Zihan Zhang; Ran Xu; Xuan Kan; Xin Liu; Manling Li; Yangqiu Song; Carl Yang,,,klr2023.txt
+1,2023,paper,Towards A Unified Neural Architecture for Visual Recognition and Reasoning,Calvin Luo; Boqing Gong; Ting Chen; Chen Sun,,,klr2023.txt
+1,2023,paper,How Do Transformers Learn Topic Structure: Towards a Mechanistic Understanding,Yuchen Li; Yuanzhi Li; Andrej Risteski,,,klr2023.txt
+1,2023,paper,Large Language Models are Zero-Shot Multi-Tool Users,Luca Beurer-Kellner; Marc Fischer; Martin Vechev,,,klr2023.txt
+1,2023,paper,The Role of Semantic Parsing in Understanding Procedural Text,Hossein Rajaby Faghihi; Parisa Kordjamshidi; Choh Man Teng; James Allen,,,klr2023.txt
+1,2023,paper,Partial Label Learning meets Active Learning: Enhancing Annotation Efficiency through Binary Questioning,Shivangana Rawat; Chaitanya Devaguptapu; Vineeth Balasubramanian,,,klr2023.txt
+1,2023,paper,Learning to Initiate and Reason in Event-Driven Cascading Processes,Yuval Atzmon; Eli Meirom; Shie Mannor; Gal Chechik,,,klr2023.txt
+1,2023,paper,LLM-grounded Text-to-Image Diffusion Models,Long Lian; Boyi Li; Adam Yala; Trevor Darrell,,,klr2023.txt
+1,2023,paper,Language Models Can Improve Event Prediction by Few-Shot Abductive Reasoning,Xiaoming Shi; Siqiao Xue; Kangrui Wang; Fan Zhou; James Zhang; Jun Zhou; Chenhao Tan; Hongyuan Mei,,,klr2023.txt
+1,2023,paper,What’s left can’t be right - The remaining positional incompetence of contrastive vision-language models,Nils Hoehing; Ellen Rushe; Anthony Ventresque,,,klr2023.txt
+1,2023,paper,Deep Neuro-Symbolic Weight Learning in Neural Probabilistic Soft Logic,Connor Pryor; Charles Dickens; Lise Getoor,,,klr2023.txt
+1,2023,paper,Equivariance Is Not All You Need: Characterizing the Utility of Equivariant Graph Neural Networks for Particle Physics Tasks,Savannah Thais; Daniel Murnane,,,klr2023.txt
+1,2023,paper,Revealing the Intrinsic Ability of Generative Language Models in Relation Prediction,Qi Li; Lyuwen Wu; Luoyi Fu; Xinbing Wang; SHIYU LIANG,,,klr2023.txt
+1,2023,paper,Augmenting the Knowledge to Large Model from Federated Small Models,Miru Kim; Minhae Kwon,,,klr2023.txt
+1,2023,paper,Explicit Planning Helps Language Models in Logical Reasoning,Hongyu Zhao; Kangrui Wang; Mo Yu; Hongyuan Mei,,,klr2023.txt
+1,2023,paper,Evaluating the Casual Reasoning Abilities of Large Language Models,Isha Puri; Hima Lakkaraju,,,klr2023.txt
+1,2023,session,Talks and panels,,,,klr2023.txt
+1,2023,talk,AI can Learn from Data. But can it Learn to Reason?,Guy Van den Broeck,Talks and panels,,klr2023.txt
+1,2023,talk,Reasoning Biases in Language Models,Ishita Dasgupta,Talks and panels,,klr2023.txt
+1,2023,talk,Avenging Polanyi's Revenge: Exploiting the Approximate Omniscience of LLMs in Planning without Deluding Yourself In the Process,Subbarao Kambhampati,Talks and panels,,klr2023.txt
+1,2023,talk,Concept Learning Across Domains and Modalities,Jiajun Wu,Talks and panels,,klr2023.txt
+1,2023,talk,Knowledge and Skill Acquisition through Language Model Pre-training and Instruction-tuning,Xi Victoria Lin,Talks and panels,,klr2023.txt
+1,2023,talk,Modeling Human Few-Shot Learning using Bayesian Inference over Natural Language,Kevin Ellis,Talks and panels,,klr2023.txt
+1,2023,talk,A Model-Theoretic Approach to Natural Language Inference,Dennis Tang,Talks and panels,,klr2023.txt
+1,2023,talk,Training LLMs with Noisy Algorithmic Chain of Thought,Alex Havrilla,Talks and panels,,klr2023.txt
+1,2023,panel,Panel on Reasoning Capabilities of LLMs,Guy Van den Broeck; Ishita Dasgupta; Subbarao Kambhampati; Jiajun Wu; Xi Victoria Lin; Samy Bengio; Beliz Gunel,Talks and panels,,klr2023.txt
+1,2023,session,Organizers,,,,klr2023.txt
+1,2023,talk,Organizing committee,Nezihe Merve Gürel (organizer); Bo Li (organizer); Theodoros Rekatsinas (organizer); Beliz Gunel (organizer); Alberto Sngiovanni Vincentelli (organizer); Paroma Varma (organizer),Organizers,,klr2023.txt

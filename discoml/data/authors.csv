@@ -1,0 +1,21 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:eugene-santos-dblpfgxgehg,Eugene Santos,,1,0,0,0,0,1,0,2022,2022,2022,4,0,high,one spelling of the name
+name:george-cybenko-dblpcxgcybenko,George Cybenko,,1,0,0,0,0,1,0,2022,2022,2022,4,0,high,one spelling of the name
+name:hany-farid-dblpfaxgjjd,Hany Farid,,1,0,0,0,0,1,0,2022,2022,2022,4,0,high,one spelling of the name
+name:ludmilla-huntsman-dblpdghxefij,Ludmilla Huntsman,,1,0,0,0,0,1,0,2022,2022,2022,1,2,high,one spelling of the name
+name:anatolii-marushchak-dblpeadxgaib,Anatolii Marushchak,,1,0,0,0,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:andre-l-v-da-cunha-dblpdcexiabg,Andre L. V. da Cunha,,1,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:andrii-shapovalov,Andrii Shapovalov,,1,0,0,0,0,0,0,2022,2022,2022,1,2,high,one spelling of the name
+name:christine-herlihy-dblpceexjghf,Christine Herlihy,,1,0,0,0,0,0,0,2022,2022,2022,1,3,high,one spelling of the name
+name:john-p-dickerson-dblphfxiehj,John P. Dickerson,,1,0,0,0,0,0,0,2022,2022,2022,1,3,high,one spelling of the name
+name:maryline-chen-dblpdcexigca,Maryline Chen,,1,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:nadir-el-manouzi-dblpdcexjacb,Nadir El Manouzi,,1,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:rand-waltzman-dblpaaxbhab,Rand Waltzman,,1,0,0,0,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:sergei-ivanov-dblpciexagcj,Sergei Ivanov,,1,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:zofia-trstanova-dblpbjgxabbe,Zofia Trstanova,,1,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:ben-horne,Ben Horne,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:benjamin-laufer-dblpcggxbejb,Benjamin Laufer,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:huan-liu-dblpjcxdajyb,Huan Liu,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:paul-vines-dblpbfdxfifb,Paul Vines,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:steve-huntsman-dblpbgixifjj,Steve Huntsman,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:yang-liu-dblpfbxdhba,Yang Liu,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"

@@ -1,0 +1,41 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:jure-leskovec-dblplxjureleskovec,Jure Leskovec,,1,0,0,0,0,1,0,2020,2020,2020,1,4,high,one spelling of the name
+name:aws-albarghouthi-dblpjaxicjf,Aws Albarghouthi,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:brooks-paige-dblpbedxhdee,Brooks Paige,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:calvin-smith-dblpbhcxhaij,Calvin Smith,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:hongyu-ren-dblpdaxbaiif,Hongyu Ren,,1,0,0,0,0,0,0,2020,2020,2020,1,4,high,one spelling of the name
+name:jiani-huang-dblpcddxibcj,Jiani Huang,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:john-bradshaw-dblpfixbdad,John Bradshaw,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:jose-miguel-hernandez-lobato-dblpeaxgafi,José Miguel Hernández-Lobato,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:katja-hofmann-dblpjhxdfaa,Katja Hofmann,,1,0,0,0,0,0,0,2020,2020,2020,2,3,high,one spelling of the name
+name:laetitia-teodorescu-dblpcgbxdddd,Laetitia Teodorescu,,1,0,0,0,0,0,0,2020,2020,2020,2,3,high,one spelling of the name
+name:marwin-h-s-segler-dblpbifxajjd,Marwin H. S. Segler,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:matt-j-kusner-dblpbcaxhhaa,Matt J. Kusner,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:mayur-naik-dblpjcxghje,Mayur Naik,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:osbert-bastani-dblpcbxbbchf,Osbert Bastani,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:pierre-yves-oudeyer-dblpddxffbd,Pierre-Yves Oudeyer,,1,0,0,0,0,0,0,2020,2020,2020,2,3,high,one spelling of the name
+name:qing-li-dblpbibxcgijyd,Qing Li,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:rishabh-singh-dblpcfxhafgyb,Rishabh Singh,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:siyuan-huang-dblpgcxiifyb,Siyuan Huang,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:song-chun-zhu-dblpbaxbadbd,Song-Chun Zhu,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:yang-yu-dblpegxcbib,Yang Yu,,1,0,0,0,0,0,0,2020,2020,2020,1,5,high,one spelling of the name
+name:yangyang-hu-dblpbcbxjieh,Yangyang Hu,,1,0,0,0,0,0,0,2020,2020,2020,1,5,high,one spelling of the name
+name:ying-nian-wu-dblpbixfgi,Ying Nian Wu,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:yining-hong-dblpcefxdgff,Yining Hong,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:yixin-chen-dblpfjxjidyd,Yixin Chen,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:binghong-chen-dblpbjcxcacc,Binghong Chen,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:ferran-alet-dblpcahxhgcg,Ferran Alet,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:giuseppe-futia-dblpbgaxibjj,Giuseppe Futia,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:jian-tang-dblpbibxcgghyf,Jian Tang,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:kristian-kersting-dblpeaxdhjd,Kristian Kersting,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:le-song-dblpjexdeib,Le Song,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:luc-de-raedt-dblprxlucderaedt,Luc De Raedt,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:peter-battaglia-dblpebxdeaa,Peter Battaglia,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:renjie-liao-dblpaixibiayb,Renjie Liao,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:richard-zemel-dblpbgxgdgg,Richard Zemel,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:ruslan-salakhutdinov-dblpgcxfiie,Ruslan Salakhutdinov,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:sanja-fidler-dblpaixggah,Sanja Fidler,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:tommi-jaakkola-dblpjxtommijaakkola,Tommi Jaakkola,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yoshua-bengio-dblpfgxjfd,Yoshua Bengio,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yujia-li,Yujia Li,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:zico-kolter-dblpghxcfcg,Zico Kolter,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

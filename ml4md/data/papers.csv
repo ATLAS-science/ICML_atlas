@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,ml4md2017.txt
+1,2017,talk,Organizing committee,Erik Schmidt (organizer); Oriol Nieto (organizer); Fabien Gouyon (organizer); Gert Lanckriet (organizer),Organizers,,ml4md2017.txt
+2,2019,paper,Two-level Explanations in Music Emotion Recognition,Verena Haunschmid; Shreyan Chowdhury; Gerhard Widmer,,,ml4md2019.txt
+2,2019,paper,Visualizing and Understanding Self-attention based Music Tagging,Minz Won; Sanghyuk Chun; Xavier Serra,,,ml4md2019.txt
+2,2019,session,Organizers,,,,ml4md2019.txt
+2,2019,talk,Organizing committee,Erik Schmidt (organizer); Oriol Nieto (organizer); Fabien Gouyon (organizer); Katherine Kinnaird (organizer); Gert Lanckriet (organizer),Organizers,,ml4md2019.txt
+3,2020,paper,Musical Word Embedding: Bridging the Gap between Listening Contexts and Music,Seungheon Doh; Jongpil Lee; Tae Hong Park; Juhan Nam,,,ml4md2020.txt
+3,2020,paper,Character-focused Video Thumbnail Retrieval,Shervin Ardeshir; Nagendra Kamath; Hossein Taghavi,,,ml4md2020.txt
+3,2020,session,Talks and panels,,,,ml4md2020.txt
+3,2020,talk,Graph Neural Networks for Reasoning over Multimodal Content,Jure Leskovec,Talks and panels,,ml4md2020.txt
+3,2020,talk,Novel Audio Embeddings for Personalized Recommendations on Newly Released Tracks,Beici Liang,Talks and panels,,ml4md2020.txt
+3,2020,talk,Graphs for music analysis,Delia Fano Yela,Talks and panels,,ml4md2020.txt
+3,2020,talk,Deep Active Learning Toward Crisis-related Tweets Classification,Shiva Ebrahimi,Talks and panels,,ml4md2020.txt
+3,2020,talk,The Unsung Heroes of Music Recommendation: an Essay,Matthias Mauch,Talks and panels,,ml4md2020.txt
+3,2020,talk,Beyond Being Accurate: Solving Real-World Recommendation Problems with Neural Modeling,Ed Chi,Talks and panels,,ml4md2020.txt
+3,2020,talk,HitPredict: Using Spotify Data to Predict Billboard Hits,Elena Georgieva,Talks and panels,,ml4md2020.txt
+3,2020,talk,Hit Song Prediction,Eva Zangerle,Talks and panels,,ml4md2020.txt
+3,2020,talk,I know why you like this movie: Interpretable Efficient Mulitmodal Recommender,Barbara Rychalska,Talks and panels,,ml4md2020.txt
+3,2020,talk,Content-based Music Similarity with Siamese Networks,Joseph O Cleveland,Talks and panels,,ml4md2020.txt
+3,2020,session,Organizers,,,,ml4md2020.txt
+3,2020,talk,Organizing committee,Erik Schmidt (organizer); Oriol Nieto (organizer); Fabien Gouyon (organizer); Yves Raimond (organizer); Katherine Kinnaird (organizer); Gert Lanckriet (organizer),Organizers,,ml4md2020.txt

@@ -1,0 +1,60 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Caesar: Deep Agentic Web Exploration for Creative Answer Synthesis,Jason Liang; Elliot Meyerson; Risto Miikkulainen,,,cocreate2026.txt
+1,2026,paper,Beneath the Surface: Investigating LLMs' Capabilities for Communicating with Subtext,Kabir Ahuja; Yuxuan Li; Andrew K Lampinen,,,cocreate2026.txt
+1,2026,paper,Multi-Genre Collection: Scaling Creative Writing Beyond Story-Centric Data,Hwan Chang; Yongil Kim; Heuiyeen Yeen; Yireun Kim; Jinsik Lee; Hwanhee Lee,,,cocreate2026.txt
+1,2026,paper,CresOWLve: Benchmarking Creative Problem-Solving Over Real-World Knowledge,Mete Ismayilzada; Renqing Cuomao; Daniil Yurshevich; Anna Sotnikova; Lonneke van der Plas; Antoine Bosselut,,,cocreate2026.txt
+1,2026,paper,Structured Creativity Methods for Multi-Agent LLMs: Brainwriting Outperforms Disney and Double Diamond on LLM-Judged Originality,Jennifer Haase; Sebastian Pokutta,,,cocreate2026.txt
+1,2026,paper,The Missing Drive: Functional Analogs of Intrinsic Motivation in Large Language Models for Creative Tasks,Jennifer Haase; Sebastian Pokutta,,,cocreate2026.txt
+1,2026,paper,Adrasteia: AHuman-in-the-Loop Agentic Workflow for Theory-Oriented Research in Economics,Heikichi Hayashi; Ruoran Lai; Shawn Yu; Huanxi Zhang; Jiazhuo Li,,,cocreate2026.txt
+1,2026,paper,CreativityNeuro: Steering Language Model Weights to Improve Divergent Thinking and Reduce Mode Collapse,Samuel Schapiro; Core Francisco Park; Felix Sosa; Lav Varshney,,,cocreate2026.txt
+1,2026,paper,Seeking the Unfamiliar but Memorable: Conceptual Creativity as Meta-Learning,Mengye Ren,,,cocreate2026.txt
+1,2026,paper,A Typography Benchmark for Co-Creative Graphic-Design Agents,Jaejung Seol; Elad Hirsch; Haonan Zhu; Adrienne Deganutti; Purvanshi Mehta,,,cocreate2026.txt
+1,2026,paper,Optimizing Diversity and Quality through Base-Aligned Model Collaboration,Yichen Wang; Chenghao Yang; Tenghao Huang; Muhao Chen; Jonathan May; Mina Lee,,,cocreate2026.txt
+1,2026,paper,Multi-Round Human–AI Collaboration with User-Specified Requirements,Sima Noorani; Shayan Kiyani; Hamed Hassani; George Pappas,,,cocreate2026.txt
+1,2026,paper,Incentives shape how humans co-create with generative AI,Nathan Jo; Manish Raghavan,,,cocreate2026.txt
+1,2026,paper,"I've Seen How This Goes"": Characterizing Diversity of LLM Generations and Human Writing via Progressive Conditional Surprise",Matthew Khoriaty; David Williams-King; Shi Feng,,,cocreate2026.txt
+1,2026,paper,AutoFiction: Measuring AI ability to execute long-horizon writing tasks,Yapei Chang; Chau Pham; Mohit Iyyer,,,cocreate2026.txt
+1,2026,paper,Feedback-to-Rubrics: Can We Extract Expert Criteria from Inline Comments?,Kotaro Yoshida; So Kuroki; Yuki Imajuku; Ryunosuke Iwai; Haruki Goda; Takuya Akiba,,,cocreate2026.txt
+1,2026,paper,Do Semantic Distance Tests Actually Predict Creativity in LLMs?,Samuel Schapiro; Alexi Gladstone; Jonah Black; Heng Ji,,,cocreate2026.txt
+1,2026,paper,Bonsai: Cultivating Author Intent in LLM-Based Interactive Digital Narratives,Tiffany Wang; Max Kreminski,,,cocreate2026.txt
+1,2026,paper,SEA: Understanding Sketch Abstraction Efficiency via Element-Level Commonsense for Human-AI Sketching,Jiho Park; Sieun Choi; Jaeyoon Seo; Minho Sohn; Yeana Kim; Jihie Kim,,,cocreate2026.txt
+1,2026,paper,Trajectory as Creative Intent: Rethinking Drag-Based Interaction in Generative Visual Editing,Chenshu Xu; Shengfeng He,,,cocreate2026.txt
+1,2026,paper,Can Large Language Models Match Human Diversity in Educational Content Generation?,Mei Tan; Hyunji Nam; Dorottya Demszky,,,cocreate2026.txt
+1,2026,paper,Object-Level Access to SVG Scenes: A Benchmark and Raster-Grounded Method for Text-Guided Vector Object Extraction,Ivan Jarsky; Boris Malashenko; Boris Timofeenko; Viacheslav Shalamov; Valeriia Efimova,,,cocreate2026.txt
+1,2026,paper,Visual Aesthetic Benchmark: Can Frontier Models Judge Beauty?,Yichen Feng; Yuetai Li; Chunjiang Liu; Yuanyuan Chen; Fengqing Jiang; Yue Huang; Hang Hua; Zhengqing Yuan; Kaiyuan Zheng; Luyao Niu; Bhaskar Ramasubramanian; Basel Alomair; Xiangliang Zhang; Misha Sra; Zichen Chen; Radha Poovendran; Zhangchen Xu,,,cocreate2026.txt
+1,2026,paper,Bridging Creative Intent and Visual Quality: Creator-Driven Recurrent Video Generation with Agentic Feedback Loops,Denis Savytski; Aiden Lei; Heding Liu; Warren Yang; Sihan Liang; Alexander Liu; Zhe Zhao,,,cocreate2026.txt
+1,2026,paper,IDEAFix: Evaluation Framework for Creative Defixation Prompting in LLMs,Florian Carichon; Soumya Sharma; Meaghan J Girard; Romain Rampa; Golnoosh Farnadi,,,cocreate2026.txt
+1,2026,paper,VendiEvolve: Towards Diversity-Aware LLM-Guided Evolutionary Search,Lei Lei; Atharva Sehgal; Lauren Hyoseo Yoon; Xuefei Wang; Swarat Chaudhuri; Yisong Yue,,,cocreate2026.txt
+1,2026,paper,SVG-BERT: Code-Native Representations for Structure-Aware Vector Graphics Workflows,Boris Malashenko; Ivan Jarsky; Viacheslav Shalamov; Valeriia Efimova,,,cocreate2026.txt
+1,2026,paper,SlideMatcher: Agentic Slide Editing under Item Mismatch,Naiqing Guan; Md Muksitul Haque; Anjan Goswami,,,cocreate2026.txt
+1,2026,paper,When Machines Decide If a Human Wrote It: Creativity in the Age of AI Detectors,Azmine Toushik Wasi; Shahriyar Zaman Ridoy; Manjurul Ahsan,,,cocreate2026.txt
+1,2026,paper,Creativity from Friction: Human-AI Interaction for Exploratory Structural Design,Ricardo Maia Avelino; Rita Sevastjanova; Tom Van Mele; Philippe Block; Mennatallah El-Assady,,,cocreate2026.txt
+1,2026,paper,JudgeBreak: Is Taste Hidden in the Layers? Stress-Testing Reward Models and LLM Judges with Representation-Based Subjective Evaluation,Vanya Bannihatti Kumar; Anish Narang; Mayank Anand; Akhil Eppa; Divyanshu Goyal,,,cocreate2026.txt
+1,2026,paper,User Engagement With Intermediate Representations in LLM-Assisted Audio Programming,Chris Lee; Miles Scharff; Katie Wang; Mark P Santolucito,,,cocreate2026.txt
+1,2026,paper,Rethinking Post-training Diversity Collapse: Is Diversity-preserving Post-training Enough?,Zhaoyi Hou; Zhuowei Chen; Mengxue Zhang; Xiang Lorraine Li,,,cocreate2026.txt
+1,2026,paper,Evaluating Design Video Generation: Metrics for Compositional Fidelity,Adrienne Deganutti; Dingning Cao; Jaejung Seol; Elad Hirsch; Purvanshi Mehta,,,cocreate2026.txt
+1,2026,paper,GameDevBench: Evaluating Agentic Capabilities Through Game Development,Wayne Chi; Yixiong Fang; Arnav Yayavaram; Siddharth Yayavaram; Seth Karten; Qiuhong Anna Wei; Runkun Chen; Alexander Wang; Valerie Chen; Ameet Talwalkar; Chris Donahue,,,cocreate2026.txt
+1,2026,paper,NarrativeWorldBench: A Frontier-Saturated Benchmark and a Latent World Model for Long-Horizon Co-Creative Audio Drama,Logan Mann; Vasu Sharma,,,cocreate2026.txt
+1,2026,paper,The Human Creativity Benchmark: Studying Convergence and Divergence in an Expert-Labeled Benchmark,Aspen Hopkins; Allison Nulty; Alexandria Minetti; Anoop Pakki; Angad Singh,,,cocreate2026.txt
+1,2026,paper,"I Didn’t Make the Micro Decisions”: Measuring, Inducing, and Exposing Goal-Level AI Contributions in Collaboration",Eunsu Kim; Jessica R Mindel; Kyungjin Kim; Sherry Wu,,,cocreate2026.txt
+1,2026,paper,ArtMine: Discovering and Formalizing Artistic Processes,Kaustubh Kumar; Ashutosh Ranjan; Vivek Srivastava; Blessin Varkey; Shirish Karande,,,cocreate2026.txt
+1,2026,paper,Forty Shades of Blue: Quality-Diversity Alignment \\ via Mode-Conditioned Reinforcement Learning,Jiayi Yuan; Hangoo Kang; James J Liu; Yejin Choi; Vikram Iyer; Liwei Jiang; Natasha Jaques,,,cocreate2026.txt
+1,2026,paper,Searching for Synergy in Shared Workspace Human-AI Collaboration,Nachiket Kotalwar; Rohini Das; Carolyn Rose,,,cocreate2026.txt
+1,2026,paper,"Repairing Graphic Design Layouts After Content, Asset, and Canvas Updates: A Source-Conditioned Benchmark",Duy K Le; Minh-Nam Tran; Linh Nguyen; NH. H Huy; Trung Tin Duong; Abulhair Saparov,,,cocreate2026.txt
+1,2026,paper,Creative Collision: Directorial Persona Steering and Competition in Large Language Models,Subramanyam Sahoo; Justin Shenk,,,cocreate2026.txt
+1,2026,paper,Scalable and Interpretable Authorship Attribution for AI Generated Code,Arnesh Batra; Krish Thukral; Dev Sharma; Aniket Khandelwal; Arush Gumber,,,cocreate2026.txt
+1,2026,paper,Toward User-Orchestrated Human–Multi-Agent Teams for Co-Creation,Hyunseung Lim; Hwajung Hong,,,cocreate2026.txt
+1,2026,session,Talks and panels,,,,cocreate2026.txt
+1,2026,invited,Ben Y. Zhao: Challenges Facing Generative AI Users,Ben Zhao,Talks and panels,,cocreate2026.txt
+1,2026,invited,The Search for Originality in the Age of Mainstream AI,Luba Elliott,Talks and panels,,cocreate2026.txt
+1,2026,invited,Beyond the Average - Orchestrating Human-AI Co-Creativity in Industrial Design,Hwajung Hong,Talks and panels,,cocreate2026.txt
+1,2026,invited,Diversified and Explorative Language Models,John Chung,Talks and panels,,cocreate2026.txt
+1,2026,invited,Creativity as Learning - Designing AI to Expand Human Thought,Pronita Mehrotra,Talks and panels,,cocreate2026.txt
+1,2026,invited,Modelling Language as a Vehicle for Creativity,Lonneke van der Plas,Talks and panels,,cocreate2026.txt
+1,2026,talk,"We Built a Salon, We Called It Alignment: Aesthetic Reward and the Latent Avant-Garde in Generative Models",Jun Li,Talks and panels,,cocreate2026.txt
+1,2026,talk,Süssmayr’s Heirs: A Composition-Invariant View of Generative Stylistic Completion,Jun Li,Talks and panels,,cocreate2026.txt
+1,2026,talk,"Subtractive Co-Creativity: What Generative AI Erases, and Why That Matters",Aastha Valecha,Talks and panels,,cocreate2026.txt
+1,2026,talk,On the Transfer of Output Diversity via Synthetic Data in Language Models,Adisesh Venkatesh Sanklapur,Talks and panels,,cocreate2026.txt
+1,2026,panel,Panel discussion,Ben Zhao; Luba Elliott; Hwajung Hong; Lonneke van der Plas; Pronita Mehrotra; John Chung,Talks and panels,,cocreate2026.txt
+1,2026,session,Organizers,,,,cocreate2026.txt
+1,2026,talk,Organizing committee,Adish Singla (organizer); Abhilasha Ravichander (organizer); Liwei Jiang (organizer); Alexander Spangher (organizer); Alice Oh (organizer); Jiho Jin (organizer); Jun Seong Kim (organizer); Changyoon Lee (organizer),Organizers,,cocreate2026.txt

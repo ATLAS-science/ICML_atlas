@@ -1,0 +1,25 @@
+# ML4Cyber 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13458 (read 2026-12-23)
+Developing Optimal Causal Cyber-Defence Agents via Cyber Security Simulation | Alex Andrew {Alex Andrew Dblpdcfxeeea}; Joshua Collyer {Josh Collyer Dblpdcfxefij}; Neil Dhir {Neil Dhir Dblpbjaxidgg}
+Learning Security Strategies through Game Play and Optimal Stopping | Kim Hammar {Kim Hammar Dblpcddxdfbj}; Rolf Stadler {Rolf Stadler Dblpsxrolfstadler}
+Adversarial Cheap Talk | Christopher Lu {Christopher Lu Dblphhxjfhj}; Timon Willi {Timon Willi Dblpcedxdedh}; Alistair Letcher {Alistair Letcher Dblpcbaxcdga}; Jakob Foerster {Jakob Foerster Dblpbhgxfajf}
+A High Fidelity Cybersecurity Dataset for Attack Modeling | Craig Laprade {Craig Laprade Dblpchdxdihj}; Benjamin Bowman {Benjamin Bowman Dblpceixcged}; H. Howie Huang
+Low-Loss Subspace Compression for Clean Gains against Multi-Agent Backdoor Attacks | Siddhartha Datta {Siddhartha Datta Dblpehxcaih}; Nigel Shadbolt {Nigel Shadbolt Dblpsxnigelshadbolt}
+Robustness Evaluation of Deep Unsupervised Learning Algorithms for Intrusion Detection Systems | DJeff KANDA NKASHAMA {DJeff KANDA NKASHAMA Dblpdbixijic}; Arian Soltani {Arian Soltani Dblpcgdxaifd}; Jean-Charles Verdier {Jean-Charles Verdier Dblpdbixjdei}; Marc Frappier {Marc Frappier Dblpjaxfedd}; Pierre Martin Tardif {Pierre Martin Tardif Dblpfgxbhfe}; Froduald Kabanza {Froduald Kabanza Dblpebxejia}
+Fixed Points in Cyber Space: Rethinking Optimal Evasion Attacks in the Age of AI-NIDS | Christian Schroeder {Christian Schroeder Dblphhxhiib}; Yongchao Huang {Yongchao Huang Dblpcfaxebhe}; Phil Torr {Phil Torr Dblptxphiliphstorr}; Martin Strohmeier {Martin Strohmeier Dblpbbhxijfj}
+Hypergraph Topological Features for Autoencoder-Based Intrusion Detection for Cybersecurity Data | William Kay {William Kay Dblphjxbacgc}; Sinan Aksoy {Sinan Aksoy Dblpcbaxcffi}; Molly Baird {Molly Baird Dblpcehxgeai}; Daniel Best {Daniel Best Dblpbbxbadic}; Helen Jenne {Helen Jenne Dblpcgaxabca}; Cliff Joslyn {Cliff Joslyn Dblpfdxfabj}; Christopher Potvin {Christopher Potvin Dblpdgcxgajj}; Gregory Henselman-Petrusek {Gregory Henselman-Petrusek Dblpcjcxhebe}; Garret Seppala {Garret Seppala Dblpdfhxbddb}; Stephen Young {Stephen Young Dblpafxejhd}; Emilie Purvine {Emilie Purvine Dblpcagxfbjf}
+Exploiting and Defending Against the Approximate Linearity of Apple’s NeuralHash | Kevin Meng {Kevin Meng Dblpagxiehi}; Jagdeep S Bhatia
+Reducing Exploitability with Population Based Training | Pavel Czempin {Pavel Czempin Dblpcjfxjfdh}; Adam Gleave {Adam Gleave Dblpbijxaaai}
+Using Machine Learning to Infer Plausible and Undetected Cyber Threat, Vulnerability and Mitigation Relationships | Erik Hemberg {Erik Hemberg Dblpfgxdgjh}; Ashwin Srinivasan {Ashwin Srinivasan Dblphfxgjdayb}; Nick Rutar {Nick Rutar Dblpiixcccj}; Una-May O'Reilly {Una-May O'Reilly Dblpoxunamayoreilly}
+An Artificial Intelligence-Enabled Framework for Optimizing the Dynamic Cyber Vulnerability Management Process | Soumyadeep Hore {Soumyadeep Hore Dblpdaixcaeh}; Ankit Shah {Ankit Shah Dblpaexbjdf}; Nathaniel Bastian
+Detecting Anomalies in Encrypted EV Charging Control Protocol Using a Hybrid LSTM Autoencoder-OCSVM Model | Kristine Arthur-Durett {Kristine Arthur-Durett Dblpbijxjdca}; Thomas Carroll {Thomas Carroll Dblpbcexadih}; Grace McNally
+CyberEnt: Extracting Domain Specific Entities from Cybersecurity Text | Casey Hanks {Casey Hanks Dblpdcgxache}; Michael Maiden {Michael Maiden Dblpdcgxadaa}; Priyanka Ranade {Priyanka Ranade Dblpccdxfjbf}; Tim Finin {Tim Finin Dblpfxtwfinin}; Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}
+Benchmark Data Sets | Vance Wong {Vance Wong Dblpbhcxieah}; Hyrum Anderson; Jamie Thorpe {Jamie Thorpe Dblpdcdxeaee}; Jeffrey A. Nichols {Jeffrey A. Nichols Dblpagxbbcbd}; Benoit Hamelin {Benoit Hamelin Dblpgixdagf}; Jelena Mirkovic {Jelena Mirkovic Dblpijxgbaa}
+A Case Study of Real-World Kernel Exploitation | Michael Wang; Joseph Ravichandran {Joseph Ravichandran Dblpcgcxgefa}
+@session Talks and panels |
+@talk Artificial Adversarial Intelligence | Una-May O'Reilly {Una-May O'Reilly Dblpoxunamayoreilly}
+@talk Cyber 101 for Data Scientists and Mathematicians | Emilie Purvine {Emilie Purvine Dblpcagxfbjf}
+@talk ACD-G: Enhancing Autonomous Cyber Defence Agent Generalisation Through Graph Embedded Network Representation | Josh Collyer {Josh Collyer Dblpdcfxefij}
+@talk A Practitioner Perspective on ML for Cybersecurity | Josiah Dykstra {Josiah Dykstra Dblpcbexiibi}
+@session Organizers |
+@talk Organizing committee | John Emanuello {John Emanuello Dblpcjaxjbbc} [organizer]; Andy Applebaum {Andy Applebaum Dblpbbixchih} [organizer]; William Arbaugh {William Arbaugh Dblpaxwilliamaarbaugh} [organizer]; Jack Davidson {Jack Davidson Dblpedexeijd} [organizer]; Joseph Edappully [organizer]; H. Howie Huang [organizer]; Andrew Golczynski {Andrew Golczynski Dblpdaaxicea} [organizer]; Nicole Nichols {Nicole Nichols Dblpbjfxbbfd} [organizer]; Tejas Patel {Tejas Patel Dblpejxifcd} [organizer]; Ahmad Ridley {Ahmad Ridley Dblpcihxjfgg} [organizer]; Vance Wong {Vance Wong Dblpbhcxieah} [organizer]

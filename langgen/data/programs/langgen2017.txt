@@ -1,0 +1,9 @@
+# LGNL 2017, held with ICML 2017
+# source: https://icml.cc/Conferences/2017/Schedule?showEvent=7 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Talks and panels |
+@invited Learning to Label Documents | Tim Baldwin {Tim Baldwin Dblpgfxeigd}
+@invited Talk | Dani Yogatama {Dani Yogatama Dblpaixibhi}
+@invited Beyond Softmax: Sparsemax, Constrained Softmax, Differentiable Easy-First | Andre Martins {Andre Martins Dblpmxandreftmartins}
+@session Organizers |
+@talk Organizing committee | Yishu Miao {Yishu Miao Dblpbccxdche} [organizer]; Wang Ling {Wang Ling Dblpjbxhgfb} [organizer]; Tsung-Hsien Wen {Tsung-Hsien Wen Dblpbdxiaeb} [organizer]; Kris Cao {Kris Cao Dblpbicxbjjg} [organizer]; Daniela Gerz {Daniela Gerz Dblpbifxahfi} [organizer]; Phil Blunsom {Phil Blunsom Dblpjgxehaf} [organizer]; Chris Dyer {Chris Dyer Dblpebxgijf} [organizer]

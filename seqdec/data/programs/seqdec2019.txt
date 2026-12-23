@@ -1,0 +1,11 @@
+# Real-World SDM 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3516 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Talks and panels |
+@invited Minimizing & Understanding the Data Needed to Learn to Make Good Sequences of Decisions | Emma Brunskill {Emma Brunskill Dblpchxbchh}
+@invited Doubly Robust Off-policy Evaluation with Shrinkage | Miro Dudík {Miro Dudík Dblpdaxcbeg}
+@invited Link between Causal Inference and Reinforcement Learning and Applications to Learning from Offline/Observational Data | Suchi Saria {Suchi Saria Dblphcxcedd}
+@invited Dynamic Pricing and Matching for Ride-Hailing | Dawn Woodard {Dawn Woodard Dblpbjfxffah}
+@panel Panel discussion | Emma Brunskill {Emma Brunskill Dblpchxbchh}; Miro Dudík {Miro Dudík Dblpdaxcbeg}; Suchi Saria {Suchi Saria Dblphcxcedd}; Dawn Woodard {Dawn Woodard Dblpbjfxffah}
+@session Organizers |
+@talk Organizing committee | Hoang Le {Hoang Le Dblphaxechc} [organizer]; Yisong Yue {Yisong Yue Dblpcixbcee} [organizer]; Adith Swaminathan {Adith Swaminathan Dblpbcbxebci} [organizer]; Byron Boots {Byron Boots Dblpchxbiad} [organizer]; Ching-An Cheng {Ching-An Cheng Dblpbcdxgdgj} [organizer]

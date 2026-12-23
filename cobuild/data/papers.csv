@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Talks and panels,,,,cobuild2025.txt
+1,2025,talk,One Policy to Rule Them All: Towards Foundation Models for Building Control,Anaïs Berkes,Talks and panels,,cobuild2025.txt
+1,2025,talk,Harvard HouseZero Project,Na Li,Talks and panels,,cobuild2025.txt
+1,2025,talk,"Safe, Robust, and Generalizable Machine Learning for Power Systems",Priya Donti,Talks and panels,,cobuild2025.txt
+1,2025,talk,Interpretable LLM Control for Sustainable Liquid Cooling in HPC Data Centers,Soumyendu Sarkar,Talks and panels,,cobuild2025.txt
+1,2025,talk,Reinforcement Learning with Transfer Learning for Cross-Context Building Design Optimization,Piragash Manmatharasan,Talks and panels,,cobuild2025.txt
+1,2025,talk,"BESTOpt: A Physics-Informed Machine Learning Based Building Simulation, Control and Optimization Platform",Bing Dong,Talks and panels,,cobuild2025.txt
+1,2025,talk,Scalable Attention-based Reinforcement Learning Method for Multi-asset Control,Chris Develder,Talks and panels,,cobuild2025.txt
+1,2025,panel,"Fostering Collaboration: Dynamic Systems, AI, and Buildings",John Sipple; Bianca Howard; Michael Kane; Chris Develder; Donna Vakalis,Talks and panels,,cobuild2025.txt
+1,2025,session,Organizers,,,,cobuild2025.txt
+1,2025,talk,Organizing committee,Judah A Goldfeder (organizer); Philippe M. Wyder (organizer); J. Nathan Kutz (organizer); John Sipple (organizer); Victoria Dean (organizer); Hod Lipson (organizer); Na Li (organizer); Bing Dong (organizer),Organizers,,cobuild2025.txt

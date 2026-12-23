@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Shall We Team Up: Exploring Spontaneous Cooperation of Competing LLM Agents,Zengqing Wu; Brian Kwon; Shuyuan Zheng; Qianying Liu; Xu Han; Makoto Onizuka; Shaojie Tang; Run Peng; Chuan Xiao,,,agentmarkets2024.txt
+1,2024,paper,Learning Stable Allocations of Strictly Convex Stochastic Cooperative Games,Nam Tran; The-Anh Ta; Shuqing Shi; Debmalya Mandal; Yali Du; Long Tran-Thanh,,,agentmarkets2024.txt
+1,2024,paper,Slow Games,D Reusche; Christopher Goes; Nicolas Della Penna,,,agentmarkets2024.txt
+1,2024,paper,STRIDE: A Tool-Assisted LLM Agent Framework for Strategic and Interactive Decision-Making,Chuanhao Li; Runhan Yang; Tiankai Li; Milad Bafarassat; Kourosh Sharifi; Dirk Bergemann; Zhuoran Yang,,,agentmarkets2024.txt
+1,2024,paper,Polynomial Convergence of Bandit No-Regret Dynamics in Congestion Games,Leello Dadi; Ioannis Panageas; EFSTRATIOS PANTELEIMON SKOULAKIS; Luca Viano; Volkan Cevher,,,agentmarkets2024.txt
+1,2024,paper,LLMs at the Bargaining Table,Yuan Deng; Vahab Mirrokni; Renato Leme; Hanrui Zhang; Song Zuo,,,agentmarkets2024.txt
+1,2024,paper,The Consensus Game: Language Model Generation via Equilibrium Search,Athul Jacob; Yikang Shen; Gabriele Farina; Jacob Andreas,,,agentmarkets2024.txt
+1,2024,paper,Composable Contracts for Multi-Agent Coordination,Christy Chen; Louis Parker,,,agentmarkets2024.txt
+1,2024,paper,Serial Monopoly on Blockchains with Quasi-patient Users,Paolo Penna; Manvir Schneider,,,agentmarkets2024.txt
+1,2024,paper,Playing Large Games with Oracles and AI Debate,Xinyi Chen; Angelica Chen; Dean Foster; Elad Hazan,,,agentmarkets2024.txt
+1,2024,paper,To Compete or To Collude: Builder Incentives in MEV-Boost Auctions,Fei Wu; Thomas Thiery; Stefanos Leonardos; Carmine Ventre,,,agentmarkets2024.txt
+1,2024,paper,CompeteAI: Understanding the Competition Dynamics of Large Language Model-based Agents,Qinlin Zhao; Jindong Wang; Yixuan Zhang; Yiqiao Jin; Kaijie Zhu; Hao Chen; Xing Xie,,,agentmarkets2024.txt
+1,2024,paper,Truthful Aggregation of LLMs\\ with an Application to Online Advertising,Ermis Soumalias; Michael Curry; Sven Seuken,,,agentmarkets2024.txt
+1,2024,paper,Scalable Approaches for a Theory of Many Minds,Maximilian Puelma Touzel; Amin Memarian; Matthew Riemer; Andrei Mircea; Andrew Williams; Elin Ahlstrand; Lucas Lehnert; Rupali Bhati; Guillaume Dumas; Irina Rish,,,agentmarkets2024.txt
+1,2024,paper,Do LLM Agents Have Regret? A Case Study in Online Learning and Games,Chanwoo Park; Xiangyu Liu; Asuman Ozdaglar; Kaiqing Zhang,,,agentmarkets2024.txt
+1,2024,paper,WebCanvas: Benchmarking Web Agents in Online Environments,Yichen Pan; Dehan Kong; Sida Zhou; Cheng Cui; Yifei Leng; Bing Jiang; Hangyu Liu; Yanni Shawn; Shuyan Zhou; Sherry Tongshuang Wu; Zhengyang Wu,,,agentmarkets2024.txt
+1,2024,paper,Scalable AI Safety via Doubly-Efficient Debate,Jonah Brown-Cohen; Geoffrey Irving; Georgios Piliouras,,,agentmarkets2024.txt
+1,2024,paper,Collaborative Learning under Strategic Behavior: Mechanisms for Eliciting Feedback in Principal-Agent Bandit Games,Ramakrishnan Krishnamurthy; Arpit Agarwal; Lakshminarayanan Subramanian; Maximilian Nickel,,,agentmarkets2024.txt
+1,2024,paper,Altared Environments: The Role of Normative Infrastructure in AI Alignment,Rakshit Trivedi; Nikhil Chandak; Carter Blair; Atrisha Sarkar; Tehilla Weltman; Dylan Hadfield-Menell; Gillian Hadfield,,,agentmarkets2024.txt
+1,2024,paper,RouterBench: A Benchmark for Multi-LLM Routing System,Qitian Hu; Jacob Bieker; Xiuyu Li; Nan Jiang; Benjamin Keigwin; Gaurav Ranganath; EECS Kurt Keutzer; Shriyash Upadhyay,,,agentmarkets2024.txt
+1,2024,paper,Collusion of Reinforcement Learning-based Pricing Algorithms in Episodic Markets,Paul Friedrich; Barna Pasztor; Giorgia Ramponi,,,agentmarkets2024.txt
+1,2024,paper,Performative Prediction on Games and Mechanism Design,Antonio Gois; Mehrnaz Mofakhami; Fernando Santos; Simon Lacoste-Julien; Gauthier Gidel,,,agentmarkets2024.txt
+1,2024,paper,Deep Reinforcement Learning for Equilibrium Computation in Multi-Stage Auctions and Contests,Fabian Raoul Pieroth; Nils Kohring; Martin Bichler,,,agentmarkets2024.txt
+1,2024,paper,On Three-Layer Data Markets,Alireza Fallah; Michael Jordan; Ali Makhdoumi; azarakhsh malekian,,,agentmarkets2024.txt
+1,2024,paper,Data as a Consumable Resource,Dar Gilboa; Siddhartha Jain; Jarrod McClean,,,agentmarkets2024.txt
+1,2024,paper,Steering Language Models with Game-Theoretic Solvers,Ian Gemp; Roma Patel; Yoram Bachrach; Marc Lanctot; Vibhavari Dasagi; Luke Marris; Georgios Piliouras; Siqi Liu; Karl Tuyls,,,agentmarkets2024.txt
+1,2024,paper,Bilevel Optimization with Lower-Level Contextual MDPs,Vinzenz Thoma; Barna Pasztor; Andreas Krause; Giorgia Ramponi; Yifan Hu,,,agentmarkets2024.txt
+1,2024,paper,Consistency Checks for Language Model Forecasters,Abhimanyu Pallavi Sudhir; Alejandro Alvarez; Adam Shen; Daniel Paleka,,,agentmarkets2024.txt
+1,2024,paper,Mechanism Design for Large Language Models,PAUL DUETTING; Vahab Mirrokni; Renato Leme; Haifeng Xu; Song Zuo,,,agentmarkets2024.txt
+1,2024,session,Talks and panels,,,,agentmarkets2024.txt
+1,2024,talk,Ethereum AI Agent Coordinator (EAAC): A Framework for AI Agent Activity Coordination,Taehoon Kim,Talks and panels,,agentmarkets2024.txt
+1,2024,session,Organizers,,,,agentmarkets2024.txt
+1,2024,talk,Organizing committee,Xinyuan Sun (organizer); Anisoara Calinescu (organizer); Christian Schroeder de Witt (organizer); Georgios Piliouras (organizer); Dawn Song (organizer); Thomas Thiery (organizer); Hawra Milani (organizer); Klaudia Krawiecka (organizer),Organizers,,agentmarkets2024.txt

@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,DBA-DFL: Towards Distributed Backdoor Attacks with Network Detection in Decentralized Federated Learning,Bohan Liu; Yang Xiao; Ruimeng Ye; Zinan Ling; Xiaolong Ma; Bo Hui,,,cfagentic2025.txt
+1,2025,paper,CAF-I: A Collaborative Multi-Agent Framework for Enhanced Irony Detection with Large Language Models,Ziqi Liu; Ziyang Zhou; Mingxuan Hu,,,cfagentic2025.txt
+1,2025,paper,MAD-Sherlock: Multi-Agent Debate for Visual Misinformation Detection,Kumud Lakara; Georgia Channing; Juil Sock; Christian Rupprecht; Phil Torr; John Collomosse; Christian Schroeder de Witt,,,cfagentic2025.txt
+1,2025,paper,Interpretable Multi-Agent Communication via Information Gating,Stav Belogolovsky; Eran Iceland; Itay Naeh; Ariel Barel; Shie Mannor,,,cfagentic2025.txt
+1,2025,paper,AGENT KB: A Hierarchical Memory Framework for Cross-Domain Agentic Problem Solving,Robert Tang; Tianrui Qin; Tianhao Peng; Ziyang Zhou; Daniel Shao; Tingting Du; Xinming Wei; He Zhu; Ge Zhang; Jiaheng Liu; Xingyao Wang; Sirui Hong; Chenglin Wu; Wangchunshu Zhou,,,cfagentic2025.txt
+1,2025,paper,Generalizing Trust: Weak-to-Strong Trustworthiness in Language Models,Lillian Sun; Martin Pawelczyk; Zhenting Qi; Aounon Kumar; Himabindu Lakkaraju,,,cfagentic2025.txt
+1,2025,paper,Who Should Be Consulted? Targeted Expert Selection for Rare Disease Diagnosis,Yinghao Fu; Chao Yang; Xinye Chen; Yuting Yan; Shuang Li,,,cfagentic2025.txt
+1,2025,paper,LLMSELECTOR: Learning to Select Models in Compound AI Systems,Lingjiao Chen; Jared Davis; Boris Hanin; Peter Bailis; James Zou; Matei Zaharia; Ion Stoica,,,cfagentic2025.txt
+1,2025,paper,MobileA3gent: Training Mobile GUI Agents Using Decentralized Self-Sourced Data from Diverse Users,WenHao Wang; Mengying Yuan; Zijie Yu; Guangyi Liu; Rui Ye; Tian Jin; Siheng Chen; Yanfeng Wang,,,cfagentic2025.txt
+1,2025,paper,Mitigating Unintended Memorization with LoRA in Federated Learning for LLMs,Thierry Bossy; Julien Vignoud; Tahseen Rabbani; Juan R. Troncoso-Pastoriza; Martin Jaggi,,,cfagentic2025.txt
+1,2025,paper,Position: Agentic Federated Learning for AI-Driven Strategy Design and Optimization,Haoyuan Li; Jindong Wang; Mathias Funk; Aaqib Saeed,,,cfagentic2025.txt
+1,2025,paper,Bidding for Influence: Auction-Driven Diffusion Image Generation,Lillian Sun; Henry Huang; Fucheng Zhu; Giannis Daras; Constantinos Daskalakis,,,cfagentic2025.txt
+1,2025,paper,Advancing Agentic AI: Decentralized and Verifiable Collaboration for Next-Generation Foundation Model Development,Arpita Sarker; Alexander Jesser,,,cfagentic2025.txt
+1,2025,paper,Vision: How to fully unleash the productivity of Agentic AI? Decentralized Agent Swarm Network,Rui Sun; Zhipeng Wang; Jiahao Sun; Rajiv Ranjan,,,cfagentic2025.txt
+1,2025,paper,Fluid Democracy in Federated Data Aggregation,Aditya Kesari; Krishna Reddy Kesari,,,cfagentic2025.txt
+1,2025,paper,Parrot: An Agentic Classroom AI,Kalena Dai; Arya Sarukkai,,,cfagentic2025.txt
+1,2025,paper,Multiple Automated Finance Integration Agents (MAFIA) With Self-Healing,Arya Sarukkai; Shaohui Sun; Wei Dai,,,cfagentic2025.txt
+1,2025,paper,Federated Submodular Maximization: Improved Communication Rounds and Bit Complexity,Akbar Rafiey; Sreeharsh Namani; Neophytos Charalambides,,,cfagentic2025.txt
+1,2025,paper,DP-AdamW: Investigating Decoupled Weight Decay and Bias Correction in Private Deep Learning,Lillian Sun; Kevin Cong; Jay Chooi; Russell Li,,,cfagentic2025.txt
+1,2025,paper,DebFlow: Automating Agent Creation via Agent Debate,Jinwei Su; Yinghui Xia; Ronghua Shi; Jianhui Wang; Jianuo Huang; Yijin Wang; TIANYU SHI; Yang Jingsong; Lewei He,,,cfagentic2025.txt
+1,2025,paper,Private Federated Learning with Provable Convergence via Smoothed Normalization,Egor Shulgin; Sarit Khirirat; Peter Richtarik,,,cfagentic2025.txt
+1,2025,paper,LoRA-FL: A Low-Rank Adversarial Attack for Compromising Group Fairness in Federated Learning,Sankarshan Damle; Ljubomir Rokvic; Venugopal Bhamidi; Manisha Padala; Boi Faltings,,,cfagentic2025.txt
+1,2025,paper,Collective Bias Mitigation via Model Routing and Collaboration,Mingzhe Du; Anh Tuan Luu; Xiaobao Wu; Yichong Huang; Yue Liu; Dong HUANG; Huijun Liu; Bin Ji; Jie Zhang; See-Kiong Ng,,,cfagentic2025.txt
+1,2025,paper,Privacy-Enhancing Paradigms within Federated Multi-Agent Systems,Zitong Shi; Guancheng Wan; Wenke Huang; Guibin Zhang; Jiawei Shao; Mang Ye; Carl Yang,,,cfagentic2025.txt
+1,2025,paper,CoEM: Collaborative Editable Model,Kaiwen Tang; Aitong Wu; Guangda Sun,,,cfagentic2025.txt
+1,2025,paper,Federated Forgetting in Agentic Workflows: GDPR Compliance Experiments with Synthetic User Logs,Zichao Li; Zong Ke,,,cfagentic2025.txt
+1,2025,paper,Can One Safety Loop Guard Them All? \\ Agentic Guard Rails for Federated Computing,Narasimha Raghavan Veeraragavan; Jan F Nygård,,,cfagentic2025.txt
+1,2025,paper,Leveraging Uncertainty Estimation for Efficient LLM Routing,Tuo Zhang; Asal Mehradfar; Dimitrios Dimitriadis; Salman Avestimehr,,,cfagentic2025.txt
+1,2025,paper,EconEvals: Benchmarks and Litmus Tests for LLM Agents in Unknown Environments,Sara Fish; Julia Shephard; Minkai Li; Ran Shorrer; Yannai A. Gonczarowski,,,cfagentic2025.txt
+1,2025,paper,FEDTAIL: Federated Long-Tailed Domain Generalization with Sharpness-Guided Gradient Matching,Sunny Gupta; Nikita Jangid; Shounak Das; Amit Sethi,,,cfagentic2025.txt
+1,2025,paper,Spatio-Temporal Gradient Matching for Federated Continual Learning,Minh-Duong Nguyen; Le-Tuan Nguyen; Quoc-Viet Pham,,,cfagentic2025.txt
+1,2025,session,Talks and panels,,,,cfagentic2025.txt
+1,2025,invited,Challenges and Opportunities for Federated Foundation Models,Han Yu,Talks and panels,,cfagentic2025.txt
+1,2025,invited,Federated Reinforcement Learning: Statistical and Communication Trade-offs,Yuejie Chi,Talks and panels,,cfagentic2025.txt
+1,2025,invited,The Importance of Exploration for Test-Time Scaling,Aviral Kumar,Talks and panels,,cfagentic2025.txt
+1,2025,invited,Collaborative and Federated Agentic AI via AG2,Chi Wang,Talks and panels,,cfagentic2025.txt
+1,2025,invited,Learning over Heterogeneous Networks: From Convergence Analysis to Intelligent Control,Christopher G. Brinton,Talks and panels,,cfagentic2025.txt
+1,2025,invited,Breaking Out of the Problem Set: Self-Discovered Reasoning Environments,Nick Haber,Talks and panels,,cfagentic2025.txt
+1,2025,invited,Federated AI with Flower - Recent Advancements and Scaling to Production,William Lindskog-Munzing,Talks and panels,,cfagentic2025.txt
+1,2025,invited,Building GPU-Accelerated Federated Agents,Jay Rodge,Talks and panels,,cfagentic2025.txt
+1,2025,invited,What does it mean for agentic AI to preserve privacy?,Niloofar Mireshghallah,Talks and panels,,cfagentic2025.txt
+1,2025,session,Organizers,,,,cfagentic2025.txt
+1,2025,talk,Organizing committee,Alexander Erben (organizer); Gauri Joshi (organizer); Nicholas Lane (organizer); Huan Sun (organizer); Shiqiang Wang (organizer); Herbert Woisetschlaeger (organizer),Organizers,,cfagentic2025.txt

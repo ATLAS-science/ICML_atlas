@@ -1,0 +1,15 @@
+# DisCoML 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13446 (read 2026-12-23)
+Networked Restless Bandits with Positive Externalities | Christine Herlihy {Christine Herlihy Dblpceexjghf}; John P. Dickerson {John P. Dickerson Dblphfxiehj}
+Disinformation in the Russia-Ukraine War | Andrii Shapovalov; Ludmilla Huntsman {Ludmilla Huntsman Dblpdghxefij}
+Multilingual Disinformation Detection for Digital Advertising | Zofia Trstanova {Zofia Trstanova Dblpbjgxabbe}; Nadir El Manouzi {Nadir El Manouzi Dblpdcexjacb}; Maryline Chen {Maryline Chen Dblpdcexigca}; Andre L. V. da Cunha {Andre L. V. da Cunha Dblpdcexiabg}; Sergei Ivanov {Sergei Ivanov Dblpciexagcj}
+Progress, Problems, and Prospects for Countering Disinformation Using ML | Hany Farid {Hany Farid Dblpfaxgjjd}; Eugene Santos {Eugene Santos Dblpfgxgehg}; Rand Waltzman {Rand Waltzman Dblpaaxbhab}; Anatolii Marushchak {Anatolii Marushchak Dblpeadxgaib}; George Cybenko {George Cybenko Dblpcxgcybenko}
+@session Talks and panels |
+@talk The Need for Intentions Behind Disinformation | Eugene Santos {Eugene Santos Dblpfgxgehg}
+@talk Disrupting Disinformation | Hany Farid {Hany Farid Dblpfaxgjjd}
+@talk Defense against Disinformation on Social Media and Its Challenges | Huan Liu {Huan Liu Dblpjcxdajyb}
+@talk Learning News Outlet Veracity Using Relationship Graphs | Ben Horne
+@talk Early Detection of Fake News on Social Media Through Propagation Path Classification | Yang Liu {Yang Liu Dblpfbxdhba}
+@talk Privacy, Security, and Obfuscation in Reporting Technologies | Benjamin Laufer {Benjamin Laufer Dblpcggxbejb}
+@session Organizers |
+@talk Organizing committee | George Cybenko {George Cybenko Dblpcxgcybenko} [organizer]; Ludmilla Huntsman {Ludmilla Huntsman Dblpdghxefij} [organizer]; Steve Huntsman {Steve Huntsman Dblpbgixifjj} [organizer]; Paul Vines {Paul Vines Dblpbfdxfifb} [organizer]

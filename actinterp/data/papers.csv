@@ -1,0 +1,99 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Supernova Event Dataset: Interpreting Large Language Model's Personality through Critical Event Analysis,Pranav Agarwal; Ioana Ciucă,,,actinterp2025.txt
+1,2025,paper,Concept Generation through Vision-Language Preference Learning for Understanding Neural Networks' Internal Representations,Aditya Taparia; Som Sagar; Ransalu Senanayake,,,actinterp2025.txt
+1,2025,paper,DCBM: Data-Efficient Visual Concept Bottleneck Models,Katharina Prasse; Patrick Knab; Sascha Marton; Christian Bartelt; Margret Keuper,,,actinterp2025.txt
+1,2025,paper,Koopman Autoencoders Learn Neural Representation Dynamics,Nishant Suresh Aswani; Saif Jabari,,,actinterp2025.txt
+1,2025,paper,Detecting High-Stakes Interactions with Activation Probes,Alex McKenzie; Phil Blandfort; Urja Pawar; William Bankes; David Krueger; Ekdeep Singh Lubana; Dmitrii Krasheninnikov,,,actinterp2025.txt
+1,2025,paper,Simplicity isn't as simple as you think,Aman Sinha; Timothee Mickus; Marianne Clausel; Mathieu Constant; Xavier Coubez,,,actinterp2025.txt
+1,2025,paper,"When Compression Breaks Safety, Interpretability Reveals The Fix",Vishnu Chhabra; Mahdi Khalili,,,actinterp2025.txt
+1,2025,paper,Machine Learning from Explanations,Jiashu Tao; Reza Shokri,,,actinterp2025.txt
+1,2025,paper,MSE-Break: Steering Internal Representations to Bypass Refusals in Large Language Models,Ashwin Saraswatula; Pranav Balabhadra; Pranav Dhinakar,,,actinterp2025.txt
+1,2025,paper,Challenges in Understanding Modality Conflict in Vision-Language Models,Trang Nguyen; Jackson Michaels; Madalina Fiterau; David Jensen,,,actinterp2025.txt
+1,2025,paper,Avoiding Leakage Poisoning: Concept Interventions Under Distribution Shifts,Mateo Espinosa Zarlenga; Gabriele Dominici; Pietro Barbiero; Zohreh Shams; Mateja Jamnik,,,actinterp2025.txt
+1,2025,paper,Probabilistic Soundness Guarantees in LLM Reasoning Chains,Weiqiu You; Anton Xue; Shreya Havaldar; Delip Rao; Helen Jin; Chris Callison-Burch; Eric Wong,,,actinterp2025.txt
+1,2025,paper,MIB: A Mechanistic Interpretability Benchmark,Aaron Mueller; Atticus Geiger; Sarah Wiegreffe; Dana Arad; Iván Arcuschin; Adam Belfki; Yik Siu Chan; Jaden Fiotto-Kaufman; Tal Haklay; Michael Hanna; Jing Huang; Rohan Gupta; Yaniv Nikankin; Hadas Orgad; Nikhil Prakash; Anja Reusch; Aruna Sankaranarayanan; Shun Shao; Alessandro Stolfo; Martin Tutek; Amir Zur; David Bau; Yonatan Belinkov,,,actinterp2025.txt
+1,2025,paper,Single Feature Tips the Balance: Reducing Language Model Over-Refusal with Sparse Representations,Ailin Deng; Shaoliang Nie; Lijuan Liu; Xianjun Yang; Ujjwal Karn; Dat Huynh; Fulton Wang; Ying Xu; Madian Khabsa; Saghar Hosseini,,,actinterp2025.txt
+1,2025,paper,A Single Direction of Truth: An Observer Model’s Linear Residual Probe Exposes and Steers Contextual Hallucinations,Charles O'Neill; Sviatoslav Chalnev; Rune Chi Zhao; Max Kirkby; Mudith Jayasekara,,,actinterp2025.txt
+1,2025,paper,Interpretable Diffusion Models with B-cos Networks,Nicola Bernold; Moritz Vandenhirtz; Alice Bizeul; Julia Vogt,,,actinterp2025.txt
+1,2025,paper,Taming Knowledge Conflicts in Language Models,Gaotang Li; Yuzhong Chen; Hanghang Tong,,,actinterp2025.txt
+1,2025,paper,Benchmarking Deception Probes via Black-to-White Performance Boosts,Avi Parrack; Carlo Attubato; Stefan Heimersheim,,,actinterp2025.txt
+1,2025,paper,Needle in a Patched Haystack: Evaluating Saliency Maps for Vision LLMs,Bastien Zimmermann; Matthieu Boussard,,,actinterp2025.txt
+1,2025,paper,Actionable Interpretability via Causal Hypergraphs: Unravelling Batch Size Effects in Deep Learning,Zhongtian Sun; Anoushka Harit; Pietro Lió,,,actinterp2025.txt
+1,2025,paper,Steering Language Model Refusal with Sparse Autoencoders,Kyle O'Brien; David Majercak; Xavier Fernandes; Richard Edgar; Blake Bullwinkel; Jingya Chen; Harsha Nori; Dean Carignan; Eric Horvitz; Forough Poursabzi-Sangdeh,,,actinterp2025.txt
+1,2025,paper,Classifier Reconstruction Through Counterfactual-Aware Wasserstein Prototypes,Xuan Zhao; Zhuo Cao; Arya Bangun; Hanno Scharr; Ira Assent,,,actinterp2025.txt
+1,2025,paper,SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders,Bartosz Cywiński; Kamil Deja,,,actinterp2025.txt
+1,2025,paper,Internal Causal Mechanisms Robustly Predict Language Model Out-of-Distribution Behaviors,Jing Huang; Junyi Tao; Thomas Icard; Diyi Yang; Christopher Potts,,,actinterp2025.txt
+1,2025,paper,Learning interpretable positional encodings in transformers depends on initialization,Takuya Ito; Luca Cocchi; Tim Klinger; Parikshit Ram; Murray Campbell; Luke Hearne,,,actinterp2025.txt
+1,2025,paper,One-shot Optimized Steering Vectors Mediate Safety-relevant Behaviors in LLMs,Jacob Dunefsky; Arman Cohan,,,actinterp2025.txt
+1,2025,paper,SAEs Can Improve Unlearning: Dynamic Sparse Autoencoder Guardrails for Precision Unlearning in LLMs,Aashiq Muhamed; Jacopo Bonato; Mona Diab; Virginia Smith,,,actinterp2025.txt
+1,2025,paper,Probing for Arithmetic Errors in Language Models,Yucheng Sun; Alessandro Stolfo; Mrinmaya Sachan,,,actinterp2025.txt
+1,2025,paper,Insights into a radiology-specialised multimodal large language model with sparse autoencoders,Kenza Bouzid; Shruthi Bannur; Felix Meissen; Daniel Coelho de Castro; Anton Schwaighofer; Javier Alvarez-Valle; Stephanie L Hyland,,,actinterp2025.txt
+1,2025,paper,"Scalpel vs. Hammer: GRPO Amplifies Existing Capabilities, SFT Replaces Them",Neel Rajani; Aryo Gema; Seraphina Goldfarb-Tarrant; Ivan Titov,,,actinterp2025.txt
+1,2025,paper,Looking Beyond the Top-1: Transformers Determine Top Tokens in Order,Daria Lioubashevski; Tomer Schlank; Gabriel Stanovsky; Ariel Goldstein,,,actinterp2025.txt
+1,2025,paper,Spectral Scaling Laws in Language Models: \\ {\em How Effectively Do Feed-Forward Networks Use Their Latent Space?},Nandan Kumar Jha; Brandon Reagen,,,actinterp2025.txt
+1,2025,paper,Pruning the Paradox: How CLIP’s Most Informative Heads Enhance Performance While Amplifying Bias,Avinash Madasu; Vasudev Lal; Phillip Howard,,,actinterp2025.txt
+1,2025,paper,Reasoning-Finetuning Repurposes Latent Mechanisms in Base Models,Jake Ward; Chuqiao Lin,,,actinterp2025.txt
+1,2025,paper,DeltaSHAP: Explaining Prediction Evolutions in Online Patient Monitoring with Shapley Values,Changhun Kim; Yechan Mun; Sangchul Hahn; Eunho Yang,,,actinterp2025.txt
+1,2025,paper,Discovering Forbidden Topics in Language Models,Can Rager; Chris Wendler; Rohit Gandikota; David Bau,,,actinterp2025.txt
+1,2025,paper,Beyond Multiple Choice: Evaluating Steering Vectors for Adaptive Free-Form Summarization,Joschka Braun; Carsten Eickhoff; Seyed Ali Bahrainian,,,actinterp2025.txt
+1,2025,paper,Neural Concept Verifier: Scaling Prover-Verifier Games via Concept Encodings,Berkant Turan; Suhrab Asadulla; David Steinmann; Wolfgang Stammer; Sebastian Pokutta,,,actinterp2025.txt
+1,2025,paper,Steering off Course: Reliability Challenges in Steering Language Models,Patrick Da Silva; Hari Sethuraman; Dheeraj Rajagopal; Hannaneh Hajishirzi; Sachin Kumar,,,actinterp2025.txt
+1,2025,paper,Bayesian Influence Functions for Scalable Data Attribution,Philipp Kreer; Wilson Wu; Maxwell Adam; Zach Furman; Jesse Hoogland,,,actinterp2025.txt
+1,2025,paper,Activation Steering in Generative Settings via Contrastive Causal Mediation Analysis,Aruna Sankaranarayanan; Amir Zur; Atticus Geiger; Dylan Hadfield-Menell,,,actinterp2025.txt
+1,2025,paper,Understanding Synthetic Context Extension via Retrieval Heads,Xinyu Zhao; Fangcong Yin; Greg Durrett,,,actinterp2025.txt
+1,2025,paper,Internal states before wait modulate reasoning patterns,Dmitrii Troitskii; Koyena Pal; Chris Wendler; Callum McDougall; Neel Nanda,,,actinterp2025.txt
+1,2025,paper,Posthoc Disentanglement of Textual and Acoustic Features in Self-Supervised Speech Encoders,Hosein Mohebbi; Grzegorz Chrupała; Willem Zuidema; Afra Alishahi; Ivan Titov,,,actinterp2025.txt
+1,2025,paper,Identifiable Steering via Sparse Autoencoding of Multi-Concept Shifts,Shruti Joshi; Andrea Dittadi; Sebastien Lachapelle; Dhanya Sridhar,,,actinterp2025.txt
+1,2025,paper,Interpretable EEG-to-Image Generation with Semantic Prompts,Arshak Rezvani; Ali Akbari; Kosar Arani; Maryam Mirian; Emad Arasteh; Martin McKeown,,,actinterp2025.txt
+1,2025,paper,REVIVING YOUR MNEME: Predicting The Side Effects of LLM Unlearning and Fine-Tuning via Sparse Model Diffing,Aly Kassem; Golnoosh Farnadi; Negar Rostamzadeh; Zhuan Shi,,,actinterp2025.txt
+1,2025,paper,Evaluating Neuron Explanations: A Unified Framework with Sanity Checks,Tuomas Oikarinen; Ge Yan; Lily Weng,,,actinterp2025.txt
+1,2025,paper,Truthful or Fabricated? Using Causal Attribution to Mitigate Reward Hacking in Explanations,Pedro Ferreira; Wilker Aziz; Ivan Titov,,,actinterp2025.txt
+1,2025,paper,Prediction Models That Learn to Avoid Missing Values,Lena Stempfle; Anton Matsson; Newton Mwai; Fredrik Johansson,,,actinterp2025.txt
+1,2025,paper,MULTIGUARD: An Efficient Approach for AI Safety Moderation Across Modalities,Sahil Verma; Keegan Hines; Jeff Bilmes; Charlotte Siska; Luke Zettlemoyer; Hila Gonen; Chandan Singh,,,actinterp2025.txt
+1,2025,paper,Do LLMs Lie About What They Use? Benchmark for Metacognitive Truthfulness in Large Language Models,Nhi Nguyen; Shauli Ravfogel; Rajesh Ranganath,,,actinterp2025.txt
+1,2025,paper,Rethinking Crowd-Sourced Evaluation of Neuron Explanations,Tuomas Oikarinen; Ge Yan; Akshay Kulkarni; Lily Weng,,,actinterp2025.txt
+1,2025,paper,Are language models aware of the road not taken? Token-level uncertainty and hidden state dynamics,Amir Zur; Eric Bigelow; Atticus Geiger; Ekdeep Singh Lubana,,,actinterp2025.txt
+1,2025,paper,Convergent Linear Representations of Emergent Misalignment,Anna Soligo; Edward Turner; Senthooran Rajamanoharan; Neel Nanda,,,actinterp2025.txt
+1,2025,paper,The Geometry of Forgetting: Analyzing Machine Unlearning through Local Learning Coefficients,Aashiq Muhamed; Virginia Smith,,,actinterp2025.txt
+1,2025,paper,Interpreting the repeated token phenomenon in LLMs,Itay Yona; Jamie Hayes; Ilia Shumailov; Federico Barbero; Yossi Gandelsman,,,actinterp2025.txt
+1,2025,paper,Beyond the ATE: Interpretable Modelling of Treatment Effects over Dose and Time,Julianna Piskorz; Krzysztof Kacprzyk; Harry Amad; Mihaela van der Schaar,,,actinterp2025.txt
+1,2025,paper,Diversity-driven Data Selection for Language Model Tuning through Sparse Autoencoder,Xianjun Yang; Shaoliang Nie; Lijuan Liu; Suchin Gururangan; Ujjwal Karn; Rui Hou; Madian Khabsa; Yuning Mao,,,actinterp2025.txt
+1,2025,paper,Unifying Image Counterfactuals and Feature Attributions with Latent-Space Adversarial Attacks,Jeremy Goldwasser; Giles Hooker,,,actinterp2025.txt
+1,2025,paper,Towards eliciting latent knowledge from LLMs with mechanistic interpretability,Bartosz Cywiński; Emil Ryd; Senthooran Rajamanoharan; Neel Nanda,,,actinterp2025.txt
+1,2025,paper,Explanation Design in Strategic Learning: Sufficient Explanations that Induce Non-harmful Responses,Kiet Vo; Siu Lun Chau; Masahiro Kato; Yixin Wang; Krikamol Muandet,,,actinterp2025.txt
+1,2025,paper,Probing and Steering Evaluation Awareness of Language Models,Jord Nguyen; Hoang Khiem; Carlo Attubato; Felix Hofstätter,,,actinterp2025.txt
+1,2025,paper,Sum-of-Parts: Self-Attributing Neural Networks with End-to-End Learning of Feature Groups,Weiqiu You; Helen Qu; Marco Gatti; Bhuvnesh Jain; Eric Wong,,,actinterp2025.txt
+1,2025,paper,Why Do Some Inputs Break Low-Bit LLMs?,Ting-Yun Chang; Muru Zhang; Jesse Thomason; Robin Jia,,,actinterp2025.txt
+1,2025,paper,"Resilient Multi-Concept Steering in LLMs via Enhanced Sparse ""Conditioned"" Autoencoders",Saurish Srivastava; Kevin Zhu; Cole Blondin; Sean O'Brien,,,actinterp2025.txt
+1,2025,paper,Automated Detection of Visual Attribute Reliance with a Self-Reflective Agent,Christy Li; Josep Camuñas; Jake Touchet; Jacob Andreas; Agata Lapedriza; Antonio Torralba; Tamar Rott Shaham,,,actinterp2025.txt
+1,2025,paper,No Training Wheels: Steering Vectors for Bias Correction at Inference Time,Aviral Gupta; Armaan Sethi; Ameesh Sethi,,,actinterp2025.txt
+1,2025,paper,What Kind of User Are You? Uncovering User Models in LLM Chatbots,Yida Chen; Aoyu Wu; Trevor DePodesta; Catherine Yeh; Lena Armstrong; Kenneth Li; Nicholas Marin; Oam Patel; Jan Riecke; Shivam Raval; Olivia Seow; Martin Wattenberg; Fernanda Viégas,,,actinterp2025.txt
+1,2025,paper,Are We Merely Justifying Results ex Post Facto? Quantifying Explanatory Inversion in Post-Hoc Model Explanations,Zhen Tan; Song Wang; Yifan Li; Yu Kong; Jundong Li; Tianlong Chen; huan liu,,,actinterp2025.txt
+1,2025,paper,Learning-Augmented Robust Algorithmic Recourse,Kshitij Kayastha; Shahin Jabbari; Vasilis Gkatzelis,,,actinterp2025.txt
+1,2025,paper,ExpProof : Operationalizing Explanations for Confidential Models with ZKPs,Chhavi Yadav; Evan Laufer; Dan Boneh; Kamalika Chaudhuri,,,actinterp2025.txt
+1,2025,paper,Towards Understanding the Mechanisms of Classifier-Free Guidance,Xiang Li; Rongrong Wang; Qing Qu,,,actinterp2025.txt
+1,2025,paper,Breaking Bad Tokens: Detoxification of LLMs Using Sparse Autoencoders,Agam Goyal; Vedant Rathi; William Yeh; Yian Wang; Yuen Chen; Hari Sundaram,,,actinterp2025.txt
+1,2025,paper,Disentangling and Steering Multilingual Representations: Layer-Wise Analysis and Cross-Lingual Control in Language Models,Abir HARRASSE; Florent Draye; Bernhard Schölkopf; Zhijing Jin,,,actinterp2025.txt
+1,2025,paper,Going Beyond Black-Box Models by Leveraging Behavioral Insights: an Intent-Aware Multi-Stage Recommendation Framework,Yuyan Wang; Cheenar Banerjee; Samer Chucri; Minmin Chen,,,actinterp2025.txt
+1,2025,paper,Beyond Sparsity: Improving Diversity in Sparse Autoencoders via Denoising Training,Xiang Pan; Yifei Wang; Qi Lei,,,actinterp2025.txt
+1,2025,paper,Persistent Demographic Information in X-ray Foundation Embeddings: a Risk for a Safe and Fair Deployment in Healthcare,Filipe Santos; Aldo Marzullo; Alessandro Quarta; João Sousa; Susana Vieira; Leo Celi; Francesco Calimeri; Laleh Seyyed-Kalantari,,,actinterp2025.txt
+1,2025,paper,BlueGlass: A Framework for Composite AI Safety,Harshal Sanjay Nandigramwar; Qutub Syed Sha; Kay-Ulrich Scholl,,,actinterp2025.txt
+1,2025,paper,Fine-Grained Visual Tokens Align with Localized Semantics,Zhuohao Ni; Xiaoxiao Li,,,actinterp2025.txt
+1,2025,paper,On the Effect of Uncertainty on Layer-wise Inference Dynamics,Sunwoo Kim; Haneul Yoo; Alice Oh,,,actinterp2025.txt
+1,2025,paper,The Blessing of Reasoning: LLM-Based Contrastive Explanations in Black-Box Recommender Systems,Yuyan Wang; Pan Li; Minmin Chen,,,actinterp2025.txt
+1,2025,paper,Joint Localization and Activation Editing for Low-Resource Fine-Tuning,Wen Lai; Alexander Fraser; Ivan Titov,,,actinterp2025.txt
+1,2025,paper,Multi-Modal Interpretable Graph for Competing Risk Prediction with Electronic Health Records,Munib Mesinovic; Peter Watkinson; Tingting Zhu,,,actinterp2025.txt
+1,2025,paper,MPF: Aligning and Debiasing Language Models post Deployment via Multi-Perspective Fusion,Xin Guan; Pei-Hsin Lin; Zekun Wu; Ze Wang; Ruibo Zhang; Emre Kazim; Adriano Koshiyama,,,actinterp2025.txt
+1,2025,paper,Why Do Metrics Think That? Towards Understanding Large Language Models as Machine Translation Evaluators,Runzhe Zhan; Xinyi Yang; Junchao Wu; Lidia Chao; Derek Wong,,,actinterp2025.txt
+1,2025,paper,Adversarial Cooperative Rationalization: The Risk of Spurious Correlations in Even Clean Datasets,Wei Liu; Zhongyu Niu; Lang Gao; Zhiying Deng; Jun Wang; Haozhao Wang; Ruixuan Li,,,actinterp2025.txt
+1,2025,paper,Transferring Features Across Language Models With Model Stitching,Alan Chen; Jack Merullo; Alessandro Stolfo; Ellie Pavlick,,,actinterp2025.txt
+1,2025,session,Talks and panels,,,,actinterp2025.txt
+1,2025,talk,Agentic Interpretability and Neologism: What LLMs Can Offer Us,Been Kim,Talks and panels,,actinterp2025.txt
+1,2025,talk,Sarah Schwettman - AI Investigators for Understanding AI Systems,Sarah Schwettmann,Talks and panels,,actinterp2025.txt
+1,2025,talk,Actionable Interpretability with NDIF and NNsight,Emma Bortz,Talks and panels,,actinterp2025.txt
+1,2025,talk,What (if anything) can interpretability do for healthcare?,Byron Wallace,Talks and panels,,actinterp2025.txt
+1,2025,talk,Explanations for Experts via Guarantees and Domain Knowledge: From Attributions to Reasoning,Eric Wong,Talks and panels,,actinterp2025.txt
+1,2025,talk,Steering Self-Evaluation: Interpreting LLM's Reasoning Across Domains and Languages,Praveen Hegde,Talks and panels,,actinterp2025.txt
+1,2025,panel,Panel on Actionable Interpretability,Fazl Barez; Naomi Saphra; Samuel Marks; Kyle Lo,Talks and panels,,actinterp2025.txt
+1,2025,session,Organizers,,,,actinterp2025.txt
+1,2025,talk,Organizing committee,Tal Haklay (organizer); Hadas Orgad (organizer); Anja Reusch (organizer); Marius Mosbach (organizer); Sarah Wiegreffe (organizer); Ian Tenney (organizer); Mor Geva (organizer),Organizers,,actinterp2025.txt

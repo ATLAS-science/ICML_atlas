@@ -1,0 +1,7 @@
+# DFUQ 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13460 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Michael I. Jordan: Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control | Michael Jordan {Michael Jordan Dblpjxmichaelijordan}
+@session Organizers |
+@talk Organizing committee | Anastasios Angelopoulos {Anastasios Angelopoulos Dblpcedxfiff} [organizer]; Stephen Bates {Stephen Bates Dblpehxghic} [organizer]; Yixuan Li [organizer]; Ryan Tibshirani {Ryan Tibshirani Dblpjfxdach} [organizer]; Aaditya Ramdas {Aaditya Ramdas Dblpbbhxdfbi} [organizer]

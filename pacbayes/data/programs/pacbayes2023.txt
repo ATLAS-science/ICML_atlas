@@ -1,0 +1,23 @@
+# PAC-Bayes 2023, held with ICML 2023
+# source: https://icml.cc/virtual/2023/workshop/21478 (read 2026-12-23)
+Improved Time-Uniform PAC-Bayes Bounds using Coin Betting | Kyoungseok Jang {Kyoungseok Jang Dblpcjgxigji}; Kwang-Sung Jun {Kwang-Sung Jun Dblpiixiebb}; Ilja Kuzborskij {Ilja Kuzborskij Dblpbdfxejce}; Francesco Orabona {Francesco Orabona Dblpiaxdhja}
+PAC-Bayesian Offline Contextual Bandits with Guarantees | Otmane Sakhi {Otmane Sakhi Dblpcejxjdbc}; Pierre Alquier {Pierre Alquier Dblpbfxiecb}; Nicolas Chopin {Nicolas Chopin Dblpcexhgab}
+PAC-Bayes bounds’ parameter optimization via events’ space discretization: new bounds for losses with general tail behaviors | Borja Rodríguez Gálvez {Borja Rodríguez Gálvez Dblpcfexcjgg}; Ragnar Thobaben {Ragnar Thobaben Dblpefxdejh}; Mikael Skoglund {Mikael Skoglund Dblpbfxeahe}
+Anytime Model Selection in Linear Bandits | Parnian Kassraie {Parnian Kassraie Dblpcbgxifde}; Aldo Pacchiano {Aldo Pacchiano Dblpbcjxgddi}; Nicolas Emmenegger {Nicolas Emmenegger Dblpcihxejdc}; Andreas Krause {Andreas Krause Dblpihxbidbyb}
+PAC-Bayesian Error Bound, via R\'enyi Divergence, for a Class of Linear Time-Invariant State-Space Models | Deividas Eringis {Deividas Eringis Dblpcijxbfgi}; john leth {john leth Dblpfjxjbih}; Rafal Wisniewski {Rafal Wisniewski Dblpwxrafaelwisniewski}; Zheng-Hua Tan {Zheng-Hua Tan Dblpdjxeiji}; Mihaly Petreczky {Mihaly Petreczky Dblpdexdgdh}
+Experiment Planning with Function Approximation | Aldo Pacchiano {Aldo Pacchiano Dblpbcjxgddi}; Jonathan Lee {Jonathan Lee Dblpdaxdffhyc}; Emma Brunskill {Emma Brunskill Dblpchxbchh}
+Flat minima can fail to transfer to downstream tasks | Deepansha Singh {Deepansha Singh Dblpdhexijgc}; Ekansh Sharma {Ekansh Sharma Dblpbjcxbeec}; Daniel Roy; Gintare Karolina Dziugaite {Gintare Karolina Dziugaite Dblpbgdxbhhe}
+Computing non-vacuous PAC-Bayes generalization bounds for Models under Adversarial Corruptions | Waleed Mustafa {Waleed Mustafa Dblpbgdxagic}; Philipp Liznerski {Philipp Liznerski Dblpcgixicfi}; Dennis Wagner {Dennis Wagner Dblpcbaxhgfd}; Puyu Wang {Puyu Wang Dblpggxifdj}; Marius Kloft {Marius Kloft Dblphdxccbh}
+XLDA: Linear Discriminant Analysis for Scaling Continual Learning to Extreme Classification Settings at the Edge | Karan Shah {Karan Shah Dblpciaxbbfiyb}; Vishruth Veerendranath {Vishruth Veerendranath Dblpdabxibie}; Anushka Hebbar {Anushka Hebbar Dblpdfcxfead}; Raghavendra Bhat {Raghavendra Bhat Dblpcbixbejd}
+Information-Theoretic Generalization Bounds for the Subtask Problem | Firas Laakom {Firas Laakom Dblpcecxibhj}; Yuheng Bu {Yuheng Bu Dblpbgixiddi}; Moncef Gabbouj {Moncef Gabbouj Dblpaixgfjh}
+Bayesian Feasibility Determination with Multiple Constraints | Tingnan Gong {Tingnan Gong Dblpdgixiefh}; Di Liu {Di Liu Dblpbfxbhhhyd}; Yao Xie {Yao Xie Dblpbdxececyc}; Seong-Hee Kim {Seong-Hee Kim Dblpgexdehj}
+PAC-Bayesian Domain Adaptation Bounds for Multi-view learning | Mehdi Hennequin {Mehdi Hennequin Dblpddaxhcch}; Khalid Benabdeslem {Khalid Benabdeslem Dblpiaxfgei}; Haytham Elghazel {Haytham Elghazel Dblpexhaythamelghazel}
+Tighter fast and mixed rate PAC-Bayes bounds | Borja Rodríguez Gálvez {Borja Rodríguez Gálvez Dblpcfexcjgg}; Ragnar Thobaben {Ragnar Thobaben Dblpefxdejh}; Mikael Skoglund {Mikael Skoglund Dblpbfxeahe}
+Bayesian Risk-Averse Q-Learning with Streaming Data | Yuhao Wang {Yuhao Wang Dblpfexfbi}; Enlu Zhou {Enlu Zhou Dblpjhxefei}
+@session Talks and panels |
+@invited Lessons Learned from Studying PAC-Bayes and Generalization | Gintare Karolina Dziugaite {Gintare Karolina Dziugaite Dblpbgdxbhhe}
+@invited A unified recipe for deriving (time-uniform) PAC-Bayes bounds | Aaditya Ramdas {Aaditya Ramdas Dblpbbhxdfbi}
+@invited Meta-Learning Reliable Priors for Interactive Learning | Jonas Rothfuss {Jonas Rothfuss Dblpcbdxhdbj}
+@invited Generalization Theory for Robot Learning | Anirudha Majumdar {Anirudha Majumdar Dblpbbgxgedg}
+@session Organizers |
+@talk Organizing committee | Hamish Flynn {Hamish Flynn Dblpdbfxebhh} [organizer]; Maxime Heuillet {Maxime Heuillet Dblpdacxdffd} [organizer]; Audrey Durand {Audrey Durand Dblphaxjiae} [organizer]; Melih Kandemir {Melih Kandemir Dblpjfxhafg} [organizer]; Benjamin Guedj {Benjamin Guedj Dblpbhhxhcfi} [organizer]

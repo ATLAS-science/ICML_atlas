@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Adversarial representation learning for private speech generation,David Ericsson; Adam Östberg; Edvin Listo Zec; John Martinsson; Olof Mogren,,,ssas2020.txt
+1,2020,paper,Investigating Self-supervised Pre-training for End-to-end Speech Translation,Ha Nguyen; Fethi Bougares; Natalia A. Tomashenko; Yannick Estève; Laurent Besacier,,,ssas2020.txt
+1,2020,paper,Analysis of Predictive Coding Models for Phonemic Representation Learning in Small Datasets,María Andrea Cruz Blandón; Okko Räsänen,,,ssas2020.txt
+1,2020,paper,COALA: Co-Aligned Autoencoders for Learning Semantically Enriched Audio Representations,Xavier Favory; Konstantinos Drossos; Tuomas Virtanen; Xavier Serra,,,ssas2020.txt
+1,2020,paper,Understanding Self-Attention of Self-Supervised Audio Transformers,Shu-Wen Yang; Andy T. Liu; Hung-yi Lee,,,ssas2020.txt
+1,2020,paper,Learning Speech Representations from Raw Audio by Joint Audiovisual Self-Supervision,Abhinav Shukla; Stavros Petridis; Maja Pantic,,,ssas2020.txt
+1,2020,paper,OtoWorld: Towards Learning to Separate by Learning to Move,Omkar Ranadive; Grant Gasser; David Terpay; Prem Seetharaman,,,ssas2020.txt
+1,2020,paper,End-to-End ASR: from Supervised to Semi-Supervised Learning with Modern Architectures,Gabriel Synnaeve; Qiantong Xu; Jacob Kahn; Edouard Grave; Tatiana Likhomanenko; Vineel Pratap; Anuroop Sriram; Vitaliy Liptchinsky; Ronan Collobert,,,ssas2020.txt
+1,2020,session,Talks and panels,,,,ssas2020.txt
+1,2020,invited,Representation learning on sequential data with latent priors,Jan Chorowski,Talks and panels,,ssas2020.txt
+1,2020,invited,Contrastive Predictive Coding for audio representation learning,Aäron van den Oord,Talks and panels,,ssas2020.txt
+1,2020,invited,Denoising and real-vs-corrupted classification as two fundamental paradigms in self-supervised learning,Aapo Hyvarinen,Talks and panels,,ssas2020.txt
+1,2020,invited,Unsupervised pre-training of bidirectional speech encoders via masked reconstruction,Karen Livescu,Talks and panels,,ssas2020.txt
+1,2020,invited,Self-Supervised Video Models from Sound and Speech,Lorenzo Torresani,Talks and panels,,ssas2020.txt
+1,2020,invited,Sights and sounds in 3D spaces,Kristen Grauman,Talks and panels,,ssas2020.txt
+1,2020,invited,Self-supervised learning of speech representations with wav2vec,Alexei Baevski,Talks and panels,,ssas2020.txt
+1,2020,talk,Language Agnostic Speech Embeddings for Emotion Classification,Apoorv Nandan,Talks and panels,,ssas2020.txt
+1,2020,talk,Using Self-Supervised Learning of Birdsong for Downstream Industrial Audio Classification,Patty Ryan,Talks and panels,,ssas2020.txt
+1,2020,talk,Self-supervised Pitch Detection by Inverse Audio Synthesis,Jesse Engel,Talks and panels,,ssas2020.txt
+1,2020,talk,Unsupervised Speech Separation Using Mixtures of Mixtures,Scott Wisdom,Talks and panels,,ssas2020.txt
+1,2020,talk,Bootstrapping Unsupervised Deep Music Separation from Primitive Auditory Grouping Principles,Prem Seetharaman,Talks and panels,,ssas2020.txt
+1,2020,session,Organizers,,,,ssas2020.txt
+1,2020,talk,Organizing committee,Mirco Ravanelli (organizer); Dmitriy Serdyuk (organizer); R Devon Hjelm (organizer); Bhuvana Ramabhadran (organizer); Titouan Parcollet (organizer),Organizers,,ssas2020.txt

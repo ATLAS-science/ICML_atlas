@@ -1,0 +1,23 @@
+# Settings of the Culture x AI atlas. It has no repository of its own: it lives in
+# the folder cultureai/ of this conference atlas, and its page is docs/cultureai/
+# (build: ATLAS_SUB=cultureai). Made by tools/import_workshops.py.
+id: cultureai
+short: "Culture x AI"
+name: "Culture x AI: Evaluating AI as a Cultural Technology"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/cultureai/
+intro: >-
+  Every circle is a person who took part in Culture x AI (Culture x AI: Evaluating AI as a Cultural Technology).
+  It is about AI and the cultures of the world.
+  It was held together with ICML, the International Conference on Machine Learning (2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

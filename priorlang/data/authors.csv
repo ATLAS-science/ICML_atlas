@@ -1,0 +1,42 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alex-teichman-dblpfaxhdjf,Alex Teichman,,1,0,0,0,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
+name:andreas-vlachos-dblpbixbahbyb,Andreas Vlachos,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:andreas-wendemuth-dblpijxdidg,Andreas Wendemuth,,1,0,0,0,0,0,0,2008,2008,2008,3,1,high,one spelling of the name
+name:andrew-mccallum-dblpmxandrewmccallum,Andrew McCallum,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:andrew-y-ng-dblpnxandrewyng,Andrew Y. Ng,,1,0,0,0,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
+name:anna-korhonen-dblpbexgfdc,Anna Korhonen,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:charles-sutton-dblpfjxfihj,Charles Sutton,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:clark-c-freifeld-dblpcixiceh,Clark C. Freifeld,,1,0,0,0,0,0,0,2008,2008,2008,2,5,high,one spelling of the name
+name:dan-roth-dblprxdanroth,Dan Roth,,1,0,0,0,0,0,0,2008,2008,2008,2,6,high,one spelling of the name
+name:fernando-pereira-dblppxfernandocnpereira,Fernando Pereira,,1,0,0,0,0,0,0,2008,2008,2008,5,0,high,one spelling of the name
+name:hanna-m-wallach-dblpiexdjje,Hanna M. Wallach,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:honglak-lee-dblpfixcfgc,Honglak Lee,,1,0,0,0,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
+name:john-blitzer-dblpeixcbgd,John Blitzer,,1,0,0,0,0,0,0,2008,2008,2008,5,0,high,one spelling of the name
+name:john-s-brownstein-dblpjhxiceh,John S. Brownstein,,1,0,0,0,0,0,0,2008,2008,2008,2,5,high,one spelling of the name
+name:kinfe-tadesse-mengistu-dblphcxedgi,Kinfe Tadesse Mengistu,,1,0,0,0,0,0,0,2008,2008,2008,3,1,high,one spelling of the name
+name:koby-crammer-dblphexgjgb,Koby Crammer,,1,0,0,0,0,0,0,2008,2008,2008,5,0,high,one spelling of the name
+name:lev-arie-ratinov-dblpafxddcf,Lev-Arie Ratinov,,1,0,0,0,0,0,0,2008,2008,2008,2,6,high,one spelling of the name
+name:mark-dredze-dblpdbxfegi,Mark Dredze,,1,0,0,0,0,0,0,2008,2008,2008,5,0,high,one spelling of the name
+name:mikaela-keller-dblpbexeheg,Mikaela Keller,,1,0,0,0,0,0,0,2008,2008,2008,2,5,high,one spelling of the name
+name:ming-wei-chang-dblpgjxegbi,Ming-Wei Chang,,1,0,0,0,0,0,0,2008,2008,2008,2,6,high,one spelling of the name
+name:mirko-hannemann-dblpiixhicd,Mirko Hannemann,,1,0,0,0,0,0,0,2008,2008,2008,3,1,high,one spelling of the name
+name:panayiotis-g-georgiou-dblpiaxhaeg,Panayiotis G. Georgiou,,1,0,0,0,0,0,0,2008,2008,2008,2,7,high,one spelling of the name
+name:partha-pratim-talukdar-dblpigxgih,Partha Pratim Talukdar,,1,0,0,0,0,0,0,2008,2008,2008,5,0,high,one spelling of the name
+name:rajat-raina-dblpgexecfe,Rajat Raina,,1,0,0,0,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
+name:shrikanth-s-narayanan-dblpbjxdijj,Shrikanth S. Narayanan,,1,0,0,0,0,0,0,2008,2008,2008,2,7,high,one spelling of the name
+name:songfang-huang-dblpafxejbj,Songfang Huang,,1,0,0,0,0,0,0,2008,2008,2008,1,8,high,one spelling of the name
+name:steve-renals-dblpddxdhjc,Steve Renals,,1,0,0,0,0,0,0,2008,2008,2008,1,8,high,one spelling of the name
+name:ted-sandler-dblpsxtedsandler,Ted Sandler,,1,0,0,0,0,0,0,2008,2008,2008,5,0,high,one spelling of the name
+name:thomas-j-murray,Thomas J. Murray,,1,0,0,0,0,0,0,2008,2008,2008,2,7,high,one spelling of the name
+name:tobias-baum-dblpjcxbbeci,Tobias Baum,,1,0,0,0,0,0,0,2008,2008,2008,3,1,high,one spelling of the name
+name:zoubin-ghahramani-dblpgxzoubinghahramani,Zoubin Ghahramani,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:jason-weston-dblpcjxgjhh,Jason Weston,,0,0,0,0,0,2,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:mark-johnson,Mark Johnson,,0,0,0,0,0,2,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:david-m-blei-dblpigxbjba,David M. Blei,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:fabrizio-costa-dblpdaxfhef,Fabrizio Costa,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:guillaume-bouchard-dblpiexbdig,Guillaume Bouchard,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:hal-daume-iii-dblphhxcifg,Hal Daumé III,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:marc-dymetman-dblphexbccb,Marc Dymetman,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:pedro-m-domingos-dblpdxpedrodomingos,Pedro M. Domingos,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:peter-grunwald-dblpgxpgrunwald,Peter Grünwald,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:yee-whye-teh-dblpiixceid,Yee Whye Teh,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"

@@ -1,0 +1,69 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Do Larger Language Models Imply Better Generalization? A Pretraining Scaling Law for Implicit Reasoning,Xinyi Wang; Shawn Tan; Mingyu Jin; William Wang; Rameswar Panda; Yikang Shen,,,moss2025.txt
+1,2025,paper,Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought,Hanlin Zhu; Shibo Hao; Zhiting Hu; Jiantao Jiao; Stuart Russell; Yuandong Tian,,,moss2025.txt
+1,2025,paper,Stats or Facts: Decomposing Generalization in Language Models with Small-Scale Models,Tina Behnia; Puneesh Deora; Christos Thrampoulidis,,,moss2025.txt
+1,2025,paper,Dataset Distillation for Memorized Data: Soft Labels can Leak Held-Out Teacher Knowledge,Freya Behrens; Lenka Zdeborova,,,moss2025.txt
+1,2025,paper,In-Context Occam’s Razor: How Transformers Prefer Simpler Hypotheses on the Fly,Puneesh Deora; Bhavya Vasudeva; Tina Behnia; Christos Thrampoulidis,,,moss2025.txt
+1,2025,paper,Generalizing Trust: Weak-to-Strong Trustworthiness in Language Models,Lillian Sun; Martin Pawelczyk; Zhenting Qi; Aounon Kumar; Himabindu Lakkaraju,,,moss2025.txt
+1,2025,paper,Understanding Attention Glitches with Threshold Relative Attention,Mattia Opper; Roland Fernandez; Paul Smolensky; Jianfeng Gao,,,moss2025.txt
+1,2025,paper,Dynamic Low-Rank Training with Spectral Regularization: Achieving Robustness in Compressed Representations,Steffen Schotthöfer; Lexie Yang; Stefan Schnake,,,moss2025.txt
+1,2025,paper,How Much Context Does Natural Language Actually Require? An Analysis Using LLMs as Statistical Oracles,Vala Vakilian; Sadegh Mahdavi; Christos Thrampoulidis,,,moss2025.txt
+1,2025,paper,Towards Understanding Self-Pretraining for Sequence Classification,Omar Coser; Antonio Orvieto,,,moss2025.txt
+1,2025,paper,"Review, Remask, Refine: Process-Guided Block Diffusion for Text Generation",Nikita Mounier; Parsa Idehpour,,,moss2025.txt
+1,2025,paper,Why Loss Re-weighting Works If You Stop Early: Training Dynamics of Unconstrained Features,Yize Zhao; Christos Thrampoulidis,,,moss2025.txt
+1,2025,paper,TinyServe: Query-Aware Cache Selection for Efficient LLM Inference,Dong Liu; Yanxuan Yu,,,moss2025.txt
+1,2025,paper,Transformers May Learn to Classify In-Context by Context-Adaptive Kernel Gradient Descent,Sara Dragutinović; Andrew Saxe; Aaditya Singh,,,moss2025.txt
+1,2025,paper,Transformers Pretrained on Procedural Data Contain Modular Structures for Algorithmic Reasoning,Zachary Shinnick; Liangze Jiang; Hemanth Saratchandran; Anton Hengel; Damien Teney,,,moss2025.txt
+1,2025,paper,Discovering Hidden Algebraic Structures via Transformers with Rank-Aware Beam GRPO,Jaeha Lee; Gio Huh; Ning Su; Tony YU,,,moss2025.txt
+1,2025,paper,"Evaluating Generalization and Representation Stability in Small LMs via Prompting, Fine-Tuning and Out-of-Distribution Prompts",Rahul Raja; Arpita Vats,,,moss2025.txt
+1,2025,paper,Koopman Autoencoders Learn Neural Representation Dynamics,Nishant Suresh Aswani; Saif Jabari,,,moss2025.txt
+1,2025,paper,Is Visual Prompting the Right Setup for Knowledge Transfer in new Foundation Models?,Niclas Hergenröther; Antonio Orvieto,,,moss2025.txt
+1,2025,paper,LiteByte: Efficient and Fast-Adapting MLPs for Online Byte-Level Prediction,Yu Mao; Yuyan Lin; Xue Liu; Chun Jason Xue,,,moss2025.txt
+1,2025,paper,Mind the Gap: Removing the Discretization Gap in Differentiable Logic Gate Networks,Shakir Yousefi; Andreas Plesner; Till Aczel; Roger Wattenhofer,,,moss2025.txt
+1,2025,paper,An Empirical Investigation of Initialization Strategies for Kolmogorov–Arnold Networks,Spyros Rigas; Dhruv Verma; Georgios Alexandridis; Yixuan Wang,,,moss2025.txt
+1,2025,paper,Performance Plateaus in Inference-Time Scaling for Text-to-Image Diffusion Without External Models,Changhyun Choi; Sungha Kim; H. Jin Kim,,,moss2025.txt
+1,2025,paper,CaliPSo: Calibrated Predictive Models with Sharpness as Loss Function,Alexandre Capone; Kamron Zaidi; Tianyu Xu; Brian Yang; Geoff Pleiss; Jeff Schneider,,,moss2025.txt
+1,2025,paper,Cross-Validation Error Dynamics in Smaller Datasets,Bethany Austhof; Lev Reyzin,,,moss2025.txt
+1,2025,paper,Parity Requires Unified Input Dependence and Negative Eigenvalues in SSMs,Behnoush Khavari; Jayesh Khullar; Mehran Shakerinava; Jerry Huang; Siamak Ravanbakhsh; Sarath Chandar,,,moss2025.txt
+1,2025,paper,Foundation Models on a Budget: Approximating Blocks in Large Vision Models,Irene Cannistraci; Simone Antonelli; Emanuele Palumbo; Thomas Sutter; Emanuele Rodola; Bastian Rieck; Julia Vogt,,,moss2025.txt
+1,2025,paper,Encoding Domain Insights into Multi-modal Fusion: Improved Performance at the Cost of Robustness,Jackson Michaels; Sidong Zhang; Madalina Fiterau,,,moss2025.txt
+1,2025,paper,Permutations as a testbed for studying the effect of input representations on learning,Sarah Scullen; Davis Brown; Robert Jasper; Henry Kvinge; Helen Jenne,,,moss2025.txt
+1,2025,paper,ZeroTuning: Unlocking the Initial Token's Power to Enhance Large Language Models Without Training,Feijiang Han; Xiaodong Yu; Jianheng Tang; Qingyun Zeng; Licheng Guo; Lyle Ungar,,,moss2025.txt
+1,2025,paper,SynDaCaTE: A Synthetic Dataset For Evaluating Part-Whole Hierarchical Inference,Jake Levi; Mark van der Wilk,,,moss2025.txt
+1,2025,paper,Evaluating Sparse Autoencoders: From Shallow Design to Matching Pursuit,Valérie Costa; Thomas Fel; Ekdeep Singh Lubana; Bahareh Tolooshams; Demba Ba,,,moss2025.txt
+1,2025,paper,Generative or Discriminative? Revisiting Text Classification in the Era of Transformers,Siva Rajesh Kasa; Sumegh Roychowdhury; Karan Gupta; Yaswanth Biruduraju; SANTHOSH KASA; Ashutosh Kumar; Pattisapu Priyatam; Arindam Bhattacharya; Shailendra Agarwal; Vijay huddar,,,moss2025.txt
+1,2025,paper,Talk,Brian Olsen; Sam Fatehmanesh; Frank Xiao; Adarsh Kumarappan; Anirudh Gajula,,,moss2025.txt
+1,2025,paper,Efficient B-Tree Insertions Using Proximal Policy Optimization and Hierarchical Attention Models,Alexander Kastius; Nick Lechtenbörger; Felix Schulz; Johann Tast; Rainer Schlosser; Ralf Herbrich,,,moss2025.txt
+1,2025,paper,"Emergence, pretraining loss and associative recall: a toy model",Sultan Daniels; Dylan Davis; Dhruv Gautam; Wentinn Liao; Gireeja Ranade; Anant Sahai,,,moss2025.txt
+1,2025,paper,Learning Gaussian Mixture Models via Transformer Measure Flows,Aleksandr Zimin; Anastasiia Kutakh; Yury Polyanskiy; Philippe Rigollet,,,moss2025.txt
+1,2025,paper,Emergence of Hebbian Dynamics in Regularized Non-Local Learners,David Koplow; Tomaso A Poggio; Liu Ziyin,,,moss2025.txt
+1,2025,paper,Decomposed Learning: An Avenue for Mitigating Grokking,Gabryel Mason-Williams; Israel Mason-Williams,,,moss2025.txt
+1,2025,paper,Approximate Message Passing on General Factor Graphs using Shallow Neural Networks,Leonhard Hennicke; Jan Lemcke; Rainer Schlosser; Ralf Herbrich,,,moss2025.txt
+1,2025,paper,Optimizing Explanations: Nuances Matter When Evaluation Metrics Become Loss Functions,Jonas Raedler; Hiwot Belay Tadesse; Weiwei Pan; Finale Doshi-Velez,,,moss2025.txt
+1,2025,paper,Exploring Diverse Solutions for Underdetermined Problems,Eric Volkmann; Andreas Radler; Johannes Brandstetter; Arturs Berzins,,,moss2025.txt
+1,2025,paper,Personalizing AI Interventions in Multiple Health Behavioral Change Settings,Samantha Marks; Michelle Chang; Eura Nofshin; Weiwei Pan; Finale Doshi-Velez,,,moss2025.txt
+1,2025,paper,Measuring Memorization and Generalization in Forecasting Models via Structured Perturbations of Chaotic Systems,Max Kanwal; Caryn Tran,,,moss2025.txt
+1,2025,paper,Extrapolation by Association: Length Generalization Transfer in Transformers,Jack Cai; Nayoung Lee; Avi Schwarzschild; Samet Oymak; Dimitris Papailiopoulos,,,moss2025.txt
+1,2025,paper,Effective Reinforcement Learning for Reasoning in Language Models,Lianghuan Huang; Shuo Li; Sagnik Anupam; Insup Lee; Osbert Bastani,,,moss2025.txt
+1,2025,paper,Improving Pathfinding with Anchoring Tokens,Huaqing Zhang; Bingbin Liu; Juno Kim; Andrej Risteski,,,moss2025.txt
+1,2025,paper,Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry,Sumedh Hindupur; Ekdeep Singh Lubana; Thomas Fel; Demba Ba,,,moss2025.txt
+1,2025,paper,What Happens During the Loss Plateau? Understanding Abrupt Learning in Transformers,Pulkit Gopalani; Wei Hu,,,moss2025.txt
+1,2025,paper,The Necessity for Intervention Fidelity: Unintended Side Effects When Steering LLMs,Jonas Raedler; Weiyue Li; Alyssa Taliotis; Manasvi Goyal; Siddharth Swaroop; Weiwei Pan,,,moss2025.txt
+1,2025,paper,Neural Stochastic Differential Equations on Compact State-Spaces,Yue-Jane Liu; Malinda Lu; Matthew Nock; Yaniv Yacoby,,,moss2025.txt
+1,2025,paper,Quantitative Bounds for Length Generalization in Transformers,Zachary Izzo; Eshaan Nichani; Jason Lee,,,moss2025.txt
+1,2025,paper,Geometry of Rank Constraints in Shallow Polynomial Neural Networks,Param Mody; Maksym Zubkov,,,moss2025.txt
+1,2025,paper,On the Emergence of Position Bias in Transformers,Xinyi Wu; Yifei Wang; Stefanie Jegelka; Ali Jadbabaie,,,moss2025.txt
+1,2025,paper,Universal Dynamics of Warmup Stable Decay: understanding WSD beyond Transformers,Annalisa Belloni; Lorenzo Noci; Antonio Orvieto,,,moss2025.txt
+1,2025,paper,Continuous Chain of Thought Enables Parallel Exploration and Reasoning,Halil Alperen Gozeten; Muhammed Emrullah Ildiz; Xuechen Zhang; Hrayr Harutyunyan; Ankit Singh Rawat; Samet Oymak,,,moss2025.txt
+1,2025,paper,AdaptMI: Adaptive Skill-based In-context Math Instructions for Small Language Models,Yinghui He; Abhishek Panigrahi; Yong LIN; Sanjeev Arora,,,moss2025.txt
+1,2025,session,Talks and panels,,,,moss2025.txt
+1,2025,talk,Beyond benchmarks: the case for spherical cows in LLM research,Aditi Raghunathan,Talks and panels,,moss2025.txt
+1,2025,talk,Designing Efficient Attention: Insights from an Inference Perspective,Tri Dao,Talks and panels,,moss2025.txt
+1,2025,talk,How Jailbreaking 1-Layer Transformers Taught us how to Steer LLMs,Eric Wong,Talks and panels,,moss2025.txt
+1,2025,talk,The Art of Artificial Reasoning for Small Language Models,Yejin Choi,Talks and panels,,moss2025.txt
+1,2025,talk,Pruning Increases Orderedness in Weight-Tied Recurrent Computation,Yiding Song,Talks and panels,,moss2025.txt
+1,2025,talk,Understanding How Chess-Playing Language Models Compute Linear Board Representations,Aaron Mei,Talks and panels,,moss2025.txt
+1,2025,talk,Gradient descent in presence of extreme flatness and steepness,Dravyansh Sharma,Talks and panels,,moss2025.txt
+1,2025,talk,Restoring Task-Relevant Information in Synthetic Data: A Small-Scale V-Information View,Sid Bharthulwar,Talks and panels,,moss2025.txt
+1,2025,session,Organizers,,,,moss2025.txt
+1,2025,talk,Organizing committee,Bingbin Liu (organizer); Enric Boix-Adserà (organizer); Elisabetta Cornacchia (organizer); Surbhi Goel (organizer); Abhishek Panigrahi (organizer); Eran Malach (organizer); Cyril Zhang (organizer); Benjamin Edelman (organizer),Organizers,,moss2025.txt

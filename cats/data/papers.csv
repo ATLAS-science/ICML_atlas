@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments,Parth Asawa; Christopher M. Glaze; Gabriel Orlanski; Ramya Ramakrishnan; Benji Xu; Asim Biswal; Vincent Sunn Chen; Frederic Sala; Matei Zaharia; Joseph E. Gonzalez,,,cats2026.txt
+1,2026,paper,Shift Happens: Robustness and Reliability of Multimodal Foundation Models,Jianing Ni; Naman Goyal,,,cats2026.txt
+1,2026,paper,The Geometry of Forgetting: A Fisher-Information Framework for Alignment-Preserving Continual Adaptation,Soham Batra; Siddharth Karuturi; Kaustubh Bukkapatnam; Laksh Patel,,,cats2026.txt
+1,2026,paper,Aligning Language Models from User Interactions,Thomas Kleine Buening; Jonas Hübotter; Barna Pasztor; Idan Shenfeld; Giorgia Ramponi; Andreas Krause,,,cats2026.txt
+1,2026,paper,Fast-weight Product Key Memory,Tianyu Zhao; Llion Jones,,,cats2026.txt
+1,2026,paper,Is Our Benchmark Enough? An Analysis of Continual Learning for MLLMs,Van-Tuan Tran; Shruthi Gowda; Merim Dzaferagic; Marco Ruffini,,,cats2026.txt
+1,2026,paper,Merging Adapted Models via Data-Free Covariance Estimation,Marawan Gamal; Derek Tam; Pascal Jr Tikeng Notsawo; Colin Raffel; Guillaume Rabusseau,,,cats2026.txt
+1,2026,paper,On the Importance of Trivial Baselines: Re-evaluating LoRA Adapter Transfer for Generative Tasks,Andreas Hochlehnert; Danni Liu; Jan Niehues; Shankar Kumar; Felix Stahlberg,,,cats2026.txt
+1,2026,paper,Sparse structured matrices: Efficient adapter rank in fine-tuning Foundation models,An Nguyen; Anh Tong,,,cats2026.txt
+1,2026,paper,"Listen, Look, and Learn: Learning Without Forgetting through SAM-Audio",AVI GUPTA; Nilotpal Sinha; Vishnu Raj; Sambuddha Saha; Pratik Joshi; Koteswar Rao Jerripothula; Tammam Tillo,,,cats2026.txt
+1,2026,paper,Semantic Grouping with Dual-Strategy Distributional Rehearsal for Continual Learning,Khoa Le Nho; Hồ Xuân Hùng; Thanh Hai Dang; Duc-Trong Le; Quynh-Trang Pham Thi,,,cats2026.txt
+1,2026,paper,SPA: A Simple but Tough-to-Beat Baseline for Knowledge Injection,Kexian Tang; Jiani Wang; Shaowen Wang; Kaifeng Lyu,,,cats2026.txt
+1,2026,paper,"Audit Before You Merge: Provenance, Probing, and Continual LoRA Composition",Lenny Aharon; Neta Glazer; Lior Aharon,,,cats2026.txt
+1,2026,paper,Staged Continual Adaptation of Multimodal Foundation Models for Japanese Financial Documents,Genshin Kakimoto; Atsushi Yanagisawa,,,cats2026.txt
+1,2026,paper,REPO: Detoxifying LLMs via Representation Erasure-based Preference Optimization,Naz Sepahvand; Eleni Triantafillou; Hugo Larochelle; Doina Precup; Daniel Roy; Gintare Karolina Dziugaite,,,cats2026.txt
+1,2026,paper,Subspace Optimization for Backpropagation-Free Continual Test-Time Adaptation,Damian Sójka; Sebastian Cygert; Marc Masana,,,cats2026.txt
+1,2026,paper,Hard-First: Entropy-Guided Curriculum Distillation Balances Transfer and Preservation in Biomedical Vision-Language Models,Junseob Kim; Sunil Hwang; Mehak Arora; Rishikesan Kamaleswaran,,,cats2026.txt
+1,2026,paper,Functional Task Networks: Cortex-Inspired Spatial Parameter Isolation for Continual Learning,Kevin L McKee; Yicong Zheng; Zacharie Bugaud; Thomas Miconi,,,cats2026.txt
+1,2026,paper,Can Large Language Models Keep Up? Benchmarking Online Adaptation to Continual Knowledge Streams,Jiyeon Kim; Hyunji Lee; Dylan Zhou; Sue H Park; Seunghyun Yoon; Trung Bui; Franck Dernoncourt; Sungmin Cha; Minjoon Seo,,,cats2026.txt
+1,2026,paper,Mitigating Catastrophic Forgetting in Continual RL via Certified Alignment,Maksim Anisimov; Matthew Wicker; Francesco Belardinelli,,,cats2026.txt
+1,2026,paper,DECAF: De-Clustering for Adaptive Representational Unlearning,Anjie Le; Can Peng; Hongcheng Guo; J. A Noble,,,cats2026.txt
+1,2026,paper,On-Policy Adaptation Mitigates Hyperparameter-Sensitive Forgetting in Vision-Language Models,Doyoon Kim; Ziyang Wu; Jingfeng Yang; Yi Ma,,,cats2026.txt
+1,2026,paper,Test-Time Training for Visual Foresight Vision-Language-Action Models,Sangwu Park; Wonjoong Kim; Yeonjun In; Sein Kim; HongSeok Kang; Chanyoung Park,,,cats2026.txt
+1,2026,paper,Machine Studying: A System-Level Reframing of Continual Adaptation from Declarative Corpora,Jacob Xiaochen Li; Rick Battle; Omar Khattab,,,cats2026.txt
+1,2026,paper,Mechanistic origins of catastrophic forgetting: why RL preserves circuits better than SFT?,Jeanmely Rojas Nunez; Viraj V Sawant; Nathan Allen; Nomgondalai Amgalanbaatar; Yannis Zongo; Kevin Zhu; Maheep Chaudhary,,,cats2026.txt
+1,2026,paper,Early Data Exposure Improves Robustness to Subsequent Fine-Tuning,Lawrence Feng; Gaurav Ghosal; Jacob Mitchell Springer; Ziqian Zhong; Aditi Raghunathan,,,cats2026.txt
+1,2026,paper,Rotation-Preserving Supervised Fine-Tuning,Hangzhan Jin; Tianwei Ni; Lu Li; Pierre-Luc Bacon; Mohammad Hamdaqa; Doina Precup,,,cats2026.txt
+1,2026,paper,Characterizing Plastic Regions in Neural Networks,Gwyneth Liu; Nir Shavit; Linghao Kong,,,cats2026.txt
+1,2026,paper,Continual Learning of Physical Systems via Derivative Distillation,Claudia Gentili; Alessandro Trenta; Andrea Cossu; Davide Bacciu,,,cats2026.txt
+1,2026,paper,MeMo: Memory as a Model,Ryan Wei Heng Quek; Sanghyuk Lee; Alfred Leong; Arun Verma; Alok Prakash; Nancy Chen; Bryan Kian Hsiang Low; Daniela Rus; Armando Solar-Lezama,,,cats2026.txt
+1,2026,paper,Tell Me What To Learn: Generalizing Neural Memory to be Controllable in Natural Language,Max S Bennett; Tom Zollo; Richard Zemel,,,cats2026.txt
+1,2026,paper,Orthogonal Mixture-of-Expert Low-Rank Adapter for Continual Learning,Zhuoran Xie; Shichun Yang; Xu Mohan; Qingyun Ye; Jiong Ding; Chen rui; Fan Zhou,,,cats2026.txt
+1,2026,paper,AV-CTTA: Audio-Visual Continual Test-Time Adaptation without Forgetting,Sarthak Kumar Maharana; Akshay Mehra; Bhavya Ramakrishna; Yunhui Guo; Guan-Ming Su,,,cats2026.txt
+1,2026,paper,"Route, Reuse, Repurpose: Continual Adaptation of LLMs with Bounded Adapter Pools",Bilge Celik; Anna Vettoruzzo; Joaquin Vanschoren,,,cats2026.txt
+1,2026,paper,A loss curvature account of fine-tuning fragility,Ivaylo Dimitrov; Leo Karoubi; Sunny Howard; Dmitrii Krasheninnikov,,,cats2026.txt
+1,2026,paper,Continual Knowledge Updating in LLM Systems: Learning Through Multi-Timescale Memory Dynamics,Andreas Pattichis; Constantine Dovrolis,,,cats2026.txt
+1,2026,paper,Organized Plasticity for Cost-Bounded Continual Adaptation,Yourim Choi; Subeom Park; Reeahn Kim; Hyung-Sin Kim,,,cats2026.txt
+1,2026,paper,TIMEGATE: Sustainable Time-Boxed Promotion Gates for Continual ML Adaptation Under Resource Constraints,Abhijit Chakraborty; Suddhasvatta Das; Yash Shah; Vivek Gupta; Kevin A Gary,,,cats2026.txt
+1,2026,paper,Calibrated Target-Aware Data Selection for Continual Mid-Training in Streams,Ke Wan; Tianyi Zhao; Tianhao Huang; Guanghui Min; Chen Chen,,,cats2026.txt
+1,2026,paper,Factor Imbalance and Plasticity Loss in Low-Rank Factorized Networks,Seungwon Oh; KyungJoong Kim,,,cats2026.txt
+1,2026,paper,Quantifying Subliminal Behavioral Transfer Ratios in Language Model Distillation,Uwe König; Hamza Kazmi; Ruizhe Li; Maheep Chaudhary,,,cats2026.txt
+1,2026,paper,RA-LoRA: Rank-Adaptive Low-Rank Adaptation via Subspace Interference Measurement for Continual Fine-Tuning of Foundation Models,Kaustubh Bukkapatnam; Siddharth Karuturi,,,cats2026.txt
+1,2026,paper,Experience-Guided Behavior Adaptation for Large Language Models,Iknoor Singh; Harjot Singh; Abhishek Tripathi; Niresh Agarwal; Murat Sensoy,,,cats2026.txt
+1,2026,paper,Catastrophic Forgetting is Low-Rank: A Function-Space Theory for Continual Adaptation,Ido Nitzan Hidekel; Dan Raviv,,,cats2026.txt
+1,2026,paper,Measurement Plasticity: Sensor-Level Adaptation for Vision–Language Models,Boyeong Im; Wooseok Lee; Yoojin Kwon; Hyung-Sin Kim,,,cats2026.txt
+1,2026,paper,Provable Forgetting Bounds Drive Capacity Savings: Spectral Thresholding in Continual LoRA,Louis Barinka; Giulia Lanzillotta; Enis Simsar; Tanguy Dieudonné; Thomas Hofmann,,,cats2026.txt
+1,2026,paper,RepSelect: Robust LLM Unlearning via Representational Selectivity,Filip Sondej; Yushi Yang; Adam Mahdi,,,cats2026.txt
+1,2026,paper,Continual Causal Refinement: Learning from Sequential Perturbation Data,Masayuki Nagai; Alan Murphy; Peter Koo,,,cats2026.txt
+1,2026,paper,Beyond Classification: Continual Learning for Multimodal Retrieval,Alicja Dobrzeniecka; Filip Szatkowski; Sebastian Cygert; Szymon Lukasik; Bartłomiej Twardowski,,,cats2026.txt
+1,2026,session,Talks and panels,,,,cats2026.txt
+1,2026,talk,Fast adaptation: a CL perspective,Razvan Pascanu,Talks and panels,,cats2026.txt
+1,2026,talk,Toward Continually Improving Long-Horizon Agents,Jaehong Yoon,Talks and panels,,cats2026.txt
+1,2026,talk,Is Continual Learning Easy with a Foundation Model?,Bing Liu,Talks and panels,,cats2026.txt
+1,2026,talk,In-context learning can mitigate catastrophic forgetting; and what happens after we solve continual learning?,Stephanie Chan,Talks and panels,,cats2026.txt
+1,2026,talk,Externalizing Plasticity: Zero-Update Continual Learning via Symbolic Memories,Manojshyaam C J,Talks and panels,,cats2026.txt
+1,2026,talk,Selective Memory Retention for Long-Horizon LLM Agents,Pranath Reddy Kumbam,Talks and panels,,cats2026.txt
+1,2026,session,Organizers,,,,cats2026.txt
+1,2026,talk,Organizing committee,Ghada Sokar (organizer); Gintare Karolina Dziugaite (organizer); Mohammad Emtiyaz Khan (organizer); Rupam Mahmood (organizer); Martin Mundt (organizer); Daniel Marczak (organizer),Organizers,,cats2026.txt

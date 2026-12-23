@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Efficient Computation of NML for Bayesian Networks,Petri Myllymäki,,,mdl2008.txt
+1,2008,paper,Tracking the Best Predicting Model,Steven de Rooij,,,mdl2008.txt
+1,2008,paper,Extensions to MDL denoising,Janne Ojanen; Jukka Heikkonen,,,mdl2008.txt
+1,2008,paper,Sequential and Factorized NML models,Tomi Silander; Teemu Roos; Petri Myllymäki,,,mdl2008.txt
+1,2008,paper,Generalization Theory of Two-part Code MDL Estimator,Tong Zhang,,,mdl2008.txt
+1,2008,paper,Segmentation of DNA sequences using Normalized Maximum Likelihood models for uncovering gene duplications,Ioan Tabus,,,mdl2008.txt
+1,2008,paper,Information Consistency of Nonparametric Gaussian Process Methods,Matthias W. Seeger,,,mdl2008.txt
+1,2008,session,Talks and panels,,,,mdl2008.txt
+1,2008,invited,MDL Tutorial,Peter Grünwald,Talks and panels,,mdl2008.txt
+1,2008,session,Organizers,,,,mdl2008.txt
+1,2008,talk,Organizing committee,Tim van Erven (organizer); Peter Grünwald (organizer); Petri Myllymäki (organizer); Teemu Roos (organizer); Ioan Tabus (organizer),Organizers,,mdl2008.txt

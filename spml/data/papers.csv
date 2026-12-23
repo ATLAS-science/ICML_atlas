@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Enhancing Gradient-based Attacks with Symbolic Intervals,Shiqi Wang; Yizheng Chen; Ahmed Abdou; Suman Jana,,,spml2019.txt
+1,2019,paper,Adversarial Policies: Attacking Deep Reinforcement Learning,Adam Gleave; Michael Dennis; Neel Kant; Cody Wild; Sergey Levine; Stuart Russell,,,spml2019.txt
+1,2019,paper,Provable Certificates for Adversarial Examples:Fitting a Ball in the Union of Polytopes,Matt Jordan; Justin Lewis; Alexandros G. Dimakis,,,spml2019.txt
+1,2019,paper,Theoretically Principled Trade-off between Robustness and Accuracy,Hongyang Zhang; Yaodong Yu; Jiantao Jiao; Eric P. Xing; Laurent El Ghaoui; Michael I. Jordan,,,spml2019.txt
+1,2019,paper,Model weight theft with just noise inputs: The curious case of the petulant attacker,Nicholas Roberts; Vinay Uday Prabhu; Matthew McAteer,,,spml2019.txt
+1,2019,session,Talks and panels,,,,spml2019.txt
+1,2019,talk,Talk,Una-May O'Reilly,Talks and panels,,spml2019.txt
+1,2019,talk,Talk,Le Song,Talks and panels,,spml2019.txt
+1,2019,talk,Talk,Been Kim,Talks and panels,,spml2019.txt
+1,2019,session,Organizers,,,,spml2019.txt
+1,2019,talk,Organizing committee,Nicolas Papernot (organizer); Florian Tramer (organizer); Bo Li (organizer); Dan Boneh (organizer); David Evans (organizer); Somesh Jha (organizer); Percy Liang (organizer); Patrick McDaniel (organizer); Jacob Steinhardt (organizer); Dawn Song (organizer),Organizers,,spml2019.txt

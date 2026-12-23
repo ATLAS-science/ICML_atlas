@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Stumping along a Summary for Exploration & Exploitation Challenge 2011,Christophe Salperwyck; Tanguy Urvoy,,,otee2011.txt
+1,2011,paper,Exploration and Exploitation with Insufficient Resources,Chris Lovell; Gareth L. Jones; Klaus-Peter Zauner; Steve R. Gunn,,,otee2011.txt
+1,2011,paper,PAC-Bayes-Bernstein Inequality for Martingales and its Application to Multiarmed Bandits,Yevgeny Seldin; Nicolò Cesa-Bianchi; Peter Auer; François Laviolette; John Shawe-Taylor,,,otee2011.txt
+1,2011,paper,Bandits with Generalized Linear Models,Lihong Li; Wei Chu; John Langford; Taesup Moon; Xuanhui Wang,,,otee2011.txt
+1,2011,paper,Online Clustering with Experts,Anna Choromanska; Claire Monteleoni,,,otee2011.txt
+1,2011,paper,ICML Exploration & Exploitation Challenge: Keep it simple!,Olivier Nicol; Jérémie Mary; Philippe Preux,,,otee2011.txt
+1,2011,session,Organizers,,,,otee2011.txt
+1,2011,talk,Organizing committee,Dorota Glowacka (organizer); Louis Dorard (organizer); John Shawe-Taylor (organizer),Organizers,,otee2011.txt

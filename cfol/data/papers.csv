@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Delayed Feedback in Generalised Linear Bandits Revisited,Benjamin Howson; Ciara Pike-Burke; Sarah Filippi,,,cfol2022.txt
+1,2022,paper,Near-optimal Regret for Adversarial MDP with Delayed Bandit Feedback,Tiancheng Jin; Tal Lancewicki; Haipeng Luo; Yishay Mansour; Aviv Rosenberg,,,cfol2022.txt
+1,2022,paper,Contextual Inverse Optimization: Offline and Online Learning,Omar Besbes; Yuri Fonseca; Ilan Lobel,,,cfol2022.txt
+1,2022,paper,Decentralized Learning in Online Queuing Systems,Flore Sentenac; Etienne Boursier; Vianney Perchet,,,cfol2022.txt
+1,2022,paper,Giving Complex Feedback in Online Student Learning with Meta-Exploration,Evan Liu; Moritz Stephan; Allen Nie; Chris Piech; Emma Brunskill; Chelsea Finn,,,cfol2022.txt
+1,2022,paper,Threshold Bandit Problem with Link Assumption between Pulls and Duels,Keshav Narayan; Aarti Singh,,,cfol2022.txt
+1,2022,paper,Meta-learning from Learning Curves Challenge: Lessons learned from the First Round and Design of the Second Round,Manh Hung Nguyen; Lisheng Sun; Nathan Grinsztajn; Isabelle Guyon,,,cfol2022.txt
+1,2022,paper,ActiveHedge: Hedge meets Active Learning,Bhuvesh Kumar; Jacob Abernethy; Venkatesh Saligrama,,,cfol2022.txt
+1,2022,paper,Optimal Parameter-free Online Learning with Switching Cost,Zhiyu Zhang; Ashok Cutkosky; Ioannis Paschalidis,,,cfol2022.txt
+1,2022,paper,Challenging Common Assumptions in Convex Reinforcement Learning,Mirco Mutti; Riccardo De Santi; Piersilvio De Bartolomeis; Marcello Restelli,,,cfol2022.txt
+1,2022,paper,Non-stationary Bandits and Meta-Learning with a Small Set of Optimal Arms,MohammadJavad Azizi; Thang Duong; Yasin Abbasi-Yadkori; Claire Vernade; Andras Gyorgy; Mohammad Ghavamzadeh,,,cfol2022.txt
+1,2022,paper,Provably Correct SGD-based Exploration for Linear Bandit,Jialin Dong; Lin Yang,,,cfol2022.txt
+1,2022,paper,You Only Live Once: Single-Life Reinforcement Learning via Learned Reward Shaping,Annie Chen; Archit Sharma; Sergey Levine; Chelsea Finn,,,cfol2022.txt
+1,2022,paper,Stochastic Rising Bandits for Online Model Selection,Alberto Maria Metelli; Francesco Trovò; Matteo Pirola; Marcello Restelli,,,cfol2022.txt
+1,2022,paper,Optimism in Face of a Context: Regret Guarantees for Stochastic Contextual MDP,Orin Levy; Yishay Mansour,,,cfol2022.txt
+1,2022,paper,Strategies for Safe Multi-Armed Bandits with Logarithmic Regret and Risk,Tianrui Chen; Aditya Gangrade; Venkatesh Saligrama,,,cfol2022.txt
+1,2022,paper,Provably Feedback-Efficient Reinforcement Learning via Active Reward Learning,Dingwen Kong; Lin Yang,,,cfol2022.txt
+1,2022,paper,Dynamical Linear Bandits for Long-Lasting Vanishing Rewards,Marco Mussi; Alberto Maria Metelli; Marcello Restelli,,,cfol2022.txt
+1,2022,paper,Online Learning with Off-Policy Feedback,Germano Gabbianelli; Matteo Papini; Gergely Neu,,,cfol2022.txt
+1,2022,paper,On Adaptivity and Confounding in Contextual Bandit Experiments,Chao Qin; Daniel Russo,,,cfol2022.txt
+1,2022,paper,Unimodal Mono-Partite Matching in a Bandit Setting,Matthieu Rodet; Romaric Gaudel,,,cfol2022.txt
+1,2022,paper,Beyond IID: data-driven decision-making in heterogeneous environments,Omar Besbes; Will Ma; Omar Mouchtaki,,,cfol2022.txt
+1,2022,paper,Big Control Actions Help Multitask Learning of Unstable Linear Systems,Aditya Modi; Ziping Xu; Mohamad Kazem Shirani Faradonbeh; Ambuj Tewari,,,cfol2022.txt
+1,2022,paper,Choosing Answers in Epsilon-Best-Answer Identification for Linear Bandits,Marc Jourdan; Rémy Degenne,,,cfol2022.txt
+1,2022,paper,Interaction-Grounded Learning with Action-inclusive Feedback,Tengyang Xie; Akanksha Saran; Dylan Foster; Lekan Molu; Ida Momennejad; Nan Jiang; Paul Mineiro; John Langford,,,cfol2022.txt
+1,2022,paper,On the Importance of Critical Period in Multi-stage Reinforcement Learning,Junseok Park; Inwoo Hwang; Min Whoo Lee; Hyunseok Oh; Minsu Lee; Youngki Lee; Byoung-Tak Zhang,,,cfol2022.txt
+1,2022,session,Talks and panels,,,,cfol2022.txt
+1,2022,talk,Learning from Preference Feedback in Combinatorial Action Spaces,Thorsten Joachims,Talks and panels,,cfol2022.txt
+1,2022,talk,Online learning in digital markets,Nicolò Cesa-Bianchi,Talks and panels,,cfol2022.txt
+1,2022,talk,Beyond Learning from Demonstrations,Andreea Bobu,Talks and panels,,cfol2022.txt
+1,2022,talk,Prescriptive solutions in games: from theory to scale,Julien Perolat,Talks and panels,,cfol2022.txt
+1,2022,talk,Adversarial Attacks Against Imitation and Inverse Reinforcement Learning,Ezgi Korkmaz,Talks and panels,,cfol2022.txt
+1,2022,session,Organizers,,,,cfol2022.txt
+1,2022,talk,Organizing committee,Rémy Degenne (organizer); Pierre Gaillard (organizer); Wouter Koolen (organizer); Aadirupa Saha (organizer),Organizers,,cfol2022.txt

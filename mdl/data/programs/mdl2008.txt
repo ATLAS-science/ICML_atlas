@@ -1,0 +1,13 @@
+# MDL 2008, held with ICML 2008
+# source: https://icml.cc/Conferences/2008/workshops.shtml.html (read 2026-12-23)
+Efficient Computation of NML for Bayesian Networks | Petri Myllymäki {Petri Myllymäki Dblpmxpmyllymaki}
+Tracking the Best Predicting Model | Steven de Rooij {Steven de Rooij Dblpefxcgje}
+Extensions to MDL denoising | Janne Ojanen {Janne Ojanen Dblpbhixiabd}; Jukka Heikkonen {Jukka Heikkonen Dblpgexfjgc}
+Sequential and Factorized NML models | Tomi Silander {Tomi Silander Dblpbhxebji}; Teemu Roos {Teemu Roos Dblpchxcgh}; Petri Myllymäki {Petri Myllymäki Dblpmxpmyllymaki}
+Generalization Theory of Two-part Code MDL Estimator | Tong Zhang {Tong Zhang Dblpahxecchyb}
+Segmentation of DNA sequences using Normalized Maximum Likelihood models for uncovering gene duplications | Ioan Tabus {Ioan Tabus Dblpicxfgfc}
+Information Consistency of Nonparametric Gaussian Process Methods | Matthias W. Seeger {Matthias W. Seeger Dblpedxfidc}
+@session Talks and panels |
+@invited MDL Tutorial | Peter Grünwald {Peter Grünwald Dblpgxpgrunwald}
+@session Organizers |
+@talk Organizing committee | Tim van Erven {Tim van Erven Dblpicxbigi} [organizer]; Peter Grünwald {Peter Grünwald Dblpgxpgrunwald} [organizer]; Petri Myllymäki {Petri Myllymäki Dblpmxpmyllymaki} [organizer]; Teemu Roos {Teemu Roos Dblpchxcgh} [organizer]; Ioan Tabus {Ioan Tabus Dblpicxfgfc} [organizer]

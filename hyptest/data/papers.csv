@@ -1,0 +1,101 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Valid Inference with Synthetic Data via Task Exchangeability,Lezhi Tan; Tijana Zrnic,,,hyptest2026.txt
+1,2026,paper,In-Context Pure Exploration in Continuous Decision Spaces,Alessio Russo; Yin-Ching Lee; Ryan Welch; Aldo Pacchiano,,,hyptest2026.txt
+1,2026,paper,Sequential Membership Inference Attacks,Thomas Michel; Debabrota Basu; Emilie Kaufmann,,,hyptest2026.txt
+1,2026,paper,Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time,Shourya Pandey; Purnamrita Sarkar; Ikjun Choi,,,hyptest2026.txt
+1,2026,paper,ScoreStop: Gradient-based early stopping using functional score tests,Oliver J Hines; Christian L Hines,,,hyptest2026.txt
+1,2026,paper,Beyond Perplexity: Character Distribution Signatures and the MDTA Benchmark,Priyadarshan Narayanasamy; Swastik Agrawal; Klint Faber; Fardina Fathmiul Alam,,,hyptest2026.txt
+1,2026,paper,Testing direction shifts under orthogonally invariant observations,Clément Pierquin; Aurélien Bellet; Marc Tommasi; Matthieu Boussard,,,hyptest2026.txt
+1,2026,paper,Can Training Logs Make Model Comparisons More Precise?,Wei-Jung Huang,,,hyptest2026.txt
+1,2026,paper,The Illusion of Intent: Linear Probes as Sophisticated Keyword Counters in LLM Safety Detection,Ghanem AMARI; Valentin NOËL; Charly K Capo-Chichi,,,hyptest2026.txt
+1,2026,paper,E-FairDrift: Anytime-Valid Tests for Intersectional Fairness Drift,Rajeev Ranjan Dwivedi; Vinod K Kurmi,,,hyptest2026.txt
+1,2026,paper,CITE: Anytime-Valid Statistical Inference in LLM Self-Consistency,Hirofumi Ota; Naoto Iwase; Yuki Ichihara; Junpei Komiyama; Masaaki Imaizumi,,,hyptest2026.txt
+1,2026,paper,Adaptive Hypothesis Testing for Dependent Graph-Valued Structures via Topological Value of Information,Susanna Di Vita; Philippe Schwaller,,,hyptest2026.txt
+1,2026,paper,Statistical Testing of Large Language Model Reasoning,Didier Chételat; Han Zhou; Reza Moravej; Joseph Cotnareanu; Yingxue Zhang; Mark Coates,,,hyptest2026.txt
+1,2026,paper,Metadata Predictability Is Not Evidence Dependence: An Intervention-Based Audit for Weak-Label Benchmarks,Kan Shao,,,hyptest2026.txt
+1,2026,paper,Online Safety Monitoring for LLMs,Mona Schirmer; Metod Jazbec; Alexander Timans; Christian Andersson Naesseth; Maja Waldron; Eric Nalisnick,,,hyptest2026.txt
+1,2026,paper,Prediction--Powered Active Testing,Kianoosh Ashouritaklimi; Valentin Kilian; Tom Rainforth; Francois Caron,,,hyptest2026.txt
+1,2026,paper,The Cost of Learning under Multiple Change Points,Tomer Gafni; Garud Iyengar; Assaf Zeevi,,,hyptest2026.txt
+1,2026,paper,Sticks and Stones: Positive vs. Negative Emotional Prompt Framings,Vipul Joshi; Vikash Sharma; Anurag Tripathi; Peyush Jain; Ujjal Das; Archan Karmakar,,,hyptest2026.txt
+1,2026,paper,CELEUS: Certifiable and Efficient LLM Evaluation via E-Processes,Zhijian Zhou; Zesheng Ye; Zhaorun Chen; Bo Li; Feng Liu,,,hyptest2026.txt
+1,2026,paper,Betting Across Kernels: Anytime-Valid Two-Sample Testing over Kernel Families,Diya Sreedhar; Juliana Li,,,hyptest2026.txt
+1,2026,paper,LLM Scheming Inversely Correlates with Pretraining Language Coverage,Nathan Truong; Aryan Panda; Rayming Ye; Zoe Sun; Maheep Chaudhary,,,hyptest2026.txt
+1,2026,paper,Making Generative Models Know What They Don’t Know via Hypothesis Testing,Leander Kurscheidt; Antonio Vergari,,,hyptest2026.txt
+1,2026,paper,WATCH: Adaptive Monitoring for AI Deployments via Weighted-Conformal Martingales,Drew Prinster; Xing Han; Anqi Liu; Suchi Saria,,,hyptest2026.txt
+1,2026,paper,Optimizing Social Utility in Sequential Experiments,Ander Artola Velasco; Stratis Tsirtsis; Manuel Gomez-Rodriguez,,,hyptest2026.txt
+1,2026,paper,Adaptive Personalized Federated Learning via Multi-task Averaging of Kernel Mean Embeddings,Jean-Baptiste Fermanian; Batiste Le Bars; Aurélien Bellet,,,hyptest2026.txt
+1,2026,paper,Cycle-Aware Spectral Testing for Community Structure via Renewal Non-Backtracking Random Walks,Behnaz Moradi-Jamei; Heman Shakeri,,,hyptest2026.txt
+1,2026,paper,Asymptotically Log-Optimal Bayes-Assisted Confidence Sequences for Bounded Mean,Valentin Kilian; Stefano Cortinovis; Francois Caron,,,hyptest2026.txt
+1,2026,paper,Knockoff-C2ST: False Discovery Controlled Attribution of Distribution Shift,Şuayp Talha Kocabay; Kerem Yalçın,,,hyptest2026.txt
+1,2026,paper,What Do Safety-Aligned LLMs Learn From Mixed Compliance Demonstrations?,Sihui Dai; Mann Patel,,,hyptest2026.txt
+1,2026,paper,Posterior-Driven Actor-Critic Framework for Active Hypothesis Testing,Greg Fields; Tara Javidi,,,hyptest2026.txt
+1,2026,paper,Causal Risk Minimization for High-Dimensional Treatments,Nikita Dhawan; Arnav Paruthi; Andrew Kim; Lovedeep Gondara; Jekaterina Novikova; Chris Maddison,,,hyptest2026.txt
+1,2026,paper,A Unified Framework for Statistical Testing of Invariance,Ashkan Soleymani; Behrooz Tahmasebi; Patrick Jaillet; Stefanie Jegelka,,,hyptest2026.txt
+1,2026,paper,Trust from afar: Evaluating remote model instances,Rishit Chatterjee; Alexandre Dang; Marc Kaufmann; Mirco Giacobbe; Pascal Berrang,,,hyptest2026.txt
+1,2026,paper,Black-Box Detection of LLM-Generated Text Using Generalized Jensen Shannon Divergence,Shuangyi Chen; Ashish Khisti,,,hyptest2026.txt
+1,2026,paper,SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts,Mayank Jauhari; Amir Raza; Abishek Sankararaman; Anurag Tripathi; Vipul Joshi; Vikash Sharma; Boris Oreshkin,,,hyptest2026.txt
+1,2026,paper,Pseudo-Label Validation for Unsupervised Domain Adaptation,Nathan Weill; Kaizheng Wang,,,hyptest2026.txt
+1,2026,paper,Maximum Mean Discrepancy with Unequal Sample Sizes via Generalized U-Statistics,Aaron Wei; Milad Jalali Asadabadi; Danica J Sutherland,,,hyptest2026.txt
+1,2026,paper,Safe Particle Selection for Diffusion Steering,Kianoosh Ashouritaklimi; Leo Zhang; Iskander Azangulov,,,hyptest2026.txt
+1,2026,paper,Evaluating the Predictive Added Value of Dynamics-Aware Spatial Partitions Under Tactical Distribution Shift,André Costa; Vitor Gomes; Petter Ogren,,,hyptest2026.txt
+1,2026,paper,DP-SPRT: Differentially Private Sequential Probability Ratio Tests,Thomas Michel; Debabrota Basu; Emilie Kaufmann,,,hyptest2026.txt
+1,2026,paper,Tweedie's Formula for Testing: Score Identities from Hypothesis Tests to Diffusion Models,Vadim Sokolov; Nicholas Polson; Daniel Zantedeschi,,,hyptest2026.txt
+1,2026,paper,Testing the Test: Score-Direction Instability in Class-Split Anomaly Detection,Alejandro Ascarate Castro; Leo Lebrat; Rodrigo Santa Cruz; Clinton Fookes; Olivier Salvado,,,hyptest2026.txt
+1,2026,paper,Multiple-Comparison Testing for Cross-Validation Path Optimization Benchmarks: A Hessian-Mismatch Diagnostic for Holm--Bonferroni Failure Modes,Jinze Yu; Yanping Deng,,,hyptest2026.txt
+1,2026,paper,USAD: Uncertainty-aware Statistical Adversarial Detection,Zhijian Zhou; Xunye Tian; Jiacheng Zhang; Zesheng Ye; Yiyi Guo; Donghao Zhang; Liuhua Peng; Feng Liu,,,hyptest2026.txt
+1,2026,paper,Membership Circuits: Tractable Membership Testing via Probabilistic Circuits,Bennet Wittelsbach; Arseny Skryagin; Jonas Seng; Moritz Willig; Kristian Kersting,,,hyptest2026.txt
+1,2026,paper,Two-Sample Testing for Monte Carlo Evaluation in Particle Physics: Challenges and Opportunities,Zeyu Ding; Katja Ickstadt; Kevin Kröninger,,,hyptest2026.txt
+1,2026,paper,Testing Structured Dependence in Decodable Brain-State Representations: Higher-Order Information and Temporal Topology in fMRI,Valeriia Kirova; Aleksandr Levin; Ivan Butakov; Alexander Semenenko; Alexey Frolov,,,hyptest2026.txt
+1,2026,paper,A Paired Testing Protocol for Batch-Conditioned Refusal Robustness in LLM Serving,Sahil Kadadekar,,,hyptest2026.txt
+1,2026,paper,Sequential Kernel-based Conditional Independence Testing via Adaptive Betting,Zheng He; Danica J Sutherland,,,hyptest2026.txt
+1,2026,paper,Adaptive Joint Testing of Policies in Discounted Markov Decision Processes,Po-An Wang; Kaito Ariu,,,hyptest2026.txt
+1,2026,paper,Rethinking Small VLM Quantization: From Component-Wise Analysis to Hardware-Aware Edge Deployment,Hyeju Shin; Chorwon Kim; Ryangsoo Kim; Hark Yoo; Jaein kim,,,hyptest2026.txt
+1,2026,paper,Total Variation Distance Estimation in Autoregressive Models,Eric Price; Kevin Tian; Zhiyang Xun; Yusong Zhu,,,hyptest2026.txt
+1,2026,paper,Equivalence Testing of Parametric Models via the Effective Dimension,Marc Kaufmann; Rishit Chatterjee; Alexandre Dang; Mirco Giacobbe; Pascal Berrang,,,hyptest2026.txt
+1,2026,paper,ICMAPE: In-Context Multiagent Pure Exploration,Xinyi Hu; Alessio Russo; Aldo Pacchiano,,,hyptest2026.txt
+1,2026,paper,Quantifying Ranking Uncertainty in LLM Benchmarks,Bitya Neuhof; Yuval Benjamini,,,hyptest2026.txt
+1,2026,paper,Asymptotically Optimal Sequential Testing with Markovian Data,Alhad Sethi; SOFIA SAGAR KAVALI; Shubhada Agrawal; Debabrota Basu; P. N. Karthik,,,hyptest2026.txt
+1,2026,paper,FraPPE: Fast and Efficient Preference-based Pure Exploration,Udvas Das; Apurv Shukla; Debabrota Basu,,,hyptest2026.txt
+1,2026,paper,Prediction-Powered Inference Across Many Tasks for AI Evaluation,Nicolas Emmenegger; Ellery Stahler; Chara Podimata,,,hyptest2026.txt
+1,2026,paper,Optimal Guarantees for Auditing Rényi Differentially Private Machine Learning,Benjamin Kim; Lav Varshney; Daniel Alabi,,,hyptest2026.txt
+1,2026,paper,CloudSplat: Distributional Contrastive Learning for Tabular Data,Amir Raza; Mayank Jauhari; Vikash Sharma; Vipul Joshi; Anurag Tripathi; Christos Faloutsos,,,hyptest2026.txt
+1,2026,paper,Semiparametrically Efficient Inference for Kernel Measures of Noise Heterogeneity,Jakub Wornbard; Zikai Shen; Dimitri Meunier; Arthur Gretton,,,hyptest2026.txt
+1,2026,paper,Detecting 4-Bit Adversaries at the Token Level,Marc Kaufmann; Rishit Chatterjee; Alexandre Dang; Mirco Giacobbe; Pascal Berrang,,,hyptest2026.txt
+1,2026,paper,Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints,Udvas Das; Achraf Azize; Debabrota Basu,,,hyptest2026.txt
+1,2026,paper,Non-Asymptotic Best Policy Identification Guarantees in Online Reinforcement Learning,Joseph Lazzaro; Alessio Russo; Aldo Pacchiano,,,hyptest2026.txt
+1,2026,paper,Incentive design in sequential statistical protocols,Drew T Nguyen; Alireza Fallah; Michael Jordan,,,hyptest2026.txt
+1,2026,paper,"Detecting Hidden Chain-of-Thought in Large Language Models With Linguistic, Behavioral, and Mechanistic Indicators",Armaan Singh; Ryan T Le; Jasmine Kaur; Edward L Lip; Kiran Nijjer; Adnan Ahmed; Vasu Sharma,,,hyptest2026.txt
+1,2026,paper,Anytime-Valid Confirmation of Label-Shift Corrections,Seungjin Choi,,,hyptest2026.txt
+1,2026,paper,Sequential Conditional Independence Testing with Machine Learning Models,Angel REYERO LOBO; Michele Meziu; Sebastian U Arias; Peter Grünwald,,,hyptest2026.txt
+1,2026,paper,"NOVA-Test: Auditing LLM-Generated Research Hypotheses with Structural Analogy, Prior-Work, and Falsifiability Tests",David Scott Lewis; Karl Wang; Saien Deng; Enrique Zueco; Xiping Gong,,,hyptest2026.txt
+1,2026,paper,$\lambda$-PSD: Scalable Approximate SNR-Optimised Polynomial Stein Discrepancies,Minh L Nguyen; Thanh Long Vu; Christopher Drovandi; Leah South; TrungTin Nguyen,,,hyptest2026.txt
+1,2026,paper,Strategic Hypothesis Testing,Yatong Chen; Safwan Hossain; Yiling Chen,,,hyptest2026.txt
+1,2026,paper,Adaptive Inference with Weak Instruments,Apurv Shukla; Debabrota Basu,,,hyptest2026.txt
+1,2026,paper,Resolution Diagnostics for Paired LLM Evaluation,Anany Kotawala,,,hyptest2026.txt
+1,2026,paper,Tippett-minimum Fusion of Representation-space Diffusion Models for Multi-Encoder Out-of-Distribution Detection,Neelkamal Bhuyan,,,hyptest2026.txt
+1,2026,paper,E-valuator: Reliable Agent Verifiers with Sequential Hypothesis Testing,Shuvom Sadhuka; Drew Prinster; Clara Fannjiang; Gabriele Scalia; Bonnie Berger; Aviv Regev; Hanchen Wang,,,hyptest2026.txt
+1,2026,session,Talks and panels,,,,hyptest2026.txt
+1,2026,talk,"Sequential Hypothesis Testing for Modern AI Systems: Computation, Robustness, and Online Monitoring",Yao Xie,Talks and panels,,hyptest2026.txt
+1,2026,talk,Computational Safety for Generative AI: A Hypothesis Testing Approach,Pin-Yu Chen,Talks and panels,,hyptest2026.txt
+1,2026,talk,On the Game-Theoretic Nature of Optimality in Active Hypothesis Testing,Sushant Vijayan,Talks and panels,,hyptest2026.txt
+1,2026,talk,Statistical Tests of Dependence and Conditional Dependence,Arthur Gretton,Talks and panels,,hyptest2026.txt
+1,2026,talk,Securing AI Agents: From Risk Assessment and Runtime Guardrails to Self-Improvement and Certification (remote),Bo Li,Talks and panels,,hyptest2026.txt
+1,2026,talk,Learning Uncertainty Representations for Reliable Decision Making,Yisong Yue,Talks and panels,,hyptest2026.txt
+1,2026,talk,Bayesian Frontier-Evaluation Testing Under Repeated Top-k Reporting,Yanan Long,Talks and panels,,hyptest2026.txt
+1,2026,talk,Model Collapse Despite Ground-Truth Verification,Shuo L Liu,Talks and panels,,hyptest2026.txt
+1,2026,talk,Safety Washing: A Framework for Identifying Superficial Alignment in Large Language Models,Sharvin Goyal,Talks and panels,,hyptest2026.txt
+1,2026,talk,Full Conformal Prediction under Stochastic Non-Conformity Measure,Thanawat Sornwanee,Talks and panels,,hyptest2026.txt
+1,2026,talk,A Statistical Framework for Mechanistic Claims in Neural Networks: The Predict--Intervene--Validate Pipeline,Zacharie Bugaud,Talks and panels,,hyptest2026.txt
+1,2026,talk,When Top-k Truncation Is Not the Bottleneck: An Equivalence-Test Audit of LLM Logprob Calibration,Robert Sneiderman,Talks and panels,,hyptest2026.txt
+1,2026,talk,"The Leaderboard Lottery: Why Top LLM Rankings Are Often Coin Flips, and How to Fix Them",Shourya V Jain,Talks and panels,,hyptest2026.txt
+1,2026,talk,Auditing LLM Jailbreak Detectors as Hypothesis Tests: Permutation P-values and Type-I Error Control via Paraphrase Exchangeability,Vishal N Punjabi,Talks and panels,,hyptest2026.txt
+1,2026,talk,Behavior Is Not Representation: Hypothesis Tests for Concept Steering in LLMs,Siddharth Shukla,Talks and panels,,hyptest2026.txt
+1,2026,talk,Anytime-Valid Hypothesis Testing for Sparse Autoencoder Feature Validation,Rudransh Khera,Talks and panels,,hyptest2026.txt
+1,2026,talk,Why Inoculation Prompting Fails on Sycophancy,Nok Man Chan,Talks and panels,,hyptest2026.txt
+1,2026,talk,Deadline-Valid Replay: Anytime-Valid Testing for LLM Inference Policies,Rui Gao,Talks and panels,,hyptest2026.txt
+1,2026,talk,Persistent Homology for Distribution Drift Detection in LLM Embedding Streams,Lei Yang,Talks and panels,,hyptest2026.txt
+1,2026,talk,"Three Tests for an Adoption-Aware Crop Recommender: Sensitivity, Permutation, Placebo",Vairaaj Bindal,Talks and panels,,hyptest2026.txt
+1,2026,talk,Transport Instability Coordinates for Early-Warning Tests of Training Loss Spikes,Kim sanghyun,Talks and panels,,hyptest2026.txt
+1,2026,talk,"Testing the ""Benign Running Statistics"" Hypothesis: Class-Conditional Batch-Normalization Substitution Rejects the Distribution-Shift Account at $p \lt10^{-19}$",Ali Saffarini,Talks and panels,,hyptest2026.txt
+1,2026,session,Organizers,,,,hyptest2026.txt
+1,2026,talk,Organizing committee,Feng Liu (organizer); Danica J Sutherland (organizer); Lester Mackey (organizer); Xiuyuan Cheng (organizer); Shayak Sen (organizer); Nathaniel Xu (organizer),Organizers,,hyptest2026.txt

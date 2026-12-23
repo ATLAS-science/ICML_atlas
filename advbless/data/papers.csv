@@ -1,0 +1,75 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Adversarial Interaction Attacks: Fooling AI to Misinterpret Human Intentions,Nodens Koren; Xingjun Ma; Qiuhong Ke; Yisen Wang; James Bailey,,,advbless2021.txt
+1,2021,paper,Towards Achieving Adversarial Robustness Beyond Perceptual Limits,Sravanti Addepalli; Samyak Jain; Gaurang Sriramanan; Shivangi Khare; Venkatesh Babu Radhakrishnan,,,advbless2021.txt
+1,2021,paper,"Using Anomaly Feature Vectors for Detecting, Classifying and Warning of Outlier Adversarial Examples",Nelson Manohar-Alers; Ryan Feng; Sahib Singh; Jiguo Song; Atul Prakash,,,advbless2021.txt
+1,2021,paper,Maximizing the robust margin provably overfits on noiseless data,Fanny Yang; Reinhard Heckel; Michael Aerni; Alexandru Tifrea; Konstantin Donhauser,,,advbless2021.txt
+1,2021,paper,Adversarial for Good? How the Adversarial ML Community's Values Impede Socially Beneficial Uses of Attacks,Kendra Albert; Maggie Delano; Bogdan Kulynych; Ram Shankar Siva Kumar,,,advbless2021.txt
+1,2021,paper,Attacking Few-Shot Classifiers with Adversarial Support Poisoning,Elre Oldewage; John Bronskill; Richard E Turner,,,advbless2021.txt
+1,2021,paper,Attention-Guided Black-box Adversarial Attacks with Large-Scale Multiobjective Evolutionary Optimization,Jie Wang; Zhaoxia Yin; Jing Jiang; Yang Du,,,advbless2021.txt
+1,2021,paper,Long-term Cross Adversarial Training: A Robust Meta-learning Method for Few-shot Classification Tasks,FAN LIU; Shuyu Zhao; Xuelong Dai; Bin Xiao,,,advbless2021.txt
+1,2021,paper,Data Poisoning Won’t Save You From Facial Recognition,Evani Radiya-Dixit; Florian Tramer,,,advbless2021.txt
+1,2021,paper,Detecting Adversarial Examples Is (Nearly) As Hard As Classifying Them,Florian Tramer,,,advbless2021.txt
+1,2021,paper,Demystifying Adversarial Training via A Unified Probabilistic Framework,Zhouchen Lin; Yisen Wang; Jiansheng Yang; Yifei Wang,,,advbless2021.txt
+1,2021,paper,Red Alarm for Pre-trained Models: Universal Vulnerability to Neuron-Level Backdoor Attacks,Zhengyan Zhang; Guangxuan Xiao; Yongwei Li; Tian Lv; Fanchao Qi; Zhiyuan Liu; Yasheng Wang; Xin Jiang; Maosong Sun,,,advbless2021.txt
+1,2021,paper,Self-Supervised Iterative Contextual Smoothing for Efficient Adversarial Defense against Gray- and Black-Box Attack,Sungmin Cha; Naeun Ko; YoungJoon Yoo; Taesup Moon,,,advbless2021.txt
+1,2021,paper,Towards Safe Reinforcement Learning via Constraining Conditional Value at Risk,Chengyang Ying; Xinning Zhou; Dong Yan; Jun Zhu,,,advbless2021.txt
+1,2021,paper,Universal Adversarial Head: Practical Protection against Video Data Leakage,Jiawang Bai; Bin Chen; Dongxian Wu; Chaoning Zhang; Shutao Xia,,,advbless2021.txt
+1,2021,paper,Membership Inference Attacks on Lottery Ticket Networks,Aadesh Bagmar; Shishira Maiya; Shruti Bidwalkar; Amol Deshpande,,,advbless2021.txt
+1,2021,paper,The Interplay between Distribution Parameters and the Accuracy-Robustness Tradeoff in Classification,Seyed Alireza Mousavi Hosseini; Amir Mohammad Abouei; Mohammad H Rohban,,,advbless2021.txt
+1,2021,paper,Limited Budget Adversarial Attack Against Online Image Stream,Hossein Mohasel Arjomandi; Mohammad Khalooei; Maryam Amirmazlaghani,,,advbless2021.txt
+1,2021,paper,Disrupting Model Training with Adversarial Shortcuts,Aditya Kusupati; Tadayoshi Kohno; Ivan Evtimov; Ian Covert,,,advbless2021.txt
+1,2021,paper,Empirical robustification of pre-trained classifiers,Mohammad Sadegh Norouzzadeh; Wan-Yi Lin; Leonid Boytsov; Leslie Rice; Huan Zhang; Filipe Condessa; Zico Kolter,,,advbless2021.txt
+1,2021,paper,Less is More: Feature Selection for Adversarial Robustness with Compressive Counter-Adversarial Attacks,Emre Ozfatura; Muhammad Zaid Hameed; Kerem Ozfatura; Deniz Gunduz,,,advbless2021.txt
+1,2021,paper,Helper-based Adversarial Training: Reducing Excessive Margin to Achieve a Better Accuracy vs. Robustness Trade-off,Rahul Rade; Seyed Moosavi,,,advbless2021.txt
+1,2021,paper,AID-Purifier: A Light Auxiliary Network for Boosting Adversarial Defense,Duhun Hwang; Eunjung Lee; Wonjong Rhee,,,advbless2021.txt
+1,2021,paper,Is It Time to Redefine the Classification Task for Deep Learning Systems?,Keji Han; Yun Li; Songcan Chen,,,advbless2021.txt
+1,2021,paper,Boosting Transferability of Targeted Adversarial Examples via Hierarchical Generative Networks,Xiao Yang; Yinpeng Dong; Tianyu Pang,,,advbless2021.txt
+1,2021,paper,Strategically-timed State-Observation Attacks on Deep Reinforcement Learning Agents,You Qiaoben; Xinning Zhou; Chengyang Ying; Jun Zhu,,,advbless2021.txt
+1,2021,paper,Whispering to DNN: A Speech Steganographic Scheme Based on Hidden Adversarial Examples for Speech Recognition Models,Haozhe Chen; Weiming Zhang; Kejiang Chen; Nenghai Yu,,,advbless2021.txt
+1,2021,paper,Improving Visual Quality of Unrestricted Adversarial Examples with Wavelet-VAE,Wenzhao Xiang; Chang Liu; Shibao Zheng,,,advbless2021.txt
+1,2021,paper,Generate More Imperceptible Adversarial Examples for Object Detection,Siyuan Liang; Xingxing Wei; Xiaochun Cao,,,advbless2021.txt
+1,2021,paper,Out of Distribution Detection and Adversarial Attacks on Deep Neural Networks for Robust Medical Image Analysis,Anisie Uwimana; Ransalu Senanayake,,,advbless2021.txt
+1,2021,paper,Indicators of Attack Failure: Debugging and Improving Optimization of Adversarial Examples,Maura Pintor; Luca Demetrio; Angelo Sotgiu; Giovanni Manca; Ambra Demontis; Nicholas Carlini; Battista Biggio; Fabio Roli,,,advbless2021.txt
+1,2021,paper,Certified robustness against adversarial patch attacks via randomized cropping,Wan-Yi Lin; Fatemeh Sheikholeslami; jinghao shi; Leslie Rice; Zico Kolter,,,advbless2021.txt
+1,2021,paper,Generalizing Adversarial Training to Composite Semantic Perturbations,Yun-Yun Tsai; Lei Hsiung; Pin-Yu Chen; Tsung-Yi Ho,,,advbless2021.txt
+1,2021,paper,Adversarial Robustness of Streaming Algorithms through Importance Sampling,Vladimir Braverman; Avinatan Hasidim; Yossi Matias; Mariano Schain; Sandeep Silwal; Samson Zhou,,,advbless2021.txt
+1,2021,paper,Enhancing Certified Robustness via Smoothed Weighted Ensembling,Chizhou Liu; Yunzhen Feng; Ranran Wang; Bin Dong,,,advbless2021.txt
+1,2021,paper,Attacking Graph Classification via Bayesian Optimisation,Xingchen Wan; Henry Kenlay; Binxin Ru; Arno Blaas; Michael A Osborne; Xiaowen Dong,,,advbless2021.txt
+1,2021,paper,Fast Minimum-norm Adversarial Attacks through Adaptive Norm Constraints,Maura Pintor; Fabio Roli; Wieland Brendel; Battista Biggio,,,advbless2021.txt
+1,2021,paper,Adversarial EXEmples: Functionality-preserving Optimization of Adversarial Windows Malware,Luca Demetrio; Battista Biggio; Giovanni Lagorio; Alessandro Armando; Fabio Roli,,,advbless2021.txt
+1,2021,paper,On Frank-Wolfe Adversarial Training,Theodoros Tsiligkaridis; Jay Roberts,,,advbless2021.txt
+1,2021,paper,ROPUST: Improving Robustness through Fine-tuning with Photonic Processors and Synthetic Gradients,Alessandro Cappelli; Ruben Ohana; Julien Launay; Laurent Meunier; Iacopo Poli,,,advbless2021.txt
+1,2021,paper,SmoothMix: Training Confidence-calibrated Smoothed Classifiers for Certified Adversarial Robustness,Jongheon Jeong; Sejun Park; Minkyu Kim; Heung-Chang Lee; Doguk Kim; Jinwoo Shin,,,advbless2021.txt
+1,2021,paper,Combating Adversaries with Anti-Adversaries,Motasem Alfarra; Juan C Perez; Ali Thabet; Adel Bibi; Phil Torr; Bernard Ghanem,,,advbless2021.txt
+1,2021,paper,Adversarial Semantic Contour for Object Detection,Yichi Zhang; Zijian Zhu; Xiao Yang; Jun Zhu,,,advbless2021.txt
+1,2021,paper,Poisoning the Search Space in Neural Architecture Search,Robert Wu; Nayan Saxena; Rohan Jain,,,advbless2021.txt
+1,2021,paper,Adversarially Robust Learning via Entropic Regularization,Gauri Jagatap; Ameya Joshi; Animesh Chowdhury; Siddharth Garg; Chinmay Hegde,,,advbless2021.txt
+1,2021,paper,Fast Certified Robust Training with Short Warmup,Zhouxing Shi; Yihan Wang; Huan Zhang; Jinfeng Yi; Cho-Jui Hsieh,,,advbless2021.txt
+1,2021,paper,Entropy Weighted Adversarial Training,Minseon Kim; Jihoon Tack; Jinwoo Shin; Sung Ju Hwang,,,advbless2021.txt
+1,2021,paper,Consistency Regularization for Adversarial Robustness,Jihoon Tack; Sihyun Yu; Jongheon Jeong; Minseon Kim; Sung Ju Hwang; Jinwoo Shin,,,advbless2021.txt
+1,2021,paper,Examining the Human Perceptibility of Black-Box Adversarial Attacks on Face Recognition,Benjamin Spetter-Goldstein; Nataniel Ruiz; Sarah Bargal,,,advbless2021.txt
+1,2021,paper,On Success and Simplicity: A Second Look at Transferable Targeted Attacks,Zhengyu Zhao; Zhuoran Liu; Martha Larson,,,advbless2021.txt
+1,2021,paper,On the Effectiveness of Poisoning against Unsupervised Domain Adaptation,Akshay Mehra; Bhavya Kailkhura; Pin-Yu Chen; Jihun Hamm,,,advbless2021.txt
+1,2021,paper,Detecting AutoAttack Perturbations in the Frequency Domain,Peter Lorenz; Paula Harder; Dominik Straßel; Margret Keuper; Janis Keuper,,,advbless2021.txt
+1,2021,paper,Defending Adversaries Using Unsupervised Feature Clustering VAE,Cheng Zhang; Pan Gao,,,advbless2021.txt
+1,2021,paper,Audio Injection Adversarial Example Attack,Xiaolei Liu; Xingshu Chen; Mingyong Yin; Yulong Wang; Teng Hu; Kangyi Ding,,,advbless2021.txt
+1,2021,paper,A Closer Look at the Adversarial Robustness of Information Bottleneck Models,Iryna Korshunova; David Stutz; Alexander Alemi; Olivia Wiles; Sven Gowal,,,advbless2021.txt
+1,2021,paper,Defending against Model Stealing via Verifying Embedded External Features,Linghui Zhu; Yiming Li; Xiaojun Jia; Yong Jiang; Shutao Xia; Xiaochun Cao,,,advbless2021.txt
+1,2021,paper,Improve Generalization and Robustness of Neural Networks via Weight Scale Shifting Invariant Regularizations,Ziquan Liu; Yufei Cui; Antoni Chan,,,advbless2021.txt
+1,2021,paper,Towards Transferable Adversarial Perturbations with Minimum Norm,Fangcheng Liu; Chao Zhang; Hongyang Zhang,,,advbless2021.txt
+1,2021,paper,Uncovering Universal Features: How Adversarial Training Improves Adversarial Transferability,Jacob M Springer; Melanie Mitchell; Garrett T Kenyon,,,advbless2021.txt
+1,2021,paper,Adversarial Sample Detection via Channel Pruning,Zuohui Chen; RenXuan Wang; Yao Lu; jingyang Xiang; Qi Xuan,,,advbless2021.txt
+1,2021,paper,Meta Adversarial Training against Universal Patches,Jan Hendrik Metzen; Nicole Finnie; Robin Hutmacher,,,advbless2021.txt
+1,2021,paper,A Primer on Multi-Neuron Relaxation-based Adversarial Robustness Certification,Kevin Roth,,,advbless2021.txt
+1,2021,paper,Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Neural Network Robustness Verification,Shiqi Wang; Huan Zhang; Kaidi Xu; Xue Lin; Suman Jana; Cho-Jui Hsieh; Zico Kolter,,,advbless2021.txt
+1,2021,paper,Robust Recovery of Adversarial Samples,Tejas Bana; Siddhant Kulkarni; Jatan Loya,,,advbless2021.txt
+1,2021,paper,Query-based Adversarial Attacks on Graph with Fake Nodes,Zhengyi Wang; Zhongkai Hao; Jun Zhu,,,advbless2021.txt
+1,2021,paper,BadNL: Backdoor Attacks Against NLP Models,Xiaoyi Chen; Ahmed Salem; Michael Backes; Shiqing Ma; Yang Zhang,,,advbless2021.txt
+1,2021,session,Talks and panels,,,,advbless2021.txt
+1,2021,talk,Adversarially Trained Neural Policies in the Fourier Domain,Ezgi Korkmaz,Talks and panels,,advbless2021.txt
+1,2021,talk,Non-Robust Feature Mapping in Deep Reinforcement Learning,Ezgi Korkmaz,Talks and panels,,advbless2021.txt
+1,2021,talk,Hidden Patch Attacks for Optical Flow,Benjamin Wortman,Talks and panels,,advbless2021.txt
+1,2021,panel,Discussion Panel #1,Hang Su; Matthias Hein; Liwei Wang; Sven Gowal; Jan Hendrik Metzen; Henry Liu; Yisen Wang,Talks and panels,,advbless2021.txt
+1,2021,panel,Discussion Panel #2,Bo Li; Nicholas Carlini; Andrzej Banburski; Kamalika Chaudhuri; Will Xiao; Cihang Xie,Talks and panels,,advbless2021.txt
+1,2021,session,Organizers,,,,advbless2021.txt
+1,2021,talk,Organizing committee,Hang Su (organizer); Yinpeng Dong (organizer); Tianyu Pang (organizer); Eric Wong (organizer); Zico Kolter (organizer); Shuo Feng (organizer); Bo Li (organizer); Henry Liu (organizer); Dan Hendrycks (organizer); Francesco Croce (organizer); Leslie Rice (organizer); Tian Tian (organizer),Organizers,,advbless2021.txt

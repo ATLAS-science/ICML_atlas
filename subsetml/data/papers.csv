@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Learning Constraints from Examples,Luc De Raedt; Andrea Passerini; Stefano Teso,,,subsetml2021.txt
+1,2021,paper,Online and Non Parametric Coresets for Bregman Divergence,Supratim Shit; Rachit Chhaya; Anirban Dasgupta; Jayesh Choudhari,,,subsetml2021.txt
+1,2021,paper,Unconstrained Submodular Maximization with Modular Costs: Tight Approximation and Application to Profit Maximization,Tianyuan Jin; Yu Yang; Renchi Yang; Jieming Shi; Keke Huang; Xiaokui Xiao,,,subsetml2021.txt
+1,2021,paper,SVP-CF: Selection via Proxy for Collaborative Filtering Data,Noveen Sachdeva; Julian McAuley; Carole-Jean Wu,,,subsetml2021.txt
+1,2021,paper,Fast Estimation Method for the Stability of Ensemble Feature Selectors,Rina Onda; Kenta Oono,,,subsetml2021.txt
+1,2021,paper,Selective Focusing Learning in Conditional GANs,Kyeongbo Kong; Kyunghun Kim; Woo-jin Song; Suk-Ju Kang,,,subsetml2021.txt
+1,2021,paper,Kernel Thinning,Raaz Dwivedi; Lester Mackey,,,subsetml2021.txt
+1,2021,paper,Multiple-criteria Based Active Learning with Fixed-size Determinantal Point Processes,Xueying ZHAN; Qing Li; Antoni Chan,,,subsetml2021.txt
+1,2021,paper,Coresets for Classification – Simplified and Strengthened,Anup Rao; Tung Mai; Cameron Musco,,,subsetml2021.txt
+1,2021,paper,Sparsifying Transformer Models with Trainable Representation Pooling,Michał Pietruszka; Łukasz Borchmann; Łukasz Garncarek,,,subsetml2021.txt
+1,2021,paper,Continual Learning via Function-Space Variational Inference: A Unifying View,Tim G. J. Rudner; Freddie Bickford Smith; Qixuan Feng; Yee-Whye Teh; Yarin Gal,,,subsetml2021.txt
+1,2021,paper,Active Learning under Pool Set Distribution Shift and Noisy Data,Andreas Kirsch; Tom Rainforth; Yarin Gal,,,subsetml2021.txt
+1,2021,paper,Sparse Bayesian Learning via Stepwise Regression,Sebastian Ament; Carla Gomes,,,subsetml2021.txt
+1,2021,paper,Mitigating Memorization in Sample Selection for Learning with Noisy Labels,Kyeongbo Kong; Junggi Lee; Youngchul Kwak; Young-Rae Cho; Seong-Eun Kim; Woo-jin Song,,,subsetml2021.txt
+1,2021,paper,High-Dimensional Variable Selection and Non-Linear Interaction Discovery in Linear Time,Raj Agrawal; Tamara Broderick,,,subsetml2021.txt
+1,2021,paper,Error-driven Fixed-Budget ASR Personalization for Accented Speakers,Abhijeet Awasthi; Sunita Sarawagi; Preethi Jyothi,,,subsetml2021.txt
+1,2021,paper,MISNN: Multiple Imputation via Semi-parametric Neural Networks,Zhiqi Bu; Zongyu Dai; Yiliang Zhang; Qi Long,,,subsetml2021.txt
+1,2021,paper,Towards Active Air Quality Station Deployment,Zeel B Patel; Nipun Batra,,,subsetml2021.txt
+1,2021,paper,Core-set Sampling for Efficient Neural Architecture Search,Jae-hun Shim; Kyeongbo Kong; Suk-Ju Kang,,,subsetml2021.txt
+1,2021,paper,On Coresets For Fair Regression,Rachit Chhaya; Anirban Dasgupta; Supratim Shit; Jayesh Choudhari,,,subsetml2021.txt
+1,2021,paper,A Comparison of Contextual and Non-Contextual Preference Ranking for Set Addition Problems,Timo Bertram; Johannes Fürnkranz; Martin Müller,,,subsetml2021.txt
+1,2021,paper,Statistical Measures For Defining Curriculum Scoring Function,Vinu Sankar Sadasivan; Anirban Dasgupta,,,subsetml2021.txt
+1,2021,paper,An Extreme Point Approach to Subset Selection,Viveck Cadambe; Bill Kay,,,subsetml2021.txt
+1,2021,paper,Tighter m-DPP Coreset Sample Complexity Bounds,Gantavya Bhatt; Jeff Bilmes,,,subsetml2021.txt
+1,2021,paper,SIMILAR: Submodular Information Measures Based Active Learning In Realistic Scenarios,Suraj Kothawade; Krishnateja Killamsetty; Rishabh Iyer,,,subsetml2021.txt
+1,2021,paper,Minimax Optimization: The Case of Convex-Submodular,Arman Adibi; Aryan Mokhtari; Hamed Hassani,,,subsetml2021.txt
+1,2021,paper,Improved Regret Bounds for Online Submodular Maximization,Omid Sadeghi; Maryam Fazel,,,subsetml2021.txt
+1,2021,paper,Differentially Private Monotone Submodular Maximization Under Matroid and Knapsack Constraints,Omid Sadeghi; Maryam Fazel,,,subsetml2021.txt
+1,2021,paper,Effective Evaluation of Deep Active Learning on Image Classification Tasks,Nathan Beck; Durga Sivasubramanian; Ganesh Ramakrishnan; Rishabh Iyer,,,subsetml2021.txt
+1,2021,paper,Active Learning Convex Halfspaces on Graphs,Maximilian Thiessen; Thomas Gärtner,,,subsetml2021.txt
+1,2021,paper,Parallel Quasi-concave set optimization: A new frontier that scales without needing submodularity,Praneeth Vepakomma; Ramesh Raskar,,,subsetml2021.txt
+1,2021,paper,Data efficiency in graph networks through equivariance,Francesco Farina; Emma Slade,,,subsetml2021.txt
+1,2021,paper,SubsetGAN: Pattern detection in the activation space for Identifying Synthesised Content,Celia Cintas; Skyler Speakman; Girmaw Abebe Tadesse; Victor Akinwande; Kommy Weldemariam,,,subsetml2021.txt
+1,2021,paper,Ordinal Embedding for Sets,Aissatou Diallo; Johannes Fürnkranz,,,subsetml2021.txt
+1,2021,paper,Differentiable architecture pruning for transfer learning,Nicolo Colombo; Yang Gao,,,subsetml2021.txt
+1,2021,paper,When does loss-based prioritization fail?,Niel Hu; Xinyu Hu; Rosanne Liu; Sara Hooker; Jason Yosinski,,,subsetml2021.txt
+1,2021,paper,Geometrical Homogeneous Clustering for Image Data Reduction,Shril Mody; Janvi Thakkar; Devvrat Joshi; Siddharth Soni; Nipun Batra; Rohan Patil,,,subsetml2021.txt
+1,2021,paper,Interactive Teaching for Imbalanced Data Summarization,Farhad Pourkamali-Anaraki; Walter Bennette,,,subsetml2021.txt
+1,2021,paper,A Practical Notation for Information-Theoretic Quantities between Outcomes and Random Variables,Andreas Kirsch; Yarin Gal,,,subsetml2021.txt
+1,2021,paper,Learning to Delegate for Large-scale Vehicle Routing,Sirui Li; Zhongxia Yan; Cathy Wu,,,subsetml2021.txt
+1,2021,paper,A Data Subset Selection Framework for Efficient Hyper-Parameter Tuning and Automatic Machine Learning,Savan Amitbhai Visalpara; Krishnateja Killamsetty; Rishabh Iyer,,,subsetml2021.txt
+1,2021,paper,"GoldiProx Selection: Faster training by learning what is learnable, not yet learned, and worth learning",Sören Mindermann; Muhammed Razzak; Adrien Morisot; Aidan Gomez; Sebastian Farquhar; Jan Brauner; Yarin Gal,,,subsetml2021.txt
+1,2021,paper,Batch Active Learning with Stochastic Acquisition Functions,Andreas Kirsch; Sebastian Farquhar; Yarin Gal,,,subsetml2021.txt
+1,2021,session,Talks and panels,,,,subsetml2021.txt
+1,2021,talk,Differentiable learning Under Algorithmic Triage,Manuel Gomez-Rodriguez,Talks and panels,,subsetml2021.txt
+1,2021,talk,Data Summarization via Bilevel Coresets,Andreas Krause,Talks and panels,,subsetml2021.txt
+1,2021,talk,Greedy and Its Friends,Amin Karbasi,Talks and panels,,subsetml2021.txt
+1,2021,talk,Benchmarks and Toolkits for Data Subset Selection in ML through DECILE: Part I,Rishabh Iyer,Talks and panels,,subsetml2021.txt
+1,2021,talk,Benchmarks and Toolkits for Data Subset Selection in ML through DECILE: Part II,Ganesh Ramakrishnan,Talks and panels,,subsetml2021.txt
+1,2021,talk,"More Information, Less Data",Jeff Bilmes,Talks and panels,,subsetml2021.txt
+1,2021,talk,Theory of feature selection,Rajiv Khanna,Talks and panels,,subsetml2021.txt
+1,2021,talk,Bayesian decision analysis for collecting nearly-optimal subsets,Daniel Kowal,Talks and panels,,subsetml2021.txt
+1,2021,talk,Using Machine Learning to Recognise Statistical Dependence,Ubai Sandouk,Talks and panels,,subsetml2021.txt
+1,2021,talk,Data-efficient and Robust Learning from Massive Datasets,Baharan Mirzasoleiman,Talks and panels,,subsetml2021.txt
+1,2021,talk,Computationally Efficient Data Selection for Deep Learning,Cody Coleman,Talks and panels,,subsetml2021.txt
+1,2021,talk,Multi-objective diversification via Submodular Counterfactual Scoring for Track Sequencing on Spotify,Rishabh Mehrotra,Talks and panels,,subsetml2021.txt
+1,2021,session,Organizers,,,,subsetml2021.txt
+1,2021,talk,Organizing committee,Rishabh Iyer (organizer); Abir De (organizer); Ganesh Ramakrishnan (organizer); Jeff Bilmes (organizer),Organizers,,subsetml2021.txt

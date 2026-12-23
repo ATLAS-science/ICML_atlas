@@ -1,0 +1,21 @@
+# CVG 2024, held with ICML 2024
+# source: https://icml.cc/virtual/2024/workshop/29968 (read 2026-12-23)
+A Systematic Comparison of fMRI-to-video Reconstruction Techniques | Camilo Fosco {Camilo Fosco Dblpcfgxfeif}; Benjamin Lahner {Benjamin Lahner Dblpcebxgbgg}; Alex Andonian {Alex Andonian Dblpcbaxbahg}; Bowen Pan {Bowen Pan Dblpbiixbbdj}; Aude Oliva {Aude Oliva Dblpjjxffdi}
+Vid3D: Synthesis of Dynamic 3D Scenes using 2D Video Diffusion | Rishab Parthasarathy {Rishab Parthasarathy Dblpcibxicea}; Zachary Ankner {Zachary Ankner Dblpddexhicf}; Aaron Gokaslan {Aaron Gokaslan Dblpccaxgibg}
+Fréchet Video Motion Distance: A Metric for Evaluating Motion Consistency in Videos | Jiahe Liu {Jiahe Liu Dblpbdcxifab}; Youran Qu {Youran Qu Dblpdfjxffaa}; Qi Yan {Qi Yan Dblpgjxefc}; xiaohui zeng {xiaohui zeng Dblphbxbhaj}; Lele Wang {Lele Wang Dblpbbxhjajyb}; Renjie Liao {Renjie Liao Dblpaixibiayb}
+EgoSim: Egocentric Exploration in Virtual Worlds with Multi-modal Conditioning | Wei Yu {Wei Yu Dblpicxchjayb}; Songheng Yin {Songheng Yin Dblpddaxaaci}; Steve Easterbrook {Steve Easterbrook Dblpexsmeasterbrook}; Animesh Garg {Animesh Garg Dblpbcdxfhci}
+Jafar: An Open-Source Genie Reimplemention in Jax | Timon Willi {Timon Willi Dblpcedxdedh}; Matthew T Jackson {Matthew T Jackson Dblpbigxedbg}; Jakob Foerster {Jakob Foerster Dblpbhgxfajf}
+Slicedit: Zero-Shot Video Editing With Text-to-Image Diffusion Models Using Spatio-Temporal Slices | Nathaniel Cohen {Nathaniel Cohen Dblpdhixbcbf}; Vladimir Kulikov {Vladimir Kulikov Dblpcgexgedbyb}; Matan Kleiner {Matan Kleiner Dblpddexhhaa}; Inbar Huberman-Spiegelglas {Inbar Huberman-Spiegelglas Dblpbjbxdbda}; Tomer Michaeli {Tomer Michaeli Dblphaxdbii}
+Large Language Models are Frame-Level Directors for Zero-Shot Text-to-Video Generation | Susung Hong {Susung Hong Dblpddaxfbch}; Junyoung Seo {Junyoung Seo Dblpcajxjdea}; Heeseong Shin {Heeseong Shin Dblpccjxjaja}; Sunghwan Hong {Sunghwan Hong Dblpcjexehdc}; Seungryong Kim {Seungryong Kim Dblpbebxjjff}
+Diverse and aligned audio-to-video generation via text-to-video model adaptation | Guy Yariv {Guy Yariv Dblpdeixaeic}; Idan Schwartz {Idan Schwartz Dblpcajxeiei}; Itai Gat {Itai Gat Dblpccbxebci}; Yossi Adi {Yossi Adi Dblpbhbxajfh}; Sagie Benaim {Sagie Benaim Dblpbcjxbdbg}; Lior Wolf {Lior Wolf Dblpidxebad}
+Overcoming Knowledge Barriers: Online Imitation Learning from Observation with Pretrained World Models | Xingyuan Zhang {Xingyuan Zhang Dblpggxdicf}; Philip Becker-Ehmck {Philip Becker-Ehmck Dblpcebxjibd}; Patrick van der Smagt {Patrick van der Smagt Dblpcexgfhd}; Maximilian Karl {Maximilian Karl Dblpbfdxefjc}
+Alignment is All You Need: A Training-free Augmentation Strategy for Pose-guided Video Generation | Xiaoyu Jin {Xiaoyu Jin Dblpdhxgddb}; Zunnan Xu {Zunnan Xu Dblpdfcxfddf}; Mingwen Ou {Mingwen Ou Dblpdigxdbja}; Wenming Yang {Wenming Yang Dblphfxcddj}
+@session Talks and panels |
+@talk Pre-Training Rectified Flow Transformer Models for Controllable Video Generation | Andreas Blattman
+@talk Learning actions, policies, rewards, and environments from videos alone | Ashley Edwards {Ashley Edwards Dblpjjxhdbc}
+@talk The Future of Video Generation: Beyond Data and Scale | Tali Dekel {Tali Dekel Dblpcdxigfd}
+@talk Wading through the noise: an intuitive look at diffusion models | Sander Dieleman {Sander Dieleman Dblpigxbafgj}
+@talk William (Bill) Peebles - TBD | William Peebles {William Peebles Dblpddgxfbci}
+@talk Leveraging LLMs to Imagine Like Humans by Aligning Representations from Vision and Language | Boyi Li {Boyi Li Dblpbdbxbbce}
+@session Organizers |
+@talk Organizing committee | Michal Geyer {Michal Geyer Dblpdafxdieh} [organizer]; Joanna Materzynska {Joanna Materzynska Dblpbjbxegdi} [organizer]; Jack Parker-Holder {Jack Parker-Holder Dblpcdhxjhjd} [organizer]; Yuge Shi {Yuge Shi Dblpcchxegie} [organizer]; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell} [organizer]; Nando de Freitas {Nando de Freitas Dblpecxgdb} [organizer]; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba} [organizer]

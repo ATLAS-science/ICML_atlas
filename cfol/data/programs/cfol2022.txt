@@ -1,0 +1,36 @@
+# CFOL 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13466 (read 2026-12-23)
+Delayed Feedback in Generalised Linear Bandits Revisited | Benjamin Howson {Benjamin Howson Dblpdagxbdch}; Ciara Pike-Burke {Ciara Pike-Burke Dblpcacxbcgd}; Sarah Filippi {Sarah Filippi Dblpbfxhbc}
+Near-optimal Regret for Adversarial MDP with Delayed Bandit Feedback | Tiancheng Jin {Tiancheng Jin Dblpcddxbcda}; Tal Lancewicki {Tal Lancewicki Dblpcicxeahc}; Haipeng Luo {Haipeng Luo Dblpgcxcfhg}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}; Aviv Rosenberg {Aviv Rosenberg Dblpccfxjdgjyc}
+Contextual Inverse Optimization: Offline and Online Learning | Omar Besbes {Omar Besbes Dblpagxhihe}; Yuri Fonseca {Yuri Fonseca Dblpcjfxjeed}; Ilan Lobel {Ilan Lobel Dblpcbxbhce}
+Decentralized Learning in Online Queuing Systems | Flore Sentenac {Flore Sentenac Dblpcjexgied}; Etienne Boursier {Etienne Boursier Dblpcadxigdd}; Vianney Perchet {Vianney Perchet Dblpidxhdji}
+Giving Complex Feedback in Online Student Learning with Meta-Exploration | Evan Liu {Evan Liu Dblpbjjxbiha}; Moritz Stephan {Moritz Stephan Dblpddexaeee}; Allen Nie {Allen Nie Dblpcahxhjjg}; Chris Piech {Chris Piech Dblpdfxbajih}; Emma Brunskill {Emma Brunskill Dblpchxbchh}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Threshold Bandit Problem with Link Assumption between Pulls and Duels | Keshav Narayan {Keshav Narayan Dblpbgcxfhbf}; Aarti Singh {Aarti Singh Dblpgexfdci}
+Meta-learning from Learning Curves Challenge: Lessons learned from the First Round and Design of the Second Round | Manh Hung Nguyen {Manh Hung Nguyen Dblphcxjejf}; Lisheng Sun {Lisheng Sun Dblpedxeeac}; Nathan Grinsztajn {Nathan Grinsztajn Dblpchixdaai}; Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}
+ActiveHedge: Hedge meets Active Learning | Bhuvesh Kumar {Bhuvesh Kumar Dblpcffxhafe}; Jacob Abernethy {Jacob Abernethy Dblpjbxcfca}; Venkatesh Saligrama {Venkatesh Saligrama Dblpghxehcb}
+Optimal Parameter-free Online Learning with Switching Cost | Zhiyu Zhang {Zhiyu Zhang Dblpefxgchbyd}; Ashok Cutkosky {Ashok Cutkosky Dblpbjbxghcf}; Ioannis Paschalidis {Ioannis Paschalidis Dblpeexcaga}
+Challenging Common Assumptions in Convex Reinforcement Learning | Mirco Mutti {Mirco Mutti Dblpcccxcibf}; Riccardo De Santi {Riccardo De Santi Dblpdbdxbgdf}; Piersilvio De Bartolomeis {Piersilvio De Bartolomeis Dblpdbdxccdf}; Marcello Restelli {Marcello Restelli Dblpgexbabb}
+Non-stationary Bandits and Meta-Learning with a Small Set of Optimal Arms | MohammadJavad Azizi {MohammadJavad Azizi Dblpccaxhhjd}; Thang Duong {Thang Duong Dblpdbexgcfh}; Yasin Abbasi-Yadkori {Yasin Abbasi-Yadkori Dblpbgxhdg}; Claire Vernade {Claire Vernade Dblpbgixihcb}; Andras Gyorgy {Andras Gyorgy Dblphcxcfbyb}; Mohammad Ghavamzadeh {Mohammad Ghavamzadeh Dblpiixgdij}
+Provably Correct SGD-based Exploration for Linear Bandit | Jialin Dong {Jialin Dong Dblpcbbxdjgi}; Lin Yang {Lin Yang Dblpbggxgcge}
+You Only Live Once: Single-Life Reinforcement Learning via Learned Reward Shaping | Annie Chen {Annie Chen Dblpfcxeigf}; Archit Sharma {Archit Sharma Dblpccaxdbgd}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Stochastic Rising Bandits for Online Model Selection | Alberto Maria Metelli {Alberto Maria Metelli Dblpcajxejeb}; Francesco Trovò {Francesco Trovò Dblpgjxbbeih}; Matteo Pirola {Matteo Pirola Dblpdcdxihcd}; Marcello Restelli {Marcello Restelli Dblpgexbabb}
+Optimism in Face of a Context: Regret Guarantees for Stochastic Contextual MDP | Orin Levy {Orin Levy Dblpdbfxaebb}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}
+Strategies for Safe Multi-Armed Bandits with Logarithmic Regret and Risk | Tianrui Chen {Tianrui Chen Dblpaexibdg}; Aditya Gangrade {Aditya Gangrade Dblpcahxicea}; Venkatesh Saligrama {Venkatesh Saligrama Dblpghxehcb}
+Provably Feedback-Efficient Reinforcement Learning via Active Reward Learning | Dingwen Kong {Dingwen Kong Dblpcjfxaabc}; Lin Yang {Lin Yang Dblpbggxgcge}
+Dynamical Linear Bandits for Long-Lasting Vanishing Rewards | Marco Mussi {Marco Mussi Dblpdcbxahfg}; Alberto Maria Metelli {Alberto Maria Metelli Dblpcajxejeb}; Marcello Restelli {Marcello Restelli Dblpgexbabb}
+Online Learning with Off-Policy Feedback | Germano Gabbianelli {Germano Gabbianelli Dblpdcexidje}; Matteo Papini {Matteo Papini Dblpcajxeijh}; Gergely Neu {Gergely Neu Dblpidxhgag}
+On Adaptivity and Confounding in Contextual Bandit Experiments | Chao Qin {Chao Qin Dblpggxddgd}; Daniel Russo {Daniel Russo Dblpbaxjjeg}
+Unimodal Mono-Partite Matching in a Bandit Setting | Matthieu Rodet {Matthieu Rodet Dblpdcfxjjeb}; Romaric Gaudel {Romaric Gaudel Dblpedxhch}
+Beyond IID: data-driven decision-making in heterogeneous environments | Omar Besbes {Omar Besbes Dblpagxhihe}; Will Ma {Will Ma Dblpigxigfa}; Omar Mouchtaki {Omar Mouchtaki Dblpdccxijgb}
+Big Control Actions Help Multitask Learning of Unstable Linear Systems | Aditya Modi {Aditya Modi Dblpbehxjdjgyc}; Ziping Xu {Ziping Xu Dblpcfixafhd}; Mohamad Kazem Shirani Faradonbeh {Mohamad Kazem Shirani Faradonbeh Dblpbgaxicad}; Ambuj Tewari {Ambuj Tewari Dblpcexfgh}
+Choosing Answers in Epsilon-Best-Answer Identification for Linear Bandits | Marc Jourdan {Marc Jourdan Dblpccixibfh}; Rémy Degenne {Rémy Degenne Dblpbfhxbaha}
+Interaction-Grounded Learning with Action-inclusive Feedback | Tengyang Xie {Tengyang Xie Dblpcchxdddf}; Akanksha Saran {Akanksha Saran Dblpbhdxgcaj}; Dylan Foster {Dylan Foster Dblpbghxechb}; Lekan Molu {Lekan Molu Dblpdccxejbf}; Ida Momennejad {Ida Momennejad Dblpcgxbbcdc}; Nan Jiang {Nan Jiang Dblpagxeeijyi}; Paul Mineiro {Paul Mineiro Dblpdfxfgbd}; John Langford {John Langford Dblphhxeeii}
+On the Importance of Critical Period in Multi-stage Reinforcement Learning | Junseok Park {Junseok Park Dblphcxeche}; Inwoo Hwang {Inwoo Hwang Dblpdbhxahdc}; Min Whoo Lee {Min Whoo Lee Dblpdaexieeh}; Hyunseok Oh {Hyunseok Oh Dblpbjfxbgih}; Minsu Lee {Minsu Lee Dblpccbxhiadyb}; Youngki Lee {Youngki Lee Dblpfbxdedyb}; Byoung-Tak Zhang {Byoung-Tak Zhang Dblpajxfgic}
+@session Talks and panels |
+@talk Learning from Preference Feedback in Combinatorial Action Spaces | Thorsten Joachims {Thorsten Joachims Dblpjxthorstenjoachims}
+@talk Online learning in digital markets | Nicolò Cesa-Bianchi {Nicolò Cesa-Bianchi Dblpcxnicolocesabianchi}
+@talk Beyond Learning from Demonstrations | Andreea Bobu {Andreea Bobu Dblpbihxciga}
+@talk Prescriptive solutions in games: from theory to scale | Julien Perolat {Julien Perolat Dblpbfexeijc}
+@talk Adversarial Attacks Against Imitation and Inverse Reinforcement Learning | Ezgi Korkmaz {Ezgi Korkmaz Dblpdaaxhida}
+@session Organizers |
+@talk Organizing committee | Rémy Degenne {Rémy Degenne Dblpbfhxbaha} [organizer]; Pierre Gaillard {Pierre Gaillard Dblpcfxcbdb} [organizer]; Wouter Koolen {Wouter Koolen Dblpefaxjafa} [organizer]; Aadirupa Saha {Aadirupa Saha Dblpbexbaaad} [organizer]

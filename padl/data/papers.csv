@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,"The Shattered Gradients Problem: If resnets are the answer, then what is the question?",David Balduzzi; Marcus Frean; Lennox Leary; J. P. Lewis; Kurt Wan-Duo Ma; Brian McWilliams,,,padl2017.txt
+1,2017,paper,Towards Deep Learning Models Resistant to Adversarial Attacks,Aleksander Madry; Aleksandar Makelov; Ludwig Schmidt; Dimitris Tsipras; Adrian Vladu,,,padl2017.txt
+1,2017,session,Talks and panels,,,,padl2017.txt
+1,2017,invited,Talk,Sanjeev Arora,Talks and panels,,padl2017.txt
+1,2017,invited,Talk,Surya Ganguli,Talks and panels,,padl2017.txt
+1,2017,invited,Talk,Ruslan Salakhutdinov,Talks and panels,,padl2017.txt
+1,2017,invited,Talk,Pedro Domingos,Talks and panels,,padl2017.txt
+1,2017,invited,Talk,Nathan Srebro,Talks and panels,,padl2017.txt
+1,2017,session,Organizers,,,,padl2017.txt
+1,2017,talk,Organizing committee,Andrzej Pronobis (organizer); Robert Gens (organizer); Sham Kakade (organizer); Pedro Domingos (organizer),Organizers,,padl2017.txt

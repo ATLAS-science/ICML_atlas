@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,On Two Ways to use Determinantal Point Processes for Monte Carlo Integration,Guillaume Gautier; Rémi Bardenet; Michal Valko,,,negdep2019.txt
+1,2019,paper,Submodular Batch Selection for Training Deep Neural Networks,K. J. Joseph; Vamshi Teja R; Krishnakant Singh; Vineeth N. Balasubramanian,,,negdep2019.txt
+1,2019,paper,Exact Sampling of Determinantal Point Processes with Sublinear Time Preprocessing,Michal Derezinski; Daniele Calandriello; Michal Valko,,,negdep2019.txt
+1,2019,paper,Seq2Slate: Re-ranking and Slate Optimization with RNNs,Irwan Bello; Sayali Kulkarni; Sagar Jain; Craig Boutilier; Ed Huai-hsin Chi; Elad Eban; Xiyang Luo; Alan Mackey; Ofer Meshi,,,negdep2019.txt
+1,2019,paper,Gaussian Process Optimization with Adaptive Sketching: Scalable and No Regret,Daniele Calandriello; Luigi Carratino; Alessandro Lazaric; Michal Valko; Lorenzo Rosasco,,,negdep2019.txt
+1,2019,session,Talks and panels,,,,negdep2019.txt
+1,2019,invited,Negative Association and Discrete Determinantal Point Processes,Victor-Emmanuel Brunel,Talks and panels,,negdep2019.txt
+1,2019,invited,Experimental Design,Aarti Singh,Talks and panels,,negdep2019.txt
+1,2019,invited,How Negative Dependence Broke the Quadratic Barrier for Learning with Graphs and Kernels,Michal Valko,Talks and panels,,negdep2019.txt
+1,2019,invited,Active Mini-Batch Sampling using Repulsive Point Processes,Cheng Zhang,Talks and panels,,negdep2019.txt
+1,2019,session,Organizers,,,,negdep2019.txt
+1,2019,talk,Organizing committee,Mike Gartrell (organizer); Jennifer Gillenwater (organizer); Alex Kulesza (organizer); Zelda Mariet (organizer),Organizers,,negdep2019.txt
+2,2020,paper,"Ensemble Kernel Methods, Implicit Regularization and Determinantal Point Processes",Joachim Schreurs; Michaël Fanuel; Johan Suykens,,,negdep2020.txt
+2,2020,paper,Mode Finding for SLC Distributions via Regularized Submodular Maximization,Ehsan Kazemi; Amin Karbasi; Moran Feldman,,,negdep2020.txt
+2,2020,paper,Constrained Maximization of Lattice Submodular Functions,Aytunc Sahin; Joachim Buhmann; Andreas Krause,,,negdep2020.txt
+2,2020,paper,On the Relationship Between Probabilistic Circuits and Determinantal Point Processes,Honghua Zhang; Steven Holtzen; Guy Van den Broeck,,,negdep2020.txt
+2,2020,session,Talks and panels,,,,negdep2020.txt
+2,2020,talk,Diversity in reinforcement learning,Takayuki Osogami,Talks and panels,,negdep2020.txt
+2,2020,talk,Talk,Rémi Bardenet,Talks and panels,,negdep2020.txt
+2,2020,talk,Scaling DPP MAP Inference,Jennifer Gillenwater,Talks and panels,,negdep2020.txt
+2,2020,talk,Negative Dependence and Sampling,Stefanie Jegelka,Talks and panels,,negdep2020.txt
+2,2020,talk,Exponentially Faster Algorithms for Machine Learning,Yaron Singer,Talks and panels,,negdep2020.txt
+2,2020,talk,Searching for Diverse Biological Sequences,Lucy Colwell,Talks and panels,,negdep2020.txt
+2,2020,talk,Determinantal Point Processes in Randomized Numerical Linear Algebra,Michael Mahoney,Talks and panels,,negdep2020.txt
+2,2020,session,Organizers,,,,negdep2020.txt
+2,2020,talk,Organizing committee,Zelda Mariet (organizer); Michal Derezinski (organizer); Mike Gartrell (organizer),Organizers,,negdep2020.txt

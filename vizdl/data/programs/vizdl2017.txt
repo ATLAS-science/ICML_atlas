@@ -1,0 +1,18 @@
+# Visualization for DL 2017, held with ICML 2017
+# source: https://icml.cc/Conferences/2017/Schedule?showEvent=21 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+SmoothGrad: removing noise by adding noise Daniel Smilkov | Nikhil Thorat {Nikhil Thorat Dblpbjaxhcda}; Been Kim {Been Kim Dblphhxidgf}
+Towards Visual Explanations for Convolutional Neural Networks via Input Resampling | Benjamin J Lengerich {Benjamin J Lengerich Dblpcadxicba}; Sandeep Konam {Sandeep Konam Dblpbfexifda}; Eric Xing {Eric Xing Dblpdgxdiff}; Stephanie Rosenthal {Stephanie Rosenthal Dblpccxebij}; Manuela Veloso {Manuela Veloso Dblpvxmanuelamveloso}
+Deep saliency: What is learnt by a deep network about saliency? | Sen He {Sen He Dblpbggxeeghyb}; Nicolas Pugeault {Nicolas Pugeault Dblpdfxbdei}
+Visualizing Feature Maps in Deep Neural Networks using DeepResolve - A Genomics Case Study | Ge Liu {Ge Liu Dblpbccxbffe}; David Gifford {David Gifford Dblpgxdavidkgifford}
+Evolutionary Visual Analysis of Deep Neural Networks | Wen Zhong {Wen Zhong Dblphbxgcbc}; Cong Xie {Cong Xie Dblpbdaxabac}; Yuan Zhong; Yang Wang; Wei Xu; Shenghui Cheng {Shenghui Cheng Dblpbbjxdccd}; Klaus Mueller {Klaus Mueller Dblpcgxgeje}
+@session Talks and panels |
+@invited Becoming friends with every pixel | Phillip Isola {Phillip Isola Dblpdgxjjii}
+@invited Understanding Generative Models in Google Brain Magenta | Cinjon Resnick {Cinjon Resnick Dblpbjjxbjdf}
+@invited Self-supervised attention for Deep Learning explanations | Nathan Hodas {Nathan Hodas Dblpdaixbbda}
+@invited Quantifying the Interpretability of Deep Visual Representations | Bolei Zhou {Bolei Zhou Dblpegxiagg}
+@invited Visual Explanations from Deep Networks | Dhruv Batra {Dhruv Batra Dblpghxgfig}
+@invited ActiVis: Visual Exploration of Industry-Scale Deep Neural Network Models | Pierre Andrews {Pierre Andrews Dblpegxdjda}
+@talk Skip-Frame Embeddings for Feature Adaptation and Visualization | Zain Shah {Zain Shah Dblpbiixgcfc}
+@session Organizers |
+@talk Organizing committee | Biye Jiang {Biye Jiang Dblpbddxaech} [organizer]; John Canny {John Canny Dblpdfjxefia} [organizer]; Polo Chau {Polo Chau Dblpbaxcgha} [organizer]; Xiangmin Fan {Xiangmin Fan Dblpbgaxecic} [organizer]; Junyan Zhu {Junyan Zhu Dblpecxghgb} [organizer]

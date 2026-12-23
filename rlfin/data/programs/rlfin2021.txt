@@ -1,0 +1,18 @@
+# Finance & E-Commerce 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8361 (read 2026-12-23)
+Analyzing the Security of Machine Learning for Algorithmic Trading | Avi Schwarzschild {Avi Schwarzschild Dblpcejxjdde}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+Leveraging Reinforcement Learning to build a Recommendation System for Incognito mode Users | Kishor Datta Gupta {Kishor Datta Gupta Dblpcdbxeicb}; Nafiz Sadman {Nafiz Sadman Dblpciexeaef}
+Dynamic Customer Embedding for Financial Service Applications | Samuel Sharpe {Samuel Sharpe Dblpcfaxjbic}; Qianyu Cheng {Qianyu Cheng Dblpcjfxjfjh}; Dwipam Katariya {Dwipam Katariya Dblpcjfxjcaf}; Karthik Rajasethupathy {Karthik Rajasethupathy Dblpecxheaj}
+Interpretable Embeddings of Customer Journeys | Simran Lamba {Simran Lamba Dblpdadxegbg}; Vamsi Potluru {Vamsi Potluru Dblpcbxeidh}; Prashant Reddy {Prashant Reddy Dblpcjexifgb}; Manuela Veloso {Manuela Veloso Dblpvxmanuelamveloso}
+How Robust are Limit Order Book Representations under Data Perturbation? | Yufei Wu {Yufei Wu Dblpdaexefie}; Mahmoud Mahfouz {Mahmoud Mahfouz Dblpcdhxjjgc}; Daniele Magazzeni {Daniele Magazzeni Dblpbexeghc}; Manuela Veloso {Manuela Veloso Dblpvxmanuelamveloso}
+@session Talks and panels |
+@invited Geometric Deep Learning: Grids, Graphs, Groups, Gauges | Michael Bronstein {Michael Bronstein Dblpahxcggi}
+@invited Addressing Model Bias and Uncertainty via Evidential Deep Learning | Daniela Rus {Daniela Rus Dblprxdanielarus}
+@invited Beyond Homophily in Graph Neural Networks | Danai Koutra {Danai Koutra Dblpjbxjjih}
+@invited Mitigating Algorithmic Discrimination in Machine Learning | Golnoosh Farnadi {Golnoosh Farnadi Dblpbeixbdjh}
+@invited Applications of normalizing flows: semi-supervised learning, anomaly detection, and continual learning | Polina Kirichenko {Polina Kirichenko Dblpcdjxigjj}
+@invited Towards Understanding Foundations of Robust Learning | Soheil Feizi {Soheil Feizi Dblpfhxcbdc}
+@invited Rethinking Product Embedding for E-commerce Machine Learning: the Application and Theoretical Perspectives | Da Xu {Da Xu Dblpadxidea}
+@invited Deep Learning on Graphs for Natural Language Processing | Lingfei Wu {Lingfei Wu Dblpchxjagayb}
+@session Organizers |
+@talk Organizing committee | Senthil Kumar {Senthil Kumar Dblpdexeeae} [organizer]; Sameena Shah {Sameena Shah Dblphixdahi} [organizer]; Joan Bruna {Joan Bruna Dblpeexihhg} [organizer]; Tom Goldstein {Tom Goldstein Dblpcfxibie} [organizer]; Erik Mueller {Erik Mueller Dblpccaxfcia} [organizer]; Oleg Rokhlenko {Oleg Rokhlenko Dblpdbxfbei} [organizer]; Hongxia Yang {Hongxia Yang Dblpgjxdadg} [organizer]; Jianpeng Xu {Jianpeng Xu Dblpbchxebgg} [organizer]; Oluwatobi O Olabiyi {Oluwatobi O Olabiyi Dblpjexbabcg} [organizer]; Charese Smiley {Charese Smiley Dblpbgfxaheg} [organizer]; C. Bayan Bruss {C. Bayan Bruss Dblpceexccjd} [organizer]; Saurabh H Nagrecha [organizer]; Svitlana Vyetrenko {Svitlana Vyetrenko Dblpcgxidjg} [organizer]

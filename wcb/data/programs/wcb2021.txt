@@ -1,0 +1,75 @@
+# WCB 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8366 (read 2026-12-23)
+Immuno-mimetic Deep Neural Networks (Immuno-Net) | Ren Wang {Ren Wang Dblpcjxfayi}; Tianqi Chen {Tianqi Chen Dblpjexiacdyd}; Stephen Lindsly {Stephen Lindsly Dblpcibxhehe}; Cooper Stansbury {Cooper Stansbury Dblpcdcxbfhh}; Indika Rajapakse {Indika Rajapakse Dblpbbhxfcce}; Alfred Olivier Hero {Alfred Olivier Hero Dblphxalfredoheroiii}
+VoroCNN: Deep Convolutional Neural Network Built on 3D Voronoi Tessellation of Protein Structures | Ilia Igashov {Ilia Igashov Dblpchixihjh}; Kliment Olechnovic {Kliment Olechnovic Dblpgbxjbib}; Maria Kadukova {Maria Kadukova Dblpbigxgcdi}; Ceslovas Venclovas {Ceslovas Venclovas Dblpgjxfcjh}; Sergei Grudinin {Sergei Grudinin Dblpgixifgb}
+Spherical Convolutions on Molecular Graphs for Protein Model Quality Assessment | Ilia Igashov {Ilia Igashov Dblpchixihjh}; Nikita Pavlichenko {Nikita Pavlichenko Dblpchixihhj}; Sergei Grudinin {Sergei Grudinin Dblpgixifgb}
+Synthetic COVID-19 Chest X-ray Dataset for Computer-Aided Diagnosis | Hasib Zunair {Hasib Zunair Dblpcefxedbc}; A. Ben Hamza {A. Ben Hamza Dblpbxabenhamza}
+Equivariant Graph Neural Networks for 3D Macromolecular Structure | Bowen Jing {Bowen Jing Dblpceixjdahyc}; Stephan Eismann {Stephan Eismann Dblpbhexihcj}; Pratham N. Soni {Pratham N. Soni Dblpcjexehfd}; Ron O. Dror {Ron O. Dror Dblpcdxcfg}
+Graph Representation Learning on Tissue-Specific Multi-Omics | Amine Amor {Amine Amor Dblpcjixageh}; Pietro Lio' {Pietro Lio' Dblplxpietrolio}; Vikash Singh {Vikash Singh Dblpdjxddij}; Ramón Viñas Torné {Ramón Viñas Torné Dblpcbhxejeeyb}; Helena Andrés-Terré {Helena Andrés-Terré Dblpcebxgijb}
+Deep neural networks identify sequence context features predictive of transcription factor binding | An Zheng {AN ZHENG Dblpcjaxgfjf}; Michael Lamkin {Michael Lamkin Dblpcjaxggfg}; Hanqing Zhao {Hanqing Zhao Dblpgixcajj}; Cynthia Wu {Cynthia Wu Dblpdahxddhf}; Hao Su {Hao Su Dblpajxejef}; Melissa Gymrek {Melissa Gymrek Dblpffxbbbjc}
+Neural message passing for joint paratope-epitope prediction | Alice Del Vecchio {Alice Del Vecchio Dblpcjexgggi}; Andreea Deac {Andreea Deac Dblpcccxdccb}; Pietro Liò {Pietro Lio' Dblplxpietrolio}; Petar Velickovic {Petar Velickovic Dblpbiexehig}
+APObind: A Dataset of Ligand Unbound Protein Conformations for Machine Learning Applications in De Novo Drug Design | Rishal Aggarwal {Rishal Aggarwal Dblpcjfxedcb}; Akash Gupta {Akash Gupta Dblpbecxfchhyc}; U. Deva Priyakumar {U. Deva Priyakumar Dblpiixjejj}
+Multimodal data visualization, denoising and clustering with integrated diffusion | Manik Kuchroo {MANIK KUCHROO Dblpceexjhgf}; Abhinav Godavarthi {Abhinav Godavarthi Dblpcifxfbdc}; Guy Wolf {Guy Wolf Dblpbcaxbdai}; Smita Krishnaswamy {Smita Krishnaswamy Dblphexcefh}
+@session Talks and panels |
+@invited Lessons from the Pandemic for Machine Learning and Medical Imaging | Carola-Bibiane Schönlieb {Carola-Bibiane Schönlieb Dblpahxibie}; Michael Roberts {Michael Roberts Dblpdbxbbjh}
+@invited Anomaly detection to find rare phenotypes | Quaid Morris {Quaid Morris Dblpmxquaidmorris}
+@invited Talk | Learning from evolution
+@talk Multigrate: single-cell multi-omic data integration | Mohammad Lotfollahi {Mohammad Lotfollahi Dblpcagxgebh}
+@talk Spotlight Set 1-1 / Statistical correction of input gradients for black box models trained with categorical input features | Antonio Majdandzic {Antonio Majdandzic Dblpdbbxhafj}
+@talk Spotlight Set 1-2 / Opportunities and Challenges in Designing Genomic Sequences | Mengyan Zhang {Mengyan Zhang Dblpchhxbfagyb}
+@talk Spotlight Set 1-3 / pmVAE: Learning Interpretable Single-Cell Representations with Pathway Modules | Stefan Stark {Stefan Stark Dblpbgbxjjfd}
+@talk Spotlight Set 1-5 / Deep Contextual Learners for Protein Networks | Michelle Li {Michelle Li Dblpgixhcbg}
+@talk Spotlight Set 1-4 / Multimodal data visualization, denoising and clustering with integrated diffusion | MANIK KUCHROO {MANIK KUCHROO Dblpceexjhgf}
+@talk Light Attention Predicts Protein Location from the Language of Life | Hannes Stärk {Hannes Stärk Dblpdaaxegch}
+@talk Highlight 1 / Representation of Features as Images with Neighborhood Dependencies forCompatibility with Convolutional Neural Networks | Omid Bazgir {Omid Bazgir Dblpcchxbegf}
+@talk Highlight 2 / VoroCNN: Deep Convolutional Neural Network Built on 3D Voronoi Tessellation of Protein Structures | Ilia Igashov {Ilia Igashov Dblpchixihjh}
+@talk Highlight 3 / DIVERSE: Bayesian Data IntegratiVE learning for precise drug ResponSE prediction | Betul Guvenc Paltun {Betul Guvenc Paltun Dblpcifxdech}
+@talk Highlight 4 / Spherical Convolutions on Molecular Graphs for Protein Model Quality Assessment | Nikita Pavlichenko {Nikita Pavlichenko Dblpchixihhj}
+@talk Highlight 5 / Data-driven Experimental Prioritization via Imputation and Submodular Optimization | Jacob Schreiber {Jacob Schreiber Dblpbgexajdc}
+@talk Highlight 6 / Data Inequality, Machine Learning and Health Disparity | Yan Gao
+@talk Highlight 7 / Deep neural networks identify sequence context features predictive of transcription factor binding | AN ZHENG {AN ZHENG Dblpcjaxgfjf}
+@talk Reconstructing unobserved cellular states from paired single-cell lineage tracing and transcriptomics data | Khalil Ouardini {Khalil Ouardini Dblpcfbxcfdc}
+@talk Spotlight Set 2-1 / Equivariant Graph Neural Networks for 3D Macromolecular Structure | Bowen Jing {Bowen Jing Dblpceixjdahyc}
+@talk Spotlight Set 2-2 / Viral Evolution and Antibody Escape Mutations using Deep Generative Models | Nicole Thadani
+@talk Spotlight Set 2-3 / Multi-Scale Representation Learning on Proteins | Charlotte Bunne {Charlotte Bunne Dblpcbhxcdei}
+@talk Spotlight Set 2-4 / Immuno-mimetic Deep Neural Networks (Immuno-Net) | Ren Wang {Ren Wang Dblpcjxfayi}
+@talk Spotlight Set 2-5 / Gene expression evolution across species, organs and sexes in Drosophila | Soumitra Pal
+@talk A Bayesian Mutation-Selection Model of Evolutionary Constraints on Coding Sequences | Berk Alpay
+@talk Improving confident peptide identifications across mass spectrometry runs by learning deep representations of TIMS-MS1 features | Soroor Hediyeh-zadeh {Soroor Hediyeh-zadeh Dblpdfbxaieh}
+@talk Semi-supervised Deconvolution of Spatial Transcriptomics in Breast Tumors | xueer chen
+@talk Epiphany: Predicting the Hi-C Contact Map from 1D Epigenomic Data | Rui Yang
+@talk MultImp: Multiomics Generative Models for Data Imputation | Yining Jiao {Yining Jiao Dblpcdexfiae}
+@talk Multigrate: single-cell multi-omic data integration | Anastasia Litinetskaya {Anastasia Litinetskaya Dblpeaexfbda}
+@talk Deconvolution of the T cell immune response using multi-modal learning | Felix Drost {Felix Drost Dblpcicxjfga}
+@talk Deep Contextual Learners for Protein Networks | Michelle Li {Michelle Li Dblpgixhcbg}
+@talk Integrating unpaired scRNA-seq and scATAC-seq with unequal cell type compositions | Ziqi Zhang
+@talk Fingerprint VAE | Andrea Karlova {Andrea Karlova Dblpebdxajfg}
+@talk Identifying systematic variation in gene-gene interactions at the single-cell level by leveraging low-resolution population-level data | Elior Rahmani {Elior Rahmani Dblpbegxjici}
+@talk Distance-Enhanced Graph Neural Network for Link Prediction | Yingce Xia {Yingce Xia Dblpbeexhhdh}
+@talk Viral Evolution and Antibody Escape Mutations using Deep Generative Models | Nicole Thadani
+@talk Statistical correction of input gradients for black box models trained with categorical input features | Antonio Majdandzic {Antonio Majdandzic Dblpdbbxhafj}
+@talk Data-driven Experimental Prioritization via Imputation and Submodular Optimization | Jacob Schreiber {Jacob Schreiber Dblpbgexajdc}
+@talk Opportunities and Challenges in Designing Genomic Sequences | Mengyan Zhang {Mengyan Zhang Dblpchhxbfagyb}
+@talk Data Inequality, Machine Learning and Health Disparity | Yan Gao
+@talk VEGN: variant effect prediction with graph neural network | Carolin Lawrence {Carolin Lawrence Dblpbjbxgafg}
+@talk NeuRL: Closed-form Inverse Reinforcement Learning for Neural Decoding | Joschka Boedecker {Joschka Boedecker Dblpiexfefh}
+@talk Prediction of RNA-protein Interactions Using a Nucleotide Language Model | Keisuke Yamada {Keisuke Yamada Dblpahxjjic}
+@talk Reference-free cell type annotation and phenotype characterisation in single cell RNA sequencing by learning geneset representations | Soroor Hediyeh-zadeh {Soroor Hediyeh-zadeh Dblpdfbxaieh}
+@talk Simultaneous Selection of Multiple Important Single Nucleotide Polymorphisms in Familial Genome Wide Association Studies Data | Subhabrata Majumdar {Subhabrata Majumdar Dblpbgdxjjhh}
+@talk Designing Interpretable Convolution-Based Hybrid Networks for Genomics | Rohan Ghotra
+@talk Gene expression evolution across species, organs and sexes in Drosophila | Soumitra Pal
+@talk Effective Surrogate Models for Protein Design with Bayesian Optimization | Nate Gruver {Nate Gruver Dblpccdxffgi}
+@talk Drug Repurposing using Link Prediction on Knowledge Graphs | Martin Taraz {Martin Taraz Dblpcjcxgebf}
+@talk Exploring the latent space of deep generative models: Applications to G-protein coupled receptors | Lood van Niekerk {Lood van Niekerk Dblpdgjxhhbf}
+@talk MultiMAP: Dimensionality Reduction and Integration of Multimodal Data | Mika Jain
+@talk Towards better understanding of developmental disorders from integration of spatial single-cell transcriptomics and epigenomics | Guojie Zhong
+@talk Representation of Features as Images with Neighborhood Dependencies forCompatibility with Convolutional Neural Networks | Omid Bazgir {Omid Bazgir Dblpcchxbegf}
+@talk pmVAE: Learning Interpretable Single-Cell Representations with Pathway Modules | Stefan Stark {Stefan Stark Dblpbgbxjjfd}
+@talk DynaMorph: self-supervised learning of morphodynamic states of live cells | Zhenqin Wu {Zhenqin Wu Dblpbjixbcge}
+@talk Graph attribution methods applied to understanding immunogenicity in glycans | Somesh Mohapatra {Somesh Mohapatra Dblpcigxibee}
+@talk Prot-A-GAN: Automatic Protein Function Annotation using GAN-inspired Knowledge Graph Embedding | Bishnu Sarker {Bishnu Sarker Dblpiixbaice}
+@talk Representation learning of genomic sequence motifs via information maximization | Nicholas Lee {Nicholas Lee Dblphgxbbcje}
+@talk TCR-epitope binding affinity prediction using multi-head self attention model | Michael Cai {Michael Cai Dblpbhhxheah}
+@talk Multi-target optimization for drug discovery using generative models | Anirudh jain {Anirudh jain Dblpcdfxhebc}
+@session Organizers |
+@talk Organizing committee | Yubin Xie {Yubin Xie Dblpabxjjaa} [organizer]; Cassandra Burdziak {Cassandra Burdziak Dblpcdgxgadj} [organizer]; Amine Remita [organizer]; Elham Azizi {Elham Azizi Dblpbegxaeje} [organizer]; Abdoulaye Baniré Diallo {Abdoulaye Baniré Diallo Dblpbbxbehi} [organizer]; Sandhya Prabhakaran {Sandhya Prabhakaran Dblpjexiebb} [organizer]; Debora Marks {Debora Marks Dblphhxfaaj} [organizer]; Dana Pe'er {Dana Pe'er Dblpdhxgjgg} [organizer]; Wesley Tansey {Wesley Tansey Dblpcdxgcje} [organizer]; Julia Vogt {Julia Vogt Dblpbdxiebc} [organizer]; Engelbert MEPHU NGUIFO {Engelbert MEPHU NGUIFO Dblpbaxdidc} [organizer]; Jaan Altosaar {Jaan Altosaar Dblpbghxdiag} [organizer]; Anshul Kundaje {Anshul Kundaje Dblpjfxbbah} [organizer]; Sabeur Aridhi {Sabeur Aridhi Dblpajxhidd} [organizer]; Bishnu Sarker {Bishnu Sarker Dblpiixbaice} [organizer]; Wajdi Dhifli {Wajdi Dhifli Dblpjaxhidd} [organizer]; Alexander Anderson {Alexander Anderson Dblpbjbxdifi} [organizer]

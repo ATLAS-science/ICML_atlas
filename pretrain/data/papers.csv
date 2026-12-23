@@ -1,0 +1,64 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Neural Scaling of Deep Chemical Models,Connor Coley; Nathan C. Frey,,,pretrain2022.txt
+1,2022,paper,Multimodal Masked Autoencoders Learn Transferable Representations,Xinyang Geng; Hao Liu; Lisa Lee; Dale Schuurmans; Sergey Levine; Pieter Abbeel,,,pretrain2022.txt
+1,2022,paper,Exploring the Limits of Large Scale Pre-training,Samira Abnar; Mostafa Dehghani; Behnam Neyshabur; Hanie Sedghi,,,pretrain2022.txt
+1,2022,paper,Pre-Train Your Loss: Easy Bayesian Transfer Learning with Informative Prior,Ravid Shwartz-Ziv; Micah Goldblum; Hossein Souri; Sanyam Kapoor; Chen Zhu; Yann LeCun; Andrew Wilson,,,pretrain2022.txt
+1,2022,paper,Plex: Towards Reliability using Pretrained Large Model Extensions,Dustin Tran; Andreas Kirsch; Balaji Lakshminarayanan; Huiyi Hu; Du Phan; D. Sculley; Jasper Snoek; Jeremiah Liu; JIE REN; Joost van Amersfoort; Kehang Han; Estefany Kelly Buchanan; Kevin Murphy; Mark Collier; Michael Dusenberry; Neil Band; Nithum Thain; Rodolphe Jenatton; Tim G. J Rudner; Yarin Gal; Zachary Nado; Zelda Mariet; Zi Wang; Zoubin Ghahramani,,,pretrain2022.txt
+1,2022,paper,Efficient Task Adaptation by Mixing Discovered Skills,Eunseok Yang; JUNGSUB RHIM; Taesup Kim,,,pretrain2022.txt
+1,2022,paper,Non-Markovian Policies for Unsupervised Reinforcement Learning in Multiple Environments,Pietro Maldini; Mirco Mutti; Riccardo De Santi; Marcello Restelli,,,pretrain2022.txt
+1,2022,paper,On the Importance of Hyperparameters and Data Augmentation for Self-Supervised Learning,Diane Wagner; Fabio Ferreira; Danny Stoll; Robin Tibor Schirrmeister; Samuel Gabriel Müller; Frank Hutter,,,pretrain2022.txt
+1,2022,paper,Learning Large-scale Universal User Representation with Sparse Mixture of Experts,Caigao Jiang; Siqiao Xue; James Zhang; Lingyue Liu; Zhibo Zhu; Hongyan Hao,,,pretrain2022.txt
+1,2022,paper,Pushing the limits of self-supervised ResNets: Can we outperform supervised learning without labels on ImageNet?,Nenad Tomasev; Ioana Bica; Brian McWilliams; Lars Buesing; Razvan Pascanu; Charles Blundell; Jovana Mitrovic,,,pretrain2022.txt
+1,2022,paper,How robust are pre-trained models to distribution shift?,Yuge Shi; Imant Daunhawer; Julia Vogt; Phil Torr; Amartya Sanyal,,,pretrain2022.txt
+1,2022,paper,Is Self-Supervised Contrastive Learning More Robust Than Supervised Learning?,Yuanyi Zhong; Haoran Tang; Junkun Chen; Jian Peng; Yu-Xiong Wang,,,pretrain2022.txt
+1,2022,paper,Leader-based Pre-training Framework for Cooperative Multi-Agent Reinforcement Learning,Wenqi Chen; Xin Zeng; Amber Li,,,pretrain2022.txt
+1,2022,paper,Pixel-level Correspondence for Self-Supervised Learning from Video,Yash Sharma; Yi Zhu; Chris Russell; Thomas Brox,,,pretrain2022.txt
+1,2022,paper,Pre-Training on a Data Diet: Identifying Sufficient Examples for Early Training,Mansheej Paul; Brett Larsen; Surya Ganguli; Jonathan Frankle; Gintare Karolina Dziugaite,,,pretrain2022.txt
+1,2022,paper,Enhancing Multi-hop Connectivity for Graph Convolutional Networks,Songtao Liu; Shixiong Jing; Tong Zhao; Zengfeng Huang; Dinghao Wu,,,pretrain2022.txt
+1,2022,paper,Investigating Why Contrastive Learning Benefits Robustness against Label Noise,Yihao Xue; Kyle Whitecross; Baharan Mirzasoleiman,,,pretrain2022.txt
+1,2022,paper,Pretraining a Neural Network before Knowing Its Architecture,Boris Knyazev,,,pretrain2022.txt
+1,2022,paper,Improved Logical Reasoning of Language Models via Differentiable Symbolic Programming,Hanlin Zhang; Ziyang Li; Jiani Huang; Mayur Naik; Eric Xing,,,pretrain2022.txt
+1,2022,paper,How well do contrastively trained models transfer?,M. Moein Shariatnia; Rahim Entezari; Mitchell Wortsman; Olga Saukh; Ludwig Schmidt,,,pretrain2022.txt
+1,2022,paper,Vote for Nearest Neighbors Meta-Pruning of Self-Supervised Networks,Haiyan Zhao; Tianyi Zhou; Guodong Long; Jing Jiang; Chengqi Zhang,,,pretrain2022.txt
+1,2022,paper,On Combining Global and Localized Self-Supervised Models of Speech,Sri Harsha Dumpala; Chandramouli Shama Sastry; Rudolf Uher; Sageev Oore,,,pretrain2022.txt
+1,2022,paper,Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning,Weixin Liang; Yuhui Zhang; Yongchan Kwon; Serena Yeung; James Zou,,,pretrain2022.txt
+1,2022,paper,Robustness to Adversarial Gradients: A Glimpse Into the Loss Landscape of Contrastive Pre-training,Philip Fradkin; Lazar Atanackovic; Michael Zhang,,,pretrain2022.txt
+1,2022,paper,Self-Destructing Models: Increasing the Costs of Harmful Dual Uses in Foundation Models,Eric Mitchell; Peter Henderson; Christopher Manning; Dan Jurafsky; Chelsea Finn,,,pretrain2022.txt
+1,2022,paper,Flaky Performances when Pre-Training on Relational Databases with a Plan for Future Characterization Efforts,Shengchao Liu; David Vazquez; Jian Tang; Pierre-André Noël,,,pretrain2022.txt
+1,2022,paper,Training strategies with unlabeled and few labeled examples under 1-pixel attack by combining supervised and self-supervised learning,Gabriel Biscaro Cavallari; Moacir Ponti,,,pretrain2022.txt
+1,2022,paper,Contrastive Learning Can Find An Optimal Basis For Approximately Invariant Functions,Daniel D. Johnson; Ayoub El Hanchi; Chris Maddison,,,pretrain2022.txt
+1,2022,paper,Memorization in NLP Fine-tuning Methods,FatemehSadat Mireshghallah; Archit Uniyal; Tianhao Wang; David Evans; Taylor Berg-Kirkpatrick,,,pretrain2022.txt
+1,2022,paper,Feed-Forward Source-Free Latent Domain Adaptation via Cross-Attention,Ondrej Bohdal; Da Li; Xu Hu; Timothy Hospedales,,,pretrain2022.txt
+1,2022,paper,On the Subspace Structure of Gradient-Based Meta-Learning,Gustaf Tegnér; Alfredo Reichlin; Hang Yin; Mårten Björkman; Danica Kragic,,,pretrain2022.txt
+1,2022,paper,Reinforcement Learning Assisted Layer-wise Fine-Tuning for Transfer Learning,Tanvir Mahmud; Natalia Frumkin; Diana Marculescu,,,pretrain2022.txt
+1,2022,paper,Improved Generalization Bounds for Transfer Learning via Neural Collapse,Tomer Galanti; Andras Gyorgy; Marcus Hutter,,,pretrain2022.txt
+1,2022,paper,Predicting Human Similarity Judgments Using Large Language Models,Raja Marjieh; Ilia Sucholutsky; Theodore R Sumers; Nori Jacoby; Thomas Griffiths,,,pretrain2022.txt
+1,2022,paper,Federated Learning from Pre-Trained Models: A Contrastive Learning Approach,Yue Tan; Guodong Long; Jie Ma; LU LIU; Tianyi Zhou; Jing Jiang,,,pretrain2022.txt
+1,2022,paper,Similarity of Pre-trained and Fine-tuned Representations,Thomas Goerttler; Klaus Obermayer,,,pretrain2022.txt
+1,2022,paper,Hyper-Representation for Pre-Training and Transfer Learning,Konstantin Schürholt; Boris Knyazev; Xavier Giro-i-Nieto; Damian Borth,,,pretrain2022.txt
+1,2022,paper,What Do We Maximize In Self-Supervised Learning?,Ravid Shwartz-Ziv; Randall Balestriero; Yann LeCun,,,pretrain2022.txt
+1,2022,paper,ECLIP: Efficient Contrastive Language-Image Pretraining via Ensemble Confidence Learning and Masked Language Modeling,Jue Wang; Haofan Wang; Weijia Wu; Jincan Deng; Yu Lu; Xiaofeng Guo; Debing Zhang,,,pretrain2022.txt
+1,2022,paper,Boosting Monolingual Sentence Representation with Large-scale Parallel Translation Datasets,Jue Wang; Haofan Wang; Xing Wu; Chaochen Gao; Debing Zhang,,,pretrain2022.txt
+1,2022,paper,Knowledge Distillation for Efficient Sequences of Training Runs,Xingyu Liu; Alexander Leonardi; Lu Yu; Christopher Gilmer-Hill; Matthew Leavitt; Jonathan Frankle,,,pretrain2022.txt
+1,2022,paper,Energy-Inspired Self-Supervised Pretraining for Vision Models,Ze Wang; Jiang Wang; Zicheng Liu; Qiang Qiu,,,pretrain2022.txt
+1,2022,paper,On the Connection between Pre-training Data Diversity and Robustness,Vivek Ramanujan; Thao Nguyen; Ludwig Schmidt; Ali Farhadi,,,pretrain2022.txt
+1,2022,paper,Pre-Trained Image Encoder for Generalizable Visual Reinforcement Learning,Zhecheng Yuan; Zhengrong Xue; Bo Yuan; Xueqian Wang; Yi Wu; Yang Gao; Huazhe Xu,,,pretrain2022.txt
+1,2022,paper,Self-Supervised Time Series Representation Learning with Temporal-Instance Similarity Distillation,Ainaz Hajimoradlou; Leila Pishdad; Frederick Tung; Maryna Karpusha,,,pretrain2022.txt
+1,2022,paper,Protein Representation Learning by Geometric Structure Pretraining,Zuobai Zhang; Minghao Xu; Arian Jamasb; Vijil Chenthamarakshan; Aurelie Lozano; Payel Das; Jian Tang,,,pretrain2022.txt
+1,2022,paper,Manifold Characteristics That Predict Downstream Task Performance,Ruan van der Merwe; Gregory Newman; Etienne Barnard,,,pretrain2022.txt
+1,2022,paper,"PARS-Push: Personalized, Asynchronous and Robust Decentralized Optimization",Mohammad Taha Toghani; Soomin Lee; Cesar Uribe,,,pretrain2022.txt
+1,2022,paper,Evaluating Self-Supervised Learned Molecular Graphs,Hanchen Wang; Shengchao Liu; Jean Kaddour; Qi Liu; Jian Tang; Matt Kusner; Joan Lasenby,,,pretrain2022.txt
+1,2022,paper,PSP-HDRI+: A Synthetic Dataset Generator for Pre-Training of Human-Centric Computer Vision Models,Salehe Erfanian Ebadi; Saurav Dhakad; Sanjay Vishwakarma; Chunpu Wang; You-Cyuan Jhang; Maciek Chociej; Adam Crespi; Alex Thaman; Sujoy Ganguly,,,pretrain2022.txt
+1,2022,paper,Generative Self-training Improves Pre-training for Visual Dialog,Gi-Cheon Kang; Sungdong Kim; Jin-Hwa Kim; Donghyun Kwak; Byoung-Tak Zhang,,,pretrain2022.txt
+1,2022,paper,The Trade-off between Label Efficiency and Universality of Representations from Contrastive Learning,Zhenmei Shi; Jiefeng Chen; Kunyang Li; Jayaram Raghuram; Xi Wu; Yingyiu Liang; Somesh Jha,,,pretrain2022.txt
+1,2022,paper,"Democratizing Contrastive Language-Image Pre-training: A CLIP Benchmark of Data, Model, and Supervision",Yufeng Cui; Lichen Zhao; Feng Liang; Yangguang Li; Jing Shao,,,pretrain2022.txt
+1,2022,paper,LAVA: Language Audio Vision Alignment for Pre-Training Transformers on Video Data,Sumanth Gurram; David Chan; Andy Fang; John Canny,,,pretrain2022.txt
+1,2022,session,Talks and panels,,,,pretrain2022.txt
+1,2022,talk,"Chinchillas, Flamingos, and Gatos: Few-Shot Learning through Pre-training",Oriol Vinyals,Talks and panels,,pretrain2022.txt
+1,2022,talk,"How Neural Networks See, Learn and Forget",Maithra Raghu,Talks and panels,,pretrain2022.txt
+1,2022,talk,"Program Synthesis, Program Semantics, and Large Language Models",Charles Sutton,Talks and panels,,pretrain2022.txt
+1,2022,talk,Simplifying and Simplifying Self-Supervised Visual Representation Pre-Training,Xinlei Chen,Talks and panels,,pretrain2022.txt
+1,2022,talk,Unified and Efficient Multimodal Pretraining across Vision and Language,Mohit Bansal,Talks and panels,,pretrain2022.txt
+1,2022,talk,Benefits and Challenges of Pre-training for Environmental Monitoring,Sara Beery,Talks and panels,,pretrain2022.txt
+1,2022,session,Organizers,,,,pretrain2022.txt
+1,2022,talk,Organizing committee,Huaxiu Yao (organizer); Hugo Larochelle (organizer); Percy Liang (organizer); Colin Raffel (organizer); Jian Tang (organizer); Ying WEI (organizer); Saining Xie (organizer); Eric Xing (organizer); Chelsea Finn (organizer),Organizers,,pretrain2022.txt

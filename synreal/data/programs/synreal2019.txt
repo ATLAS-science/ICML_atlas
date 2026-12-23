@@ -1,0 +1,14 @@
+# Synthetic Realities 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3512 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Limits of Deepfake Detection: A Robust Estimation Viewpoint | Sakshi Agarwal {Sakshi Agarwal Dblpbfcxdhef}; Lav R. Varshney {Lav R. Varshney Dblpdgxeaci}
+We Need No Pixels: Video Manipulation Detection Using Stream Descriptors | David Güera {David Güera Dblpbjfxfefi}; Sriram Baireddy {Sriram Baireddy Dblpcedxdcia}; Paolo Bestagini {Paolo Bestagini Dblpfdxbbada}; Stefano Tubaro {Stefano Tubaro Dblpfcxdica}; Edward J. Delp {Edward J. Delp Dblpdxedwardjdelp}
+A Utility-Preserving GAN for Face Obscuration | Hanxiang Hao {Hanxiang Hao Dblpcebxfjcc}; David Güera {David Güera Dblpbjfxfefi}; Amy R. Reibman {Amy R. Reibman Dblpgcxfacf}; Edward J. Delp {Edward J. Delp Dblpdxedwardjdelp}
+@session Talks and panels |
+@invited Talk | Matt Turek {Matt Turek Dblphjxbeib}
+@invited Neural Imaging Pipelines - the Scourge or Hope of Forensics? | Pawel Korus {Pawel Korus Dblpghxbagji}
+@invited Talk | Luisa Verdoliva {Luisa Verdoliva Dblpgcxjc}
+@invited Talk | Aviv Ovadya {Aviv Ovadya Dblphfxhebb}
+@panel Panel discussion | Delip Rao {Delip Rao Dblpgfxehhg}
+@session Organizers |
+@talk Organizing committee | Battista Biggio {Battista Biggio Dblpcjxbida} [organizer]; Pavel Korshunov {Pavel Korshunov Dblpiexfd} [organizer]; Thomas Mensink {Thomas Mensink Dblpjfxcghh} [organizer]; Giorgio Patrini {Giorgio Patrini Dblpaaxifce} [organizer]; Arka Sadhu {Arka Sadhu Dblpcehxfjbh} [organizer]; Delip Rao {Delip Rao Dblpgfxehhg} [organizer]

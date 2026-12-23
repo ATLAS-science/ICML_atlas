@@ -1,0 +1,12 @@
+# Large Scale Learning 2008, held with ICML 2008
+# source: https://icml.cc/Conferences/2008/workshops.shtml.html (read 2026-12-23)
+Triple Jump Linear SVM | Han-Shen Huang {Han-Shen Huang Dblpecxbhdi}; Chun-Nan Hsu {Chun-Nan Hsu Dblphxchunnanhsu}
+@session Talks and panels |
+@invited Talk | Ronan Collobert {Ronan Collobert Dblpadxeadc}
+@invited Talk | Chih-Jen Lin {Chih-Jen Lin Dblpgbxbcbi}
+@talk AV SVM | Jochen Garcke {Jochen Garcke Dblpijxgbic}
+@talk liblinear | Hsiang-Fu Yu {Hsiang-Fu Yu Dblpjhxbhcj}
+@talk Parallel Decision Tree | Yossi Richter {Yossi Richter Dblpebxfbhd}
+@talk SDM SVM L1 and L2 | S. Sathiya Keerthi {S. Sathiya Keerthi Dblpdfxghdc}
+@talk Averaging of Selective Naive Bayes Classifiers | Marc Boullé {Marc Boullé Dblpjexfcag}
+@talk SGD-QN, LaRank | Antoine Bordes {Antoine Bordes Dblpejxefhc}

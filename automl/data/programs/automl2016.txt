@@ -1,0 +1,14 @@
+# AutoML 2016, held with ICML 2016
+# source: http://proceedings.mlr.press/v64/ (read 2026-12-23)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Adapting Multicomponent Predictive Systems using Hybrid Adaptation Strategies with Auto-WEKA in Process Industry | Manuel Martin Salvador {Manuel Martin Salvador Dblpbcexhgai}; Marcin Budka {Marcin Budka Dblpjexihha}; Bogdan Gabrys {Bogdan Gabrys Dblphgxgbih}
+Towards Automatically-Tuned Neural Networks | Hector Mendoza {Hector Mendoza Dblpbjfxjjcd}; Aaron Klein {Aaron Klein Dblpbhixdcib}; Matthias Feurer {Matthias Feurer Dblpcfxegcjyb}; Jost Tobias Springenberg {Jost Tobias Springenberg Dblpbbgxgfbh}; Frank Hutter {Frank Hutter Dblpijxfdid}
+Effect of Incomplete Meta-dataset on Average Ranking Method | Salisu Mamman Abdulrahman {Salisu Mamman Abdulrahman Dblpbfcxgbgj}; Pavel Brazdil {Pavel Brazdil Dblpbexcfda}
+Bayesian optimization for automated model selection | Gustavo Malkomes {Gustavo Malkomes Dblpbfgxdgad}; Chip Schaff {Chip Schaff Dblpbjbxggij}; Roman Garnett {Roman Garnett Dblpcjxhafi}
+Scalable Structure Discovery in Regression using Gaussian Processes | Hyunjik Kim {Hyunjik Kim Dblpbiaxfdij}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}
+Parameter-Free Convex Learning through Coin Betting | Francesco Orabona {Francesco Orabona Dblpiaxdhja}; Dávid Pál {Dávid Pál Dblphaxfbei}
+TPOT: A Tree-based Pipeline Optimization Tool for Automating Machine Learning | Randal S. Olson {Randal S. Olson Dblpbdcxcaei}; Jason H. Moore {Jason H. Moore Dblpahxdbf}
+A Strategy for Ranking Optimization Methods using Multiple Criteria | Ian Dewancker {Ian Dewancker Dblpbhhxjbjb}; Michael McCourt {Michael McCourt Dblpbcgxibej}; Scott Clark {Scott Clark Dblpccxbbcge}; Patrick Hayes {Patrick Hayes Dblpecxbajahyc}; Alexandra Johnson {Alexandra Johnson Dblpbhhxjcec}; George Ke {George Ke Dblpbhhxiifi}
+A brief Review of the ChaLearn AutoML Challenge: Any-time Any-dataset Learning without Human Intervention | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}; Imad Chaabane {Imad Chaabane Dblpbjfxjihb}; Hugo Jair Escalante {Hugo Jair Escalante Dblpigxcgjd}; Sergio Escalera {Sergio Escalera Dblphhxffch}; Damir Jajetic {Damir Jajetic Dblpbjfxjhhc}; James Robert Lloyd {James Robert Lloyd Dblpbcgxbhfe}; Núria Macià {Núria Macià Dblpcgxcdbj}; Bisakha Ray {Bisakha Ray Dblpbeixfjgh}; Lukasz Romaszko {Lukasz Romaszko Dblpgdxjace}; Michèle Sebag {Michèle Sebag Dblpsxmichelesebag}; Alexander R. Statnikov {Alexander R. Statnikov Dblpfhxedeg}; Sébastien Treguer {Sébastien Treguer Dblpbjfxjidg}; Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}
+@session Organizers |
+@talk Organizing committee | Frank Hutter {Frank Hutter Dblpijxfdid} [organizer]; Lars Kotthoff {Lars Kotthoff Dblpecxhigf} [organizer]; Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef} [organizer]

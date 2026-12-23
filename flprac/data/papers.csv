@@ -1,0 +1,63 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,On the Still Unreasonable Effectiveness of Federated Averaging for Heterogeneous Distributed Learning,Kumar Kshitij Patel; Margalit Glasgow; Lingxiao Wang; Nirmit Joshi; Nati Srebro,,,flprac2023.txt
+1,2023,paper,Towards a Theoretical and Practical Understanding of One-Shot Federated Learning with Fisher Information,Divyansh Jhunjhunwala; Shiqiang Wang; Gauri Joshi,,,flprac2023.txt
+1,2023,paper,Machine Learning with Feature Differential Privacy,Saeed Mahloujifar; Chuan Guo; G. Edward Suh; Kamalika Chaudhuri,,,flprac2023.txt
+1,2023,paper,Hiding in Plain Sight: Disguising Data Stealing Attacks in Federated Learning,Kostadin Garov; Dimitar I. Dimitrov; Nikola Jovanović; Martin Vechev,,,flprac2023.txt
+1,2023,paper,Beyond Secure Aggregation: Scalable Multi-Round Secure Collaborative Learning,Umit Basaran; Xingyu Lu; Basak Guler,,,flprac2023.txt
+1,2023,paper,Federated Experiment Design under Distributed Differential Privacy,Wei-Ning Chen; Graham Cormode; Akash Bharadwaj; Peter Romov; Ayfer Ozgur,,,flprac2023.txt
+1,2023,paper,FedFwd: Federated Learning without Backpropagation,Seonghwan Park; Dahun Shin; Jinseok Chung; Namhoon Lee,,,flprac2023.txt
+1,2023,paper,Unleashing the Power of Randomization in Auditing Differentially Private ML,Krishna Pillutla; Galen Andrew; Peter Kairouz; Brendan McMahan; Alina Oprea; Sewoong Oh,,,flprac2023.txt
+1,2023,paper,Demystifying Local and Global Fairness Trade-offs in Federated Learning Using Information Theory,Faisal Hamman; Sanghamitra Dutta,,,flprac2023.txt
+1,2023,paper,Fast and Communication Efficient Decentralized Learning with Local Updates,Peyman Gholami; Hulya Seferoglu,,,flprac2023.txt
+1,2023,paper,Distributed Architecture Search over Heterogeneous Distributions,Erum Mushtaq; Chaoyang He; Jie Ding; Salman Avestimehr,,,flprac2023.txt
+1,2023,paper,Re-Weighted Softmax Cross-Entropy to Control Forgetting in Federated Learning,Gwen Legate; Lucas Caccia; Eugene Belilovsky,,,flprac2023.txt
+1,2023,paper,Tackling the Data Heterogeneity in Asynchronous Federated Learning with Cached Update Calibration,Yujia Wang; Yuanpu Cao; Jingcheng Wu; Ruoyu Chen; Jinghui Chen,,,flprac2023.txt
+1,2023,paper,Privacy Amplification via Compression: Achieving the Optimal Privacy-Accuracy-Communication Trade-off in Distributed Mean Estimation,Wei-Ning Chen; Dan Song; Ayfer Ozgur; Peter Kairouz,,,flprac2023.txt
+1,2023,paper,FedSelect: Customized Selection of Parameters for Fine-Tuning during Personalized Federated Learning,Rishub Tamirisa; John Won; Chengjun Lu; Ron Arel; Andy Zhou,,,flprac2023.txt
+1,2023,paper,A New Theoretical Perspective on Data Heterogeneity in Federated Optimization,Jiayi Wang; Shiqiang Wang; Rong-Rong Chen; Mingyue Ji,,,flprac2023.txt
+1,2023,paper,Don’t Memorize; Mimic The Past: Federated Class Incremental Learning Without Episodic Memory,Sara Babakniya; Zalan Fabian; Chaoyang He; Mahdi Soltanolkotabi; Salman Avestimehr,,,flprac2023.txt
+1,2023,paper,Fed-CPrompt: Contrastive Prompt for Rehearsal-Free Federated Continual Learning,GAURAV BAGWE; Xiaoyong Yuan; Miao Pan; Lan Zhang,,,flprac2023.txt
+1,2023,paper,Improving Accelerated Federated Learning with Compression and Importance Sampling,Michał Grudzień; Grigory Malinovsky; Peter Richtarik,,,flprac2023.txt
+1,2023,paper,Federated Heavy Hitter Recovery under Linear Sketching,Adria Gascon; Peter Kairouz; Ziteng Sun; Ananda Suresh,,,flprac2023.txt
+1,2023,paper,Exact Optimality in Communication-Privacy-Utility Tradeoffs,Berivan Isik; Wei-Ning Chen; Ayfer Ozgur; Tsachy Weissman; Albert No,,,flprac2023.txt
+1,2023,paper,Guiding The Last Layer in Federated Learning with Pre-Trained Models,Gwen Legate; Nicolas Bernier; Lucas Caccia; Edouard Oyallon; Eugene Belilovsky,,,flprac2023.txt
+1,2023,paper,Green Federated Learning,Ashkan Yousefpour; Shen Guo; Ashish Shenoy; Sayan Ghosh; Pierre Stock; Kiwan Maeng; Schalk-Willem Krüger; Michael Rabbat; Carole-Jean Wu; Ilya Mironov,,,flprac2023.txt
+1,2023,paper,Adaptive Federated Learning with Auto-Tuned Clients,J. Lyle Kim; Mohammad Taha Toghani; Cesar Uribe; Anastasios Kyrillidis,,,flprac2023.txt
+1,2023,paper,"Federated, Fast, and Private Visualization of Decentralized Data",Debbrata Kumar Saha; Vince Calhoun; Soo Min Kwon; Anand Sarwate; Rekha Saha; Sergey Plis,,,flprac2023.txt
+1,2023,paper,Private Federated Learning with Dynamic Power Control via Non-Coherent Over-the-Air Computation,Anbang Zhang; Shuaishuai Guo; Shuai Liu,,,flprac2023.txt
+1,2023,paper,A Joint Training-Calibration Framework for Test-Time Personalization with Label Distribution Shift in Federated Learning,Jian Xu; Shao-Lun Huang,,,flprac2023.txt
+1,2023,paper,Learning-augmented private algorithms for multiple quantile release,Mikhail Khodak; Kareem Amin; Travis Dick; Sergei Vassilvitskii,,,flprac2023.txt
+1,2023,paper,Leveraging Side Information for Communication-Efficient Federated Learning,Berivan Isik; Francesco Pase; Deniz Gunduz; Sanmi Koyejo; Tsachy Weissman; Michele Zorzi,,,flprac2023.txt
+1,2023,paper,On Differentially Private Federated Linear Contextual Bandits,Xingyu Zhou; Sayak Ray Chowdhury,,,flprac2023.txt
+1,2023,paper,Distributed Mean Estimation for Multi-Message Shuffled Privacy,Antonious Girgis; Suhas Diggavi,,,flprac2023.txt
+1,2023,paper,Federated Ensemble-Directed Offline Reinforcement Learning,Desik Rengarajan; Nitin Ragothaman; Dileep Kalathil; Srinivas Shakkottai,,,flprac2023.txt
+1,2023,paper,Federated Learning with Regularized Client Participation,Grigory Malinovsky; Samuel Horváth; Konstantin Burlachenko; Peter Richtarik,,,flprac2023.txt
+1,2023,paper,Federated Optimization Algorithms with Random Reshuffling and Gradient Compression,Abdurakhmon Sadiev; Grigory Malinovsky; Eduard Gorbunov; Igor Sokolov; Ahmed Khaled; Konstantin Burlachenko; Peter Richtarik,,,flprac2023.txt
+1,2023,paper,Momentum Provably Improves Error Feedback!,Ilyas Fatkhullin; Alexander Tyurin; Peter Richtarik,,,flprac2023.txt
+1,2023,paper,Privacy-Preserving Federated Heavy Hitter Analytics for Non-IID Data,Jiaqi Shao; Shanshan Han; Chaoyang He; Bing Luo,,,flprac2023.txt
+1,2023,paper,SCAFF-PD: Communication Efficient Fair and Robust Federated Learning,Yaodong Yu; Sai Praneeth Karimireddy; Yi Ma; Michael Jordan,,,flprac2023.txt
+1,2023,paper,"ELF: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression",Avetik Karagulyan; Peter Richtarik,,,flprac2023.txt
+1,2023,paper,Differentially Private Heavy Hitters using Federated Analytics,Karan Chadha; Junye Chen; John Duchi; Vitaly Feldman; Hanieh Hashemi; Omid Javidbakht; Audra McMillan; Kunal Talwar,,,flprac2023.txt
+1,2023,paper,Federated Conformal Predictors for Distributed Uncertainty Quantification,Charles Lu; Yaodong Yu; Sai Praneeth Karimireddy; Michael Jordan; Ramesh Raskar,,,flprac2023.txt
+1,2023,paper,A Convergent Federated Clustering Algorithm without Initial Condition,Harsh Vardhan; Avishek Ghosh; Arya Mazumdar,,,flprac2023.txt
+1,2023,paper,Towards a Better Theoretical Understanding of Independent Subnetwork Training,Egor Shulgin; Peter Richtarik,,,flprac2023.txt
+1,2023,paper,Convergence of First-Order Algorithms for Meta-Learning with Moreau Envelopes,Konstantin Mishchenko; Slavomír Hanzely; Peter Richtarik,,,flprac2023.txt
+1,2023,paper,Strategic Data Sharing between Competitors,Nikita Tsoy; Nikola Konstantinov,,,flprac2023.txt
+1,2023,paper,Evaluating and Incentivizing Diverse Data Contributions in Collaborative Learning,Baihe Huang; Sai Praneeth Karimireddy; Michael Jordan,,,flprac2023.txt
+1,2023,paper,Clustering-Guided Federated Learning of Representations,Runxuan Miao; Erdem Koyuncu,,,flprac2023.txt
+1,2023,paper,Concept-aware clustering for decentralized deep learning under temporal shift,Edvin Listo Zec; Emilie Klefbom; Marcus Toftås; Martin Willbo; Olof Mogren,,,flprac2023.txt
+1,2023,paper,Randomized Quantization is All You Need for Differential Privacy in Federated Learning,Yeojoon Youn; Zihao Hu; Juba Ziani; Jacob Abernethy,,,flprac2023.txt
+1,2023,paper,Privacy Auditing with One (1) Training Run,Thomas Steinke; Milad Nasresfahani; Matthew Jagielski,,,flprac2023.txt
+1,2023,paper,On the Performance of Gradient Tracking with Local Updates,Edward Duc Hien Nguyen; Sulaiman Alghunaim; Kun Yuan; Cesar Uribe,,,flprac2023.txt
+1,2023,paper,Resource-Efficient Federated Learning,Ahmed M. Abdelmoniem; Atal Sahu; Marco Canini; Suhaib Fahmy,,,flprac2023.txt
+1,2023,paper,$\texttt{FED-CURE}$: A Robust Federated Learning Algorithm with Cubic Regularized Newton,Avishek Ghosh; Raj Kumar Maity; Arya Mazumdar,,,flprac2023.txt
+1,2023,paper,Neighborhood Gradient Clustering: An Efficient Decentralized Learning Method for Non-IID Data,Sai Aparna Aketi; Sangamesh Kodge; Kaushik Roy,,,flprac2023.txt
+1,2023,paper,Asynchronous Federated Learning with Bidirectional Quantized Communications and Buffered Aggregation,Tomas Ortega; Hamid Jafarkhani,,,flprac2023.txt
+1,2023,paper,Population Expansion for Training Language Models with Private Federated Learning,Tatsuki Koga; Congzheng Song; Martin Pelikan; Mona Chitnis,,,flprac2023.txt
+1,2023,session,Talks and panels,,,,flprac2023.txt
+1,2023,talk,Federated Learning with Personalized and User-level Differential Privacy,Li Xiong,Talks and panels,,flprac2023.txt
+1,2023,talk,"Advances in Privacy and Federated Learning, with Applications to GBoard",Brendan McMahan,Talks and panels,,flprac2023.txt
+1,2023,talk,Sketch-and-Project Meets Newton Method: \\ Global $\mathcal O \left( k^{-2} \right)$ Convergence with Low-Rank Updates,Slavomír Hanzely,Talks and panels,,flprac2023.txt
+1,2023,panel,Panel discussion,Peter Kairouz; Song Han; Kamalika Chaudhuri; Florian Tramer,Talks and panels,,flprac2023.txt
+1,2023,session,Organizers,,,,flprac2023.txt
+1,2023,talk,Organizing committee,Zheng Xu (organizer); Peter Kairouz (organizer); Bo Li (organizer); Tian Li (organizer); John Nguyen (organizer); Jianyu Wang (organizer); Shiqiang Wang (organizer); Ayfer Ozgur (organizer),Organizers,,flprac2023.txt

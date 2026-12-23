@@ -1,0 +1,47 @@
+# Beyond Bayes 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13474 (read 2026-12-23)
+Part 1 | David Dohan {David Dohan Dblpbhcxcbfb}; Winnie Xu {Winnie Xu Dblpcifxgfga}; Sugandha Sharma {Sugandha Sharma Dblpbiexhidg}; Tan Zhi-Xuan {Tan Zhi-Xuan Dblpcghxfdjc}
+New Reasoning Problems and Modes of Reasoning | Robert Ness; Rosemary Nan Ke {Rosemary Nan Ke Dblpbcaxfcjb}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+Part 2 | Ching Fang {Ching Fang Dblpdaexijdd}; Kartik Chandra {Kartik Chandra Dblpahxfigf}; Scott C Lowe {Scott C Lowe Dblpcefxaadi}; Ria Das {Ria Das Dblpcdjxcghd}
+Reasoning in Brains vs Machines | Emily Mackevicius {Emily Mackevicius Dblpdjdxedic}; Kim Stachenfeld {Kim Stachenfeld Dblpbffxbiii}; tyler bonnen {tyler bonnen Dblpdffxdabg}; Ishita Dasgupta {Ishita Dasgupta Dblpbgjxgcbiyb}
+New Computational Technologies for Reasoning | Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}; Jan-Willem van de Meent {Jan-Willem van de Meent Dblpbdhxdcgd}; Charles Sutton {Charles Sutton Dblpfjxfihj}
+P23: Language Model Cascades | David Dohan {David Dohan Dblpbhcxcbfb}; Winnie Xu {Winnie Xu Dblpcifxgfga}
+P24: Unifying Generative Models with GFlowNets | Dinghuai Zhang {Dinghuai Zhang Dblpcebxhafa}; Ricky T. Q. Chen {Ricky T. Q. Chen Dblpccixggji}
+P27: Explanatory Paradigms in Neural Networks | Mohit Prabhushankar {Mohit Prabhushankar Dblpbifxhedf}; Ghassan AlRegib {Ghassan AlRegib Dblpidxbgff}
+P30: Meta-Learning Real-Time Bayesian AutoML For Small Tabular Data | Frank Hutter {Frank Hutter Dblpijxfdid}; Katharina Eggensperger {Katharina Eggensperger Dblpbfcxgbfa}
+P34: ZeroC: A Neuro-Symbolic Model for Zero-shot Concept Recognition and Acquisition at Inference Time | Xuelin Yang {Xuelin Yang Dblpbibxiehc}; Tailin Wu {Tailin Wu Dblpcaaxijje}
+@session Talks and panels |
+@talk P01: Maximum Entropy Function Learning | Simon Segert {Simon Segert Dblpecaxeaad}
+@talk P02: Designing Perceptual Puzzles by Differentiating Probabilistic Programs | Kartik Chandra {Kartik Chandra Dblpahxfigf}
+@talk P03: Interoception as Modeling, Allostasis as Control | Eli Sennesh {Eli Sennesh Dblpbiaxidah}
+@talk P04: People Construct Simplified Mental Representations to Plan | Mark K Ho {Mark K Ho Dblpbjbxggic}
+@talk P05: Using Language and Programs to Instill Human Inductive Biases in Machines | Sreejan Kumar {Sreejan Kumar Dblpchgxaaid}
+@talk P06: Automatic Inference with Pseudo-Marginal Hamiltonian Monte Carlo | Jinlin Lai {Jinlin Lai Dblpcebxjhef}
+@talk P07: MoCa: Cognitive Scaffolding for Language Models in Causal and Moral Judgment Tasks | Allen Nie {Allen Nie Dblpcahxhjjg}
+@talk P08: Map Induction: Compositional Spatial Submap Learning for Efficient Exploration in Novel Environments | Sugandha Sharma {Sugandha Sharma Dblpbiexhidg}
+@talk P09: Towards a Neuroscience of "Stories”: Metric Space Learning in the Hippocampus | Zhenrui Liao {Zhenrui Liao Dblpdegxifib}
+@talk P10: Combining Functional and Automata Synthesis to Discover Causal Reactive Programs | Ria Das {Ria Das Dblpcdjxcghd}
+@talk P11: MetaCOG: Learning a Meta-cognition to Recover what Objects are Actually There | Marlene Berke {Marlene Berke Dblpchjxgdch}
+@talk P12: Desiderata for Abstraction | Simon Alford {Simon Alford Dblpgdxfhcg}
+@talk P13: Estimating Categorical Counterfactuals via Deep Twin Networks | Alexander Fabian Spies
+@talk P14: Logical Activation Functions: Logit-space Equivalents of Probabilistic Boolean Operators | Scott C Lowe {Scott C Lowe Dblpcefxaadi}
+@talk P15: Bias of Causal Identification using Non-IID Data | Chi Zhang
+@talk P16: Bayesian Reasoning with Trained Neural Networks | Jakob Knollmüller {Jakob Knollmüller Dblpbjcxbddf}
+@talk P17: Correcting Model Bias with Sparse Implicit Processes | Simon R Santana {Simon R Santana Dblpcejxcija}
+@talk P18: Abstract Interpretation for Generalized Heuristic Search in Model-Based Planning | Tan Zhi-Xuan {Tan Zhi-Xuan Dblpcghxfdjc}
+@talk P19: Logical Satisfiability of Counterfactuals for Faithful Explanations in NLI | Suzanna Sia {Suzanna Sia Dblpcgexabaj}
+@talk P20: Learning to Reason about and to Act on Cascading Events | Eli Meirom {Eli Meirom Dblpbdcxijgb}
+@talk P21: Reverse-Mode Automatic Differentiation and Optimization of GPU Kernels via Enzyme | William Moses {William Moses Dblpeacxgdeg}
+@talk P22: Type Theory for Inference and Learning in Minds and Machines | Felix Sosa {Felix Sosa Dblpcdjxaejb}
+@talk P25: Proving Theorems using Incremental Learning and Hindsight Experience Replay | Shibl Mourad {Shibl Mourad Dblpcdaxebgh}
+@talk P26: Biological Mechanisms for Learning Predictive Models of the World and Generating Flexible Predictions | Ching Fang {Ching Fang Dblpdaexijdd}
+@talk P28: On the Generalization and Adaption Performance of Causal Models | Rosemary Nan Ke {Rosemary Nan Ke Dblpbcaxfcjb}
+@talk P29: Predicting Human Similarity Judgments Using Large Language Models | Ilia Sucholutsky {Ilia Sucholutsky Dblpcdjxfbai}
+@talk P31: Can Humans Do Less-Than-One-Shot Learning? | Maya Malaviya {Maya Malaviya Dblpdbdxjbfh}
+@talk P32: Collapsed Inference for Bayesian Deep Learning | Zhe Zeng {Zhe Zeng Dblpchxbaegeyb}
+@talk P33: ViRel: Unsupervised Visual Relations Discovery with Graph-level Analogy | Daniel Zeng
+@talk P35: Hybrid AI Integration Using Implicit Representations With Scruff | Avi Pfeffer {Avi Pfeffer Dblppxavipfeffer}
+@talk P36: Large Language Models are Zero-Shot Reasoners | Shixiang Gu {Shixiang Gu Dblpbcbxaffa}
+@talk P37: Structured, Flexible, and Robust: Benchmarking and Improving Large Language Models Towards More Human-like Behavior in Out-of-Distribution Reasoning Tasks | Jiahai Feng {Jiahai Feng Dblpcghxjhbi}
+@session Organizers |
+@talk Organizing committee | Zenna Tavares {Zenna Tavares Dblpccjxifee} [organizer]; Emily Mackevicius {Emily Mackevicius Dblpdjdxedic} [organizer]; Elias Bingham {Elias Bingham Dblpccixidec} [organizer]; Nan Rosemary Ke {Rosemary Nan Ke Dblpbcaxfcjb} [organizer]; Talia Ringer {Talia Ringer Dblpbihxijgi} [organizer]; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj} [organizer]; Nada Amin {Nada Amin Dblpiixbbcaj} [organizer]; John Krakauer [organizer]; Robert O Ness [organizer]; Alexis Avedisian [organizer]

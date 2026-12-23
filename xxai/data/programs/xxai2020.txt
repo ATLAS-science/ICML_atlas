@@ -1,0 +1,36 @@
+# XXAI 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5734 (read 2026-12-23)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Logic and Pragmatics in AI Explanation | Chun-Hua Tsai {Chun-Hua Tsai Dblpbehxcgcb}; John M. Carroll {John M. Carroll Dblpcxjohnmcarroll}
+Explainable Artificial Intelligence in Meteorology and Climate Science: Model Fine-Tuning, Calibrating Trust and Learning New Science | Antonios Mamalakis {Antonios Mamalakis Dblpcgdxgjdc}; Imme Ebert-Uphoff {Imme Ebert-Uphoff Dblpibxdcgi}; Elizabeth A. Barnes {Elizabeth A. Barnes Dblpcffxhbbj}
+Interpreting Generative Adversarial Networks for Interactive Image Generation | Bolei Zhou {Bolei Zhou Dblpegxiagg}
+Towards Explainability for AI Fairness | Jianlong Zhou {Jianlong Zhou Dblpadxebeh}; Fang Chen {Fang Chen Dblpfcxeiiyb}; Andreas Holzinger {Andreas Holzinger Dblphxandreasholzinger}
+Beyond the Visual Analysis of Deep Model Saliency | Sarah Adel Bargal {Sarah Adel Bargal Dblpbggxeici}; Andrea Zunino {Andrea Zunino Dblpbhgxbace}; Vitali Petsiuk {Vitali Petsiuk Dblpcccxdajb}; Jianming Zhang {Jianming Zhang Dblpbcxdjddyb}; Vittorio Murino {Vittorio Murino Dblpgcxghja}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}; Kate Saenko {Kate Saenko Dblpiixchfe}
+XAI and Strategy Extraction via Reward Redistribution | Marius-Constantin Dinu {Marius-Constantin Dinu Dblpchfxddih}; Markus Hofmarcher {Markus Hofmarcher Dblpccexjjga}; Vihang Prakash Patil {Vihang Prakash Patil Dblpchfxcjec}; Matthias Dorfer {Matthias Dorfer Dblpbdexjifj}; Patrick M. Blies {Patrick M. Blies Dblpchfxdfed}; Johannes Brandstetter {Johannes Brandstetter Dblpcfbxigjb}; Jose A. Arjona-Medina {Jose A. Arjona-Medina Dblpbhexaebg}; Sepp Hochreiter {Sepp Hochreiter Dblphxsepphochreiter}
+xxAI - Beyond Explainable Artificial Intelligence | Andreas Holzinger {Andreas Holzinger Dblphxandreasholzinger}; Randy Goebel {Randy Goebel Dblpgxrandygoebel}; Ruth Fong {Ruth Fong Dblpbjixafai}; Taesup Moon {Taesup Moon Dblpafxeaie}; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}; Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+A Rate-Distortion Framework for Explaining Black-Box Model Decisions | Stefan Kolek {Stefan Kolek Dblpdaexcehi}; Duc Anh Nguyen {Duc Anh Nguyen Dblpbhixegjh}; Ron Levie {Ron Levie Dblpbefxeidb}; Joan Bruna {Joan Bruna Dblpeexihhg}; Gitta Kutyniok {Gitta Kutyniok Dblpbdxchdg}
+Interpretable, Verifiable, and Robust Reinforcement Learning via Program Synthesis | Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Jeevana Priya Inala {Jeevana Priya Inala Dblpbggxbdec}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+CLEVR-X: A Visual Reasoning Dataset for Natural Language Explanations | Leonard Salewski {Leonard Salewski Dblpcefxhfae}; A. Sophia Koepke {A. Sophia Koepke Dblpccdxjifj}; Hendrik P. A. Lensch {Hendrik P. A. Lensch Dblpjjxgffc}; Zeynep Akata {Zeynep Akata Dblpbbhxeidi}
+General Pitfalls of Model-Agnostic Interpretation Methods for Machine Learning Models | Christoph Molnar {Christoph Molnar Dblpcbixgife}; Gunnar König {Gunnar König Dblpcghxbcjj}; Julia Herbinger {Julia Herbinger Dblpchaxdbch}; Timo Freiesleben {Timo Freiesleben Dblpchaxdcch}; Susanne Dandl {Susanne Dandl Dblpcgdxhehg}; Christian A. Scholbeck {Christian A. Scholbeck Dblpcdjxfbjc}; Giuseppe Casalicchio {Giuseppe Casalicchio Dblpbjexcied}; Moritz Grosse-Wentrup {Moritz Grosse-Wentrup Dblpgjxdgfe}; Bernd Bischl {Bernd Bischl Dblpeixfdcg}
+Explaining the Predictions of Unsupervised Learning Models | Grégoire Montavon {Grégoire Montavon Dblpjgxbaefc}; Jacob R. Kauffmann {Jacob R. Kauffmann Dblpccaxfegf}; Wojciech Samek {Wojciech Samek Dblphjxjhdg}; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}
+Towards Causal Algorithmic Recourse | Amir-Hossein Karimi {Amir-Hossein Karimi Dblpbicxcdadyf}; Julius von Kügelgen {Julius von Kügelgen Dblpccdxfggg}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Isabel Valera {Isabel Valera Dblpbcgxbhgi}
+Explainable AI Methods - A Brief Overview | Andreas Holzinger {Andreas Holzinger Dblphxandreasholzinger}; Anna Saranti {Anna Saranti Dblpecxiced}; Christoph Molnar {Christoph Molnar Dblpcbixgife}; Przemyslaw Biecek {Przemyslaw Biecek Dblpgixcebe}; Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+Varieties of AI Explanations Under the Law. From the GDPR to the AIA, and Beyond | Philipp Hacker {Philipp Hacker Dblpcbbxhica}; Jan-Hendrik Passoth {Jan-Hendrik Passoth Dblpccaxdiea}
+ECQ x: Explainability-Driven Quantization for Low-Bit and Sparse DNNs | Daniel Becking {Daniel Becking Dblpcgcxddgi}; Maximilian Dreyer {Maximilian Dreyer Dblpdabxjdch}; Wojciech Samek {Wojciech Samek Dblphjxjhdg}; Karsten Müller {Karsten Müller Dblpedxfaiyb}; Sebastian Lapuschkin {Sebastian Lapuschkin Dblpbiexhiid}
+A Whale's Tail - Finding the Right Whale in an Uncertain World | Diego Marcos {Diego Marcos Dblpbhbxafbi}; Jana Kierdorf {Jana Kierdorf Dblpcjcxhcae}; Ted Cheeseman {Ted Cheeseman Dblpdbixgjbc}; Devis Tuia {Devis Tuia Dblpjjxgag}; Ribana Roscher {Ribana Roscher Dblpbbxbabba}
+Interpreting and Improving Deep-Learning Models with Reality Checks | Chandan Singh {Chandan Singh Dblpdixcdbh}; Wooseok Ha {Wooseok Ha Dblpbhixdchf}; Bin Yu {Bin Yu Dblpchxbbgyb}
+@session Talks and panels |
+@invited Scott Lundberg - From local explanations to global understanding with trees | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@invited Bolei Zhou - Interpreting and Leveraging the Latent Semantics in Deep Generative Models | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@invited Grégoire Montavon - XAI Beyond Classifiers: Explaining Anomalies, Clustering, and More | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@invited Zeynep Akata - Modelling Conceptual Understanding Through Communication | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@invited Sepp Hochreiter - XAI and Strategy Extraction via Reward Redistribution | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@invited Ribana Roscher - Use of Explainable Machine Learning in the Sciences | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@invited Adrian Weller & Umang Bhatt - Challenges in Deploying Explainable Machine Learning | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@invited Osbert Bastani - Interpretable, Robust, and Verifiable Reinforcement Learning | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@talk Sun et al. - Understanding Image Captioning Models beyond Visualizing Attention | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@talk Karimi et al. - Algorithmic recourse under imperfect causal knowledge: a probabilistic approach | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@talk Anders et al. - XAI for Analyzing and Unlearning Spurious Correlations in ImageNet | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@talk Yau et al. - What did you think would happen? Explaining Agent Behaviour through Intended Outcomes | Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+@session Organizers |
+@talk Organizing committee | Wojciech Samek {Wojciech Samek Dblphjxjhdg} [organizer]; Andreas HOLZINGER {Andreas Holzinger Dblphxandreasholzinger} [organizer]; Ruth Fong {Ruth Fong Dblpbjixafai} [organizer]; Taesup Moon {Taesup Moon Dblpafxeaie} [organizer]; Klaus-robert Mueller {Klaus-robert Mueller Dblpcgxgeje} [organizer]

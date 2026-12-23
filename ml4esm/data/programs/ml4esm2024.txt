@@ -1,0 +1,30 @@
+# ML4ESM 2024, held with ICML 2024
+# source: https://icml.cc/virtual/2024/workshop/29947 (read 2026-12-23)
+Probabilistic Emulation of a Global Climate Model with Spherical DYffusion | Salva Ruhling Cachay {Salva Ruhling Cachay Dblpciaxbabg}; Brian Henn {Brian Henn Dblpddexbadg}; Oliver Watt-Meyer {Oliver Watt-Meyer Dblpddexahca}; Christopher Bretherton {Christopher Bretherton Dblpddexbfai}; Rose Yu {Rose Yu Dblpbgexhdbe}
+Machine Learning Global Simulation of Nonlocal Gravity Wave Propagation | Aman Gupta {Aman Gupta Dblphhxjdfa}; Aditi Sheshadri {Aditi Sheshadri Dblpdibxedfg}; Sujit Roy {Sujit Roy Dblpcebxdebf}; Vishal Gaur {Vishal Gaur Dblpdfxhcia}; Manil Maskey {Manil Maskey Dblpaixdeej}; Rahul Ramachandran {Rahul Ramachandran Dblpjbxfefh}
+Graph Neural Networks and Spatial Information Learning for Post-Processing Ensemble Weather Forecasts | Moritz Feik {Moritz Feik Dblpdidxidbd}; Sebastian Lerch {Sebastian Lerch Dblpccaxfgai}; Jan Stuehmer {Jan Stuehmer Dblpjbxieid}
+Learning Optimal Filters Using Variational Inference | Enoch Luk {Enoch Luk Dblpdibxajca}; Eviatar Bach {Eviatar Bach Dblpcebxfafh}; Ricardo Baptista {Ricardo Baptista Dblpbdgxgjab}; Andrew Stuart {Andrew Stuart Dblpajxgeee}
+Transfer Learning for Emulating Ocean Climate Variability across CO2 forcing | Adam Subel {Adam Subel Dblpdbjxbfhd}; Surya Dheeshjith {Surya Dheeshjith Dblpdjfxhjgc}; Shubham Gupta {Shubham Gupta Dblpgjxiccj}; Laure Zanna {Laure Zanna Dblpdahxcjba}; Carlos Fernandez-Granda {Carlos Fernandez-Granda Dblphhxbbbeb}; Alistair Adcroft {Alistair Adcroft Dblpccxjhfh}; Julius Busecke {Julius Busecke Dblpdbjxdcag}
+Graph Neural Networks for Emulation of Finite-Element Ice Dynamics in Greenland and Antarctic Ice Sheets | Maryam Rahnemoonfar {Maryam Rahnemoonfar Dblpadxbaeaa}; Younghyun Koo {Younghyun Koo Dblpdfjxjfaa}
+Dynamic Basis Function Interpolation for Adaptive In Situ Data Integration in Ocean Modeling | Derek DeSantis {Derek DeSantis Dblpbdbxdbcd}; Earl Lawrence {Earl Lawrence Dblpfixeaff}; Ayan Biswas; Phillip Wolfram {Phillip Wolfram Dblpcdexgbaf}
+ArchesWeather: An efficient AI weather forecasting model at 1.5º resolution | Guillaume Couairon {Guillaume Couairon Dblpdahxddah}; Christian Lessig {Christian Lessig Dblpigxgdcc}; Anastase Charantonis {Anastase Charantonis Dblpbejxbcbh}; Claire Monteleoni {Claire Monteleoni Dblpbcxbagh}
+A Generative Machine Learning Approach for Improving Precipitation from Earth System Models | Philipp Hess; Niklas Boers {Niklas Boers Dblpbhjxcfhb}
+Using Neural Networks for Data Cleaning in Weather Datasets | Jack Hanslope {Jack Hanslope Dblpddjxghih}; Laurence Aitchison {Laurence Aitchison Dblpbffxbjbi}
+SRViT: Vision Transformers for Estimating Radar Reflectivity from Satellite Observations at Scale | Jason Stock {Jason Stock Dblpcgcxdgeh}; Kyle Hilburn {Kyle Hilburn Dblpdbxbaddh}; Imme Ebert-Uphoff {Imme Ebert-Uphoff Dblpibxdcgi}; Chuck Anderson {Chuck Anderson Dblpjcxfceb}
+Valid Error Bars for Neural Weather Models using Conformal Prediction | Vignesh Gopakumar {Vignesh Gopakumar Dblpcijxgjge}; Ander Gray {Ander Gray Dblpdacxbedb}; Joel Oskarsson {Joel Oskarsson Dblpdccxeaac}; Lorenzo Zanisi {Lorenzo Zanisi Dblpdeaxeacg}; Daniel Giles {Daniel Giles Dblpbhexiidf}; Matt Kusner {Matt Kusner Dblpbcaxhhaa}; Marc Deisenroth {Marc Deisenroth Dblphgxfaed}; Stanislas Pamela {Stanislas Pamela Dblpceexcieg}
+Towards diffusion models for large-scale sea-ice modelling | Tobias Finn {Tobias Finn Dblpcjfxjhjd}; Charlotte Durand {Charlotte Durand Dblpdibxbchj}; Alban Farchi {Alban Farchi Dblpcghxbecg}; Marc Bocquet {Marc Bocquet Dblpaaxbaifg}; Julien Brajard {Julien Brajard Dblpchxgcea}
+Latent Diffusion Model for Generating Ensembles of Climate Simulations | Johannes Meuer {Johannes Meuer Dblpddaxjajh}; Maximilian Witte {Maximilian Witte Dblpddhxbebe}; Tobias Finn {Tobias Finn Dblpcjfxjhjd}; Claudia Timmreck {Claudia Timmreck Dblpdicxejdh}; Christopher Kadow {Christopher Kadow Dblpciexbaea}
+LUCIE: A Lightweight Uncoupled ClImate Emulator with long-term stability and physical consistency for O(1000)-member ensembles | Haiwen Guan {Haiwen Guan Dblpdhixbejf}; Troy Arcomano {Troy Arcomano Dblpcfixfajh}; Ashesh Chattopadhyay {Ashesh Chattopadhyay Dblpbjbxafci}; Romit Maulik {Romit Maulik Dblpcacxjigc}
+A Physics-Informed Machine Learning Approach utilizing Multiband Satellite Data for Solar Irradiance Estimation | Jun Sasaki {Jun Sasaki Dblpejxfigg}; Maki Okada {Maki Okada Dblpefcxigjh}; Kenji Utsunomiya {Kenji Utsunomiya Dblpbfixggcj}; Koji Yamaguchi {Koji Yamaguchi Dblpidxgiif}
+Learning Spatio-Temporal Patterns of Polar Ice Layers With Physics-Informed Graph Neural Network | Zesheng Liu {Zesheng Liu Dblpcdixggae}; Maryam Rahnemoonfar {Maryam Rahnemoonfar Dblpadxbaeaa}
+VarteX: Enhancing Weather Forecast through Distributed Variable Representation | Ayumu Ueyama {Ayumu Ueyama Dblpdibxejcf}; Kazuhiko Kawamoto {Kazuhiko Kawamoto Dblpccxebac}; Hiroshi Kera {Hiroshi Kera Dblpbjaxcghb}
+Evaluating the potential of pretrained deep learning models for climate downscaling | Ayush Prasad {Ayush Prasad Dblpcfbxahcd}; Paula Harder {Paula Harder Dblpcgexfffd}; David Rolnick {David Rolnick Dblpdhxbahbi}
+@session Talks and panels |
+@talk Talk | Kara Lamb {Kara Lamb Dblpcejxjcih}
+@talk Talk | Julia Kaltenborn {Julia Kaltenborn Dblpdgaxeejh}
+@talk Talk | David Rolnick {David Rolnick Dblpdhxbahbi}
+@talk Talk | Aditi Krishnapriyan {Aditi Krishnapriyan Dblpcfgxfehc}
+@talk Talk | Nils Thuerey {Nils Thuerey Dblpecxehi}
+@talk A Likelihood-Based Generative Approach for Precipitation Downscaling | Jose González-Abad {Jose González-Abad Dblpdcgxaaaj}
+@session Organizers |
+@talk Organizing committee | Jerry Lin {Jerry Lin Dblpbdcxbfgfyb} [organizer]; Laura Mansfield [organizer]; Ritwik Gupta {Ritwik Gupta Dblpcchxchdg} [organizer]; Tian Zheng {Tian Zheng Dblpgixeda} [organizer]; Margarita Geleta {Margarita Geleta Dblpcggxbcig} [organizer]; Yongquan Qu {Yongquan Qu Dblpdghxhaja} [organizer]; Maja Rudolph {Maja Rudolph Dblpbgexffib} [organizer]; Michael Pritchard {Michael Pritchard Dblpbgdxcccj} [organizer]

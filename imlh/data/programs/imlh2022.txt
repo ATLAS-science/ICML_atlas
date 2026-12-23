@@ -1,0 +1,12 @@
+# IMLH 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13449 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Talk | Cynthia Rudin {Cynthia Rudin Dblpgcxgjdg}
+@invited Talk | James Zou
+@invited . Talk Title: Friends Don’t Let Friends Deploy Black-Box Models: The Importance of Intelligibility in Machine Learning for Healthcare | Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+@invited Talk | Been Kim {Been Kim Dblphhxidgf}
+@invited M.D. and Noam Barda, M.D. Title: Model explainability - the perspective of implementing prediction models for patient care in a large healthcare organization) | Noa Dagan {Noa Dagan Dblpciixjggf}
+@invited Atlas Wang. Title: “Free Knowledge” in Chest X-rays: Contrastive Learning of Images and Their Radiomics | Zhangyang “Atlas” Wang {Zhangyang “Atlas” Wang Dblpbbjxeacg}
+@session Organizers |
+@talk Organizing committee | Ramin Zabih {Ramin Zabih Dblpzxraminzabih} [organizer]; S. Kevin Zhou {S. Kevin Zhou Dblpfhxji} [organizer]; Weina Jin {Weina Jin Dblpbhexcebd} [organizer]; Yuyin Zhou {Yuyin Zhou Dblpbjcxbebd} [organizer]; Ipek Oguz {Ipek Oguz Dblpadxdbf} [organizer]; Xiaoxiao Li [organizer]; Yifan Peng {Yifan Peng Dblpbfaxhcjfyd} [organizer]; Zongwei Zhou {Zongwei Zhou Dblpahxdabj} [organizer]; Yucheng Tang {Yucheng Tang Dblpcabxabga} [organizer]

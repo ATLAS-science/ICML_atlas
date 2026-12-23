@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aaron-van-den-oord-dblpbbixdcaf, dblp: "118/3205"}
+  - {id: name:abhinav-gupta-dblpdgxhaceyb, dblp: "36/7024-1"}
+  - {id: name:alec-radford-dblpbhcxbbfe, dblp: "172/1154"}
+  - {id: name:alexander-kolesnikov-dblpbdhxgjgdyd, dblp: "137/6963-3"}
+  - {id: name:ali-razavi-dblpbcxeeb, dblp: "12/441"}
+  - {id: name:alison-gopnik-dblpejxcaii, dblp: "49/2088"}
+  - {id: name:amir-zamir-dblphgxigba, dblp: "76/8610"}
+  - {id: name:andrew-zisserman-dblpzxandrewzisserman, dblp: "z/AndrewZisserman"}
+  - {id: name:aravind-srinivas-dblpcbixfbfh, dblp: "218/5157"}
+  - {id: name:carl-doersch-dblpbcxigfe, dblp: "12/8654"}
+  - {id: name:carl-vondrick-dblpcgxigba, dblp: "26/8610"}
+  - {id: name:chelsea-finn-dblpbdbxbhid, dblp: "131/1783"}
+  - {id: name:corey-lynch-dblpbffxdbeb, dblp: "155/3141"}
+  - {id: name:dan-hendrycks-dblpbicxcfae, dblp: "182/2504"}
+  - {id: name:dawn-song-dblpsxdxsong, dblp: "s/DXSong"}
+  - {id: name:jacob-devlin-dblpbbgxafhf, dblp: "116/0575"}
+  - {id: name:jeffrey-de-fauw-dblpbhgxfded, dblp: "176/5343"}
+  - {id: name:jonathan-tompson-dblpbdjxahgj, dblp: "139/0769"}
+  - {id: name:lucas-beyer-dblpbcgxehca, dblp: "126/4720"}
+  - {id: name:mantas-mazeika-dblpcbfxeeeh, dblp: "215/4447"}
+  - {id: name:mohi-khansari-dblpcafxcfcd, dblp: "205/2523"}
+  - {id: name:olivier-j-henaff-dblpbfgxaadf, dblp: "156/0035"}
+  - {id: name:pierre-sermanet-dblpcixgefh, dblp: "28/6457"}
+  - {id: name:pieter-abbeel-dblpaxpieterabbeel, dblp: "a/PieterAbbeel"}
+  - {id: name:s-m-ali-eslami-dblpbbhxeieh, dblp: "117/4847"}
+  - {id: name:saurav-kadavath-dblpcedxhagh, dblp: "243/7067"}
+  - {id: name:sergey-levine-dblpiaxhfje, dblp: "80/7594"}
+  - {id: name:ted-xiao-dblpbjixafji, dblp: "198/0598"}
+  - {id: name:vikash-kumar-dblpicxhehf, dblp: "82/7475"}
+  - {id: name:xiaohua-zhai-dblpggxgdg, dblp: "66/636"}
+  - {id: name:yann-lecun-dblplxyannlecun, dblp: "l/YannLeCun"}
+  - {id: name:yusuf-aytar-dblpebxffhh, dblp: "41/5577"}

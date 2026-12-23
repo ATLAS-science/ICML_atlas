@@ -1,0 +1,64 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Extending the WILDS Benchmark for Unsupervised Adaptation,Shiori Sagawa; Pang Wei Koh; Tony Lee; Irena Gao; Sang Michael Xie; Kendrick Shen; Ananya Kumar; Weihua Hu; Michihiro Yasunaga; Henrik Marklund; Sara Beery; Etienne David; Ian Stavness; Wei Guo; Jure Leskovec; Kate Saenko; Tatsunori Hashimoto; Sergey Levine; Chelsea Finn; Percy Liang,,,pods2022.txt
+1,2022,paper,Simple and near-optimal algorithms for hidden stratification and multi-group learning,Christopher Tosh; Daniel Hsu,,,pods2022.txt
+1,2022,paper,GAPX: Generalized Autoregressive Paraphrase-Identification X,Yifei Zhou; Renyu Li; Hayden Housen; Ser-Nam Lim,,,pods2022.txt
+1,2022,paper,Generative Gradual Domain Adaptation with Optimal Transport,Yifei He; Haoxiang Wang; Han Zhao,,,pods2022.txt
+1,2022,paper,Pareto Invariant Risk Minimization,Yongqiang Chen; Kaiwen Zhou; Yatao Bian; Binghui Xie; Kaili MA; Yonggang Zhang; Han Yang; Bo Han; James Cheng,,,pods2022.txt
+1,2022,paper,Out-of-Distribution Detection for Medical Applications: Guidelines for Practical Evaluation,Karina Zadorozhny; Patrick Thoral; Paul Elbers; Giovanni Cinà,,,pods2022.txt
+1,2022,paper,Distribution Shift nested in Web Scraping : Adapting MS COCO for Inclusive Data,Theophile Bayet; Christophe Denis; Jean-Daniel Zucker; Alassane BAH,,,pods2022.txt
+1,2022,paper,Estimating Test Performance for AI Medical Devices under Distribution Shift with Conformal Prediction,charlie lu; Syed Rakin Ahmed; Praveer Singh; Jayashree Kalpathy-Cramer,,,pods2022.txt
+1,2022,paper,ALASCA: Rethinking Label Smoothing for Deep Learning Under Label Noise,Jongwoo Ko; Bongsoo Yi; Se-Young Yun,,,pods2022.txt
+1,2022,paper,Diversify and Disambiguate: Learning from Underspecified Data,Yoonho Lee; Huaxiu Yao; Chelsea Finn,,,pods2022.txt
+1,2022,paper,Back to the Basics: Revisiting Out-of-Distribution Detection Baselines,Johnson Kuan; Jonas Mueller,,,pods2022.txt
+1,2022,paper,Style Balancing and Test-Time Style Shifting for Domain Generalization,Jungwuk Park; Dong-Jun Han; Soyeong Kim; Jaekyun Moon,,,pods2022.txt
+1,2022,paper,Models Out of Line: A Fourier Lens on Distribution Shift Robustness,Sara Fridovich-Keil; Brian Bartoldson; James Diffenderfer; Bhavya Kailkhura; Peer-Timo Bremer,,,pods2022.txt
+1,2022,paper,Noisy Learning for Neural ODEs Acts as a Robustness Locus Widening,Martin Gonzalez; Loic Cantat,,,pods2022.txt
+1,2022,paper,The Power and Limitation of Pretraining-Finetuning for Linear Regression under Covariate Shift,Jingfeng Wu; Difan Zou; Vladimir Braverman; Quanquan Gu; Sham Kakade,,,pods2022.txt
+1,2022,paper,A Bias-Variance Analysis of Weight Averaging for OOD Generalization,Alexandre Ramé; Matthieu Kirchmeyer; Thibaud J Rahier; Alain Rakotomamonjy; Patrick Gallinari; Matthieu Cord,,,pods2022.txt
+1,2022,paper,Monotonic Risk Relationships under Distribution Shifts for Regularized Risk Minimization,Daniel LeJeune; Jiayu Liu; Reinhard Heckel,,,pods2022.txt
+1,2022,paper,What You See is What You Get: Distributional Generalization for Algorithm Design in Deep Learning,Bogdan Kulynych; Yao-Yuan Yang; Yaodong Yu; Jarosław Błasiok; Preetum Nakkiran,,,pods2022.txt
+1,2022,paper,Time Series Prediction under Distribution Shift using Differentiable Forgetting,Stefanos Bennett; Jase Clarkson,,,pods2022.txt
+1,2022,paper,On the nonlinear correlation of ML performance across data subpopulations,Weixin Liang; Yining Mao; Yongchan Kwon; Xinyu Yang; James Zou,,,pods2022.txt
+1,2022,paper,Data Augmentation vs. Equivariant Networks: A Theoretical Study of Generalizability on Dynamics Forecasting,Rui Wang; Robin Walters; Rose Yu,,,pods2022.txt
+1,2022,paper,Maximum Mean Discrepancy Distributionally Robust Nonlinear Chance-Constrained Optimization with Finite-Sample Guarantee,Yassine Nemmour; Heiner Kremer; Bernhard Schölkopf; Jia-Jie Zhu,,,pods2022.txt
+1,2022,paper,DAFT: Distilling Adversarially Fine-tuned teachers for OOD Robustness,Anshul Nasery; Sravanti Addepalli; Praneeth Netrapalli; Prateek Jain,,,pods2022.txt
+1,2022,paper,Evaluation of Generative Unsupervised Domain Adaptation in the Absence of Target Labels,Zeju Qiu; Grigorios Chrysos; Stratis Tzoumas,,,pods2022.txt
+1,2022,paper,GraphTTA: Test Time Adaptation on Graph Neural Networks,Guanzi Chen; Jiying Zhang; Xi Xiao; Yang Li,,,pods2022.txt
+1,2022,paper,Adversarial Cheap Talk,Christopher Lu; Timon Willi; Alistair Letcher; Jakob Foerster,,,pods2022.txt
+1,2022,paper,Fairness and robustness in anti-causal prediction,Maggie Makar; Alexander D'Amour,,,pods2022.txt
+1,2022,paper,Plex: Towards Reliability using Pretrained Large Model Extensions,Dustin Tran; Andreas Kirsch; Balaji Lakshminarayanan; Huiyi Hu; Du Phan; D. Sculley; Jasper Snoek; Jeremiah Liu; Jie Ren; Joost van Amersfoort; Kehang Han; E. Kelly Buchanan; Kevin Murphy; Mark Collier; Mike Dusenberry; Neil Band; Nithum Thain; Rodolphe Jenatton; Tim G. J Rudner; Yarin Gal; Zachary Nado; Zelda Mariet; Zi Wang; Zoubin Ghahramani,,,pods2022.txt
+1,2022,paper,Group Distributionally Robust Reinforcement Learning with Hierarchical Latent Variables,Mengdi Xu; Peide Huang; Visak Kumar; Jielin Qiu; Chao Fang; Kuan-Hui Lee; Xuewei Qi; Henry Lam; Bo Li; Ding Zhao,,,pods2022.txt
+1,2022,paper,Task Modeling: A Multitask Approach for Improving Robustness to Group Shifts,Dongyue Li; Huy Nguyen; Hongyang Zhang,,,pods2022.txt
+1,2022,paper,A Meta-Analysis of Distributionally Robust Models,Benjamin Feuer; Ameya Joshi; Chinmay Hegde,,,pods2022.txt
+1,2022,paper,On Feature Learning in the Presence of Spurious Correlations,Pavel Izmailov; Polina Kirichenko; Nate Gruver; Andrew Wilson,,,pods2022.txt
+1,2022,paper,Asymmetry Learning for Counterfactual-invariant Classification in OOD Tasks,Chandra Mouli Sekar; Bruno Ribeiro,,,pods2022.txt
+1,2022,paper,Robust Estimation of Laplacian Constrained Gaussian Graphical Models with Trimmed Non-convex Regularization,Mariana Vargas Vieyra,,,pods2022.txt
+1,2022,paper,Evaluating Robustness to Dataset Shift via Parametric Robustness Sets,Nikolaj Thams; Michael Oberst; David Sontag,,,pods2022.txt
+1,2022,paper,Improved Medical Out-of-Distribution Detectors For Modality and Semantic Shifts,Vivek Narayanaswamy; Yamen Mubarka; Rushil Anirudh; Deepta Rajan; Andreas Spanias; Jayaraman J. Thiagarajan,,,pods2022.txt
+1,2022,paper,"AugLoss: A Robust, Reliable Methodology for Real-World Corruptions",Kyle Otstot; John Kevin Cava; Tyler Sypherd; Lalitha Sankar,,,pods2022.txt
+1,2022,paper,Exploring the Design of Adaptation Protocols for Improved Generalization and Machine Learning Safety,Puja Trivedi; Danai Koutra; Jayaraman J. Thiagarajan,,,pods2022.txt
+1,2022,paper,CODiT: Conformal Out-of-Distribution Detection in Time-Series Data,Ramneet Kaur; Kaustubh Sridhar; Sangdon Park; Susmit Jha; Anirban Roy; Oleg Sokolsky; Insup Lee,,,pods2022.txt
+1,2022,paper,Diagnosing Model Performance Under Distribution Shift,Tianhui Cai; Hongseok Namkoong; Steve Yadlowsky,,,pods2022.txt
+1,2022,paper,Distributionally Adaptive Meta Reinforcement Learning,Anurag Ajay; Dibya Ghosh; Sergey Levine; Pulkit Agrawal; Abhishek Gupta,,,pods2022.txt
+1,2022,paper,2 CENTs on continual adaptation: replay & parameter buffers stabilize entropy minimization,Ori Press; Steffen Schneider; Matthias Kuemmerer; Matthias Bethge,,,pods2022.txt
+1,2022,paper,Towards Practicable Sequential Shift Detectors,Oliver Cobb; Arnaud Van Looveren,,,pods2022.txt
+1,2022,paper,Towards OOD Detection in Graph Classification from Uncertainty Estimation Perspective,Gleb Bazhenov; Sergey Ivanov; Maxim Panov; Alexey Zaytsev; Evgeny Burnaev,,,pods2022.txt
+1,2022,paper,What can we do with just the model? A simple knowledge extraction framework,Sujoy Paul; Ansh Khurana; Gaurav Aggarwal,,,pods2022.txt
+1,2022,paper,Are We Viewing the Problem of Robust Generalisation through the Appropriate Lens?,Mohamed Omran; Bernt Schiele,,,pods2022.txt
+1,2022,paper,Adapting to Shifts in Latent Confounders via Observed Concepts and Proxies,Matt Kusner; Ibrahim Alabdulmohsin; Stephen Pfohl; Olawale Salaudeen; Arthur Gretton; Sanmi Koyejo; Jessica Schrouff; Alexander D'Amour,,,pods2022.txt
+1,2022,paper,Positive Unlabeled Contrastive Representation Learning,Anish Acharya; Sujay Sanghavi; Li Jing; Bhargav Bhushanam; Michael Rabbat; Dhruv Choudhary; Inderjit Dhillon,,,pods2022.txt
+1,2022,paper,Towards Domain Adversarial Methods to Mitigate Texture Bias,Dhruva Kashyap; Sumukh K Aithal; Rakshith C; Natarajan Subramanyam,,,pods2022.txt
+1,2022,paper,Dynamics of Dataset Bias and Robustness,Prabhu Pradhan; Ruchit Rawal,,,pods2022.txt
+1,2022,paper,Bridging Distribution Shift in Imitation Learning via Taylor Expansions,Daniel Pfrommer; Thomas T. Zhang; Nikolai Matni; Stephen Tu,,,pods2022.txt
+1,2022,paper,Agreement-on-the-Line: Predicting the Performance of Neural Networks under Distribution Shift,Christina Baek; Yiding Jiang; aditi raghunathan; Zico Kolter,,,pods2022.txt
+1,2022,session,Talks and panels,,,,pods2022.txt
+1,2022,talk,Distribution Shifts in Healthcare—A Key Barrier to Safe Deployment of Machine Learning Algorithms in the Clinic,Jayashree Kalpathy-Cramer,Talks and panels,,pods2022.txt
+1,2022,talk,Distribution Shift Through the Lens of Explanations,Jacob Steinhardt,Talks and panels,,pods2022.txt
+1,2022,talk,Can Fairness be Retained Over Distribution Shifts?,Shai Ben-David,Talks and panels,,pods2022.txt
+1,2022,talk,Algorithmic Robust Statistics,Ankur Moitra,Talks and panels,,pods2022.txt
+1,2022,talk,A Causal Graphical Framework for Understanding Stability to Dataset Shifts,Adarsh Subbaswamy,Talks and panels,,pods2022.txt
+1,2022,talk,Deep ensemble diversity and robustness on classification tasks,Zelda Mariet,Talks and panels,,pods2022.txt
+1,2022,talk,Context Shift from Test Benchmarks to Real-World Production Performance,Matthew Groh,Talks and panels,,pods2022.txt
+1,2022,panel,Panel discussion,Percy Liang; Léon Bottou; Jayashree Kalpathy-Cramer; Alex Smola,Talks and panels,,pods2022.txt
+1,2022,session,Organizers,,,,pods2022.txt
+1,2022,talk,Organizing committee,Elan Rosenfeld (organizer); Saurabh Garg (organizer); Shibani Santurkar (organizer); Jamie Morgenstern (organizer); Hossein Mobahi (organizer); Zachary Lipton (organizer); Andrej Risteski (organizer),Organizers,,pods2022.txt

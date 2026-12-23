@@ -1,0 +1,60 @@
+# SubSetML 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8351 (read 2026-12-23)
+Learning Constraints from Examples | Luc De Raedt {Luc De Raedt Dblprxlucderaedt}; Andrea Passerini {Andrea Passerini Dblpaaxgbig}; Stefano Teso {Stefano Teso Dblphixidfj}
+Online and Non Parametric Coresets for Bregman Divergence | Supratim Shit {Supratim Shit Dblpbifxfdbh}; Rachit Chhaya {Rachit Chhaya Dblpcggxiaic}; Anirban Dasgupta {Anirban Dasgupta Dblpfexdifyb}; Jayesh Choudhari {Jayesh Choudhari Dblpcaaxiegb}
+Unconstrained Submodular Maximization with Modular Costs: Tight Approximation and Application to Profit Maximization | Tianyuan Jin {Tianyuan Jin Dblpcaixcddf}; Yu Yang {Yu Yang Dblpbgxefafyb}; Renchi Yang {Renchi Yang Dblpcaexddih}; Jieming Shi {Jieming Shi Dblpbehxbcdhyb}; Keke Huang {Keke Huang Dblpbgixjfjd}; Xiaokui Xiao {Xiaokui Xiao Dblpddxbjad}
+SVP-CF: Selection via Proxy for Collaborative Filtering Data | Noveen Sachdeva {Noveen Sachdeva Dblpcbgxhcja}; Julian McAuley {Julian McAuley Dblpcjxdeid}; Carole-Jean Wu {Carole-Jean Wu Dblpcgxjgff}
+Fast Estimation Method for the Stability of Ensemble Feature Selectors | Rina Onda {Rina Onda Dblpcjixhiad}; Kenta Oono {Kenta Oono Dblpbgixicad}
+Selective Focusing Learning in Conditional GANs | Kyeongbo Kong {Kyeongbo Kong Dblpcbixbfeh}; Kyunghun Kim {Kyunghun Kim Dblpchfxjjdh}; Woo-jin Song {Woo-jin Song Dblpaexfbdf}; Suk-Ju Kang {Suk-Ju Kang Dblpjjxhajg}
+Kernel Thinning | Raaz Dwivedi {Raaz Dwivedi Dblpbiaxjaag}; Lester Mackey {Lester Mackey Dblpafxcjgb}
+Multiple-criteria Based Active Learning with Fixed-size Determinantal Point Processes | Xueying ZHAN {Xueying ZHAN Dblpbihxeehb}; Qing Li {Qing Li Dblpbibxcgijyb}; Antoni Chan {Antoni Chan Dblpffxfibe}
+Coresets for Classification – Simplified and Strengthened | Anup Rao {Anup Rao Dblpbhjxcfaj}; Tung Mai {Tung Mai Dblpbhhxijac}; Cameron Musco {Cameron Musco Dblpbejxcdch}
+Sparsifying Transformer Models with Trainable Representation Pooling | Michał Pietruszka {Michał Pietruszka Dblpcghxffjd}; Łukasz Borchmann {Łukasz Borchmann Dblpbiexighc}; Łukasz Garncarek {Łukasz Garncarek Dblpcchxabfe}
+Continual Learning via Function-Space Variational Inference: A Unifying View | Tim G. J. Rudner {Tim G. J. Rudner Dblpcdaxdeia}; Freddie Bickford Smith {Freddie Bickford Smith Dblpcgaxaide}; Qixuan Feng {Qixuan Feng Dblpdbjxghcc}; Yee-Whye Teh {Yee-Whye Teh Dblpiixceid}; Yarin Gal {Yarin Gal Dblpghxjahg}
+Active Learning under Pool Set Distribution Shift and Noisy Data | Andreas Kirsch {Andreas Kirsch Dblpfgxcjbeyc}; Tom Rainforth {Tom Rainforth Dblpbggxbbji}; Yarin Gal {Yarin Gal Dblpghxjahg}
+Sparse Bayesian Learning via Stepwise Regression | Sebastian Ament {Sebastian Ament Dblpbidxgdci}; Carla Gomes {Carla Gomes Dblpgxcarlapgomes}
+Mitigating Memorization in Sample Selection for Learning with Noisy Labels | Kyeongbo Kong {Kyeongbo Kong Dblpcbixbfeh}; Junggi Lee {Junggi Lee Dblpbhxbaggi}; Youngchul Kwak {Youngchul Kwak Dblpcdhxjbgi}; Young-Rae Cho {Young-Rae Cho Dblpbcxcegh}; Seong-Eun Kim {Seong-Eun Kim Dblpicxjifa}; Woo-jin Song {Woo-jin Song Dblpaexfbdf}
+High-Dimensional Variable Selection and Non-Linear Interaction Discovery in Linear Time | Raj Agrawal {Raj Agrawal Dblpcbhxdhaj}; Tamara Broderick {Tamara Broderick Dblpeaxhebc}
+Error-driven Fixed-Budget ASR Personalization for Accented Speakers | Abhijeet Awasthi {Abhijeet Awasthi Dblpcddxibge}; Sunita Sarawagi {Sunita Sarawagi Dblpsxsunitasarawagi}; Preethi Jyothi {Preethi Jyothi Dblpabxjabe}
+MISNN: Multiple Imputation via Semi-parametric Neural Networks | Zhiqi Bu {Zhiqi Bu Dblpcefxcfhd}; Zongyu Dai {Zongyu Dai Dblpdajxgiic}; Yiliang Zhang {Yiliang Zhang Dblpcgixcgej}; Qi Long {Qi Long Dblpehxhdca}
+Towards Active Air Quality Station Deployment | Zeel B Patel {Zeel B Patel Dblpchjxchgi}; Nipun Batra {Nipun Batra Dblpbjxcbci}
+Core-set Sampling for Efficient Neural Architecture Search | Jae-hun Shim {Jae-hun Shim Dblpcjhxeeef}; Kyeongbo Kong {Kyeongbo Kong Dblpcbixbfeh}; Suk-Ju Kang {Suk-Ju Kang Dblpjjxhajg}
+On Coresets For Fair Regression | Rachit Chhaya {Rachit Chhaya Dblpcggxiaic}; Anirban Dasgupta {Anirban Dasgupta Dblpfexdifyb}; Supratim Shit {Supratim Shit Dblpbifxfdbh}; Jayesh Choudhari {Jayesh Choudhari Dblpcaaxiegb}
+A Comparison of Contextual and Non-Contextual Preference Ranking for Set Addition Problems | Timo Bertram {Timo Bertram Dblpcjdxigej}; Johannes Fürnkranz {Johannes Fürnkranz Dblpfxjohannesfurnkranz}; Martin Müller {Martin Müller Dblpmxmartinmullerd}
+Statistical Measures For Defining Curriculum Scoring Function | Vinu Sankar Sadasivan {Vinu Sankar Sadasivan Dblpceexiafc}; Anirban Dasgupta {Anirban Dasgupta Dblpfexdifyb}
+An Extreme Point Approach to Subset Selection | Viveck Cadambe {Viveck Cadambe Dblpfdxffad}; Bill Kay {Bill Kay Dblphjxbacgc}
+Tighter m-DPP Coreset Sample Complexity Bounds | Gantavya Bhatt {Gantavya Bhatt Dblpcgfxfici}; Jeff Bilmes {Jeff Bilmes Dblpbxjeffabilmes}
+SIMILAR: Submodular Information Measures Based Active Learning In Realistic Scenarios | Suraj Kothawade {Suraj Kothawade Dblpccaxdijg}; Krishnateja Killamsetty {Krishnateja Killamsetty Dblpchdxdjhc}; Rishabh Iyer {Rishabh Iyer Dblpdhxbafee}
+Minimax Optimization: The Case of Convex-Submodular | Arman Adibi {Arman Adibi Dblpcegxeghc}; Aryan Mokhtari {Aryan Mokhtari Dblpbeaxheah}; Hamed Hassani {Hamed Hassani Dblphdxejie}
+Improved Regret Bounds for Online Submodular Maximization | Omid Sadeghi {Omid Sadeghi Dblpbefxhjjg}; Maryam Fazel {Maryam Fazel Dblpbaxcdaj}
+Differentially Private Monotone Submodular Maximization Under Matroid and Knapsack Constraints | Omid Sadeghi {Omid Sadeghi Dblpbefxhjjg}; Maryam Fazel {Maryam Fazel Dblpbaxcdaj}
+Effective Evaluation of Deep Active Learning on Image Classification Tasks | Nathan Beck {Nathan Beck Dblpcjgxbgic}; Durga Sivasubramanian {Durga Sivasubramanian Dblpcibxiajd}; Ganesh Ramakrishnan {Ganesh Ramakrishnan Dblprxganeshramakrishnan}; Rishabh Iyer {Rishabh Iyer Dblpdhxbafee}
+Active Learning Convex Halfspaces on Graphs | Maximilian Thiessen {Maximilian Thiessen Dblpchexggdd}; Thomas Gärtner {Thomas Gärtner Dblphcxgdhg}
+Parallel Quasi-concave set optimization: A new frontier that scales without needing submodularity | Praneeth Vepakomma {Praneeth Vepakomma Dblpbdbxggje}; Ramesh Raskar {Ramesh Raskar Dblprxrameshraskar}
+Data efficiency in graph networks through equivariance | Francesco Farina {Francesco Farina Dblpbgdxagge}; Emma Slade {Emma Slade Dblpdabxjdia}
+SubsetGAN: Pattern detection in the activation space for Identifying Synthesised Content | Celia Cintas {Celia Cintas Dblpbjjxdjgb}; Skyler Speakman {Skyler Speakman Dblpbeaxjejc}; Girmaw Abebe Tadesse {Girmaw Abebe Tadesse Dblpbicxigfg}; Victor Akinwande {Victor Akinwande Dblpcbbxgicf}; Kommy Weldemariam {Kommy Weldemariam Dblpgbxfcea}
+Ordinal Embedding for Sets | Aissatou Diallo {Aissatou Diallo Dblpcejxeahh}; Johannes Fürnkranz {Johannes Fürnkranz Dblpfxjohannesfurnkranz}
+Differentiable architecture pruning for transfer learning | Nicolo Colombo {Nicolo Colombo Dblpbejxcgga}; Yang Gao {Yang Gao Dblpijxeeac}
+When does loss-based prioritization fail? | Niel Hu {Niel Hu Dblpcjhxeddh}; Xinyu Hu {Xinyu Hu Dblpihxbbcac}; Rosanne Liu {Rosanne Liu Dblpcbixgefd}; Sara Hooker {Sara Hooker Dblpcbaxcgbb}; Jason Yosinski {Jason Yosinski Dblpdbxjiic}
+Geometrical Homogeneous Clustering for Image Data Reduction | Shril Mody {Shril Mody Dblpdbaxdeij}; Janvi Thakkar {Janvi Thakkar Dblpdbaxdhfd}; Devvrat Joshi {Devvrat Joshi Dblpdbaxebgd}; Siddharth Soni {Siddharth Soni Dblpcgdxaahj}; Nipun Batra {Nipun Batra Dblpbjxcbci}; Rohan Patil {Rohan Patil Dblpcdcxhbhd}
+Interactive Teaching for Imbalanced Data Summarization | Farhad Pourkamali-Anaraki {Farhad Pourkamali-Anaraki Dblpbdgxfbci}; Walter Bennette
+A Practical Notation for Information-Theoretic Quantities between Outcomes and Random Variables | Andreas Kirsch {Andreas Kirsch Dblpfgxcjbeyc}; Yarin Gal {Yarin Gal Dblpghxjahg}
+Learning to Delegate for Large-scale Vehicle Routing | Sirui Li {Sirui Li Dblpbicxjjdj}; Zhongxia Yan {Zhongxia Yan Dblpcfaxagjayb}; Cathy Wu {Cathy Wu Dblpbffxdhea}
+A Data Subset Selection Framework for Efficient Hyper-Parameter Tuning and Automatic Machine Learning | Savan Amitbhai Visalpara; Krishnateja Killamsetty {Krishnateja Killamsetty Dblpchdxdjhc}; Rishabh Iyer {Rishabh Iyer Dblpdhxbafee}
+GoldiProx Selection: Faster training by learning what is learnable, not yet learned, and worth learning | Sören Mindermann {Sören Mindermann Dblpcbbxhjhg}; Muhammed Razzak {Muhammed Razzak Dblpcjgxdgjc}; Adrien Morisot {Adrien Morisot Dblpchbxabgd}; Aidan Gomez {Aidan Gomez Dblpcacxccgc}; Sebastian Farquhar {Sebastian Farquhar Dblpcbfxfedc}; Jan Brauner {Jan Brauner Dblpchbxacgf}; Yarin Gal {Yarin Gal Dblpghxjahg}
+Batch Active Learning with Stochastic Acquisition Functions | Andreas Kirsch {Andreas Kirsch Dblpfgxcjbeyc}; Sebastian Farquhar {Sebastian Farquhar Dblpcbfxfedc}; Yarin Gal {Yarin Gal Dblpghxjahg}
+@session Talks and panels |
+@talk Differentiable learning Under Algorithmic Triage | Manuel Gomez-Rodriguez {Manuel Gomez-Rodriguez Dblphdxicga}
+@talk Data Summarization via Bilevel Coresets | Andreas Krause {Andreas Krause Dblpihxbidbyb}
+@talk Greedy and Its Friends | Amin Karbasi {Amin Karbasi Dblpejxhebb}
+@talk Benchmarks and Toolkits for Data Subset Selection in ML through DECILE: Part I | Rishabh Iyer {Rishabh Iyer Dblpdhxbafee}
+@talk Benchmarks and Toolkits for Data Subset Selection in ML through DECILE: Part II | Ganesh Ramakrishnan {Ganesh Ramakrishnan Dblprxganeshramakrishnan}
+@talk More Information, Less Data | Jeff Bilmes {Jeff Bilmes Dblpbxjeffabilmes}
+@talk Theory of feature selection | Rajiv Khanna {Rajiv Khanna Dblpdbxegce}
+@talk Bayesian decision analysis for collecting nearly-optimal subsets | Daniel Kowal
+@talk Using Machine Learning to Recognise Statistical Dependence | Ubai Sandouk {Ubai Sandouk Dblpbgcxacab}
+@talk Data-efficient and Robust Learning from Massive Datasets | Baharan Mirzasoleiman {Baharan Mirzasoleiman Dblpfcxbaahf}
+@talk Computationally Efficient Data Selection for Deep Learning | Cody Coleman {Cody Coleman Dblpcccxbiej}
+@talk Multi-objective diversification via Submodular Counterfactual Scoring for Track Sequencing on Spotify | Rishabh Mehrotra {Rishabh Mehrotra Dblpbcbxecij}
+@session Organizers |
+@talk Organizing committee | Rishabh Iyer {Rishabh Iyer Dblpdhxbafee} [organizer]; Abir De {Abir De Dblpbbixhbhe} [organizer]; Ganesh Ramakrishnan {Ganesh Ramakrishnan Dblprxganeshramakrishnan} [organizer]; Jeff Bilmes {Jeff Bilmes Dblpbxjeffabilmes} [organizer]

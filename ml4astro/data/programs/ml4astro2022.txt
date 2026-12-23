@@ -1,0 +1,48 @@
+# ML4Astro 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13476 (read 2026-12-23)
+GaMPEN: An ML Framework for Estimating Galaxy Morphological Parameters and Quantifying Uncertainty | Aritra Ghosh; C. Megan Urry; Amrit Rau {Amrit Rau Dblpchaxaaaf}; Laurence Perreault-Levasseur {Laurence Perreault-Levasseur Dblpcdjxidjd}
+Unsupervised Learning for Stellar Spectra with Deep Normalizing Flows | Ioana Ciuca {Ioana Ciuca Dblpdeexgdcb}; Yuan-Sen Ting {Yuan-Sen Ting Dblpcjgxebib}
+Strong Lensing Source Reconstruction Using Continuous Neural Fields | Siddharth Mishra-Sharma {Siddharth Mishra-Sharma Dblpdaexejec}; Ge Yang {Ge Yang Dblpeixefgb}
+Reconstructing the Universe with Variational self-Boosted Sampling | Chirag Modi {Chirag Modi Dblpfhxgbggyc}; Yin Li {Yin Li Dblpejxfjibyd}; David Blei {David Blei Dblpigxbjba}
+TNT: Vision Transformer for Turbulence Simulations | Yuchen Dang {Yuchen Dang Dblpdbfxjefh}; Zheyuan Hu {Zheyuan Hu Dblpchaxahbd}; Miles Cranmer {Miles Cranmer Dblpcafxcejd}; Michael Eickenberg {Michael Eickenberg Dblpbbhxhcgi}; Shirley Ho {Shirley Ho Dblpbgcxccbi}
+Galaxy Merger Reconstruction with Equivariant Graph Normalizing Flows | Kwok Sun Tang {Kwok Sun Tang Dblpcigxbibi}; Yuan-Sen Ting {Yuan-Sen Ting Dblpcjgxebib}
+Hybrid Physical-Neural ODEs for Fast N-body Simulations | Denise Lanzieri {Denise Lanzieri Dblpdcexcjci}; Francois Lanusse {Francois Lanusse Dblpbicxdjde}; Jean-Luc Starck {Jean-Luc Starck Dblpjdxbbif}
+Uncovering dark matter density profiles in dwarf galaxies with graph neural networks | Tri Nguyen {Tri Nguyen Dblpcjxgfdi}; Siddharth Mishra-Sharma {Siddharth Mishra-Sharma Dblpdaexejec}; Lina Necib {Lina Necib Dblpdchxjged}
+Machine Learning for Scientific Discovery | Josh Bloom {Josh Bloom Dblpcaexddfj}; Daniela Huppenkothen {Daniela Huppenkothen Dblpcbaxcfae}; Laurence Perreault-Levasseur {Laurence Perreault-Levasseur Dblpcdjxidjd}; George Stein {George Stein Dblpccaxffeb}; Francisco Villaescusa-Navarro {Francisco Villaescusa-Navarro Dblpcdgxgdgf}
+Parameter Estimation in Realistic Binary Microlensing Light Curves with Neural Controlled Differential Equation | Haimeng Zhao {Haimeng Zhao Dblpgixhgfh}; Wei Zhu
+Full-Sky Gravitational Lensing Simulations Using Generative Adversarial Networks | Pier Fiedorowicz; Eduardo Rozo {Eduardo Rozo Dblpebjxegij}; Supranta Boruah; William Coulton; Shirley Ho {Shirley Ho Dblpbgcxccbi}; Giulio Fabbian {Giulio Fabbian Dblpcjaxdhbd}
+An Unsupervised Learning Approach for Quasar Continuum Prediction | Zechang Sun {Zechang Sun Dblphgxhgfe}; Yuan-Sen Ting {Yuan-Sen Ting Dblpcjgxebib}; Zheng Cai {Zheng Cai Dblpeexebie}
+Astroconformer: Inferring Surface Gravity of Stars from Stellar Light Curves with Transformer | Jiashu Pan {Jiashu Pan Dblpdcexcgge}; Yuan-Sen Ting {Yuan-Sen Ting Dblpcjgxebib}; Jie Yu {Jie Yu Dblphexdedh}
+Don't Pay Attention to the Noise: Learning Self-supervised Representations of Light Curves with a Denoising Time Series Transformer | Mario Morvan {Mario Morvan Dblpcgexafja}; Nikolaos Nikolaou {Nikolaos Nikolaou Dblpbfaxeffb}; Kai Yip; Ingo Waldmann
+Fast Estimation of Physical Galaxy Properties using Simulation-Based Inference | Maxime Robeyns {Maxime Robeyns Dblpdebxdehi}; Mike Walmsley {Mike Walmsley Dblpcebxhbej}; Sotiria Fotopoulou {Sotiria Fotopoulou Dblpccgxacfd}; Laurence Aitchison {Laurence Aitchison Dblpbffxbjbi}
+Reduced Order Model for Chemical Kinetics: A case study with Primordial Chemical Network | Kwok Sun Tang {Kwok Sun Tang Dblpcigxbibi}; Matthew Turk
+Robust Simulation-Based Inference with Bayesian Neural Networks | Pablo Lemos {Pablo Lemos Dblpdbdxcgef}; Miles Cranmer {Miles Cranmer Dblpcafxcejd}; Muntazir Abidi {Muntazir Abidi Dblpdcexffhj}; Chang Hoon Hahn; Michael Eickenberg {Michael Eickenberg Dblpbbhxhcgi}; Elena Massara {Elena Massara Dblpdcexfdfi}; David Yallup {David Yallup Dblpdcbxbhei}; Shirley Ho {Shirley Ho Dblpbgcxccbi}
+Galaxies on graph neural networks: towards robust synthetic galaxy catalogs with deep generative models | Yesukhei Jagvaral {Yesukhei Jagvaral Dblpdgfxeebc}; Rachel Mandelbaum {Rachel Mandelbaum Dblpbigxhiha}; Francois Lanusse {Francois Lanusse Dblpbicxdjde}; Siamak Ravanbakhsh {Siamak Ravanbakhsh Dblpbaxidjj}; Sukhdeep Singh {Sukhdeep Singh Dblpbicxiihh}; Duncan Campbell {Duncan Campbell Dblpbaxgcbb}
+Estimating Cosmological Constraints from Galaxy Cluster Abundance using Simulation-Based Inference | Moonzarin Reza {Moonzarin Reza Dblpdaixjbag}; Yuanyuan Zhang
+Bayesian Neural Networks for classification tasks in the Rubin big data era | Anais Möller {Anais Möller Dblpchgxhgcj}; Thibault Main de Boissiere
+Inferring Structural Parameters of Low-Surface-Brightness-Galaxies with Uncertainty Quantification using Bayesian Neural Networks | Dimitrios Tanoglidis {Dimitrios Tanoglidis Dblpchjxgfai}; Alex Drlica-Wanger; Aleksandra Ciprijanovic {Aleksandra Ciprijanovic Dblpchjxgcgh}
+SIMBIG: Likelihood-Free Inference of Galaxy Clustering | ChangHoon Hahn {ChangHoon Hahn Dblpcfaxjgff}; Muntazir Abidi {Muntazir Abidi Dblpdcexffhj}; Michael Eickenberg {Michael Eickenberg Dblpbbhxhcgi}; Shirley Ho {Shirley Ho Dblpbgcxccbi}; Pablo Lemos {Pablo Lemos Dblpdbdxcgef}; Elena Massara {Elena Massara Dblpdcexfdfi}; Azadeh Moradinezhad Dizgah {Azadeh Moradinezhad Dizgah Dblpdcfxfjbf}; Bruno Régaldo-Saint Blancard {Bruno Régaldo-Saint Blancard Dblpdfaxfcgj}
+Automated discovery of interpretable gravitational-wave population models | Kaze Wong {Kaze Wong Dblpbfexajch}; Miles Cranmer {Miles Cranmer Dblpcafxcejd}
+Accelerated Galaxy SED Modeling using Amortized Neural Posterior Estimation | ChangHoon Hahn {ChangHoon Hahn Dblpcfaxjgff}; Peter Melchior {Peter Melchior Dblpcafxdbhb}
+Scalable Bayesian Inference for Detection and Deblending in Astronomical Images | Ismael Mendoza {Ismael Mendoza Dblpcdexffba}; Derek Hansen {Derek Hansen Dblpcjexghhh}; Runjing Liu {Runjing Liu Dblpbfexajba}; Ziteng Pang {Ziteng Pang Dblpeagxcfia}; Zhe Zhao; Camille Avestruz {Camille Avestruz Dblpcfcxfecg}; Jeffrey Regier {Jeffrey Regier Dblpbgexhcib}
+Toward Galaxy Foundation Models with Hybrid Contrastive Learning | Mike Walmsley {Mike Walmsley Dblpcebxhbej}; Inigo Slijepcevic; Micah Bowles {Micah Bowles Dblpciaxaagd}; Anna Scaife {Anna Scaife Dblpcjdxjjaj}
+DeepBench: A library for simulating benchmark datasets for scientific analysis | Maggie Voetberg {Maggie Voetberg Dblpdgaxbdag}; Ashia Lewis {Ashia Lewis Dblpdacxedhe}; Brian Nord {Brian Nord Dblpcfcxeeih}
+Calibrated Predictive Distributions for Photometric Redshifts | Biprateep Dey {Biprateep Dey Dblpdcbxdchb}; David Zhao {David Zhao Dblpijxfhbj}; Brett Andrews; Jeff Newman {Jeff Newman Dblpcaaxdjea}; Rafael Izbicki {Rafael Izbicki Dblpbdjxgecf}; Ann Lee {Ann Lee Dblphhxhjhjyb}
+Learning Galaxy Properties from Merger Trees | Miles Cranmer {Miles Cranmer Dblpcafxcejd}; Christian Jespersen; Peter Melchior {Peter Melchior Dblpcafxdbhb}; Shirley Ho {Shirley Ho Dblpbgcxccbi}; Rachel Somerville; Austen Gabrielpillai {Austen Gabrielpillai Dblpddbxigcj}
+LINNA: Likelihood Inference Neural Network Accelerator | Chun-Hao To; Eduardo Rozo {Eduardo Rozo Dblpebjxegij}
+Autoencoding Galaxy Spectra | Peter Melchior {Peter Melchior Dblpcafxdbhb}; ChangHoon Hahn {ChangHoon Hahn Dblpcfaxjgff}; Yan Liang
+Neural Posterior Estimation with Differentiable Simulator | Justine Zeghal {Justine Zeghal Dblpecixaadc}; Francois Lanusse {Francois Lanusse Dblpbicxdjde}; Alexandre Boucaud {Alexandre Boucaud Dblpdcbxgjgh}; Benjamin Remy; Eric Aubourg {Eric Aubourg Dblpagxfega}
+Probabilistic Dalek - Emulator framework with probabilistic prediction for supernova tomography | Wolfgang Kerzendorf; Nutan Chen {Nutan Chen Dblpbcbxechi}; Patrick van der Smagt {Patrick van der Smagt Dblpcexgfhd}
+@session Talks and panels |
+@talk Simulation-based inference and the places it takes us | Jakob Macke {Jakob Macke Dblpjhxbbbag}
+@talk Capturing the First Portrait of Our Milky Way's Black Hole & Beyond | Katherine Bouman {Katherine Bouman Dblpdfdxgcaa}
+@talk Uncertainty Quantification in Deep Learning | Dustin Tran {Dustin Tran Dblpbgdxcbag}
+@talk Equivariant machine learning, structured like classical physics | Soledad Villar {Soledad Villar Dblpbfaxgfcc}
+@talk Learnable wavelet neural networks for cosmological inference | Chris Pedersen {Chris Pedersen Dblpiaxidee}
+@talk Population-Level Inference of Strong Gravitational Lenses with Neural Network-Based Selection Correction | Ronan Legin {Ronan Legin Dblpddcxgadh}
+@talk Pixelated Reconstruction of Gravitational Lenses using Recurrent Inference Machines | Alexandre Adam {Alexandre Adam Dblpdccxgfdf}
+@talk A Convolutional Neural Network for Supernova Time-Series Classification | Helen Qu {Helen Qu Dblpdbhxaddj}
+@talk Learning useful representations for radio astronomy “in the wild” with contrastive learning | Inigo Val Slijepcevic {Inigo Val Slijepcevic Dblpdafxiagj}
+@talk On Estimating ROC Arc Length and Lower Bounding Maximal AUC for Imbalanced Classification | Song Liu
+@session Organizers |
+@talk Organizing committee | Francois Lanusse {Francois Lanusse Dblpbicxdjde} [organizer]; Marc Huertas-Company {Marc Huertas-Company Dblpccgxaeaa} [organizer]; Vanessa Boehm {Vanessa Boehm Dblpddcxfibi} [organizer]; Brice Menard {Brice Menard Dblpcgixfddb} [organizer]; Xavier Prochaska [organizer]; Uros Seljak {Uros Seljak Dblpcdexijbf} [organizer]; Francisco Villaescusa-Navarro {Francisco Villaescusa-Navarro Dblpcdgxgdgf} [organizer]; Ashley Villar {Ashley Villar Dblpddcxgfdb} [organizer]

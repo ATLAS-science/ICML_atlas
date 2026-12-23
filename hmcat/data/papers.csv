@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Perspectives on Incorporating Expert Feedback into Model Updates,Valerie Chen; Umang Bhatt; Hoda Heidari; Adrian Weller; Ameet Talwalkar,,,hmcat2022.txt
+1,2022,paper,Machine Explanations and Human Understanding,Chacha Chen; Shi Feng; Amit Sharma; Chenhao Tan,,,hmcat2022.txt
+1,2022,paper,Argumentative reward learning: Reasoning about human preferences,Francis Rhys Ward; Francesco Belardinelli; Francesca Toni,,,hmcat2022.txt
+1,2022,paper,Human-AI Collaborative Decision-Making: Beyond Learning to Defer,Diogo Leitao; Pedro Saleiro,,,hmcat2022.txt
+1,2022,paper,Counterfactual Inference of Second Opinions,Nina Corvelo Benz; Manuel Gomez Rodriguez,,,hmcat2022.txt
+1,2022,paper,A Human-Centric Assessment Framework for AI,Sascha Saralajew; Ammar Shaker; Zhao Xu; Kiril Gashteovski; Bhushan Kotnis; Wiem Ben Rim; Jürgen Quittek; Carolin Lawrence,,,hmcat2022.txt
+1,2022,paper,Predicting Human Similarity Judgments Using Large Language Models,Raja Marjieh; Ilia Sucholutsky; Theodore R Sumers; Nori Jacoby; Tom Griffiths,,,hmcat2022.txt
+1,2022,paper,Training Novices: The Role of Human-AI Collaboration and Knowledge Transfer,Philipp Spitzer; Niklas Kühl; Marc Goutier,,,hmcat2022.txt
+1,2022,paper,Diverse Concept Proposals for Concept Bottleneck Models,Katrina Brown; Marton Havasi; Finale Doshi-Velez,,,hmcat2022.txt
+1,2022,paper,The Influence of Explainable Artificial Intelligence: Nudging Behaviour or Boosting Capability?,Matija Franklin,,,hmcat2022.txt
+1,2022,session,Talks and panels,,,,hmcat2022.txt
+1,2022,talk,Human-machine collaboration for reusable and scalable models for remote sensing imagery analysis,Philipe Ambrozio Dias,Talks and panels,,hmcat2022.txt
+1,2022,talk,CrowdPlay: Crowdsourcing demonstrations for learning human-AI interaction,Matthias Gerstgrasser,Talks and panels,,hmcat2022.txt
+1,2022,talk,Elicit: A Framework for Human-in-the-Loop High-Precision Information Extraction from Text Documents,Bradley Butcher,Talks and panels,,hmcat2022.txt
+1,2022,talk,Towards Effective Case-Based Decision Support with Human-Compatible Representations,Han Liu,Talks and panels,,hmcat2022.txt
+1,2022,talk,Adaptive Out-of-Distribution Detection with Human-in-the-Loop,Heguang Lin,Talks and panels,,hmcat2022.txt
+1,2022,talk,Learning to Play with the Machines in Social Science Research: Bringing the Theory Back In,Giovanna Maria Dora Dore,Talks and panels,,hmcat2022.txt
+1,2022,talk,A Framework for Learning to Request Rich and Contextually Useful Information from Humans,Khanh Nguyen,Talks and panels,,hmcat2022.txt
+1,2022,talk,Effects of Algorithmic Fairness Constraints on Human Hiring Decisions,Prasanna Parasurama,Talks and panels,,hmcat2022.txt
+1,2022,talk,A Human-Centric Take on Model Monitoring,Murtuza Shergadwala,Talks and panels,,hmcat2022.txt
+1,2022,talk,On the Calibration of Learning to Defer to Multiple Experts,Rajeev Verma,Talks and panels,,hmcat2022.txt
+1,2022,talk,Bayesian Weak Supervision via an Optimal Transport Approach,Putra Manggala,Talks and panels,,hmcat2022.txt
+1,2022,talk,A Taxonomy Characterizing Human and ML Predictive Decision-making,Charvi Rastogi,Talks and panels,,hmcat2022.txt
+1,2022,talk,"How to Talk so Robots will Learn: Instructions, Descriptions, and Alignment",Theodore R Sumers,Talks and panels,,hmcat2022.txt
+1,2022,session,Organizers,,,,hmcat2022.txt
+1,2022,talk,Organizing committee,Umang Bhatt (organizer); Katie Collins (organizer); Maria De-Arteaga (organizer); Bradley Love (organizer); Adrian Weller (organizer),Organizers,,hmcat2022.txt

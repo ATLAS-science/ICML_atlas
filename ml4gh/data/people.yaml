@@ -1,0 +1,31 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:caroline-weis-dblpchhxbahh, dblp: "277/1077"}
+  - {id: name:celia-cintas-dblpbjjxdjgb, dblp: "199/3961"}
+  - {id: name:danielle-belgrave-dblpcbdxbgih, dblp: "213/1687"}
+  - {id: name:dennis-nunez-fernandez-dblpcbexcdjh, dblp: "214/2397"}
+  - {id: name:elaine-nsoesie-dblpbeexgcdi, dblp: "144/6238"}
+  - {id: name:ernest-mwebaze-dblpcdxicjh, dblp: "23/8297"}
+  - {id: name:gabriel-jimenez-avalos-dblpchaxcich, dblp: "270/2827"}
+  - {id: name:girmaw-abebe-tadesse-dblpbicxigfg, dblp: "182/8656"}
+  - {id: name:jorge-coronel-dblpchaxdbfa, dblp: "270/3150"}
+  - {id: name:komminist-weldemariam-dblpgbxfcea, dblp: "61/5240"}
+  - {id: name:lamberto-ballan-dblpcexbcjh, dblp: "24/1297"}
+  - {id: name:mirko-zimic-dblpdexjgja, dblp: "34/9690"}
+  - {id: name:neil-lawrence-dblplxneildlawrence, dblp: "l/NeilDLawrence"}
+  - {id: name:nicholas-furnham-dblpgixjedi, dblp: "68/9438"}
+  - {id: name:nicole-wheeler-dblpdjixdjjb, dblp: "398/3991"}
+  - {id: name:prabhat-jha-dblpbffxddbi, dblp: "155/3318"}
+  - {id: name:skyler-speakman-dblpbeaxjejc, dblp: "140/9492"}
+  - {id: name:stephanie-hyland-dblpbhaxaacc, dblp: "170/0022"}
+  - {id: name:tushar-goswamy-dblpcgjxeihh, dblp: "269/4877"}

@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anatolii-marushchak-dblpeadxgaib, dblp: "403/6081"}
+  - {id: name:andre-l-v-da-cunha-dblpdcexiabg, dblp: "324/8016"}
+  - {id: name:benjamin-laufer-dblpcggxbejb, dblp: "266/1491"}
+  - {id: name:christine-herlihy-dblpceexjghf, dblp: "244/9675"}
+  - {id: name:eugene-santos-dblpfgxgehg, dblp: "56/6476"}
+  - {id: name:george-cybenko-dblpcxgcybenko, dblp: "c/GCybenko"}
+  - {id: name:hany-farid-dblpfaxgjjd, dblp: "50/6993"}
+  - {id: name:huan-liu-dblpjcxdajyb, dblp: "92/309-1"}
+  - {id: name:john-p-dickerson-dblphfxiehj, dblp: "75/8479"}
+  - {id: name:ludmilla-huntsman-dblpdghxefij, dblp: "367/4589"}
+  - {id: name:maryline-chen-dblpdcexigca, dblp: "324/8620"}
+  - {id: name:nadir-el-manouzi-dblpdcexjacb, dblp: "324/9021"}
+  - {id: name:paul-vines-dblpbfdxfifb, dblp: "153/5851"}
+  - {id: name:rand-waltzman-dblpaaxbhab, dblp: "00/1701"}
+  - {id: name:sergei-ivanov-dblpciexagcj, dblp: "284/0629"}
+  - {id: name:steve-huntsman-dblpbgixifjj, dblp: "168/8599"}
+  - {id: name:yang-liu-dblpfbxdhba, dblp: "51/3710"}
+  - {id: name:zofia-trstanova-dblpbjgxabbe, dblp: "196/0114"}

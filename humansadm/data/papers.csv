@@ -1,0 +1,70 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Causal Inference from Competing Treatments,Ana-Andreea Stoica; Vivian Y. Nastl; Moritz Hardt,,,humansadm2024.txt
+1,2024,paper,Human expertise in algorithmic prediction,Rohan Alur; Manish Raghavan; Devavrat Shah,,,humansadm2024.txt
+1,2024,paper,Limits to Predicting Online Speech Using Large Language Models,Mina Remeli; Moritz Hardt; Robert C. Williamson,,,humansadm2024.txt
+1,2024,paper,Artificial Generational Intelligence: Cultural Accumulation in Reinforcement Learning,Jonathan Cook; Chris Lu; Edward Hughes; Joel Z Leibo; Jakob N. Foerster,,,humansadm2024.txt
+1,2024,paper,Designing Experimental Evaluations of Algorithmic Interventions with Human Decision Makers In Mind,Inioluwa Raji; Lydia T. Liu,,,humansadm2024.txt
+1,2024,paper,Risk Scores in Algorithmic Decision-Making as Statistical Fatalism,Sebastian Zezulka; Konstantin Genin,,,humansadm2024.txt
+1,2024,paper,Learning Graph Neural Networks from Biased Outcome Data,Sidhika Balachandar; Shuvom Sadhuka; Bonnie Berger; Emma Pierson; Nikhil Garg,,,humansadm2024.txt
+1,2024,paper,A Baseline that Matters: Categorical Prioritization as Benchmark for Social Policy Algorithms,Benedikt Stroebl; Rajiv Swamy; Lydia T. Liu,,,humansadm2024.txt
+1,2024,paper,A Generative Port of Mars,Oliver Slumbers; Joel Z Leibo; Marco Janssen,,,humansadm2024.txt
+1,2024,paper,Improving Centrality Fairness in Algorithmic Link-Recommendations,Madhura Pawar; Fariba Karimi; Fernando Santos,,,humansadm2024.txt
+1,2024,paper,Stochastic Concept Bottleneck Models,Moritz Vandenhirtz; Sonia Laguna; Ričards Marcinkevičs; Julia Vogt,,,humansadm2024.txt
+1,2024,paper,Why Would You Suggest That? Human Trust in Language Model Responses,Manasi Sharma; Ho Chit Siu; Rohan Paleja; Jaime D Pena,,,humansadm2024.txt
+1,2024,paper,Mitigating Exposure Biases in Personalized Timelines through Agent-based Models,Nathan Bartley; Keith Burghardt; Kristina Lerman,,,humansadm2024.txt
+1,2024,paper,Learning the eye of the beholder: Statistical modeling and estimation for personalized color perception,Xuanzhou Chen; Austin Xu; Jingyan Wang; Ashwin Pananjady,,,humansadm2024.txt
+1,2024,paper,Strategic Linear Contextual Bandits,Thomas Kleine Buening; Aadirupa Saha; Christos Dimitrakakis; Haifeng Xu,,,humansadm2024.txt
+1,2024,paper,The Role of Learning Algorithms in Collective Action,Omri Ben-Dov; Jake Fawkes; Samira Samadi; Amartya Sanyal,,,humansadm2024.txt
+1,2024,paper,Optimizing Machine Learning Explanations for Properties,Hiwot Belay Tadesse; Yaniv Yacoby; Weiwei Pan; Finale Doshi-Velez,,,humansadm2024.txt
+1,2024,paper,"Is a Good Description Worth a Thousand Pictures? Reducing Multimodal Alignment to Text-Based, Unimodal Alignment",Amin Memarian; Touraj Laleh; Irina Rish; Ardavan S. Nobandegani,,,humansadm2024.txt
+1,2024,paper,Predictive Performance Comparison of Decision Policies Under Confounding,Luke Guerdan; Amanda Coston; Ken Holstein; Steven Wu,,,humansadm2024.txt
+1,2024,paper,To Give or Not to Give? The Impacts of Strategically Withheld Recourse,Yatong Chen; Andrew Estornell; Yevgeniy Vorobeychik; Yang Liu,,,humansadm2024.txt
+1,2024,paper,Post-processing fairness with minimal changes,Federico Di Gennaro; Thibault Laugel; Vincent Grari; Xavier Renard; Marcin Detyniecki,,,humansadm2024.txt
+1,2024,paper,You just can’t go around killing people'' Explaining Agent Behavior to a Human Terminator,Uri Menkes; Ofra Amir; Assaf Hallak,,,humansadm2024.txt
+1,2024,paper,Bias Transmission in Large Language Models: Evidence from Gender-Occupation Bias in GPT-4,Kirsten Morehouse; Weiwei Pan; Juan Manuel Contreras; Mahzarin Banaji,,,humansadm2024.txt
+1,2024,paper,Machine Learning Without True Probabilities,Benedikt Höltgen; Robert C. Williamson,,,humansadm2024.txt
+1,2024,paper,Evaluating Fairness in Black-box Algorithmic Markets: A Case Study of Ride Sharing in Chicago,Yuhan Liu; Yuhan Zheng; Siyuan Zhang; Lydia T. Liu,,,humansadm2024.txt
+1,2024,paper,CoBo: Collaborative Learning via Bilevel Optimization,Diba Hashemi; Lie He; Martin Jaggi,,,humansadm2024.txt
+1,2024,paper,Bayesian Collaborative Bandits for Time Slot Inference in Maternal Health Programs,Arpan Dasgupta; Arun Sai Suggala; Karthikeyan Shanmugam; Aparna Taneja; Milind Tambe,,,humansadm2024.txt
+1,2024,paper,User-Creator Feature Dynamics in Recommender Systems with Dual Influence,Tao Lin; Kun Jin; Andrew Estornell; Xiaoying Zhang; Yiling Chen; Yang Liu,,,humansadm2024.txt
+1,2024,paper,The Limitations of Model Retraining in the Face of Performativity,Anmol Kabra; Kumar Kshitij Patel,,,humansadm2024.txt
+1,2024,paper,Nearly-tight Approximation Guarantees for the Improving Multi-Armed Bandits Problem,Avrim Blum; Kavya Ravichandran,,,humansadm2024.txt
+1,2024,paper,Bridging the Gap between AI Developers and Social Practitioners: A Fairness Framework for Designing AI Systems,MÍRIAN FRANCIELLE DA SILVA; Mariano Beiró; Marisa Vasconcelos; Ana Couto,,,humansadm2024.txt
+1,2024,paper,Conformal Prediction Sets Improve Human Decision Making,Jesse Cresswell; yi sui; Bhargava Kumar; Noël Vouitsis,,,humansadm2024.txt
+1,2024,paper,Challenging the Human-in-the-loop in Algorithmic Decision-making,Sebastian Tschiatschek; Eugenia Stamboliev; Timothée Schmude; Mark Coeckelbergh; Laura Koesten,,,humansadm2024.txt
+1,2024,paper,Talk,Xuejie Liu; Anji Liu; Zihao Wang; Xinyue Zheng; Liwen Zhu; Haobo Fu; Yitao Liang,,,humansadm2024.txt
+1,2024,paper,"Causal models predict average outcomes, not individual effects",Benedikt Höltgen; Robert C. Williamson,,,humansadm2024.txt
+1,2024,paper,What is the Right Notion of Distance between Predict-then-Optimize Tasks?,Paula Rodriguez-Diaz; Kai Wang; David Alvarez-Melis; Milind Tambe,,,humansadm2024.txt
+1,2024,paper,The Missing Link: Allocation Performance in Causal Machine Learning,Unai Fischer Abaigar; Christoph Kern; Frauke Kreuter,,,humansadm2024.txt
+1,2024,paper,Controlling Counterfactual Harm in Decision Support Systems Based on Prediction Sets,Eleni Straitouri; Suhas Thejaswi; Manuel Gomez-Rodriguez,,,humansadm2024.txt
+1,2024,paper,A Sim2Real Approach for Identifying Task-Relevant Properties in Interpretable Machine Learning,Eura Nofshin; Esther Brown; Brian Lim; Weiwei Pan; Finale Doshi-Velez,,,humansadm2024.txt
+1,2024,paper,Adaptive Algorithmic Interventions for Escaping Pessimism Traps in Dynamic Sequential Decisions,Emily Diana; Alexander Tolbert; Kavya Ravichandran; Avrim Blum,,,humansadm2024.txt
+1,2024,paper,Smooth Ambiguity-Averse Preferences and Bayesian Nonparametrics for Data-Driven Distributionally Robust Optimization,Nicola Bariletto; Nhat Ho,,,humansadm2024.txt
+1,2024,paper,Reconciling Predictive Multiplicity in Practice,Tina Behzad; Sílvia Casacuberta; Emily Diana; Alexander Tolbert,,,humansadm2024.txt
+1,2024,paper,The Impact of Recommender Systems and Homophily in Information Diffusion on Online Social Media,João Fonseca; Fernando Santos,,,humansadm2024.txt
+1,2024,paper,Measuring Fairness in Large-Scale Recommendation Systems with Missing Labels,Yulong Dong; Kun Jin; Xinghai Hu; Yang Liu,,,humansadm2024.txt
+1,2024,paper,Do causal predictors generalize better to new domains?,Vivian Y. Nastl; Moritz Hardt,,,humansadm2024.txt
+1,2024,paper,AnonFair: A Flexible Toolkit for Algorithmic Fairness,Eoin Delaney; Zihao Fu; Sandra Wachter; Brent Mittelstadt; Chris Russell,,,humansadm2024.txt
+1,2024,paper,When Does Homogenization Reduce Competition in Algorithmic Personalized Pricing?,Nathan Jo; Ashia Wilson; Kathleen A. Creel; Manish Raghavan,,,humansadm2024.txt
+1,2024,paper,Fairness in Ranking under Disparate Uncertainty,Richa Rastogi; Thorsten Joachims,,,humansadm2024.txt
+1,2024,paper,Models That Prove Their Own Correctness,Noga Amit; Shafi Goldwasser; Orr Paradise; Guy Rothblum,,,humansadm2024.txt
+1,2024,paper,Exploring Desiderata for Individual Fairness,Shai Ben-David; Tosca Lechner; Ruth Urner,,,humansadm2024.txt
+1,2024,paper,Attaining Human's Desirable Outcomes in Human-AI Interaction via Structural Causal Games,Anjie Liu; Jianhong Wang; Haoxuan Li; Xu Chen; Jun Wang; Samuel Kaski; Mengyue Yang,,,humansadm2024.txt
+1,2024,paper,Uncertainty-Aware Fair Regularization Under Datasets With Incomplete Sensitive Information,Andreas Athanasopoulos; Christos Dimitrakakis,,,humansadm2024.txt
+1,2024,paper,Privacy-Efficacy Tradeoff of Clipped SGD with Decision-dependent Data,Qiang Li; Michal Yemini; Hoi To Wai,,,humansadm2024.txt
+1,2024,paper,Query Design for Crowdsourced Clustering: Effect of Cognitive Overload and Contextual Bias,Yi Chen; Ramya Vinayak,,,humansadm2024.txt
+1,2024,paper,An Electoral Approach to Diversify LLM-based Multi-Agent Collective Decision-Making,Xiutian Zhao; Ke Wang; Wei Peng,,,humansadm2024.txt
+1,2024,paper,Do LLM Agents Have Regret? A Case Study in Online Learning and Games,Chanwoo Park; Xiangyu Liu; Asuman Ozdaglar; Kaiqing Zhang,,,humansadm2024.txt
+1,2024,paper,"Multi-Agent Imitation Learning: Value is Easy, Regret is Hard",Jingwu Tang; Gokul Swamy; Fei Fang; Steven Wu,,,humansadm2024.txt
+1,2024,paper,Towards Safe Large Language Models for Medicine,Tessa Han; Aounon Kumar; Chirag Agarwal; Himabindu Lakkaraju,,,humansadm2024.txt
+1,2024,paper,Generative AI Misuse: A Taxonomy of Tactics and Insights from Media Data,Nahema Marchal; Rachel Xu; Rasmi Elasmar; Iason Gabriel; Beth Goldberg; William Isaac,,,humansadm2024.txt
+1,2024,paper,Fair Allocation in Dynamic Mechanism Design,Alireza Fallah; Michael Jordan; Annie Ulichney,,,humansadm2024.txt
+1,2024,paper,AIs Favoring AIs: Large Language Models Favor Their Own Generated Content,Walter Laurito; Benjamin Davis; peli grietzer; Tomáš Gavenčiak; Ada Böhm; Jan Kulveit,,,humansadm2024.txt
+1,2024,session,Talks and panels,,,,humansadm2024.txt
+1,2024,talk,Inequality and Fairness in social networks and algorithms,Fariba Karimi,Talks and panels,,humansadm2024.txt
+1,2024,talk,Sociotechnical Safety Evaluation of AI systems,Laura Weidinger,Talks and panels,,humansadm2024.txt
+1,2024,talk,Update from UK Gov's AI Safety Institute - Evals & Advancing AI Governance,Cozmin Ududec,Talks and panels,,humansadm2024.txt
+1,2024,talk,User Dynamics in Machine Learning Systems,Sarah Dean,Talks and panels,,humansadm2024.txt
+1,2024,talk,Optimizing Interventions for Social Impact: A Multi-Armed Bandit Approach to Public Health,Milind Tambe,Talks and panels,,humansadm2024.txt
+1,2024,session,Organizers,,,,humansadm2024.txt
+1,2024,talk,Organizing committee,Arpit Agarwal (organizer); Tina Eliassi-Rad (organizer); Hoda Heidari (organizer); Alessandro Lazaric (organizer); Maximilian Nickel (organizer); Nicolas Usunier (organizer),Organizers,,humansadm2024.txt

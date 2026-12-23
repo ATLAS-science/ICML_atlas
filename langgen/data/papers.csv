@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Talks and panels,,,,langgen2017.txt
+1,2017,invited,Learning to Label Documents,Tim Baldwin,Talks and panels,,langgen2017.txt
+1,2017,invited,Talk,Dani Yogatama,Talks and panels,,langgen2017.txt
+1,2017,invited,"Beyond Softmax: Sparsemax, Constrained Softmax, Differentiable Easy-First",Andre Martins,Talks and panels,,langgen2017.txt
+1,2017,session,Organizers,,,,langgen2017.txt
+1,2017,talk,Organizing committee,Yishu Miao (organizer); Wang Ling (organizer); Tsung-Hsien Wen (organizer); Kris Cao (organizer); Daniela Gerz (organizer); Phil Blunsom (organizer); Chris Dyer (organizer),Organizers,,langgen2017.txt

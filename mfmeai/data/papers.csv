@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Early career researchers in Embodied AI: Challenges and Opportunities in Multimodal Foundation Models,Zhenfei Yin; Mahi Shafiullah; Yilun Du; Boyuan Chen; Hao-Shu Fang,,,mfmeai2024.txt
+1,2024,paper,GROOT-1.5: Learning to Follow Multi-Modal Instructions from Weak Supervision,Shaofei Cai; Bowei Zhang; Zihao Wang; Xiaojian Ma; Anji Liu; Yitao Liang,,,mfmeai2024.txt
+1,2024,paper,Instruction-Guided Visual Masking,Jinliang Zheng; Jianxiong Li; Sijie Cheng; Yinan Zheng; Jiaming Li; Jihao Liu; Yu Liu; Jingjing Liu; Xianyuan Zhan,,,mfmeai2024.txt
+1,2024,paper,STREAM: Embodied Reasoning through Code Generation,Daniil Cherniavskii; Phillip Lippe; Andrii Zadaianchuk; Efstratios Gavves,,,mfmeai2024.txt
+1,2024,paper,DPO-Finetuned Large Multi-Modal Planner with Retrieval-Augmented Generation @ EgoPlan Challenge ICML 2024,Kwanghyeon Lee; Mina Kang; Hyungho Na; HeeSun Bae; Byeonghu Na; Doyun Kwon; Seungjae Shin; Yeongmin Kim; Kim taewoo; Seungmin Yun; IL CHUL MOON,,,mfmeai2024.txt
+1,2024,paper,RoboGolf: Mastering Real-World Minigolf with a Reflective Multi-Modality Vision-Language Model,Hantao Zhou; Tianying Ji; Lukas Sommerhalder; Michael Görner; Norman Hendrich; Fuchun Sun; Jianwei Dr. Zhang; Huazhe Xu,,,mfmeai2024.txt
+1,2024,paper,Jina CLIP: Your CLIP Model Is Also Your Text Retriever,Han Xiao; Georgios Mastrapas; Bo Wang,,,mfmeai2024.txt
+1,2024,paper,What can VLMs Do for Zero-shot Embodied Task Planning?,Xian Fu; Min Zhang; Jianye Hao; Peilong Han; Hao Zhang; Lei Shi; Hongyao Tang,,,mfmeai2024.txt
+1,2024,paper,An Embodied Generalist Agent in 3D World,Jiangyong Huang; Silong Yong; Xiaojian Ma; Xiongkun Linghu; Puhao Li; Yan Wang; Qing Li; Song-Chun Zhu; Baoxiong Jia; Siyuan Huang,,,mfmeai2024.txt
+1,2024,paper,DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning,Hao Bai; Yifei Zhou; Mert Cemri; Jiayi Pan; Alane Suhr; Sergey Levine; Aviral Kumar,,,mfmeai2024.txt
+1,2024,paper,MAP-THOR: Benchmarking Long-Horizon Multi-Agent Planning Frameworks in Partially Observable Environments,Siddharth Nagar Nayak; Adelmo Orozco; Marina Have; Vittal Thirumalai; Jackson Zhang; Darren Chen; Aditya Kapoor; Eric Robinson; Karthik Gopalakrishnan; brian ichter; James Harrison; Anuj Mahajan; Hamsa Balakrishnan,,,mfmeai2024.txt
+1,2024,paper,OmniJARVIS: Unified Vision-Language-Action Tokenization Enables Open-World Instruction Following Agents,Zihao Wang; Shaofei Cai; Zhancun Mu; Haowei Lin; Ceyao Zhang; Xuejie Liu; Qing Li; Anji Liu; Xiaojian Ma; Yitao Liang,,,mfmeai2024.txt
+1,2024,paper,"EPD: Long-term Memory Extraction, Context-aware Planning and Multi-iteration Decision @ EgoPlan Challenge ICML 2024",Letian Shi; Qi Lv; Xiang Deng; Liqiang Nie,,,mfmeai2024.txt
+1,2024,paper,Multimodal foundation world models for generalist embodied agents,Pietro Mazzaglia; Tim Verbelen; Bart Dhoedt; Aaron Courville; Sai Rajeswar,,,mfmeai2024.txt
+1,2024,paper,RISE: 3D Perception Makes Real-World Robot Imitation Simple and Effective,Chenxi Wang; Hongjie Fang; Hao-Shu Fang; Cewu Lu,,,mfmeai2024.txt
+1,2024,paper,BEDD: The MineRL BASALT Evaluation and Demonstrations Dataset for Training and Benchmarking Agents that Solve Fuzzy Tasks,Stephanie Milani; Anssi Kanervisto; Karolis Jucys; Sander Schulhoff; Brandon Houghton; Rohin Shah,,,mfmeai2024.txt
+1,2024,paper,LEGENT: Open Platform for Embodied Agents,Zhili Cheng; Jinyi Hu; Zhitong Wang; Yuge Tu; Shengding Hu; an liu; Pengkai Li; Lei Shi; Zhiyuan Liu; Maosong Sun,,,mfmeai2024.txt
+1,2024,paper,The Embodied World Model Based on LLM with Visual Information and Prediction-Oriented Prompts,Wakana Haijima; KOU NAKAKUBO; Masahiro Suzuki; Yutaka Matsuo,,,mfmeai2024.txt
+1,2024,paper,Hierarchical State Space Models for Continuous Sequence-to-Sequence Modeling,Raunaq Bhirangi; Chenyu Wang; Venkatesh Pattabiraman; Carmel Majidi; Abhinav Gupta; Tess Hellebrekers; Lerrel Pinto,,,mfmeai2024.txt
+1,2024,paper,Vision-Language Models Provide Promptable Representations for Reinforcement Learning,William Chen; Oier Mees; Aviral Kumar; Sergey Levine,,,mfmeai2024.txt
+1,2024,paper,Behavior Generation with Latent Actions,Seungjae Lee; Yibin Wang; Haritheja Etukuru; H. Jin Kim; Mahi Shafiullah; Lerrel Pinto,,,mfmeai2024.txt
+1,2024,paper,DecisionNCE: Embodied Multimodal Representations via Implicit Preference Learning,Jianxiong Li; Jinliang Zheng; Yinan Zheng; Liyuan Mao; Xiao Hu; Sijie Cheng; Haoyi Niu; Jihao Liu; Yu Liu; Jingjing Liu; Ya-Qin Zhang; Xianyuan Zhan,,,mfmeai2024.txt
+1,2024,paper,Long-Horizon Planning for Multi-Agent Robots in Partially Observable Environments,Siddharth Nagar Nayak; Adelmo Orozco; Marina Have; Jackson Zhang; Vittal Thirumalai; Darren Chen; Aditya Kapoor; Eric Robinson; Karthik Gopalakrishnan; James Harrison; Anuj Mahajan; brian ichter; Hamsa Balakrishnan,,,mfmeai2024.txt
+1,2024,paper,LLM3: Large Language Model-based Task and Motion Planning with Motion Failure Reasoning,Shu Wang; Muzhi Han; Ziyuan Jiao; Zeyu Zhang; Ying Nian Wu; Song-Chun Zhu; Hangxin Liu,,,mfmeai2024.txt
+1,2024,session,Talks and panels,,,,mfmeai2024.txt
+1,2024,talk,General-Purpose Embodied AI,Sergey Levine,Talks and panels,,mfmeai2024.txt
+1,2024,talk,On Building General-Purpose Robots,Lerrel Pinto,Talks and panels,,mfmeai2024.txt
+1,2024,talk,Foundation models for robotics,Chelsea Finn,Talks and panels,,mfmeai2024.txt
+1,2024,talk,Compositional Foundation Models,Yilun Du,Talks and panels,,mfmeai2024.txt
+1,2024,talk,LEO: An embodied generalist agent in 3D world and Beyond,Xiaojian Ma,Talks and panels,,mfmeai2024.txt
+1,2024,talk,Generative Interactive Environments,Jake Bruce,Talks and panels,,mfmeai2024.txt
+1,2024,session,Organizers,,,,mfmeai2024.txt
+1,2024,talk,Organizing committee,Zhenfei Yin (organizer); Mahi Shafiullah (organizer); Zhenhua Xu (organizer); Quan Vuong (organizer); Jing Shao (organizer); Lu Sheng (organizer); Takayuki Osa (organizer); Hengshuang Zhao (organizer); Mohamed Elhoseiny (organizer); Xihui Liu (organizer); Tatsuya Harada (organizer); Cewu Lu (organizer); Wanli Ouyang (organizer); Pete Florence (organizer); Yu Qiao (organizer); Dacheng Tao (organizer); Phil Torr (organizer),Organizers,,mfmeai2024.txt

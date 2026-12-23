@@ -1,0 +1,11 @@
+# ERL 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3509 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Talks and panels |
+@invited Talk | Doina Precup {Doina Precup Dblppxdoinaprecup}
+@invited Talk | Emo Todorov {Emo Todorov Dblpfaxbjjg}
+@invited Talk | Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}
+@invited Talk | Raia Hadsell {Raia Hadsell Dblpjixfbdg}
+@invited Adapting Behaviour via Intrinsic Rewards to Learn Predictions | Martha White {Martha White Dblpgaxhafh}
+@session Organizers |
+@talk Organizing committee | Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd} [organizer]; Surya Bhupatiraju {Surya Bhupatiraju Dblpbjixbaed} [organizer]; Shixiang Gu {Shixiang Gu Dblpbcbxaffa} [organizer]; Harrison Edwards {Harrison Edwards Dblpbhcxbdaa} [organizer]; Martha White {Martha White Dblpgaxhafh} [organizer]; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd} [organizer]; Kenneth Stanley {Kenneth Stanley Dblpsxkennethostanley} [organizer]; Emma Brunskill {Emma Brunskill Dblpchxbchh} [organizer]

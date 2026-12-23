@@ -1,0 +1,60 @@
+# BIG 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5741 (read 2026-12-23)
+Automatic Data Augmentation for Generalization in Reinforcement Learning | Roberta Raileanu {Roberta Raileanu Dblpcbfxffhj}; Maxwell Goldstein {Maxwell Goldstein Dblpccbxgaii}; Denis Yarats {Denis Yarats Dblpcaaxibec}; Ilya Kostrikov {Ilya Kostrikov Dblpbfbxiide}; Rob Fergus {Rob Fergus Dblphhxdhgd}
+Off-Dynamics Reinforcement Learning: Training for Transfer with Domain Classifiers | Swapnil Asawa {Swapnil Asawa Dblpcgixfggh}; Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}
+Evaluating Agents without Rewards | Brendon Matusch {Brendon Matusch Dblpcibxifge}; Jimmy Ba {Jimmy Ba Dblphixjbbh}; Danijar Hafner {Danijar Hafner Dblpbiexiaii}
+Reinforcement Learning Generalization with Surprise Minimization | Jerry Zikun Chen {Jerry Zikun Chen Dblpcgdxhcjc}
+MOPO: Model-based Offline Policy Optimization | Tianhe Yu {Tianhe Yu Dblpbjcxbhjh}; Garrett Thomas {Garrett Thomas Dblpbigxicch}; Lantao Yu {Lantao Yu Dblpbigxhijc}; Stefano Ermon {Stefano Ermon Dblpehxibdf}; James Y. Zou {James Y. Zou Dblphcxidjj}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Tengyu Ma {Tengyu Ma Dblpfexjagb}
+Spatially Structured Recurrent Modules | Nasim Rahaman {Nasim Rahaman Dblpcccxdbgf}; Anirudh Goyal {Anirudh Goyal Dblpbhcxbadj}; Muhammad Waleed Gondal {Muhammad Waleed Gondal Dblpcacxcagi}; Manuel Wuthrich {Manuel Wuthrich Dblpbbhxcced}; Stefan Bauer {Stefan Bauer Dblpefxjbba}; Yash Sharma {Yash Sharma Dblpbcbxjjghyb}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+Neural Dynamic Policies for End-to-End Sensorimotor Learning | Shikhar Bahl {Shikhar Bahl Dblpccdxedja}; Mustafa Mukadam {Mustafa Mukadam Dblpbfdxhheh}; Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}; Deepak Pathak {Deepak Pathak Dblpbffxjiga}
+HAT: Hierarchical Alternative Training for Long Range Policy Transfer | Min Sun {Min Sun Dblpgcxchfa}; Wei-Cheng Tseng {Wei-Cheng Tseng Dblpchfxaegi}
+Meta-Reinforcement Learning for Robotic Industrial Insertion Tasks | Gerrit Schoettler {Gerrit Schoettler Dblpcedxdfib}; Ashvin Nair {Ashvin Nair Dblpbicxcedg}; Juan Aparicio Ojea {Juan Aparicio Ojea Dblpbjixahgh}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Eugen Solowjow {Eugen Solowjow Dblphgxjjgh}
+Bridging Worlds in Reinforcement Learning with Model-Advantage | Ashwin Kalyan {Ashwin Kalyan Dblpcccxddei}; Nirbhay Modhe {Nirbhay Modhe Dblpcadxeejb}
+Long-Horizon Visual Planning with Goal-Conditioned Hierarchical Predictors | Karl Pertsch {Karl Pertsch Dblpcbbxhbdh}; Oleh Rybkin {Oleh Rybkin Dblpcbhxcjeg}; Frederik Ebert {Frederik Ebert Dblpcahxhfaj}; Shenghao Zhou {Shenghao Zhou Dblpdexicad}; Dinesh Jayaraman {Dinesh Jayaraman Dblpbefxdiha}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Planning to Explore via Self-Supervised World Models | Ramanan Sekar {Ramanan Sekar Dblpcgexjjid}; Oleh Rybkin {Oleh Rybkin Dblpcbhxcjeg}; Kostas Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis}; Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}; Danijar Hafner {Danijar Hafner Dblpbiexiaii}; Deepak Pathak {Deepak Pathak Dblpbffxjiga}
+Robust Reinforcement Learning using Adversarial Populations | Eugene Vinitsky {Eugene Vinitsky Dblpcahxhhhc}; Yuqing Du {Yuqing Du Dblpcbixffhc}; Kanaad Parvate {Kanaad Parvate Dblpcahxhfad}; Kathy Jang {Kathy Jang Dblpccixihje}; Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}; Alexandre M. Bayen {Alexandre M. Bayen Dblpeixcbjj}
+Structure Mapping for Transferability of Causal Models | Purva Pruthi {Purva Pruthi Dblpbghxcfgh}; Javier González {Javier González Dblpdggxicdhyc}; Xiaoyu Lu {Xiaoyu Lu Dblpbiaxfhbe}; Madalina Fiterau {Madalina Fiterau Dblpafxiaja}
+A Differentiable Newton Euler Algorithm for Multi-body Model Learning | Michael Lutter {Michael Lutter Dblpcdexcfcc}; Johannes Silberbauer {Johannes Silberbauer Dblpcabxadgi}; Joe Watson {Joe Watson Dblpbedxcjed}; Jan Peters {Jan Peters Dblppxjanpetersb}
+DisCor: Corrective Feedback in Reinforcement Learning via Distribution Correction | Aviral Kumar {Aviral Kumar Dblpcacxhjgb}; Abhishek Gupta {Abhishek Gupta Dblpbixgeaeye}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+One Solution is Not All You Need: Few-Shot Extrapolation via Structured MaxEnt RL | Saurabh Kumar {Saurabh Kumar Dblpijxbbcjeye}; Aviral Kumar {Aviral Kumar Dblpcacxhjgb}
+Group Equivariant Deep Reinforcement Learning | Arnab Kumar Mondal {Arnab Kumar Mondal Dblphdxbagaf}; Pratheeksha Nair {Pratheeksha Nair Dblpcddxbcdb}; Kaleem Siddiqi {Kaleem Siddiqi Dblpsxkaleemsiddiqi}
+Learning Invariant Representations for Reinforcement Learning without Reconstruction | Amy Zhang {Amy Zhang Dblpedxchfeyb}; Rowan Thomas McAllister {Rowan Thomas McAllister Dblpbcdxgebg}; Roberto Calandra {Roberto Calandra Dblpbbixicdj}; Yarin Gal {Yarin Gal Dblpghxjahg}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Meta-Reinforcement Learning Robust to Distributional Shift via Model Identification and Experience Relabeling | Russell Mendonca {Russell Mendonca Dblpcbfxfagc}; Xinyang Geng {Xinyang Geng Dblpbigxiccb}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Learning Off-Policy with Online Planning | Harshit Sikchi {Harshit Sikchi Dblpchbxeggd}; Wenxuan Zhou {Wenxuan Zhou Dblphixjjhfyb}; David Held {David Held Dblpccxbbbeh}
+Model-based Adversarial Meta-Reinforcement Learning | Tengyu Ma {Tengyu Ma Dblpfexjagb}; Zichuan Lin {Zichuan Lin Dblpccaxdjdd}
+If MaxEnt RL is the Answer, What is the Question? | Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Multi-Task Reinforcement Learning as a Hidden-Parameter Block MDP | Amy Zhang {Amy Zhang Dblpedxchfeyb}; Shagun Sodhani {Shagun Sodhani Dblpbhdxfbbb}; Khimya Khetarpal {Khimya Khetarpal Dblpbigxdaei}; Joelle Pineau {Joelle Pineau Dblppxjoellepineau}
+Maximum Entropy Model Rollouts: Fast Model Based Policy Optimization without Compounding Errors | Chi Zhang {Chi Zhang Dblpjbxbjfycc}; Sanmukh Rao Kuppannagari {Sanmukh Rao Kuppannagari Dblpbfixeihj}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+Counterfactual Data Augmentation using Locally Factored Dynamics | Silviu Pitis {Silviu Pitis Dblpcbcxbceb}; Elliot Creager {Elliot Creager Dblpbicxcaff}; Animesh Garg {Animesh Garg Dblpbcdxfhci}
+Image Augmentation Is All You Need: Regularizing Deep Reinforcement Learning from Pixels | Denis Yarats {Denis Yarats Dblpcaaxibec}; Ilya Kostrikov {Ilya Kostrikov Dblpbfbxiide}; Rob Fergus {Rob Fergus Dblphhxdhgd}
+@session Talks and panels |
+@invited Invited talk 1 Silver | David Silver {David Silver Dblpdexdgab}
+@invited Invited talk 2 Uhler | Caroline Uhler {Caroline Uhler Dblpggxbaibd}
+@invited Invited talk 3 Yang | Fanny Yang {Fanny Yang Dblpbcgxeifc}
+@invited Invited talk 4 Bengio | Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+@invited Invited talk 5 White | Martha White {Martha White Dblpgaxhafh}
+@invited Invited talk 6 Heess | Nicolas Heess {Nicolas Heess Dblphgxjbib}
+@invited Invited talk 7 Wang | Mengdi Wang {Mengdi Wang Dblpgexbaehbyb}
+@invited Invited talk 8 Kakade | Sham Kakade {Sham Kakade Dblpsxsmkakade}
+@talk Learning Action Priors for Visuomotor transfer | Anurag Ajay {Anurag Ajay Dblpbiaxfeid}
+@talk Meta Attention Networks: Meta Learning Attention To Modulate Information Between Sparsely Interacting Recurrent Modules | Kanika Madan {Kanika Madan Dblpcccxhbad}
+@talk Watch your Weight Reinforcement Learning | Robert Müller {Robert Müller Dblpiexcgdg}
+@talk Learning to Learn from Failures Using Replay | Tao Chen {Tao Chen Dblpgjxfbayeg}
+@talk Fighting Copycat Agents in Behavioral Cloning From Multiple Observations | Chuan Wen {Chuan Wen Dblpcdjxicig}
+@talk Conditioning of Reinforcement Learning Agents and its Policy Regularization Application | Arip Asadulaev {Arip Asadulaev Dblpcedxcicc}
+@talk Efficient Imitation Learning with Local Trajectory Optimization | Jialin Song {Jialin Song Dblpfbxehgj}
+@talk Efficient Adaptation for End-to-End Vision-Based Robotic Manipulation | Gaurav Sukhatme {Gaurav Sukhatme Dblpeehxfjch}
+@talk Exact (Then Approximate) Dynamic Programming for Deep Reinforcement Learning | Henrik Marklund {Henrik Marklund Dblpcdexhfdf}
+@talk Learning Long-term Dependencies Using Cognitive Inductive Biases in Self-attention RNNs | Giancarlo Kerg {Giancarlo Kerg Dblpccixjcff}
+@talk Nesterov Momentum Adversarial Perturbations in the Deep Reinforcement Learning Domain | Ezgi Korkmaz {Ezgi Korkmaz Dblpdaaxhida}
+@talk Attention Option-Critic | Raviteja Chunduru {Raviteja Chunduru Dblpchgxbceh}
+@talk Towards Self-Paced Context Evaluation for Contextual Reinforcement Learning | Theresa Eimer {Theresa Eimer Dblpchdxjije}
+@talk Probing Dynamic Environments with Informed Policy Regularization | Pierre-Alexandre Kamienny {Pierre-Alexandre Kamienny Dblpcgaxgici}
+@talk Counterfactual Transfer via Inductive Bias in Clinical Settings | Taylor W. Killian {Taylor W. Killian Dblpbjcxbfhf}
+@talk Towards TempoRL: Learning When to Act | André Biedenkapp {André Biedenkapp Dblpbjfxibii}
+@talk On the Equivalence of Bi-Level Optimization and Game-Theoretic Formulations of Invariant Risk Minimization | Kartik Ahuja {Kartik Ahuja Dblpbfexdgbj}
+@talk PAC Imitation and Model-based Batch Learning of Contextual MDPs | Yash Nair {Yash Nair Dblpcghxcdgb}
+@talk Learning Robust Representations with Score Invariant Learning | Daksh Idnani {Daksh Idnani Dblpchgxaafa}
+@talk Discrete Planning with End-to-end Trained Neuro-algorithmic Policies | Marin Vlastelica {Marin Vlastelica Dblpccgxjhch}
+@session Organizers |
+@talk Organizing committee | Anirudh Goyal {Anirudh Goyal Dblpbhcxbadj} [organizer]; Rosemary Nan Ke [organizer]; Jane Wang {Jane Wang Dblpiixbahfh} [organizer]; Stefan Bauer {Stefan Bauer Dblpefxjbba} [organizer]; Theophane Weber {Theophane Weber Dblpbhxhccf} [organizer]; Fabio Viola {Fabio Viola Dblphfxibah} [organizer]; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj} [organizer]

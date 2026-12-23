@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Differentiable Search of Evolutionary Trees,Ramith Hettiarachchi; Sergey Ovchinnikov,,,sods2023.txt
+1,2023,paper,Diffusion on the Probability Simplex,Griffin Floto; Thorsteinn Jonsson; Mihai Nica; Scott Sanner; Eric Zhu,,,sods2023.txt
+1,2023,paper,DISCS: A Benchmark for Discrete Sampling,Katayoon Goshvadi; Haoran Sun; Xingchao Liu; Azade Nova; Ruqi Zhang; Will Grathwohl; Dale Schuurmans; Hanjun Dai,,,sods2023.txt
+1,2023,paper,Sequential Monte Carlo Steering of Large Language Models using Probabilistic Programs,Alexander Lew; Tan Zhi-Xuan; Gabriel Grand; Vikash Mansinghka,,,sods2023.txt
+1,2023,paper,Constrained Sampling of Discrete Geometric Manifolds using Denoising Diffusion Probabilistic Models,Justin Diamond; Markus Lill,,,sods2023.txt
+1,2023,paper,Accelerating Diffusion-based Combinatorial Optimization Solvers by Progressive Distillation,Junwei Huang; Zhiqing Sun; Yiming Yang,,,sods2023.txt
+1,2023,paper,SurCo: Learning Linear SURrogates for COmbinatorial Nonlinear Optimization Problems,Aaron Ferber; Taoan Huang; Daochen Zha; Martin Schubert; Benoit Steiner; Bistra Dilkina; Yuandong Tian,,,sods2023.txt
+1,2023,paper,Can LLMs Generate Random Numbers? Evaluating LLM Sampling in Controlled Domains,Aspen Hopkins; Alex Renda; Michael Carbin,,,sods2023.txt
+1,2023,paper,Protein Design with Guided Discrete Diffusion,Nate Gruver; Samuel Stanton; Nathan Frey; Tim G. J. Rudner; Isidro Hotzel; Julien Lafrance-Vanasse; Arvind Rajpal; Kyunghyun Cho; Andrew Wilson,,,sods2023.txt
+1,2023,paper,Efficient Location Sampling Algorithms for Road Networks,Sara Ahmadian; Kostas Kollias; Ameya Velingker; Sreenivas Gollapudi; Vivek Kumar; Santhoshini Velusamy,,,sods2023.txt
+1,2023,paper,Towards Accelerating Benders Decomposition via Reinforcement Learning Surrogate Models,Stephen Mak; Kyle Mana; Parisa Zehtabi; Michael Cashmore; Daniele Magazzeni; Manuela Veloso,,,sods2023.txt
+1,2023,paper,Understanding prompt engineering does not require rethinking generalization,Victor Akinwande; Yiding Jiang; Dylan Sam; Zico Kolter,,,sods2023.txt
+1,2023,paper,GFlowNets for Causal Discovery: an Overview,Dragos Cristian Manta; Edward Hu; Yoshua Bengio,,,sods2023.txt
+1,2023,paper,Topological Neural Discrete Representation Learning à la Kohonen,Kazuki Irie; Robert Cordas; Jürgen Schmidhuber,,,sods2023.txt
+1,2023,paper,Landscape Surrogate: Learning Decision Losses for Mathematical Optimization Under Partial Information,Arman Zharmagambetov; Brandon Amos; Aaron Ferber; Taoan Huang; Bistra Dilkina; Yuandong Tian,,,sods2023.txt
+1,2023,paper,Efficient data selection employing Semantic Similarity-based Graph Structures for model training,Roxana Petcu; Subhadeep Maji,,,sods2023.txt
+1,2023,paper,Tackling Provably Hard Representative Selection viaGraph Neural Networks,Mehran Kazemi; Anton Tsitsulin; Hossein Esfandiari; MohammadHossein Bateni; Deepak Ramachandran; Bryan Perozzi; Vahab Mirrokni,,,sods2023.txt
+1,2023,paper,Training Discrete EBMs with Energy Discrepancy,Tobias Schröder; Zijing Ou; Yingzhen Li; Andrew Duncan,,,sods2023.txt
+1,2023,paper,Finite-state Offline Reinforcement Learning with Moment-based Bayesian Epistemic and Aleatoric Uncertainties,Filippo Valdettaro; Aldo Faisal,,,sods2023.txt
+1,2023,paper,Annealed Biological Sequence Optimization,Yuxuan Song; Botian Wang; Hao Zhou; Wei-Ying Ma,,,sods2023.txt
+1,2023,paper,Hierarchical Decomposition Framework for Feasibility-hard Combinatorial Optimization,Hanbum Ko; Minu Kim; Han-Seul Jeong; Sunghoon Hong; Deunsol Yoon; Youngjoon Park; Woohyung Lim; Honglak Lee; Moontae Lee; Kanghoon Lee; Sungbin Lim; Sungryull Sohn,,,sods2023.txt
+1,2023,paper,Global Optimality in Bivariate Gradient-based DAG Learning,Chang Deng; Kevin Bello; Pradeep Ravikumar; Bryon Aragam,,,sods2023.txt
+1,2023,paper,Strictly Low Rank Constraint Optimization \\ --- An Asymptotically $\mathcal{O}(\frac{1}{t^2})$ Method,Mengyuan Zhang; Kai Liu,,,sods2023.txt
+1,2023,paper,Searching Large Neighborhoods for Integer Linear Programs with Contrastive Learning,Taoan Huang; Aaron Ferber; Yuandong Tian; Bistra Dilkina; Benoit Steiner,,,sods2023.txt
+1,2023,paper,Reinforcement Learning for Sampling on Temporal Medical Imaging Sequences,Zhishen Huang,,,sods2023.txt
+1,2023,paper,Complex Preferences for Different Convergent Priors in Discrete Graph Diffusion,Alex Tseng; Nathaniel Diamant; Tommaso Biancalani; Gabriele Scalia,,,sods2023.txt
+1,2023,paper,Sequential Attention for Feature Selection,Taisuke Yasuda; MohammadHossein Bateni; Lin Chen; Matthew Fahrbach; Thomas Fu; Vahab Mirrokni,,,sods2023.txt
+1,2023,paper,Tensor Proxies for Efficient Feature Cross Search,Taisuke Yasuda; MohammadHossein Bateni; Lin Chen; Matthew Fahrbach; Thomas Fu,,,sods2023.txt
+1,2023,paper,Guided Evolution with Binary Predictors for ML Program Search,John Co-Reyes; Yingjie Miao; George Tucker; Aleksandra Faust; Esteban Real,,,sods2023.txt
+1,2023,paper,Discrete Diffusion Reward Guidance Methods for Offline Reinforcement Learning,Matthew Coleman; Olga Russakovsky; Christine Allen-Blanchette; Ye Zhu,,,sods2023.txt
+1,2023,paper,Categorical SDEs with Simplex Diffusion,Pierre Richemond; Sander Dieleman; Arnaud Doucet,,,sods2023.txt
+1,2023,paper,SOBER: Highly Parallel Bayesian Optimization and Bayesian Quadrature over Discrete and Mixed Spaces,Masaki Adachi; Satoshi Hayakawa; Saad Hamid; Martin Jørgensen; Harald Oberhauser; Michael A Osborne,,,sods2023.txt
+1,2023,paper,Solving NP-hard Min-max Routing Problems as Sequential Generation with Equity Context,Jiwoo Son; Minsu Kim; Sanghyeok Choi; Hyeonah Kim; Jinkyoo Park,,,sods2023.txt
+1,2023,paper,Optimizing protein fitness using Gibbs sampling with Graph-based Smoothing,Andrew Kirjner; Jason Yim; Raman Samusevich; Tommi Jaakkola; Regina Barzilay; Ila R. Fiete,,,sods2023.txt
+1,2023,paper,Symmetric Exploration in Combinatorial Optimization is Free!,Hyeonah Kim; Minsu Kim; Sungsoo Ahn; Jinkyoo Park,,,sods2023.txt
+1,2023,paper,An Optimal Clustering Algorithm for the Labeled Stochastic Block Model,Kaito Ariu; Se-Young Yun; Alexandre Proutiere,,,sods2023.txt
+1,2023,session,Organizers,,,,sods2023.txt
+1,2023,talk,Organizing committee,Haoran Sun (organizer); Hanjun Dai (organizer); Priyank Jaini (organizer); Ruqi Zhang (organizer); Ellen Vitercik (organizer),Organizers,,sods2023.txt

@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Talks and panels,,,,seqdec2019.txt
+1,2019,invited,Minimizing & Understanding the Data Needed to Learn to Make Good Sequences of Decisions,Emma Brunskill,Talks and panels,,seqdec2019.txt
+1,2019,invited,Doubly Robust Off-policy Evaluation with Shrinkage,Miro Dudík,Talks and panels,,seqdec2019.txt
+1,2019,invited,Link between Causal Inference and Reinforcement Learning and Applications to Learning from Offline/Observational Data,Suchi Saria,Talks and panels,,seqdec2019.txt
+1,2019,invited,Dynamic Pricing and Matching for Ride-Hailing,Dawn Woodard,Talks and panels,,seqdec2019.txt
+1,2019,panel,Panel discussion,Emma Brunskill; Miro Dudík; Suchi Saria; Dawn Woodard,Talks and panels,,seqdec2019.txt
+1,2019,session,Organizers,,,,seqdec2019.txt
+1,2019,talk,Organizing committee,Hoang Le (organizer); Yisong Yue (organizer); Adith Swaminathan (organizer); Byron Boots (organizer); Ching-An Cheng (organizer),Organizers,,seqdec2019.txt

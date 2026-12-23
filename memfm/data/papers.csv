@@ -1,0 +1,77 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Low Resource Reconstruction Attacks Through Benign Prompts,Sol Yarkoni; Roi Livni,,,memfm2025.txt
+1,2025,paper,A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective,Lianghe Shi; Meng Wu; Huijie Zhang; Zekai Zhang; Molei Tao; Qing Qu,,,memfm2025.txt
+1,2025,paper,Low-Rank Adaptation Secretly Imitates Differentially Private SGD,Saber Malekmohammadi; Golnoosh Farnadi,,,memfm2025.txt
+1,2025,paper,Rote Learning Considered Useful: Generalizing over Memorized Data in LLMs,Qinyuan Wu; Soumi Das; Mahsa Amani; Bishwamittra Ghosh; Mohammad Aflah Khan; Krishna Gummadi; Muhammad Bilal Zafar,,,memfm2025.txt
+1,2025,paper,Personal Information Parroting in Language Models,Nishant Subramani; Kshitish Ghate; Mona Diab,,,memfm2025.txt
+1,2025,paper,Are Samples Extracted From Large Language Models Memorized?,Chawin Sitawarin; Karan Chadha; John Morris; Saeed Mahloujifar; Chuan Guo,,,memfm2025.txt
+1,2025,paper,Knowledge‑Distilled Memory Editing for Plug‑and‑Play LLM Alignment,Haozheng Luo; Jiahao Yu; Wenxin Zhang; Jialong Li; Jerry Yao-Chieh Hu; Yan Chen; Binghui Wang; Xinyu Xing; Han Liu,,,memfm2025.txt
+1,2025,paper,Language models’ activations linearly encode training-order recency,Dmitrii Krasheninnikov; Richard E Turner; David Krueger,,,memfm2025.txt
+1,2025,paper,Rethinking Memorization Measures in LLMs: Recollection vs. Counterfactual vs. Contextual Memorization,Bishwamittra Ghosh; Soumi Das; Qinyuan Wu; Mohammad Aflah Khan; Krishna Gummadi; Evimaria Terzi; Deepak Garg,,,memfm2025.txt
+1,2025,paper,An Empirical Exploration of Continual Unlearning for Image Generation,Justin Lee; Zheda Mai; Chongyu Fan; Wei-Lun Chao,,,memfm2025.txt
+1,2025,paper,Evaluating Memorization in Parameter-Efficient Fine-tuning,Sanghyun Hong; Nicholas Carlini; Alexey Kurakin,,,memfm2025.txt
+1,2025,paper,Trade-offs in Data Memorization via Strong Data Processing Inequalities,Vitaly Feldman; Guy Kornowski; Xin Lyu,,,memfm2025.txt
+1,2025,paper,ParaPO: Aligning Language Models to Reduce Verbatim Reproduction of Pre-training Data,Tong Chen; Faeze Brahman; Jiacheng Liu; Niloofar Mireshghallah; Weijia Shi; Pang Wei Koh; Luke Zettlemoyer; Hannaneh Hajishirzi,,,memfm2025.txt
+1,2025,paper,GenAI Copyright Evidence with Operational Meaning,Eli Chien; Amit Saha; Yinan Huang; Pan Li,,,memfm2025.txt
+1,2025,paper,Bigger Isn’t Always Memorizing: Early Stopping Overparameterized Diffusion Models,Alessandro Favero; Antonio Sclocchi; Matthieu Wyart,,,memfm2025.txt
+1,2025,paper,Mitigating Unintended Memorization with LoRA in Federated Learning for LLMs,Thierry Bossy; Julien Vignoud; Tahseen Rabbani; Juan R. Troncoso-Pastoriza; Martin Jaggi,,,memfm2025.txt
+1,2025,paper,How Can I Publish My LLM Benchmark Without Giving the True Answers Away?,Takashi Ishida; Thanawat Lodkaew; Ikko Yamane,,,memfm2025.txt
+1,2025,paper,The Mosaic Memory of Large Language Models,Igor Shilov; Matthieu Meeus; Yves-Alexandre de Montjoye,,,memfm2025.txt
+1,2025,paper,OpenUnlearning: Accelerating LLM Unlearning via Unified Benchmarking of Methods and Metrics,Vineeth Dorna; Anmol Mekala; Wenlong Zhao; Andrew McCallum; Zico Kolter; Zachary Lipton; Pratyush Maini,,,memfm2025.txt
+1,2025,paper,ContextLeak: Auditing Leakage in Private In-Context Learning Methods,Jacob Choi; Shuying Cao; Xingjian Dong; Sai Praneeth Reddy Karimireddy,,,memfm2025.txt
+1,2025,paper,Localizing and Mitigating Memorization in Image Autoregressive Models,Aditya Kasliwal; Franziska Boenisch; Adam Dziedzic,,,memfm2025.txt
+1,2025,paper,OWL: Probing Cross-Lingual Recall of Memorized Texts via World Literature,Alisha Srivastava; Emir Korukluoglu; Minh Le; Duyen Tran; Chau Pham; Marzena Karpinska; Mohit Iyyer,,,memfm2025.txt
+1,2025,paper,MAGIC: Diffusion Model Memorization Auditing via Generative Image Compression,Gunjan Dhanuka; Sumukh K Aithal; Avi Schwarzschild; Zhili Feng; Zico Kolter; Zachary Lipton; Pratyush Maini,,,memfm2025.txt
+1,2025,paper,DP-AdamW: Investigating Decoupled Weight Decay and Bias Correction in Private Deep Learning,Lillian Sun; Kevin Cong; Jay Chooi; Russell Li,,,memfm2025.txt
+1,2025,paper,Counterfactual Influence as a Distributional Quantity,Matthieu Meeus; Igor Shilov; Georgios Kaissis; Yves-Alexandre de Montjoye,,,memfm2025.txt
+1,2025,paper,Mirage of Mastery: Memorization Tricks LLMs into Artificially Inflated Self-Knowledge,Sahil Kale; Vijaykant Nadadur,,,memfm2025.txt
+1,2025,paper,Early-stopping Too Late? Traces of Memorization Before Overfitting in Generative Diffusion,Jerome Garnier-Brun; Luca Biggio; Marc Mezard; Luca Saglietti,,,memfm2025.txt
+1,2025,session,Organizers,,,,memfm2025.txt
+1,2025,talk,Organizing committee,Franziska Boenisch (organizer); Adam Dziedzic (organizer); Lukas Struppek (organizer); Dominik Hintersdorf (organizer); Lingjuan Lyu (organizer); Niloofar Mireshghallah (organizer),Organizers,,memfm2025.txt
+2,2026,paper,Alignment Whack-a-Mole : Finetuning Activates Verbatim Recall of Copyrighted Books in Large Language Models,Xinyue Liu; Niloofar Mireshghallah; Jane C Ginsburg; Tuhin Chakrabarty,,,memfm2026.txt
+2,2026,paper,Estimating near-verbatim extraction risk in language models with decoding-constrained beam search,A. Feder Cooper; Mark Lemley; Chris De Sa; Lea Duesterwald; Allison Casasola; Jamie Hayes; Katherine Lee; Daniel Ho; Percy Liang,,,memfm2026.txt
+2,2026,paper,"Memory Adapters Enable Fast, Flexible Knowledge Unlearning in LLMs",Keltin Grimes; Kevin Kuo; Steven Wu; Virginia Smith; Marissa C Connor,,,memfm2026.txt
+2,2026,paper,KVEraser: Learning to Steer KV Cache for Efficient Localized Context Erasing,Mufei Li; Shikun Liu; Dongqi Fu; Haoyu Wang; Yinglong Xia; Hong Li; Hong Yan; Pan Li,,,memfm2026.txt
+2,2026,paper,Deployment-Time Memorization in Foundation-Model Agents,Lei Chen; Guilin Zhang; Kai Zhao; Xu Chu; Amine Anoun; Jerry Ting,,,memfm2026.txt
+2,2026,paper,Estimating Model-Level Membership Inference Vulnerability Without Reference Models,Euodia Dodd; Nataša Krčo; Igor Shilov; Matthew Wicker; Yves-Alexandre de Montjoye,,,memfm2026.txt
+2,2026,paper,Auditing Reasoning-Trace Memorization Claims after Unlearning with Head-Conditioned Canaries,Yanhang Li; Zhichao Fan; Zexin Zhuang,,,memfm2026.txt
+2,2026,paper,Internal Data Repetition Destroys Language Models,Jessica Chudnovsky; Joshua Kazdan; Noam Levi; Rylan Schaeffer; Yegor Denisov-Blanch; Sanmi Koyejo; David Donoho,,,memfm2026.txt
+2,2026,paper,Probing Memorization of Tabular In-Context Learning,Francesco Capano; Jonas Böhler,,,memfm2026.txt
+2,2026,paper,Local Coverage Governs Memorization in Diffusion Models,Claudia Merger; Sebastian Goldt,,,memfm2026.txt
+2,2026,paper,Mitigating Unintended Memory Use in LLMs via Structured Memory,Abdal Hakeem Hannoon; Andrew Zhao; Mihir Narayan; Sharvin Goyal; Ivaxi Sheth,,,memfm2026.txt
+2,2026,paper,"Rare, Distinctive, Memorized: Auditing Memorization in Fine-Tuned Medical Foundation Models",Santhosh Parampottupadam; Sinem Sav; Dimitrios Bounias; Saikat Roy; Klaus Maier-Hein; Adam Dziedzic; Franziska Boenisch; Ralf Floca,,,memfm2026.txt
+2,2026,paper,The Source of Competence Shapes Metacognition in Language Models,Roi Cohen; Gerard de Melo,,,memfm2026.txt
+2,2026,paper,The Distillation Game: Adaptive Attacks & Efficient Defenses,Youssef Allouah; Mahdi Haghifam; Sanmi Koyejo; Reza Shokri,,,memfm2026.txt
+2,2026,paper,What to Forget in Unlearning? Forget Set Curation for Language Models,Animesh Jha; Arpandeep Khatua; Youssef Allouah; Sanmi Koyejo,,,memfm2026.txt
+2,2026,paper,On the Learning Dynamics of Label-Noise Memorization in ReLU MLPs,Ioannis Kaltampanidis; Mykola Pechenizkiy; Hannah Pinson,,,memfm2026.txt
+2,2026,paper,Evidence-bearing Insights under Differential Privacy: Beyond the Limits of Private Text Generation,Tsubasa Takahashi; Takumi Hiraoka,,,memfm2026.txt
+2,2026,paper,Amplifying Membership Signal Through Iterative Regeneration,Stanisław Pawlak; Wojciech Łapacz,,,memfm2026.txt
+2,2026,paper,Alignment-aware Data Selection for Unlearning in Contrastive Vision-Language Models,Dongjun Hwang; Yejin Kim; Beomyun Kwon; Junsuk Choe,,,memfm2026.txt
+2,2026,paper,Memorization Dynamics of Fill-in-the-Middle Pretraining,Tobias von Arx; Tanguy Dieudonné,,,memfm2026.txt
+2,2026,paper,Semantic Gravity: When Parametric Memory Overpowers Visual Thermodynamics in Video-LLMs,Vidya Ganesh; Sethuraman T V; Aylmer B Harison; Sibi A Ragunathan,,,memfm2026.txt
+2,2026,paper,Watermarking for Proprietary Dataset Protection,John Kirchenbauer; Brian Bartoldson; Bhavya Kailkhura; Tom Goldstein,,,memfm2026.txt
+2,2026,paper,Detecting Functional Memorization in Code Language Models,Matthieu Meeus; Anil Ramakrishna; Matthew Grange; Zheng Xu; Luca Melis,,,memfm2026.txt
+2,2026,paper,Why Forget-Only Unlearning Needs Memorization,Luka Radić; Vikrant Singhal; Amartya Sanyal,,,memfm2026.txt
+2,2026,paper,Scale Dependent Data Duplication,Joshua Kazdan; Noam Levi; Rylan Schaeffer; Jessica Chudnovsky; Abhay Puri; Bo He; Mehmet Donmez; Sanmi Koyejo; David Donoho,,,memfm2026.txt
+2,2026,paper,Machine Text Detectors are Membership Inference Attacks,Ryuto Koike; Liam Dugan; Masahiro Kaneko; Chris Callison-Burch; Naoaki Okazaki,,,memfm2026.txt
+2,2026,paper,Position: The Term “Machine Unlearning” Is Overused in LLMs,Sangyeon Yoon; Yeachan Jun; Albert No,,,memfm2026.txt
+2,2026,paper,Synthetic Data and the Rise of Spiky Intelligence,Abitha Thankaraj; Amro Abbas; Dongyang Fan; Vineeth Dorna; Luke Merrick; David Schwab; Anshuman Suri; Aldo Carranza; Alex Fang; Alvin Deng; Brett Larsen; Darren Teh; Diego Kiner; Fan Pan; Haakon Mongstad; Haoli Yin; Jack Urbanek; Jason C Lee; Jason Telanoff; Josh Wills; Katherine L Mentzer; Maximilian Böther; Parth Doshi; Paul Burstein; Rishabh Adiga; Siddharth Joshi; Tony Jiang; Vidhi Jain; Zhengping Wang; Yonatan Bisk; Bogdan Gaza; Ari Morcos; Matthew Leavitt; Pratyush Maini,,,memfm2026.txt
+2,2026,paper,Prune to Protect: Faster Training and Enhanced Privacy by Dynamic Data Pruning,Chinmay Joshi; Advait Gadhikar; Celia Rubio-Madrigal; Aneet K Dutta; Mridula Singh; Rebekka Burkholz,,,memfm2026.txt
+2,2026,paper,Do Text Anonymizers Generalize Across Contexts? Extending RAT-Bench to Malaysian Microdata and PII,David Chew; Zexi Yao; Nataša Krčo; Matthieu Meeus; Waqas Khalid Obeidy; Yves-Alexandre de Montjoye,,,memfm2026.txt
+2,2026,paper,Reconstructing Training Images from Foundation Model Parameters in the Healthcare Domain: Privacy Risks and Defences,ATHANASIOS PANAGIOTIS GLYKOS; Ioannis Kaltampanidis; Mykola Pechenizkiy; Hannah Pinson,,,memfm2026.txt
+2,2026,paper,\textsc{ContinuousBench}: Can Differentially Private Synthetic Text Improve Capabilities?,Peihan Liu; Lucas Rosenblatt; Weiwei Kong; Natalia Ponomareva; Gautam Kamath; Rachel Cummings; Roxana Geambasu; Yu Gan; Lillian Tsai; Alex Bie,,,memfm2026.txt
+2,2026,paper,SYMBOLICDRIFT: Measuring Reasoning Drift on Unverifiable Questions,Weijie Xu; Xi Fang; Yingqiang Ge; Yuhui Xu; scott nickleach; Stephanie Eckman; Chandan Reddy,,,memfm2026.txt
+2,2026,paper,MemBoost: A Memory-Boosted Framework for Cost-Aware LLM Inference,Joris Koester; Zixuan Liu; Zizhan Zheng; Siavash H. Khajavi,,,memfm2026.txt
+2,2026,paper,"Structural Memorization in AlphaFold: Adversarial Mutations Reveal Template Reliance, Confidence Failures, and Implications for Protein Design",Jonathan Feldman; Maximilian Brogi; Jeffrey Skolnick,,,memfm2026.txt
+2,2026,paper,On Optimization Complexity of Second-Order Certified Unlearning,Nikita Doikov; Anastasiia Koloskova,,,memfm2026.txt
+2,2026,paper,Suppression is not Deletion: Adversarial Probes Recover Unlearned Knowledge in Code LLMs,Dhairyasheel Patil; Gustavo Sandoval,,,memfm2026.txt
+2,2026,paper,Probing Policy-Level Memorization in Reasoning LLMs via Atomic Chess,Ryan Co; Karthik R Konuganti,,,memfm2026.txt
+2,2026,paper,An Explicit Memory-Driven Agentic Framework for Power System Simulation,Qinjuan Wang; Yongli Zhu,,,memfm2026.txt
+2,2026,session,Talks and panels,,,,memfm2026.txt
+2,2026,talk,NumLeak: Public Numeric Benchmarks as Latent Label in Foundation Models,Anany Kotawala,Talks and panels,,memfm2026.txt
+2,2026,talk,On the Geometry of Memorization: Interpolation and Second-Order Representation Irregularity,Satwik Bathula,Talks and panels,,memfm2026.txt
+2,2026,talk,Cheap Forgetting: Linear Adapter Interpolation as a Post-Hoc Memorization Mitigation,Anmol Pandey,Talks and panels,,memfm2026.txt
+2,2026,talk,Bayes-Optimal Coexistence via Fact Localizability in Trainable-Feature Decoder-Only Transformers,Manoj Saravanan,Talks and panels,,memfm2026.txt
+2,2026,talk,Memorization Removal as a Two-Player Game: The Adversarial Work Criterion as a Test for Foundation-Model Defenses,Fryderyk Kuzma,Talks and panels,,memfm2026.txt
+2,2026,session,Organizers,,,,memfm2026.txt
+2,2026,talk,Organizing committee,Dominik Hintersdorf (organizer); Adam Dziedzic (organizer); Franziska Boenisch (organizer); Niloofar Mireshghallah (organizer),Organizers,,memfm2026.txt

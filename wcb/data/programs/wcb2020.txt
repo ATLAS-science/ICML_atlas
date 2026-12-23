@@ -1,0 +1,14 @@
+# WCB 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5721 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Talk | Fabian Theis {Fabian Theis Dblptxfabianjtheis}
+@invited Talk | Olga Troyanskaya {Olga Troyanskaya Dblpajxceig}
+@invited Talk | Thomas Fuchs
+@invited Talk | Debora Marks {Debora Marks Dblphhxfaaj}
+@talk Talk | Jacob C. Kimmel {Jacob C. Kimmel Dblpcbgxbhga}
+@talk Talk | Geoffrey Fudenberg {Geoffrey Fudenberg Dblpbffxeaaf}
+@talk Talk | Guillaume Jaume {Guillaume Jaume Dblpcbdxidei}
+@talk Talk | Minxing Pang
+@session Organizers |
+@talk Organizing committee | Delasa Aghamirzaie {Delasa Aghamirzaie Dblpdjxiheh} [organizer]; Alexander Anderson {Alexander Anderson Dblpbjbxdifi} [organizer]; Elham Azizi {Elham Azizi Dblpbegxaeje} [organizer]; Abdoulaye Baniré Diallo {Abdoulaye Baniré Diallo Dblpbbxbehi} [organizer]; Cassandra Burdziak {Cassandra Burdziak Dblpcdgxgadj} [organizer]; Jill Gallaher {Jill Gallaher Dblpfdxiece} [organizer]; Anshul Kundaje {Anshul Kundaje Dblpjfxbbah} [organizer]; Dana Pe'er {Dana Pe'er Dblpdhxgjgg} [organizer]; Sandhya Prabhakaran {Sandhya Prabhakaran Dblpjexiebb} [organizer]; Amine Remita [organizer]; Mark Robertson-Tessi {Mark Robertson-Tessi Dblpcgjxbbie} [organizer]; Wesley Tansey {Wesley Tansey Dblpcdxgcje} [organizer]; Julia Vogt {Julia Vogt Dblpbdxiebc} [organizer]; Yubin Xie {Yubin Xie Dblpabxjjaa} [organizer]

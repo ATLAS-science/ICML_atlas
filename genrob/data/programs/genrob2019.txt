@@ -1,0 +1,12 @@
+# GMMBR 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3510 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+@session Talks and panels |
+@talk Talk | Yann LeCun {Yann LeCun Dblplxyannlecun}
+@talk Talk | Stefan Schaal {Stefan Schaal Dblpdcxdjfc}
+@talk Talk | David Silver {David Silver Dblpdexdgab}
+@talk Talk | Byron Boots {Byron Boots Dblpchxbiad}
+@talk Talk | Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+@talk Talk | Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}
+@session Organizers |
+@talk Organizing committee | Aravind Rajeswaran {Aravind Rajeswaran Dblpbgexfhhi} [organizer]; Emanuel Todorov {Emanuel Todorov Dblpfaxbjjg} [organizer]; Igor Mordatch {Igor Mordatch Dblpcbxbh} [organizer]; William Agnew {William Agnew Dblpbhixdcah} [organizer]; Amy Zhang {Amy Zhang Dblpedxchfeyb} [organizer]; Joelle Pineau {Joelle Pineau Dblppxjoellepineau} [organizer]; Michael Chang {Michael Chang Dblpbjcxbfgh} [organizer]; Dumitru Erhan {Dumitru Erhan Dblpjhxcjbe} [organizer]; Sergey Levine {Sergey Levine Dblpiaxhfje} [organizer]; Kimberly Stachenfeld {Kimberly Stachenfeld Dblpbffxbiii} [organizer]; Marvin Zhang {Marvin Zhang Dblpbggxbeac} [organizer]

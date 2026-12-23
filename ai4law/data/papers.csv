@@ -1,0 +1,85 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Temporal Misgrounding in Legal RAG: A Versioned-Corpus Benchmark for French Tax Law,Rose Cymbler; Laurent Fabre; Daniel Guez,,,ai4law2026.txt
+1,2026,paper,Legal Reasoning Is Not Lawyering: Rethinking Legal Benchmarks for Pro Se Access to Justice,David Shin; Andrew Lou,,,ai4law2026.txt
+1,2026,paper,"Simulating Eutopia: Revisiting Long-term Fairness with Outcomes, Performativity, and Dynamics",Vedant Palit; Udvas Das; Brahim Driss; Debabrota Basu,,,ai4law2026.txt
+1,2026,paper,Law to Code: An End-to-End Pipeline for Catala Code Generation and Evaluation from German Statutory Text,Adnan Ahmad; Yulia Komarov; Stefan Hillmann; Sebastian Möller,,,ai4law2026.txt
+1,2026,paper,ScrapeBench: Evaluating Legal Compliance of AI Agents in Website Scraping,Joseph Marvin Imperial; Daniel Slate; Noam Kolt,,,ai4law2026.txt
+1,2026,paper,Cascading Circle Loss: Order-Preserving Contrastive Learning for Graded Legal Retrieval,Rayane Kimouche; Ahmed Touila,,,ai4law2026.txt
+1,2026,paper,Mind the Gap: A Systematic Review and Benchmark of Spanish-Language Legal Question Answering in Latin America,Ruben Manrique; MICHELLE CASTELLANOS-SÁNCHEZ; Juan D Gutiérrez,,,ai4law2026.txt
+1,2026,paper,Can LLMs Reason in a Legally Meaningful Manner? A Small-scale Study on European Court of Human Rights Cases,Amogh Raina; Ilias Chalkidis; Daniel Hershcovich,,,ai4law2026.txt
+1,2026,paper,TransLaw: A Large-Scale Dataset and Multi-Agent Benchmark Simulating Professional Translation of Hong Kong Case Law,Xi Xuan; Chunyu Kit,,,ai4law2026.txt
+1,2026,paper,L-MARS: Legal Multi-Agent System with Agentic Search and Citation-Faithfulness Audit,Boqin Yuan; Ziqi Wang,,,ai4law2026.txt
+1,2026,paper,Beyond Accuracy: A Dual-Judge Evaluation Protocol for Vision-Language Models in Legally Grounded Tasks,Su Myat Noe; Ha Thanh Nguyen; May M Zin; Ken Satoh,,,ai4law2026.txt
+1,2026,paper,Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluation of LLMs for Legal Clause Generation,Devansh Singh; Sundaraparipurnan Narayanan,,,ai4law2026.txt
+1,2026,paper,WaterDrum: Watermark-based Data-centric Unlearning Metric,Xinyang Lu; Xinyuan Niu; Gregory Kang Ruey Lau; Nhung Bui; Rachael Hwee Ling Sim; John Russell Himawan; Wen Fanyu; Chuan-Sheng Foo; See-Kiong Ng; Bryan Kian Hsiang Low,,,ai4law2026.txt
+1,2026,paper,Classifying Interpretive Canons at the Sentence Level: A Benchmark from the German Federal Constitutional Court,Felix Ringe,,,ai4law2026.txt
+1,2026,paper,LegalCiteBench: Evaluating Citation Reliability in Legal Language Models,Sijia Chen; Hang Yin; Shunfan Zhou,,,ai4law2026.txt
+1,2026,paper,LLM-Based Detection of Policy-Regulation Conflicts in Philippine Financial Compliance,Antonio A Yamzon; Justin R Garcia; Abien Fred Agarap; Inigo M Benavides; Sara A Venturina,,,ai4law2026.txt
+1,2026,paper,RegExtract: A Benchmark for PFAS Regulatory Information Extraction with LLMs,Defne Circi; Krystelle Lionti; Sarath Swaminathan; Daniel P Sanders; L. Catherine; Bhuwan Dhingra; Basel Shbita; Mohab Elkaref; Sara Capponi; Tim Erdmann; Brandi Ransom,,,ai4law2026.txt
+1,2026,paper,"Resistant to Lawyers, Defeated by Disagreement: Evaluation Blindspots in Legal Language Models",Prathamesh Devadiga; Advika Lakshman,,,ai4law2026.txt
+1,2026,paper,LEGEX: An Eight-Jurisdiction Benchmark for Legal Review-Table Extraction,Adrian König; Daniel Tscheraghsepehr; Philip Pawlowsky; Arne Holicki; Raphael Zemp; Li-Chen Cheng; Nerea Garcia Moran; Jelle Begeyn; Andjelija Mitrakovic; Shruti Jhanwar; Sapana Danai; Caleb Catalan; Roman Wixinger,,,ai4law2026.txt
+1,2026,paper,Streamlining Industrial Contract Management with Retrieval-Augmented LLMs,Kristi Topollai; Tolga Dimlioglu; Anna Choromanska; Simon Odie; Reggie Hui,,,ai4law2026.txt
+1,2026,paper,A Dynamical-Systems Approach to Generative Witness Simulation for Legal Training,Divya Vetticaden; Arya Gupta; Megan Ma,,,ai4law2026.txt
+1,2026,paper,When Condition Trees Help LLMs Apply Legal Rules: Three-Model Evidence from LegalBench,Rohan K Dalal; Irene Tang; Han Lee,,,ai4law2026.txt
+1,2026,paper,Governance-as-Code: Translating EU AI Act Technical Requirements into Executable Compliance Pipelines for Generative AI Systems,Rudrendu Kumar Paul; Sourav Nandy,,,ai4law2026.txt
+1,2026,paper,Multilateral Autonomous Legal Reasoning Engine for Customary International Law and Confidential Arbitration,David Scott Lewis; Enrique Zueco; Haley Yi,,,ai4law2026.txt
+1,2026,paper,Benchmarking Vietnamese Legal Knowledge of Large Language Models,Dong Nguyen Tien; Nguyen A Minh; Thanh-Dat Hoang; Nguyen T Ngoc; Quang M Xuan; Phan P Hai; Nguyen T Anh; Binh Vu; Dung D. Le,,,ai4law2026.txt
+1,2026,paper,LegalHalluLens: Typed Hallucination Auditing and Risk Direction for Trustworthy Legal AI,Lalit Yadav; Akshaj Gurugubelli,,,ai4law2026.txt
+1,2026,paper,LawChain: A Practical Framework for Accessible Legal Retrieval in Low-Resource Jurisdictions,Ovindu Atukorala; Randeepa Appuhami; Nisansa de Silva,,,ai4law2026.txt
+1,2026,paper,"AFL-Law: Authority, Framing, and Language Invariance Testing in Large Language Models",Chehak Malhotra; Aviral Dawar,,,ai4law2026.txt
+1,2026,paper,Better Call Reward: Reward Hacking as Strategic Abstention in Legal Reasoning Models,Subramanyam Sahoo; Justin Shenk,,,ai4law2026.txt
+1,2026,paper,PLAWBENCH: A Rubric-Based Benchmark for Evaluating LLMs in Real-World Legal Practice,Yuzhen Shi; Huanghai Liu; Yiran HU; Song gaojie; Xu Xinran; Yubo Ma; Tianyi Tang; Li Zhang; Qingjing Chen; Feng Di; Wenbo Lv; Weiheng Wu; Kexin Yang; Sen Yang; Wei Wang; Rongyao Shi; Yuanyang Qiu; Yuemeng Qi; Zhang Jingwen; Sui Xiaoyu; Yifan Chen; ZhangYi; An Yang; Bowen Yu; Dayiheng Liu; Junyang Lin; Weixing Shen; Bing Zhao; Charles L Clarke; HU WEI,,,ai4law2026.txt
+1,2026,paper,The New Pro Se: Generative AI and the Surge in Federal Civil Self-Representation,Or Cohen-Sasson,,,ai4law2026.txt
+1,2026,paper,C-QIRF: An Ordinal Risk Annotation Framework for Contextual Quasi-Identifier Risk in Court Judgments,Sieun Choi; Do Hyun Park,,,ai4law2026.txt
+1,2026,paper,Legal Opacity and Protest Enforcement in U.S. Cities,Arielle Zappia; Daphne Lu; Shakti M Rajwani; Denis Peskoff,,,ai4law2026.txt
+1,2026,paper,A Benchmark for Long-Horizon Reasoning with Dispute Resolution,Chu Fei Luo; Kevin Wang; Charles Zhu; Dahan Samuel; Xiaodan Zhu,,,ai4law2026.txt
+1,2026,paper,ContractScrub: A benchmark for final review of legal contracts,Yejin Bang; Kirsty Fielding; Brandan Oliver; Brian Birke; Nabeel Seedat; Andrew M. Bean,,,ai4law2026.txt
+1,2026,paper,CJEUSumm: A Multilingual Dataset for the (Long-Document) Summarization of EU Court Decisions Based on Official Press Releases,Piotr Rataj; Bianca Steffes; Christoph Sorge; Kristof Meding,,,ai4law2026.txt
+1,2026,paper,Using Differences in State Law to Test Whether LLMs Reason or Remember,Colin Doyle; Aaron Tucker,,,ai4law2026.txt
+1,2026,paper,Unlocking LLM Legal Reasoning with IRAC-Constrained Chain-of-Thought,Adam Rahmoun; Ramzi Dakhmouche; Yu Fan; Jingwei Ni; Mubashara Akhtar,,,ai4law2026.txt
+1,2026,paper,The Perplexity Trap: When Patent Law Makes Human Writing Look Like AI,Anubhab Banerjee,,,ai4law2026.txt
+1,2026,paper,Know Your Limits: On the Faithfulness and Failure Modes of LLM Autoformalization,Olivia Peiyu Wang; Sanna Wong-Toropainen; Daneshvar Amrollahi; Arush Garg; Tashvi Bansal; Ryan Bai; Leilani Gilpin,,,ai4law2026.txt
+1,2026,paper,Can Language Models Identify Shadow Trading Targets? An NLP Evaluation of SEC Enforcement Theory,Sarah Wilson; Michael MacKay; Anthony P Marello; Trinav Bhattacharyya,,,ai4law2026.txt
+1,2026,paper,Assessment of damages ex machina? A lawyer's perspective on ML-supported assessment of damages in tort law,Joke Baeck; Stijn Van Ruymbeke,,,ai4law2026.txt
+1,2026,paper,SettlementEthicsGym: Measuring Reward-Induced Misrepresentation in Settlement Negotiation,Joy Z. Yang; Socrates Osorio,,,ai4law2026.txt
+1,2026,paper,A Mechanistic Audit of LLM Policy Decision-Making under Concept Injection,Sandra Zelen; Viveka Saraiya,,,ai4law2026.txt
+1,2026,paper,Mina: A Multilingual LLM-Powered Legal Assistant Agent for Empowering Access to Justice in Bangladesh,Azmine Toushik Wasi; Wahid Faisal; Mst Islam; Md Rizwan Parvez,,,ai4law2026.txt
+1,2026,paper,When Reasoning Hurts Legal Drafting: The Verbalization Bottleneck in Patent Claim Generation,Lekang Jiang; Wenjun Sun; Stefan Goetz,,,ai4law2026.txt
+1,2026,paper,TriBench-Ko: Evaluating LLM Risks in Judicial Workflows,Haesung Lee; Gyubin Choi; Eun-Ju Lee; Somin Lee; Dogyoon Lim; Sung Kyoung Jang; Yohan Jo,,,ai4law2026.txt
+1,2026,paper,AI Achieves a Perfect LSAT Score,Bonmu Ku,,,ai4law2026.txt
+1,2026,paper,Overview of Research Activities in the Center for Juris-Informatics,Ken Satoh; May M Zin; Ha Thanh Nguyen,,,ai4law2026.txt
+1,2026,paper,Fines in the Code: Computationally Mapping Local Monetary Sanctions,Sachin Nayak; Jackson Miller,,,ai4law2026.txt
+1,2026,paper,InsufficiencyBench: Evaluating LLM legal advice on underspecified user queries,Samuel Vincent; Daniel D Calloway; Fangyi Yu; Andrew M. Bean; Nabeel Seedat,,,ai4law2026.txt
+1,2026,paper,Building Reward Models for Grounded Legal Reasoning,Rilton Franzone; Valentin NOËL; Puyu Wang; Phil Torr; Fabio Fehr,,,ai4law2026.txt
+1,2026,paper,Towards Explainable Adjudicative Variance: Quantifying Judicial Discretion via Gated Multi-Task Learning,Stanisław Sójka; Felix Steffek; Matthias Grabmair,,,ai4law2026.txt
+1,2026,paper,Co-Evolution for Logic: Improving Autoformalization with Large Language Models,Mark O'Neill; Megan Ma,,,ai4law2026.txt
+1,2026,paper,PrivLEX: Detecting legal concepts in images through Vision-Language Models,Darya Baranouskaya; Andrea Cavallaro,,,ai4law2026.txt
+1,2026,paper,Taxation Perspectives from Large Language Models: A Case Study on Additional Tax Penalties,EUNKYUNG CHOI; Young J Suh; Siun Lee; Hongseok Oh; Juheon Kang; Won Hur; HUN PARK; Wonseok Hwang,,,ai4law2026.txt
+1,2026,paper,Strategic Reasoning Under LCIA Confidentiality: Rule-Constrained Bayesian Game-POMDPs for International Arbitration,David Scott Lewis; Enrique Zueco; Haley Yi,,,ai4law2026.txt
+1,2026,paper,Korean Legal Texts Are Not Legally Korean: Legal Style Refinement and Its Effect on LLM Performance,Eunbi Cho; Sanghoun Song,,,ai4law2026.txt
+1,2026,paper,Is this Citation on Point?,Apurv Verma,,,ai4law2026.txt
+1,2026,paper,Safer Policy Compliance with Dynamic Epistemic Fallback,Joseph Marvin Imperial; Harish Tayyar Madabushi,,,ai4law2026.txt
+1,2026,paper,Legal LLM Hallucination Should Be Evaluated as Failure of Legal Warrant,Maksym Taranukhin; Vered Shwartz,,,ai4law2026.txt
+1,2026,paper,Beyond Expert Benchmarks: Decomposing Query Phrasing Effects on Legal AI Performance,Jason Li; Anthony Li; Kyle Zheng; Vincy Chan,,,ai4law2026.txt
+1,2026,paper,Reasoning Before Translation: Enhancing Legal Machine Translation with Structured Reasoning,Aixiu An; Michael Jungo; Eloi Eynard; Andreas Fischer; Jean Hennebert; Sébastien Rumley,,,ai4law2026.txt
+1,2026,paper,L-MAD: A Systematic Evaluation of Multi-Agent Debate Structures in Legal Reasoning,Tan-Minh Nguyen; Hoang-Trung Nguyen; Huu-Dong Nguyen; Dinh Truong Do; Thi-Hai-Yen Vuong; Le-Minh Nguyen,,,ai4law2026.txt
+1,2026,paper,Customary International Law as a Fixed-Point Problem: Proof-Carrying Autoformalization for Non-Monotonic Legal Reasoning,David Scott Lewis; Enrique Zueco; Haley Yi,,,ai4law2026.txt
+1,2026,paper,GovChat: Documenting Government GAI Chatbots Through Press Releases and Public Records Requests,Dan Bateyko; Alexander Spangher; Olivia H Martin; Nate Sanford; Diyi Yang; Daniel Ho,,,ai4law2026.txt
+1,2026,paper,ArgAssist: LLM-based Argument Synthesis for Insurance Disputes,Anubhav sinha; Nitin Ramrakhiyani; Sachin Pawar; Isha Narang; manoj apte,,,ai4law2026.txt
+1,2026,paper,Orbis Juris AI: Intent-Aware Retrieval and Precedent Assessment for Brazilian Case Law,Leandro A Loss; YURI Iglezias,,,ai4law2026.txt
+1,2026,paper,Toward Human Rights Benchmarking for LLMs: A Pilot Methodology,Savannah Thais; Matthew Kennedy; Abhigyan Acherjee; Matilda Wysocki; Malcolm Langford; Caitlin Kraft-Buchman,,,ai4law2026.txt
+1,2026,session,Talks and panels,,,,ai4law2026.txt
+1,2026,talk,Acting Past the Boundary,Hanyuan Jiang,Talks and panels,,ai4law2026.txt
+1,2026,talk,"The right to human decision: analyzing law, ethics, and implementation",Michael Cheng,Talks and panels,,ai4law2026.txt
+1,2026,talk,Satisficing Justice: Generative AI as Legal Triage,Xiaohan Liang,Talks and panels,,ai4law2026.txt
+1,2026,talk,FORGE: Measuring the Formalization Spectrum for Verifiable Legal Reasoning,Mohamed Adel Musallam,Talks and panels,,ai4law2026.txt
+1,2026,talk,"The Legal OCR Trust Gap: A Dual-Model Audit of OCR-Augmented Vision-Language Models on Contracts, Forms, and Korean Criminal Cases, Mechanistically Traced to Four Attention Heads",Karim Mahfouz,Talks and panels,,ai4law2026.txt
+1,2026,talk,Is Artificial Intelligence Fair for All? Sexual Orientation Bias in LLM Sentencing,JaeGeing No,Talks and panels,,ai4law2026.txt
+1,2026,talk,Certificate of Action: A Trust Primitive for Verifiable Autonomous Legal AI Agent Workflows,Kenneth Priore,Talks and panels,,ai4law2026.txt
+1,2026,talk,Jurisdiction-Sensitive Legal AI: Evaluating Legal Competence as Structure Preservation,Fryderyk Kuzma,Talks and panels,,ai4law2026.txt
+1,2026,talk,FinRegGuard: Can LLMs Detect Regulatory Evasion? A 100K Adversarial Benchmark for U.S. Financial Law,Aditya Bhagat,Talks and panels,,ai4law2026.txt
+1,2026,talk,Citation Graphs as Legal Signal: Structural Features for SCOTUS Link Prediction,George A Sanchez,Talks and panels,,ai4law2026.txt
+1,2026,talk,Domain-Adapted Hybrid Mamba–Attention SLM for Legal Billing Review: A Cost-Effective Alternative to Frontier APIs,Venkata Sree Karthikeya Gattupalli,Talks and panels,,ai4law2026.txt
+1,2026,talk,Mapping Legal Instability: Retrieval-Based Detection of Adjudicative Interference Zones,Rodrigo Mendoza Smith,Talks and panels,,ai4law2026.txt
+1,2026,session,Organizers,,,,ai4law2026.txt
+1,2026,talk,Organizing committee,Yu Fan (organizer); Fabio Fehr (organizer); Aniket Kesari (organizer); Robert Mahari (organizer); Julian Nyarko (organizer); Hai Park (organizer); Yang Tian (organizer); Frederike Zufall (organizer),Organizers,,ai4law2026.txt

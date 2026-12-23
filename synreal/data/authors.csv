@@ -1,0 +1,20 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:david-guera-dblpbjfxfefi,David Güera,,2,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:edward-j-delp-dblpdxedwardjdelp,Edward J. Delp,,2,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:amy-r-reibman-dblpgcxfacf,Amy R. Reibman,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:hanxiang-hao-dblpcebxfjcc,Hanxiang Hao,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:lav-r-varshney-dblpdgxeaci,Lav R. Varshney,,1,0,0,0,0,0,0,2019,2019,2019,1,1,high,one spelling of the name
+name:paolo-bestagini-dblpfdxbbada,Paolo Bestagini,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:sakshi-agarwal-dblpbfcxdhef,Sakshi Agarwal,,1,0,0,0,0,0,0,2019,2019,2019,1,1,high,one spelling of the name
+name:sriram-baireddy-dblpcedxdcia,Sriram Baireddy,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:stefano-tubaro-dblpfcxdica,Stefano Tubaro,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:delip-rao-dblpgfxehhg,Delip Rao,,0,0,0,0,0,2,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:arka-sadhu-dblpcehxfjbh,Arka Sadhu,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:aviv-ovadya-dblphfxhebb,Aviv Ovadya,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:battista-biggio-dblpcjxbida,Battista Biggio,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:giorgio-patrini-dblpaaxifce,Giorgio Patrini,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:luisa-verdoliva-dblpgcxjc,Luisa Verdoliva,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:matt-turek-dblphjxbeib,Matt Turek,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:pavel-korshunov-dblpiexfd,Pavel Korshunov,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:pawel-korus-dblpghxbagji,Pawel Korus,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:thomas-mensink-dblpjfxcghh,Thomas Mensink,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

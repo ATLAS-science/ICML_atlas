@@ -1,0 +1,77 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,"When Agents Lie: Premeditation, Persistence, and Exploitation in Repeated Games",Jerick Shi; Terry Zhang; Bernhard Schölkopf; Vincent Conitzer; Zhijing Jin,,,gamelearn2026.txt
+1,2026,paper,Towards Learning Representations of Policies in Two-Player Zero-Sum Games -- Wang et al,Arjun Prakash; Kevin Yang,,,gamelearn2026.txt
+1,2026,paper,Markov Chain from Human Feedback,Takuya Koriyama; Tengyuan Liang,,,gamelearn2026.txt
+1,2026,paper,Position: Alignment Needs Rule-Class Routing Before Preference Learning,Zezheng Lin; Jinhao Gan,,,gamelearn2026.txt
+1,2026,paper,EngineLab: Evaluating Strategic Generalization Under Rule Shifts,Tianyi Gu; Lucas Yuan,,,gamelearn2026.txt
+1,2026,paper,EMAgnet: Parameter-Space EMA Regularization for Policy Gradient Self-Play in Large Games,Tristan Maidment; JB Lanier; Chase McDonald; Nathan K Tsang; Eugene Vinitsky; Roy Fox; Albert Wang; Wesley N Kerr,,,gamelearn2026.txt
+1,2026,paper,Beyond Task Success: Evaluating Cooperation in LLM-Based Multi Agent Systems,Ashish Raj Shekhar; Saniya Mulla; Upasana Biswas; Priyanuj Bordoloi; Vivek Gupta,,,gamelearn2026.txt
+1,2026,paper,Optimism as a Vulnerability: Deceptive Stackelberg Control of UCB Bandit Followers,Şuayp Talha Kocabay; Kerem Yalçın; Talha Rüzgar Akkuş,,,gamelearn2026.txt
+1,2026,paper,Signaling in Data Markets via Free Samples,Nivasini Ananthakrishnan; Alireza Fallah; Michael Jordan,,,gamelearn2026.txt
+1,2026,paper,Zero Shot Coordination for Sparse Reward Tasks with Diverse Reward Shapings,Keenan Powell; Peihong Yu; Pratap Tokekar,,,gamelearn2026.txt
+1,2026,paper,The Symmetry Trap: Parametric Equilibria and the Welfare Cost of Architectural Monoculture,Siddharth Karuturi; Kaustubh Bukkapatnam; Soham Batra; Mithil Shah; Tanush A Shastry; Akshath Sharma; Laksh Patel; Aarav Lala; Andrew Bae,,,gamelearn2026.txt
+1,2026,paper,Strategic Testing in Games,Angelos Korakitis; Christos Tzamos,,,gamelearn2026.txt
+1,2026,paper,Dynamics of Adversarial Attacks on Large Language Model-Based Search Engines,Xiyang Hu,,,gamelearn2026.txt
+1,2026,paper,First-Order Efficiency for Probabilistic Value Estimation via A Statistical Viewpoint,Ziqi Liu; Kiljae Lee; Yuan Zhang; Weijing Tang,,,gamelearn2026.txt
+1,2026,paper,Self-Play Reinforcement Learning under Imperfect Information in Big 2,Aalok Patwa,,,gamelearn2026.txt
+1,2026,paper,Opponent Modeling and Value of Information in Deep Reinforcement Learning for the Iterated Prisoner’s Dilemma,Oleksii Ignatenko; Nazarii Tkach,,,gamelearn2026.txt
+1,2026,paper,PALS: Preference-guided Active Automata Learning for Symbolic Reinforcement Learning in Games,William P Fishell; Sam Kouteili; Mark P Santolucito; Christian Scaff,,,gamelearn2026.txt
+1,2026,paper,Non-Linear Strategic Classification Made Practical,Jack Geary; Henry Gouk,,,gamelearn2026.txt
+1,2026,paper,Do Prompted Strategic Personas Influence Decision Making in Large Language Models? A Chess-Based Experimental Study,AADIT SHAH; Yash Sinha,,,gamelearn2026.txt
+1,2026,paper,Equilibrium Selection in Multi-Agent Policy Gradients via Opponent-Aware Basin Entry,Yevhen Shcherbinin; Arina Redina; Maxim Kalpin; Vlad Kochetov,,,gamelearn2026.txt
+1,2026,paper,Designing Training Objectives for Iterative Reasoning Agents: Dense Supervision as an Adaptive Mechanism,Bryan Truong; Hoyeon Chang; Alexander Rubinstein; Seong Joon Oh,,,gamelearn2026.txt
+1,2026,paper,Nash Bargaining for Gate-Free Mixture-of-Experts,Abien Fred Agarap; Inigo M Benavides; Sara A Venturina,,,gamelearn2026.txt
+1,2026,paper,COMRAD: A Benchmark for Embodied Cooperative Multi-Agent Reinforcement Learning,Khoi Nguyen; Dimitar Z Zhekov; Tristan Tomilin,,,gamelearn2026.txt
+1,2026,paper,In-Context Credit Assignment via the Core,Keegan Harris; Siddharth Prasad; Asher Trockman,,,gamelearn2026.txt
+1,2026,paper,Learning to Diffuse: Mechanism Design in Social Networks with Information Propagation Costs,Sebastiano Messina; Tatjana Chavdarova,,,gamelearn2026.txt
+1,2026,paper,MafiaPersona: A Multi-Agent Adversarial Benchmark for Evaluating Persona Persistence in Large Language Models,Ojaswi Prakash; Dhruv Kumar; Murari Mandal; Mohan Kankanhalli; Yash Sinha,,,gamelearn2026.txt
+1,2026,paper,Attention as Natural Gradient: In-Context Mirror Descent for Opponent Modelling,Alexander Chernyavskiy; Natalia Gusarova; Aleksandra Vatian,,,gamelearn2026.txt
+1,2026,paper,Incentive design in sequential statistical protocols,Drew T Nguyen; Alireza Fallah; Michael Jordan,,,gamelearn2026.txt
+1,2026,paper,Neural Algorithmic Reasoning for Nash Equilibrium,Mateusz Korytkowski; Dobrik Georgiev; Davide Buffelli; Pietro Lió,,,gamelearn2026.txt
+1,2026,paper,AlphaZero in Sparsely Rewarded Games: Limits and Auxiliary Supervision,Brent Kong; Tejas Ram; Tony YU,,,gamelearn2026.txt
+1,2026,paper,Poker Arena: Multi-Axis Profiling of Strategic Reasoning and Memory in LLMs,Pratham Singla; Shivank Garg; VIHAN SINGH,,,gamelearn2026.txt
+1,2026,paper,AgentSociety: Incentivizing Agentic Social Intelligence,Aditya Kesari; Krishna Reddy Kesari,,,gamelearn2026.txt
+1,2026,paper,Bayesian Persuasion with a Risk-Conscious Receiver,Yujing Chen,,,gamelearn2026.txt
+1,2026,paper,Superhuman AI for Generals.io Using Self-Play Reinforcement Learning,Matej Straka; Martin Schmid,,,gamelearn2026.txt
+1,2026,paper,Parametric Open Source Games,Aleksandar Todorov; Jesse t Napel; Alexander Müller,,,gamelearn2026.txt
+1,2026,paper,GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory,Pepijn Cobben; Xuanqiang A Huang; Thao Pham; Isabel Dahlgren; Bernhard Schölkopf; Terry Zhang; Zhijing Jin,,,gamelearn2026.txt
+1,2026,paper,Seeing Through Distractions: Stable Attribution via the Core,Sai Ganesh Nagarajan; Toshinori Yamauchi; Hiroshi Kera,,,gamelearn2026.txt
+1,2026,paper,A Causal Approach to Game Theory,Aurghya Maiti; Prateek Jain; Elias Bareinboim,,,gamelearn2026.txt
+1,2026,paper,No-Regret Learning in Bayesian Stackelberg Games with Unknown Follower Types,Matteo Bollini; Francesco Bacchiocchi; Samuel Coutts; Matteo Castiglioni; Alberto Marchesi,,,gamelearn2026.txt
+1,2026,paper,Learned Coordination Conventions in Cooperative MARL: Measuring the Translation Gap Between Theory-Informed Roles and Learned Routing,Yoosung Hong,,,gamelearn2026.txt
+1,2026,paper,PoolBench:Benchmarking Large Language Models on Continuous Physical Action Selection in Eight-Ball Pool,Prapti Patra; Dhruv Kumar,,,gamelearn2026.txt
+1,2026,paper,Power and Limitations of Aggregation in Compound AI Systems,Nivasini Ananthakrishnan; Meena Jagadeesan,,,gamelearn2026.txt
+1,2026,paper,The Cost of Blind Confidence: Opponent Modeling under Imperfect Information,Andrea Menta; Francesca Maifredi; Matteo Papini,,,gamelearn2026.txt
+1,2026,paper,Multi-Agent Reinforcement Learning of Karma Bidding Strategies,Kevin Riehl; Anastasia Psarou; Robert Müller; Fan Wu; Patrick Langer; Robert Jakob; Gabor Hollbeck; Anastasios Kouvelas; Rafal Kucharski; Michail Makridis,,,gamelearn2026.txt
+1,2026,paper,Adversarial Training with Large Step Sizes: Implicit Bias and Evolution of Sharpness,Yi Feng; Andrea Paudice; Stratis Skoulakis,,,gamelearn2026.txt
+1,2026,paper,Failure Modes in AI Retraining Dynamics,Kiarash Banihashem; Natalie Collina; Alex Slivkins,,,gamelearn2026.txt
+1,2026,paper,The computational complexity of computing refunds,Stelios Drakontaeidis; Christos Tzamos,,,gamelearn2026.txt
+1,2026,paper,Preference-Based Distributed Welfare Maximization: A Game-Theoretic Approach,Antoine Bergerault; Anna M Maddux; Andreas Schlaginhaufen; Maryam Kamgarpour,,,gamelearn2026.txt
+1,2026,paper,Fair Robust Strategic Classification under Decision-Dependent Cost Uncertainty,Sura Alhanouti; Guzin Bayraksan; Parinaz Naghizadeh,,,gamelearn2026.txt
+1,2026,paper,Towards Learning Representations of Policies in Two-Player Zero-Sum Games,Kevin A. Wang; Kevin Yang; Arjun Prakash; Amy Greenwald,,,gamelearn2026.txt
+1,2026,paper,Scaling Laws for Strategic Interactions,Joie Zhang; Danqi Chen; Peter Henderson; Lewis Hammond,,,gamelearn2026.txt
+1,2026,paper,Learning to Mediate Equilibrium Selection in LLM Games,Miao Liu; Matthew Riemer; Maria Chang; Murray Campbell; Djallel Bouneffouf,,,gamelearn2026.txt
+1,2026,paper,Learning Bidding Strategies for Karma Economies in Realistic Traffic Settings with Multi-Agent Reinforcement Learning,Anastasia Psarou; Kevin Riehl; Matej Jusup; Anastasios Kouvelas; Michail Makridis; Rafal Kucharski,,,gamelearn2026.txt
+1,2026,paper,LERA: LLM-Enhanced RAG for Ad Auction in Generative Chatbots,Haoran Sun; Xinrui Song; Xinyu Zhang; Zhaohua Chen; Xu Chu; Zhilin Zhang; Chuan Yu; Jian Xu; Bo Zheng; Xiaotie Deng,,,gamelearn2026.txt
+1,2026,session,Talks and panels,,,,gamelearn2026.txt
+1,2026,invited,Incentivizing Quality AI with Statistical and Adaptive Contracts,Inbal Talgam-Cohen,Talks and panels,,gamelearn2026.txt
+1,2026,invited,Learning in Strategic Queuing Systems -- Éva Tardos,Eva Tardos,Talks and panels,,gamelearn2026.txt
+1,2026,invited,New Results on Real-Time Reasoning in Imperfect-Information Games,Tuomas Sandholm,Talks and panels,,gamelearn2026.txt
+1,2026,invited,Learning and Steering Strategic Agents at Scale,Niao He,Talks and panels,,gamelearn2026.txt
+1,2026,invited,Generative Adversarial Harnesses,Kangwook Lee,Talks and panels,,gamelearn2026.txt
+1,2026,invited,Last-Iterate Convergence of Optimistic Multiplicative Weight Update,Francesco Orabona,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Failure Modes in AI Retraining Dynamics -- Banihashem et al,Natalie Collina,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Kantian Equilibrium in the Age of Multi-Agent Systems -- Samoylenko,Ivan Samoylenko,Talks and panels,,gamelearn2026.txt
+1,2026,talk,The Price of Over-Delegation: Stackelberg Liability Design for Agentic AI Handoffs,Tomoya Hoshino,Talks and panels,,gamelearn2026.txt
+1,2026,talk,A Minimal Decision Capacity Threshold Prevents Catastrophic Exploitation in Self-Play RL,Arahan Kujur,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Mechanism Design for Multi-Agent Alpha Discovery: Optimizing Agent Distribution in Heterogeneous LLM Markets,Ajitabh Kumar,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Kantian Equilibrium in the Age of Multi-Agent Systems,Ivan Samoylenko,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Beyond Scalar Rewards: Dense Feedback for LLM Policy Synthesis in Sequential Social Dilemmas,Victor Gallego,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Talk,Zhaohui Wang,Talks and panels,,gamelearn2026.txt
+1,2026,talk,The Clone Game: Strategic Ecology for Monoculture-Resistant AI Agents,Muhammet A Yagiz,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Bridging Game Theory and Transformer Routing: Mean Field Equilibria for Mixture of Experts,Nevroz Sen,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Stackelberg Mean-Field Games for Adaptive Cancer Therapy,Arash Mehrjou,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Sequential Minimax Games as Stacked Martingale Optimal Transport,Ethan Chen,Talks and panels,,gamelearn2026.txt
+1,2026,talk,Bellman-Local Lyapunov Barriers for Exact Stationary Nash Learning in Discounted Perfect-Information Stochastic Games,Manoj Saravanan,Talks and panels,,gamelearn2026.txt
+1,2026,session,Organizers,,,,gamelearn2026.txt
+1,2026,talk,Organizing committee,Nicolò Cesa-Bianchi (organizer); Tatjana Chavdarova (organizer); Michael Jordan (organizer); Celestine Mendler-Dünner (organizer); Rene Vidal (organizer); Emmanouil-Vasileios Vlatakis-Gkaragkounis (organizer),Organizers,,gamelearn2026.txt

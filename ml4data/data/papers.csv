@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,MetaDataset: A Dataset of Datasets for Evaluating Distribution Shifts and Training Conflicts,Weixin Liang; James Zou,,,ml4data2021.txt
+1,2021,paper,Towards Principled Disentanglement for Domain Generalization,Hanlin Zhang; Yi-Fan Zhang; Weiyang Liu; Adrian Weller; Bernhard Schölkopf; Eric Xing,,,ml4data2021.txt
+1,2021,paper,An Efficient DP-SGD Mechanism for Large Scale NLP Models,Christophe Dupuy; Radhika Arava; Rahul Gupta; Anna Rumshisky,,,ml4data2021.txt
+1,2021,paper,CDCGen: Cross-Domain Conditional Generation via Normalizing Flows and Adversarial Training,Hari Prasanna Das; Ryan Tran; Japjot Singh; Yu Wen Lin; Costas J. Spanos,,,ml4data2021.txt
+1,2021,paper,Measuring Fairness in Generative Models,Christopher Teo; Ngai-Man Cheung,,,ml4data2021.txt
+1,2021,paper,BRR: Preserving Privacy of Text Data Efficiently on Device,Ricardo Silva Carvalho; Theodore Vasiloudis; Oluwaseyi Feyisetan,,,ml4data2021.txt
+1,2021,paper,AutoMixup: Learning mix-up policies with Reinforcement Learning,Long Luu; Zeyi Huang; Haohan Wang,,,ml4data2021.txt
+1,2021,paper,Deep Causal Inequalities: Demand Estimation in Differentiated Products Markets,Edvard Bakhitov; Amandeep Singh; Jiding Zhang,,,ml4data2021.txt
+1,2021,paper,Regularization and False Alarms Quantification: Towards an Approach to Assess the Economic Value of Machine Learning,Nima Safaei; Pooria Assadi,,,ml4data2021.txt
+1,2021,paper,Model Mis-specification and Algorithmic Bias,Yangfan Liang; Peter Zhang,,,ml4data2021.txt
+1,2021,paper,Iterative Methods for Private Synthetic Data: Unifying Framework and New Methods,Terrance Liu; Giuseppe Vietri; Steven Wu,,,ml4data2021.txt
+1,2021,paper,Adversarial Stacked Auto-Encoders for Fair Representation Learning,Patrik Joslin Kenfack; Adil Khan; Rasheed Hussain,,,ml4data2021.txt
+1,2021,paper,An Analysis of the Deployment of Models Trained on Private Tabular Synthetic Data: Unexpected Surprises,Mayana Wanderley Pereira; Rahul Dodhia; Juan Lavista Ferres,,,ml4data2021.txt
+1,2021,paper,Deep AutoAugment,Yu Zheng; Zhi Zhang; Shen Yan; Mi Zhang,,,ml4data2021.txt
+1,2021,paper,SNoB: Social Norm Bias of “Fair” Algorithms,Myra Cheng; Maria De-Arteaga; Lester Mackey; Adam Tauman Kalai,,,ml4data2021.txt
+1,2021,paper,A Standardized Data Collection Toolkit for Model Benchmarking,Avanika Narayan; Piero Molino; Karan Goel; Christopher Re,,,ml4data2021.txt
+1,2021,paper,Bayesian Regression from Multiple Sources of Weak Supervision,Putra Manggala; Holger Hoos; Eric Nalisnick,,,ml4data2021.txt
+1,2021,paper,Data Considerations in Graph Representation Learning for Supply Chain Networks,Edward Kosasih; Ryan-Rhys Griffiths; Alexandra Brintrup; Ajmal Aziz,,,ml4data2021.txt
+1,2021,paper,DP-SGD vs PATE: Which Has Less Disparate Impact on Model Accuracy?,Archit Uniyal; Rakshit Naidu; Sasikanth Kotti; Patrik Joslin Kenfack; Sahib Singh; FatemehSadat Mireshghallah,,,ml4data2021.txt
+1,2021,paper,Benchmarking Differential Privacy and Federated Learning for BERT Models,Priyam Basu; Rakshit Naidu; Zumrut Muftuoglu; Sahib Singh; FatemehSadat Mireshghallah,,,ml4data2021.txt
+1,2021,session,Talks and panels,,,,ml4data2021.txt
+1,2021,invited,". Comparing, Transforming, and Optimizing Datasets with Optimal Transport",David Alvarez-Melis,Talks and panels,,ml4data2021.txt
+1,2021,invited,Talk,Lora Aroyo,Talks and panels,,ml4data2021.txt
+1,2021,invited,Eric P. Xing. A Data-Centric View for Composable Natural Language Processing,Eric Xing,Talks and panels,,ml4data2021.txt
+1,2021,invited,Talk,Kamalika Chaudhuri,Talks and panels,,ml4data2021.txt
+1,2021,invited,. Task-Specific Self-Supervised Learning for Precision Medicine,Hoifung Poon,Talks and panels,,ml4data2021.txt
+1,2021,invited,. Towards building a responsible data economy,Dawn Song,Talks and panels,,ml4data2021.txt
+1,2021,invited,. Programmatic weak supervision for data-centric AI,Alex Ratner,Talks and panels,,ml4data2021.txt
+1,2021,invited,. Machine Learning with Humans-in-the-loop (HITL),Kumar Chellapilla,Talks and panels,,ml4data2021.txt
+1,2021,session,Organizers,,,,ml4data2021.txt
+1,2021,talk,Organizing committee,Zhiting Hu (organizer); Li Erran Li (organizer); Willie Neiswanger (organizer); Benedikt Boecking (organizer); Yi Xu (organizer); Belinda Zeng (organizer),Organizers,,ml4data2021.txt

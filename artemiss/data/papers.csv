@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,artemiss2020.txt
+1,2020,invited,Learning despite the unknown - missing data imputation in healthcare,Mihaela van der Schaar,Talks and panels,,artemiss2020.txt
+1,2020,invited,Imputing Missing Data with the Gaussian Copula,Madeleine Udell,Talks and panels,,artemiss2020.txt
+1,2020,invited,Efficient Missing-value Acquisition with Variational Autoencoders,Jose Miguel Hernandez-Lobato,Talks and panels,,artemiss2020.txt
+1,2020,invited,What Interpretable Machine Learning Can Tell Us About Missing Values,Rich Caruana,Talks and panels,,artemiss2020.txt
+1,2020,invited,Graphical Models based Solutions for Missing Data Problems,Karthika Mohan,Talks and panels,,artemiss2020.txt
+1,2020,invited,Sequentially additive nonignorable missing data modelling using auxiliary marginal information,Mauricio Sadinle,Talks and panels,,artemiss2020.txt
+1,2020,session,Organizers,,,,artemiss2020.txt
+1,2020,talk,Organizing committee,Julie Josse (organizer); Jes Frellsen (organizer); Pierre-Alexandre Mattei (organizer); Gael Varoquaux (organizer),Organizers,,artemiss2020.txt

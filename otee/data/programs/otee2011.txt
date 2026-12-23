@@ -1,0 +1,11 @@
+# OTEE 2011, held with ICML 2011
+# source: http://proceedings.mlr.press/v26/ (read 2026-12-23)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Stumping along a Summary for Exploration & Exploitation Challenge 2011 | Christophe Salperwyck {Christophe Salperwyck Dblpaexbgei}; Tanguy Urvoy {Tanguy Urvoy Dblpbhxfiib}
+Exploration and Exploitation with Insufficient Resources | Chris Lovell {Chris Lovell Dblpdgxihdb}; Gareth L. Jones {Gareth L. Jones Dblpigxbaadbyb}; Klaus-Peter Zauner {Klaus-Peter Zauner Dblpjhxbgbg}; Steve R. Gunn {Steve R. Gunn Dblpfixcijf}
+PAC-Bayes-Bernstein Inequality for Martingales and its Application to Multiarmed Bandits | Yevgeny Seldin {Yevgeny Seldin Dblpdexdj}; Nicolò Cesa-Bianchi {Nicolò Cesa-Bianchi Dblpcxnicolocesabianchi}; Peter Auer {Peter Auer Dblpecxcdjc}; François Laviolette {François Laviolette Dblpcjxhbi}; John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}
+Bandits with Generalized Linear Models | Lihong Li {Lihong Li Dblplxlihongli}; Wei Chu {Wei Chu Dblpffxfffj}; John Langford {John Langford Dblphhxeeii}; Taesup Moon {Taesup Moon Dblpafxeaie}; Xuanhui Wang {Xuanhui Wang Dblpghxcggb}
+Online Clustering with Experts | Anna Choromanska {Anna Choromanska Dblpffxbbdfc}; Claire Monteleoni {Claire Monteleoni Dblpbcxbagh}
+ICML Exploration & Exploitation Challenge: Keep it simple! | Olivier Nicol {Olivier Nicol Dblpgixjacd}; Jérémie Mary {Jérémie Mary Dblpbhxdbia}; Philippe Preux {Philippe Preux Dblpbgxeidf}
+@session Organizers |
+@talk Organizing committee | Dorota Glowacka {Dorota Glowacka Dblpicxjdib} [organizer]; Louis Dorard {Louis Dorard Dblpaixifhh} [organizer]; John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb} [organizer]

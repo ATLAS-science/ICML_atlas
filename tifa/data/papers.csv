@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Security and Safety of AI Agents,Daniel Paleka; Matt Fredrikson; Alan Chan; Ivan Evtimov; Kai Greshake; Tomasz Korbak,,,tifa2024.txt
+1,2024,paper,TiFA Challenge Takeaways,Lijun Li; Bowen DONG,,,tifa2024.txt
+1,2024,paper,Paper Lightning Talks,Dehan Kong; Zhuo ZHI; Shiyang Lai; John Heibel; Orr Paradise; Marvin Li; Jeffrey Wang,,,tifa2024.txt
+1,2024,paper,Games for AI-Control: Models of Safety Evaluations of AI Deployment Protocols,Charlie Griffin; Buck Shlegeris; Alessandro Abate,,,tifa2024.txt
+1,2024,paper,Borrowing Treasures from Neighbors: In-Context Learning for Multimodal Learning with Missing Modalities and Data Scarcity,Zhuo ZHI; Ziquan Liu; Moe Elbadawi; Adam Daneshmend; Mine Orlu; Abdul Basit; Andreas Demosthenous; Miguel Rodrigues,,,tifa2024.txt
+1,2024,paper,Decomposed evaluations of geographic disparities in text-to-image models,Abhishek Sureddy; Dishant Padalia; Nandhinee Periyakaruppan; Oindrila Saha; Adina Williams; Adriana Romero Soriano; Megan Richards; Polina Kirichenko; Melissa Hall,,,tifa2024.txt
+1,2024,paper,Physical Backdoor Attack can Jeopardize Driving with Vision-Large-Language Models,Zhenyang Ni; Rui Ye; Yuxi Wei; Zhen Xiang; Yanfeng Wang; Siheng Chen,,,tifa2024.txt
+1,2024,paper,MaPPing Your Model: Assessing the Impact of Adversarial Attacks on LLM-based Programming Assistants,John Heibel; Daniel Lowd,,,tifa2024.txt
+1,2024,paper,Towards Adversarially Robust Vision-Language Models: Insights from Design Choices and Prompt Formatting Techniques,Rishika Bhagwatkar; Shravan Nayak; Reza Bayat; Alexis Roger; Daniel Kaplan; Pouya Bashivan; Irina Rish,,,tifa2024.txt
+1,2024,paper,TrustAgent: Towards Safe and Trustworthy LLM-based Agents through Agent Constitution,Wenyue Hua; Xianjun Yang; Mingyu Jin; Zelong Li; Wei Cheng; Ruixiang Tang; Yongfeng Zhang,,,tifa2024.txt
+1,2024,paper,Bias Begets Bias: the Impact of Biased Embeddings on Diffusion Models,Sahil Kuchlous; Marvin Li; Jeffrey Wang,,,tifa2024.txt
+1,2024,paper,Video Watermarking: Safeguarding Your Video from (Unauthorized) Annotations by Video-based LLMs,Jinmin Li; Kuofeng Gao; Yang Bai; Jingyun Zhang; Shutao Xia,,,tifa2024.txt
+1,2024,paper,Unfamiliar Finetuning Examples Control How Language Models Hallucinate,Katie Kang; Eric Wallace; Claire Tomlin; Aviral Kumar; Sergey Levine,,,tifa2024.txt
+1,2024,paper,Can Editing LLMs Inject Harm?,Canyu Chen; Baixiang Huang; Zekun Li; Zhaorun Chen; Shiyang Lai; Xiongxiao Xu; Jia-Chen Gu; Jindong Gu; Huaxiu Yao; Chaowei Xiao; Xifeng Yan; William Wang; Phil Torr; Dawn Song; Kai Shu,,,tifa2024.txt
+1,2024,paper,VACoDe: Visual Augmented Contrastive Decoding,Sihyeon Kim; Boryeong Cho; Sangmin Bae; Sumyeong Ahn; Se-Young Yun,,,tifa2024.txt
+1,2024,paper,Chained Tuning Leads to Biased Forgetting,Megan Ung; Alicia Sun; Samuel Bell; Levent Sagun; Adina Williams,,,tifa2024.txt
+1,2024,paper,Models That Prove Their Own Correctness,Noga Amit; Shafi Goldwasser; Orr Paradise; Guy Rothblum,,,tifa2024.txt
+1,2024,paper,On the Multi-modal Vulnerability of Diffusion Models,Dingcheng Yang; Yang Bai; Xiaojun Jia; Yang Liu; Xiaochun Cao; Wenjian Yu,,,tifa2024.txt
+1,2024,paper,Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?,Rylan Schaeffer; Hailey Schoelkopf; Brando Miranda; Gabriel Mukobi; Varun Madan; Adam Ibrahim; Herbie Bradley; Stella Biderman; Sanmi Koyejo,,,tifa2024.txt
+1,2024,paper,On the Difficulty of Faithful Chain-of-Thought Reasoning in Large Language Models,Sree Harsha Tanneru; Dan Ley; Chirag Agarwal; Himabindu Lakkaraju,,,tifa2024.txt
+1,2024,paper,Wasserstein Modality Alignment Makes Your Multimodal Transformer More Robust,Zhuo ZHI; Ziquan Liu; Qiangqiang Wu; Miguel Rodrigues,,,tifa2024.txt
+1,2024,paper,WebCanvas: Benchmarking Web Agents in Online Environments,Yichen Pan; Dehan Kong; Sida Zhou; Cheng Cui; Yifei Leng; Bing Jiang; Hangyu Liu; Yanni Shawn; Shuyan Zhou; Sherry Tongshuang Wu; Zhengyang Wu,,,tifa2024.txt
+1,2024,session,Talks and panels,,,,tifa2024.txt
+1,2024,talk,A Data-Centric View on Reliable Generalization,Ludwig Schmidt,Talks and panels,,tifa2024.txt
+1,2024,talk,Robust Alignment and Control with Representation Engineering,Matt Fredrikson,Talks and panels,,tifa2024.txt
+1,2024,talk,The Safety in Large Language Models,Yisen Wang,Talks and panels,,tifa2024.txt
+1,2024,talk,Agent Governance,Alan Chan,Talks and panels,,tifa2024.txt
+1,2024,talk,UK AI Safety Institute: Overview & Agents Evals,Herbie Bradley,Talks and panels,,tifa2024.txt
+1,2024,session,Organizers,,,,tifa2024.txt
+1,2024,talk,Organizing committee,Zhenfei Yin (organizer); Yawen Duan (organizer); Lijun Li (organizer); Jianfeng Chi (organizer); Yichi Zhang (organizer); Pavel Izmailov (organizer); Bo Li (organizer); Andy Zou (organizer); Yaodong Yang (organizer); Hang Su (organizer); Jing Shao (organizer); Yu Qiao (organizer); Jun Zhu (organizer); Xuanjing Huang (organizer); Wanli Ouyang (organizer); Dacheng Tao (organizer); Phil Torr (organizer),Organizers,,tifa2024.txt

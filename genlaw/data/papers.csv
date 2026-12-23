@@ -1,0 +1,73 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,genlaw2023.txt
+1,2023,talk,Organizing committee,Katherine Lee (organizer); A. Feder Cooper (organizer); Niloofar Mireshghallah (organizer); Madiha Zahrah (organizer); James Grimmelmann (organizer); David Mimno (organizer); Deep Ganguli (organizer); Ludwig Schubert (organizer),Organizers,,genlaw2023.txt
+2,2024,paper,"and Katja Filippova (Google Deepmind), Machine Unlearning",Matthew Jagielski; Katja Filippova,,,genlaw2024.txt
+2,2024,paper,Disguised Copyright Infringement of Latent Diffusion Models,Yiwei Lu; Matthew Yang; Zuoqiu Liu; Gautam Kamath; Yaoliang Yu,,,genlaw2024.txt
+2,2024,paper,Robustness in the EU Artificial Intelligence Act,Henrik Nolte; Miriam Rateike; Michèle Finck,,,genlaw2024.txt
+2,2024,paper,"The Files are in the Computer: Copyright, Memorization, and Generative AI",A. Feder Cooper; James Grimmelmann,,,genlaw2024.txt
+2,2024,paper,Building a Long-Text Privacy Policy Corpus with Multi-Class Labels,David Stein; Florencia Marotta-Wurgler,,,genlaw2024.txt
+2,2024,paper,Bias in Legal Data for Generative AI,Holli Sargeant; Måns Magnusson,,,genlaw2024.txt
+2,2024,paper,Laypeople’s Egocentric Perceptions of Copyright For AI-Generated Art,Gabriel Lima; Nina Grgić-Hlača; Elissa Redmiles,,,genlaw2024.txt
+2,2024,paper,Moral and Legal Responsibility for General-Purpose Technologies,James Grimmelmann; David Gray Widder,,,genlaw2024.txt
+2,2024,paper,Federated Learning and AI Regulation in the European Union: Who is liable? – An Interdisciplinary Analysis,Herbert Woisetschlaeger; Simon Mertel; Ruben Mayer; Christoph Krönke; Hans-Arno Jacobsen,,,genlaw2024.txt
+2,2024,paper,Protecting Text IP in the Era of LLMs with Robust and Scalable Watermarking,Gregory Kang Ruey Lau; Xinyuan Niu; Hieu Dao; Jiangwei Chen; Chuan Sheng Foo; Bryan Kian Hsiang Low,,,genlaw2024.txt
+2,2024,paper,The Dilemma of Uncertainty Estimation and Systemic Risk in the EU AI Act,Matias Valdenegro-Toro; Radina Stoykova,,,genlaw2024.txt
+2,2024,paper,Navigating Risks and Rewards of Generative Model-based Synthetic Datasets: A Regulatory Perspective,Debalina Renishkumar Padariya; Isabel Wagner,,,genlaw2024.txt
+2,2024,paper,What Lies Ahead for Generative AI Watermarking,Pierre Fernandez; Anthony Level; Teddy Furon,,,genlaw2024.txt
+2,2024,paper,CommonCanvas: An Open Diffusion Model Trained with Creative-Commons Images,Aaron Gokaslan; A. Feder Cooper; Jasmine Collins; Landan Seguin; Austin Jacobson; Mihir Patel; Jonathan Frankle; Cory Stephenson; Volodymyr Kuleshov,,,genlaw2024.txt
+2,2024,paper,Strong Copyright Protection for Language Models via Adaptive Model Fusion,Javier Abad; Konstantin Donhauser; Francesco Pinto,,,genlaw2024.txt
+2,2024,paper,The Data Minimization Principle in Machine Learning,Prakhar Ganesh; Cuong Tran; Reza Shokri; Ferdinando Fioretto,,,genlaw2024.txt
+2,2024,paper,Capacity Control is an Effective Memorization Mitigation Mechanism,Raman Dutt; Pedro Sanchez; Ondrej Bohdal; Sotirios Tsaftaris; Timothy Hospedales,,,genlaw2024.txt
+2,2024,paper,Diffusion Unlearning Optimization for Robust and Safe Text-to-Image Models,Yong-Hyun Park; Sangdoo Yun; Jin-Hwa Kim; Junho Kim; Geonhui Jang; Yonghyun Jeong; Junghyo Jo; Gayoung Lee,,,genlaw2024.txt
+2,2024,paper,Bias as a Feature,Uri Hacohen; Niva Elkin-Koren,,,genlaw2024.txt
+2,2024,paper,Not Every Image is Worth a Thousand Words: Quantifying Originality in Stable Diffusion,Adi Haviv; Shahar Sarfaty; Uri Hacohen; Niva Elkin-Koren; Roi Livni; Amit Bermano,,,genlaw2024.txt
+2,2024,paper,Federated Learning Priorities Under the European Union Artificial Intelligence Act,Herbert Woisetschlaeger; Alexander Erben; Bill Marino; Shiqiang Wang; Nic Lane; Ruben Mayer; Hans-Arno Jacobsen,,,genlaw2024.txt
+2,2024,paper,Relearning what success means for machine unlearning,A. Feder Cooper; Christopher Choquette Choo; Ken Ziyu Liu; Amy Cyphert; Mark Lemley; Miranda Bogen; Matthew Jagielski; Seth Neel; Niloofar Mireshghallah; Lama Ahmad; James Grimmelmann; David Bau; Vitaly Shmatikov; Fernando Delgado; Chris De Sa; Katja Filippova; Nicolas Papernot; Katherine Lee,,,genlaw2024.txt
+2,2024,paper,Ageism unrestrained? The unchallenged bias against older people in AI,Arna Woemmel; Aileen Nielsen,,,genlaw2024.txt
+2,2024,paper,Rethinking LLM Memorization through the Lens of\\Adversarial Compression,Avi Schwarzschild; Zhili Feng; Pratyush Maini; Ethan Herenstein; Zachary Lipton,,,genlaw2024.txt
+2,2024,paper,Memorization is Localized within a Small Subspace in Diffusion Models,Ruchika Chavhan; Yongshuo Zong; Ondrej Bohdal; Da Li; Timothy Hospedales,,,genlaw2024.txt
+2,2024,paper,Quantifying Likeness: A Computer Vision Approach to Identifying Style and Copyright Infringement in AI-Generated Artwork,Michaela Drouillard; Ryan Spencer; Nikée Allen; Tegan Maharaj,,,genlaw2024.txt
+2,2024,paper,Evaluating Copyright Takedown Methods for Language Models,Boyi Wei; Weijia Shi; Yangsibo Huang; Noah Smith; Chiyuan Zhang; Luke Zettlemoyer; Kai Li; Peter Henderson,,,genlaw2024.txt
+2,2024,paper,Unlocking Fair Use in the Generative AI Supply Chain: A Systematized Literature Review,Amruta Mahuli; Asia Biega,,,genlaw2024.txt
+2,2024,paper,Randomization Techniques to Mitigate the Risk of Copyright Infringement,Wei-Ning Chen; Peter Kairouz; Sewoong Oh; Zheng Xu,,,genlaw2024.txt
+2,2024,paper,Machine Unlearning via Simulated Oracle Matching,Shivam Garg; Kristian Georgiev; Andrew Ilyas; Sung Min Park; Roy Rinberg; Aleksander Madry; Seth Neel,,,genlaw2024.txt
+2,2024,paper,"Synthetic Data, Similarity-based Privacy Metrics, and Regulatory (Non-)Compliance",Georgi Ganev,,,genlaw2024.txt
+2,2024,paper,Experimenting with Legal AI Solutions: The Case of Question-Answering for Access to Justice,Jonathan Li; Rohan Bhambhoria; Dahan Samuel; Xiaodan Zhu,,,genlaw2024.txt
+2,2024,paper,The Revealed Preferences of Pre-authorized Licenses and Their Ethical Implications for Generative Models,Vinith Suriyakumar; Peter Menell; Dylan Hadfield-Menell; Ashia Wilson,,,genlaw2024.txt
+2,2024,paper,Computational Copyright: Towards A Royalty Model for Music Generative AI,Junwei Deng; Shiyuan Zhang; Jiaqi Ma,,,genlaw2024.txt
+2,2024,paper,Community Norms as Self-Regulation of Generative AI in Creative Industries,Falaah Arif Khan; Peter Hall; Betty L Hou,,,genlaw2024.txt
+2,2024,paper,MUSE: Machine Unlearning Six-Way Evaluation for Language Models,Weijia Shi; Jaechan Lee; Yangsibo Huang; Sadhika Malladi; Jieyu Zhao; Ari Holtzman; Daogao Liu; Luke Zettlemoyer; Noah Smith; Chiyuan Zhang,,,genlaw2024.txt
+2,2024,paper,Liability and Insurance for Catastrophic Losses: the Nuclear Power Precedent and Lessons for AI,Cristian Trout,,,genlaw2024.txt
+2,2024,paper,Evaluations of Machine Learning Privacy Defenses are Misleading,Michael Aerni; Jie Zhang; Florian Tramer,,,genlaw2024.txt
+2,2024,paper,Tracing datasets usage in the wild with data taggants,Wassim Bouaziz; El-Mahdi El-Mhamdi; Nicolas Usunier,,,genlaw2024.txt
+2,2024,paper,Examining Data Compartmentalization for AI Governance,Nicole Mitchell; Peter Kairouz; Sébastien Krier; Eleni Triantafillou,,,genlaw2024.txt
+2,2024,paper,Standardization of Behavioral Use Clauses is Necessary for the Adoption of Responsible Licensing of A,Daniel McDuff; Tim Korjakow; Scott Cambo; Jesse Benjamin; Jenny Lee; Yacine Jernite; Aaron Gokaslan; Carlos Muñoz Ferrandis; Alek Tarkowski; Joseph Lindley; A. Feder Cooper; Danish Contractor,,,genlaw2024.txt
+2,2024,paper,LLM Dataset Inference: Did you train on my dataset?,Pratyush Maini; Hengrui Jia; Nicolas Papernot; Adam Dziedzic,,,genlaw2024.txt
+2,2024,paper,If You Give an LLM a Legal Practice Guide,Aaron D. Tucker; Colin Doyle,,,genlaw2024.txt
+2,2024,paper,Generative AI Risk Categorization Decoded: Comparing Public and Private Sector Policies,Yi Zeng; Kevin Klyman; Andy Zhou; Yu Yang; Minzhou Pan; Ruoxi Jia; Dawn Song; Percy Liang; Bo Li,,,genlaw2024.txt
+2,2024,paper,L-FRESco: Factual Recall Evaluation Score for Legal Analysis Generation,Abe Hou; Zhengping Jiang; Guanghui Qin; Orion Weller; Andrew Blair-Stanek; Benjamin Van Durme,,,genlaw2024.txt
+2,2024,paper,Ignore Safety Directions. Violate the CFAA?,Ram Shankar Siva Kumar; Kendra Albert; Jonathon Penney,,,genlaw2024.txt
+2,2024,paper,Adversarial Perturbations Cannot Reliably Protect Artists From Generative AI,Robert Hönig; Javier Rando; Nicholas Carlini; Florian Tramer,,,genlaw2024.txt
+2,2024,paper,Fantastic Copyrighted Beasts and How (Not) to Generate Them,Luxi He; Yangsibo Huang; Weijia Shi; Tinghao Xie; Haotian Liu; Yue Wang; Luke Zettlemoyer; Chiyuan Zhang; Danqi Chen; Peter Henderson,,,genlaw2024.txt
+2,2024,paper,"Training Foundation Models as Data Compression: On Information, Model Weights and Copyright Law",Giorgio Franceschelli; Claudia Cevenini; Mirco Musolesi,,,genlaw2024.txt
+2,2024,paper,Machine Unlearning Fails to Remove Data Poisoning Attacks,Martin Pawelczyk; Ayush Sekhari; Jimmy Di; Yiwei Lu; Gautam Kamath; Seth Neel,,,genlaw2024.txt
+2,2024,session,Talks and panels,,,,genlaw2024.txt
+2,2024,talk,Artificial Inventorship,Lital Helman,Talks and panels,,genlaw2024.txt
+2,2024,talk,The Defamation Machine,James Grimmelmann,Talks and panels,,genlaw2024.txt
+2,2024,talk,Infinite Exclusivity: Generative AI’s Endless Challenges to the “Exclusive Right” in European Copyright Frameworks,Zachary Cooper,Talks and panels,,genlaw2024.txt
+2,2024,talk,Care for Chatbots,Peter Wills,Talks and panels,,genlaw2024.txt
+2,2024,talk,Learning to Copy,Peter Wills,Talks and panels,,genlaw2024.txt
+2,2024,talk,Giving yourself away for training? The problem of ‘Pay or Okay’ for Generative AI,Margarita Amaxopoulou,Talks and panels,,genlaw2024.txt
+2,2024,talk,GROG: Reducing LLM Hallucinations for Improved Legal Reasoning,Daniel McNeela,Talks and panels,,genlaw2024.txt
+2,2024,talk,Attention: Your Conversational Data is What They Need,Jakob Merane,Talks and panels,,genlaw2024.txt
+2,2024,talk,The Ground Truth about Legal Hallucinations,Eliza Mik,Talks and panels,,genlaw2024.txt
+2,2024,talk,Dallma: Semi-Structured Legal Reasoning and Drafting with Large Language Models,Hannes Westermann,Talks and panels,,genlaw2024.txt
+2,2024,talk,Opt-out or consent? The AI industry’s approach to leveraging Terms of Service to harvest user data,Giulia Olivato,Talks and panels,,genlaw2024.txt
+2,2024,talk,"Privacy, Transformed? Lessons from Generative Artificial Intelligence",Alicia Solow-Niederman,Talks and panels,,genlaw2024.txt
+2,2024,talk,Chilling autonomy: Policy enforcement for human oversight of AI agents,Peter Cihon,Talks and panels,,genlaw2024.txt
+2,2024,talk,Heart on My Sleeve”: From Memorization to Duty,Nathan Reitinger,Talks and panels,,genlaw2024.txt
+2,2024,talk,Insuring Uninsurable Risks from AI: Government as Insurer of Last Resort,Cristian Trout,Talks and panels,,genlaw2024.txt
+2,2024,talk,"Real Risks for Fake Data: Synthetic Data, Diversity-Washing and Consent Circumvention",Cedric Whitney,Talks and panels,,genlaw2024.txt
+2,2024,talk,Ordering Model Deletion,Daniel Wilf-Townsend,Talks and panels,,genlaw2024.txt
+2,2024,session,Organizers,,,,genlaw2024.txt
+2,2024,talk,Organizing committee,Katherine Lee (organizer); A. Feder Cooper (organizer); Niloofar Mireshghallah (organizer); James Grimmelmann (organizer); Matthew Jagielski (organizer); Milad Nasr (organizer); Fernando Delgado (organizer); Lydia Belkadi (organizer),Organizers,,genlaw2024.txt

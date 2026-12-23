@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,DiversiGATE: A Comprehensive Framework for Reliable Large Language Models,Shima Imani; Ali Beyram; Harsh Shrivastava,,,teach2023.txt
+1,2023,paper,Can Large Language Models Reason Algorithmically in an Interactive Environment?,Siwei Yang; Yi Xu; Shitong Xu; Zhongkai Zhao; Bingchen Zhao,,,teach2023.txt
+1,2023,paper,AutoML-GPT: Large Language Model for AutoML,Yun Da Tsai; Yu-Che Tsai; Bo-Wei Huang; Chun-Pai Yang; Shou-De Lin,,,teach2023.txt
+1,2023,paper,TRAC: Trustworthy Retrieval Augmented Chatbot,Shuo Li; Sangdon Park; Insup Lee; Osbert Bastani,,,teach2023.txt
+1,2023,paper,LLM2Loss: Leveraging Language Models for Explainable Model Diagnostics,Shervin Ardeshir,,,teach2023.txt
+1,2023,paper,In-Context Exemplars as Clues to Retrieving \\ from Large Associative Memory,Jiachen Zhao,,,teach2023.txt
+1,2023,paper,Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection,Sahar Abdelnabi; Kai Greshake; Shailesh Mishra; Christoph Endres; Thorsten Holz; Mario Fritz,,,teach2023.txt
+1,2023,paper,"Large Language Models can Share Images, Too!",Young-Jun Lee; Jonghwan Hyeon; Ho-Jin Choi,,,teach2023.txt
+1,2023,paper,Conformal Prediction with Large Language Models for Multi-Choice Question Answering,Charles Lu; Bhawesh Kumar; Gauri Gupta; Anil Palepu; David Bellamy; Ramesh Raskar; Andrew Beam,,,teach2023.txt
+1,2023,paper,"Describe, Explain, Plan and Select: Interactive Planning with LLMs Enables Open-World Multi-Task Agents",Zihao Wang; Shaofei Cai; Guanzhou Chen; Anji Liu; Xiaojian Ma; Yitao Liang,,,teach2023.txt
+1,2023,paper,Teaching Arithmetic to Small Transformers,Nayoung Lee; Kartik Sreenivasan; Jason Lee; Kangwook Lee; Dimitris Papailiopoulos,,,teach2023.txt
+1,2023,paper,Situated Interaction with Real-Time State Conditioning of Language Models,Sunny Panchal; Guillaume Berger; Antoine Mercier; Cornelius Böhm; Florian Dietrichkeit; Xuanlin Li; Reza Pourreza; Pulkit Madan; Apratim Bhattacharyya; Mingu Lee; Mark Todorovich; Ingo Bax; Roland Memisevic,,,teach2023.txt
+1,2023,paper,LLM Guided Inductive Inference for Solving Compositional Problems,Abhigya Sodani; Lauren Moos; Matthew Mirman,,,teach2023.txt
+1,2023,paper,Scalable Conversational Moderation: Promoting Constructive Dialogue to Reduce Online Polarization,Hyundong Cho; Jonathan May,,,teach2023.txt
+1,2023,paper,"Trust and ethical considerations in a multi-modal, explainable AI-driven chatbot tutoring system: The case of collaboratively solving Rubik’s Cube",Kausik Lakkaraju; Vedant Khandelwal; Biplav Srivastava; Forest Agostinelli; Hengtao Tang; Prathamjeet Singh; Dezhi Wu; Matt Irvin; Ashish Kundu,,,teach2023.txt
+1,2023,paper,Can Chatbots “Understand”? Evidence of Meaning in Language Models Trained on Programs,Charles Jin; Martin Rinard,,,teach2023.txt
+1,2023,paper,Let’s Do a Thought Experiment: Using Counterfactuals to Improve Moral Reasoning,Xiao Ma; Swaroop Mishra; Ahmad Beirami; Alex Beutel; Jilin Chen,,,teach2023.txt
+1,2023,paper,Robustness through Loss Consistency Regularization,Tianjian Huang; Shaunak A Halbe; Chinnadhurai Sankar; Pooyan Amini; Satwik Kottur; Alborz Geramifard; Meisam Razaviyayn; Ahmad Beirami,,,teach2023.txt
+1,2023,paper,Idiolect: A Reconfigurable Voice Coding Assistant,Breandan Considine; Nicholas Albion; Xujie Si,,,teach2023.txt
+1,2023,paper,LMQL Chat: Scripted Chatbot Development,Luca Beurer-Kellner; Marc Fischer; Martin Vechev,,,teach2023.txt
+1,2023,paper,Assessing Spoken Language Understanding Pipeline of a Multimodal Dialogue System for Kids Learning Math at Home,Eda Okur; Roddy Fuentes Alba; Saurav Sahay; Lama Nachman,,,teach2023.txt
+1,2023,session,Talks and panels,,,,teach2023.txt
+1,2023,invited,Embeddings and Retrieval Augmented Generation by Arvind R Neelakantan,Arvind Neelakantan,Talks and panels,,teach2023.txt
+1,2023,invited,Safer Generative ConvAI,Pascale FUNG,Talks and panels,,teach2023.txt
+1,2023,invited,Neuro-Symbolic Dialogue Management using Prompt-Based Transfer Learning for Dialogue Act Controlled Open-Domain NLG,Marilyn Walker,Talks and panels,,teach2023.txt
+1,2023,talk,Disclosing the Biases in Large Language Models via Reward Based Questioning,Ezgi Korkmaz,Talks and panels,,teach2023.txt
+1,2023,session,Organizers,,,,teach2023.txt
+1,2023,talk,Organizing committee,Hyundong Cho (organizer); Nayeon Lee (organizer); Ninareh Mehrabi (organizer); Hsuan Su (organizer); Jonathan May (organizer); Hung-yi Lee (organizer); Ahmad Beirami (organizer),Organizers,,teach2023.txt

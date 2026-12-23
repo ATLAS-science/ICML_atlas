@@ -1,0 +1,5 @@
+# GenLaw 2023, held with ICML 2023
+# source: https://icml.cc/virtual/2023/workshop/21490 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Katherine Lee {Katherine Lee Dblpbbfxfaic} [organizer]; A. Feder Cooper {A. Feder Cooper Dblpcgaxafbe} [organizer]; FatemehSadat Mireshghallah {Niloofar Mireshghallah Dblpcebxjeda} [organizer]; Madiha Zahrah [organizer]; James Grimmelmann {James Grimmelmann Dblpfexbgfd} [organizer]; David Mimno {David Mimno Dblpdjxfeih} [organizer]; Deep Ganguli {Deep Ganguli Dblpghxbaefb} [organizer]; Ludwig Schubert {Ludwig Schubert Dblpbdbxbgja} [organizer]

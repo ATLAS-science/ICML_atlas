@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,A Meta-Learning Approach to Causal Inference,Dragos Cristian Manta; Philippe Brouillard; Dhanya Sridhar,,,intervention2025.txt
+1,2025,paper,Competing Event Models: Next Event Prediction Under Interventions,Yoav Wald; Xiang Gao; Rajesh Ranganath,,,intervention2025.txt
+1,2025,paper,TrialCalibre: A Fully Automated Causal Engine for RCT Benchmarking and Observational Trial Calibration,Amir Habibdoust Lafmajani; Xing Song,,,intervention2025.txt
+1,2025,paper,Prompt Optimization with Logged Bandit Data,Haruka Kiyohara; Daniel Cao; Yuta Saito; Thorsten Joachims,,,intervention2025.txt
+1,2025,paper,Towards Causal Representation Learning with Observable Sources as Auxiliaries,Kwonho Kim; Heejeong Nam; Inwoo Hwang; Sanghack Lee,,,intervention2025.txt
+1,2025,paper,OOD Detection with Relative Angles,Berker Demirel; Marco Fumero; Francesco Locatello,,,intervention2025.txt
+1,2025,paper,Multi-Objective-Guided Discrete Flow Matching for Controllable Biological Sequence Design,Tong Chen; Yinuo Zhang; Sophia Tang; Pranam Chatterjee,,,intervention2025.txt
+1,2025,paper,Steering LLM Reasoning Through Bias-Only Adaptation,Viacheslav Sinii; Alexey Gorbatovski; Artem Cherepanov; Boris Shaposhnikov; Nikita Balagansky; Daniil Gavrilov,,,intervention2025.txt
+1,2025,paper,Bidding for Influence: Auction-Driven Diffusion Image Generation,Lillian Sun; Henry Huang; Fucheng Zhu; Giannis Daras; Constantinos Daskalakis,,,intervention2025.txt
+1,2025,paper,SOAPIA: Siamese-Guided Generation of Off Target-Avoiding Protein Interactions with High Target Affinity,Sophia Vincoff; Oscar Davis; Ismail Ceylan; Alexander Tong; Joey Bose; Pranam Chatterjee,,,intervention2025.txt
+1,2025,paper,Deep RL Inventory Management with Supply and Capacity Risk Awareness,Defeng Liu; Carson Eisenach,,,intervention2025.txt
+1,2025,paper,Amortized Active Generation of Pareto Sets,Daniel Steinberg; Asiri Wijesinghe; Rafael Oliveira; Piotr Koniusz; Cheng Soon Ong; Edwin V. Bonilla,,,intervention2025.txt
+1,2025,paper,Markov-Boundary Consistent Feature Attribution,Mateusz Gajewski; Mateusz Olko; Mikołaj Morzy; Piotr Sankowski,,,intervention2025.txt
+1,2025,paper,Quantized Disentanglement: A Practical Approach,Vitória Barin-Pacela; Kartik Ahuja; Simon Lacoste-Julien; Pascal Vincent,,,intervention2025.txt
+1,2025,paper,Thompson Sampling in Function Spaces via Neural Operators,Rafael Oliveira; Xuesong Wang; Kian Ming Chai; Edwin V. Bonilla,,,intervention2025.txt
+1,2025,paper,Equipping Graphical Models with Interventions and Interactions Simultaneously,James Enouen; Angela Zhou; Yan Liu,,,intervention2025.txt
+1,2025,paper,An Object-Attribute Decoupled Approach for Learning Disentangled Representation for Image and Video Analysis,Sanket Sanjaykumar Gandhi; Atul; Samanyu Mahajan; Rushil Gupta; Vishal Sharma; Arnab Mondal; Rohan Paul; Parag Singla,,,intervention2025.txt
+1,2025,paper,MorphGen: Controllable and Morphologically Plausible Generative Cell-Imaging,Berker Demirel; Marco Fumero; Theofanis Karaletsos; Francesco Locatello,,,intervention2025.txt
+1,2025,paper,The Third Pillar of Causal Analysis? A Measurement Perspective on Causal Representations,Dingling Yao; Shimeng Huang; Riccardo Cadei; Kun Zhang; Francesco Locatello,,,intervention2025.txt
+1,2025,paper,Estimating Interventional Distributions with Uncertain Causal Graphs through Meta-Learning,Anish Dhir; Cristiana Diaconu; Valentinian Lungu; James Requeima; Richard E Turner; Mark van der Wilk,,,intervention2025.txt
+1,2025,paper,scDataset: Scalable Data Loading for Deep Learning on Large-Scale Single-Cell Omics,Davide DAscenzo; Sebastiano Cultrera di Montesano,,,intervention2025.txt
+1,2025,paper,Do-PFN: In-Context Learning for Causal Effect Estimation,Jake Robertson; Arik Reuter; Siyuan Guo; Noah Hollmann; Frank Hutter; Bernhard Schölkopf,,,intervention2025.txt
+1,2025,paper,Estimating Causal Effects in Gaussian Linear SCMs with Finite Data,Aurghya Maiti; Prateek Jain,,,intervention2025.txt
+1,2025,paper,Estimating treatment effects in networks using domain adversarial learning,Daan Caljon; Jente Van Belle; Wouter Verbeke,,,intervention2025.txt
+1,2025,paper,Enhancing Math Reasoning in Small-sized LLMs via Preview Difficulty-Aware Intervention,xinhan di; JoyJiaoW,,,intervention2025.txt
+1,2025,paper,LLMs Struggle to Perform Counterfactual Reasoning with Parametric Knowledge,Khurram Yamin; Gaurav Ghosal; Bryan Wilder,,,intervention2025.txt
+1,2025,paper,Noise Tolerance of Distributionally Robust Learning,Ramzi Dakhmouche; Ivan Lunati; Hossein Gorji,,,intervention2025.txt
+1,2025,paper,Network System Forecasting Despite Topology Perturbation,Ramzi Dakhmouche; Ivan Lunati; Hossein Gorji,,,intervention2025.txt
+1,2025,paper,Towards Robust Causal Effect Identification beyond Markov Equivalence,Kai Teh; Kayvan Sadeghi; Terry Soo,,,intervention2025.txt
+1,2025,paper,"Keep the Alignment, Skip the Overhead: Lightweight Instruction Alignment for Continually Trained LLMs",Ishan Jindal; Badrinath chandana; Pranjal Bharti; Lakkidi Vinay; SACHIN SHARMA,,,intervention2025.txt
+1,2025,paper,Robust estimation of heterogeneous treatment effects in randomized trials leveraging external data,Rickard K.A. Karlsson; Piersilvio De Bartolomeis; Issa Dahabreh; Jesse H. Krijthe,,,intervention2025.txt
+1,2025,paper,Learning Treatment Representations for Downstream Instrumental Variable Regression,Shiangyi Lin; Hui Lan; Vasilis Syrgkanis,,,intervention2025.txt
+1,2025,paper,Can Large Language Models Help Experimental Design for Causal Discovery?,Junyi Li; Yongqiang Chen; Chenxi Liu; Qianyi Cai; Tongliang Liu; Bo Han; Kun Zhang; Hui Xiong,,,intervention2025.txt
+1,2025,paper,Discovering Hierarchical Latent Capabilities of Language Models via Causal Representation Learning,Jikai Jin; Vasilis Syrgkanis; Sham Kakade; Hanlin Zhang,,,intervention2025.txt
+1,2025,paper,Off-Policy Learning for Diversity-aware Candidate Retrieval in Two-stage Decisions,Haruka Kiyohara; Rayhan Khanna; Thorsten Joachims,,,intervention2025.txt
+1,2025,paper,CausalPFN: Amortized Causal Effect Estimation via In-Context Learning,Vahid Balazadeh; Hamidreza Kamkari; Valentin Thomas; Benson Li; Junwei Ma; Jesse Cresswell; Rahul G. Krishnan,,,intervention2025.txt
+1,2025,paper,Multi-Objective-Guided Generative Design of mRNA with Therapeutic Properties,Sawan Patel; Sophia Tang; Yinuo Zhang; Pranam Chatterjee; Sherwood Yao,,,intervention2025.txt
+1,2025,paper,Faithfulness and Intervention-Only Causal Discovery,Bijan Mazaheri; Jiaqi Zhang; Caroline Uhler,,,intervention2025.txt
+1,2025,paper,Failure Modes of LLMs for Causal Reasoning on Narratives,Khurram Yamin; Shantanu Gupta; Gaurav Ghosal; Zachary Lipton; Bryan Wilder,,,intervention2025.txt
+1,2025,session,Talks and panels,,,,intervention2025.txt
+1,2025,talk,Learning to Adapt: Self-Supervised Representations for Robust Contextual Bandits,Janos Horvath,Talks and panels,,intervention2025.txt
+1,2025,session,Organizers,,,,intervention2025.txt
+1,2025,talk,Organizing committee,Jiaqi Zhang (organizer); Jialin Yu (organizer); Niki Kilbertus (organizer); Cheng Zhang (organizer); Caroline Uhler (organizer); Ricardo Silva (organizer),Organizers,,intervention2025.txt

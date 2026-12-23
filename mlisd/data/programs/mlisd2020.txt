@@ -1,0 +1,13 @@
+# ML Interpretability for Science 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5740 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Talk | Eun-Ah Kim {Eun-Ah Kim Dblpcbgxdcib}; Subhashini Venugopalan {Subhashini Venugopalan Dblpcbxbbaee}
+@invited Talk | Barbara Engelhardt {Barbara Engelhardt Dblpfdxdci}; Subhashini Venugopalan {Subhashini Venugopalan Dblpcbxbbaee}
+@invited Machine Learning for Scientific Discovery (recorded) | Sendhil Mullainathan {Sendhil Mullainathan Dblpcfxbgj}; Subhashini Venugopalan {Subhashini Venugopalan Dblpcbxbbaee}
+@invited Arun Narayanaswamy, ML Driven Scientific Discovery (recorded) | Arunachalam Narayanaswamy {Arunachalam Narayanaswamy Dblpacxieab}; Subhashini Venugopalan {Subhashini Venugopalan Dblpcbxbbaee}
+@invited Talk | Katherine Bouman {Katherine Bouman Dblpdfdxgcaa}
+@panel Panel Discussion - setup | Subhashini Venugopalan {Subhashini Venugopalan Dblpcbxbbaee}
+@panel Panel discussion | Subhashini Venugopalan {Subhashini Venugopalan Dblpcbxbbaee}; Eun-Ah Kim {Eun-Ah Kim Dblpcbgxdcib}; Barbara Engelhardt {Barbara Engelhardt Dblpfdxdci}; Sendhil Mullainathan {Sendhil Mullainathan Dblpcfxbgj}; Arunachalam Narayanaswamy {Arunachalam Narayanaswamy Dblpacxieab}; Katherine Bouman {Katherine Bouman Dblpdfdxgcaa}
+@session Organizers |
+@talk Organizing committee | Subhashini Venugopalan {Subhashini Venugopalan Dblpcbxbbaee} [organizer]; Michael Brenner [organizer]; Scott Linderman {Scott Linderman Dblpbecxceie} [organizer]; Been Kim {Been Kim Dblphhxidgf} [organizer]

@@ -1,0 +1,13 @@
+# INNF+ 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8360 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited ): On the use of density models for anomaly detection | Charline Le Lan {Charline Le Lan Dblpcdexjaab}
+@invited ): Inference with scores: slices, diffusions and flows | Yingzhen Li {Yingzhen Li Dblpbbhxjcda}
+@invited ): Flow models for theoretical particle and nuclear physics | Phiala Shanahan {Phiala Shanahan Dblpcfixbadj}
+@invited (Marcus Brubaker): Wavelet Flow: Fast Training of High Resolution Normalizing Flows | Marcus A Brubaker {Marcus A Brubaker Dblpbixdaga}
+@invited ): Maximum Likelihood Training of Score-Based Diffusion Models | Stefano Ermon {Stefano Ermon Dblpehxibdf}
+@invited ): Modeling Spatio-Temporal Events via Normalizing Flows | Maximilian Nickel {Maximilian Nickel Dblpidxbagcc}
+@invited ): Scaling up generative models | Aditya Ramesh {Aditya Ramesh Dblpfixbadff}
+@session Organizers |
+@talk Organizing committee | Chin-Wei Huang {Chin-Wei Huang Dblpihxhedb} [organizer]; David Krueger {David Krueger Dblpbecxcheb} [organizer]; Rianne Van den Berg {Rianne Van den Berg Dblpbjixbahh} [organizer]; George Papamakarios {George Papamakarios Dblpbgjxjhhb} [organizer]; Ricky T. Q. Chen {Ricky T. Q. Chen Dblpccixggji} [organizer]; Danilo J. Rezende {Danilo J. Rezende Dblpdbxbbbah} [organizer]

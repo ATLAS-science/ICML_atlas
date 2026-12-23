@@ -1,0 +1,46 @@
+# AutoML 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5725 (read 2026-12-23)
+Provably Efficient Online Hyperparameter Optimization with Population-Based Bandits | Jack Parker-Holder {Jack Parker-Holder Dblpcdhxjhjd}; Vu Nguyen {Vu Nguyen Dblpfjxedij}; Stephen Roberts {Stephen Roberts Dblpgexbeif}
+1.5 Regression Networks for Meta-Learning Few-Shot Classification | Arnout Devos {Arnout Devos Dblpbjfxhhha}; Matthias Grossglauser {Matthias Grossglauser Dblpgxmgrossglauser}
+1.6 Mining Documentation to Extract Hyperparameter Schemas | Guillaume Baudart {Guillaume Baudart Dblpbdhxdajg}; Peter D. Kirchner {Peter D. Kirchner Dblpeaxeigh}; Martin Hirzel {Martin Hirzel Dblpdexgedb}; Kiran Kate {Kiran Kate Dblpbcxidcb}
+Stabilizing Bi-Level Hyperparameter Optimization using Moreau-Yosida Regularization | Sauptik Dhar {Sauptik Dhar Dblpiexiiaj}; Unmesh Kurup {Unmesh Kurup Dblpfdxebhi}; Mohak Shah {Mohak Shah Dblpaexffff}
+Solving Constrained CASH Problems with ADMM | Parikshit Ram {Parikshit Ram Dblpjjxidbe}; Sijia Liu {Sijia Liu Dblpbcixgjhcyb}
+A Study on Encodings for Neural Architecture Search | Colin White {Colin White Dblpbdgxjbgc}; Willie Neiswanger {Willie Neiswanger Dblpbcaxhfjd}; Sam Nolen {Sam Nolen Dblpcadxchig}; Yash Savani {Yash Savani Dblpcfbxieci}
+Multi-fidelity zero-shot HPO | Fela Winkelmolen {Fela Winkelmolen Dblpbhxjife}; Nikita Ivkin {Nikita Ivkin Dblpbhaxacfb}; Hüseyin Furkan Bozkurt; Zohar Karnin {Zohar Karnin Dblpbgxeafb}
+Toward Synergism in Macro Action Ensembles | Kuan-Yu Chang {Kuan-Yu Chang Dblpcegxehgj}; Zhang-Wei Hong {Zhang-Wei Hong Dblpbjixagaa}; Chun-Yi Lee {Chun-Yi Lee Dblpdgxdggi}
+Self-Supervised Prototypical Transfer Learning for Few-Shot Classification | Carlos Medina {Carlos Medina Dblpajxjfii}; Arnout Devos {Arnout Devos Dblpbjfxhhha}; Matthias Grossglauser {Matthias Grossglauser Dblpgxmgrossglauser}
+Learning to Prune Deep Neural Networks via Reinforcement Learning | Manas Gupta {Manas Gupta Dblpcfdxbfgc}; Siddharth Aravindan {Siddharth Aravindan Dblpbgaxdddj}; Aleksandra Kalisz {Aleksandra Kalisz Dblpchaxafda}; Vijay Chandrasekhar {Vijay Chandrasekhar Dblpejxfbdj}; Jie Lin {Jie Lin Dblpiixghdbyb}
+2.8 Meta-SAC: Auto-tune the Entropy Temperature of Soft Actor-Critic via Metagradient | Yufei Wang; Tianwei Ni {Tianwei Ni Dblpcdaxibfd}
+Uncertainty aware Search framework for Multi-Objective Bayesian Optimization with Constraints | Syrine Belakaria {Syrine Belakaria Dblpcaaxichh}; Aryan Deshwal {Aryan Deshwal Dblpcegxdabc}; Janardhan Rao Doppa {Janardhan Rao Doppa Dblpddxidff}
+Task-Agnostic Amortized Inference of Gaussian Process Hyperparameters | Sulin Liu {Sulin Liu Dblpbjcxbcij}; Xingyuan Sun {Xingyuan Sun Dblpcajxeieg}; Peter J. Ramadge {Peter J. Ramadge Dblphhxdcfg}; Ryan P. Adams {Ryan P. Adams Dblpdcxjaj}
+On Evaluation of AutoML Systems | Sujen Shah {Sujen Shah Dblpbjexhefc}; Mitar Milutinovic {Mitar Milutinovic Dblpbebxhffd}
+RicciNets: Curvature-guided Pruning of High-performance Neural Networks Using Ricci Flow | Samuel Glass {Samuel Glass Dblpchaxahfh}; Simeon E. Spasov {Simeon E. Spasov Dblpccixjhcc}; Pietro Liò {Pietro Liò Dblplxpietrolio}
+@session Talks and panels |
+@talk Open Challenges for Automated Machine Learning: Solving Intellectual Debt with Auto AI | Neil Lawrence {Neil Lawrence Dblplxneildlawrence}
+@talk 1.1 MTL2L: A Context Aware Neural Optimiser | Nicholas Kuo
+@talk 1.2 AutoGluon-Tabular: Robust and Accurate AutoML for Structured Data | Jonas Mueller {Jonas Mueller Dblpbhixdcfa}
+@talk 1.3 Cost-Aware Bayesian Optimization | Eric Lee {Eric Lee Dblphexfhhe}
+@talk 1.4 Multi-Source Unsupervised Hyperparameter Optimization | Masahiro Nomura {Masahiro Nomura Dblpbaxdha}
+@talk 1.7 Tiny Video Networks: Architecture Search for Efficient Video Models | AJ Piergiovanni
+@talk 1.8 Solving Heterogeneous AutoML Problems with AutoGOAL | Suilan Estévez Velarde {Suilan Estévez Velarde Dblpbdexajdf}
+@talk 1.9 Bayesian optimization for Iterative Learning | Vu Nguyen {Vu Nguyen Dblpfjxedij}
+@talk Weighted Meta-Learning | Diana Cai {Diana Cai Dblpbjbxggjd}
+@talk Analysis of Imbalance Strategies Recommendation using a Meta-Learning Approach | Afonso José Costa
+@talk W-EDGE: Weight Updating in Directed Graph Ensembles to improve Classification | Xavier Fontes {Xavier Fontes Dblpcdixbhib}
+@talk Bayesian Optimization with Fairness Constraints | Valerio Perrone {Valerio Perrone Dblpcacxbcjh}
+@talk Automated ML and its transformative impact on medicine and healthcare | Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+@talk How far are we from true AutoML: reflection from winning solutions and results of AutoDL challenge | Zhengying Liu {Zhengying Liu Dblpcebxbhic}
+@talk 2.1 Federated Meta-Learning: Democratizing Algorithm Selection Across Disciplines and Software Libraries | Joeran Beel {Joeran Beel Dblpbxjoranbeel}
+@talk 2.2 Towards Algorithm-Agnostic Uncertainty Estimation: Predicting Classification Error in an Automated Machine Learning Setting | Matthias König
+@talk 2.4 Local Search is State of the Art for Neural Architecture Search Benchmarks | Colin White {Colin White Dblpbdgxjbgc}
+@talk 2.5 Geometric Dataset Distances via Optimal Transport | David Alvarez-Melis {David Alvarez-Melis Dblpbgixicff}
+@talk 2.3 Collecting Empirical Data About Hyperparameters for Data Driven AutoML | Martin Binder {Martin Binder Dblpcffxhced}
+@talk 2.6 Meta-Learning for Recalibration of EMG-Based Upper Limb Prostheses | Krsto Proroković {Krsto Proroković Dblpcfhxjaja}
+@talk 2.7 A Simple Setting for Understanding Neural Architecture Search with Weight-Sharing | Mikhail Khodak {Mikhail Khodak Dblpbjjxccce}
+@talk 2.9 ‘Algorithm-Performance Personas’ for Siamese Meta-Learning and Automated Algorithm Selection | Joeran Beel {Joeran Beel Dblpbxjoranbeel}
+@talk Bayesian Optimization for real-time, automatic design of face stimuli in human-centred research | Pedro F da Costa {Pedro F da Costa Dblpdccxbcdd}
+@talk H2O AutoML: Scalable Automatic Machine Learning | Erin LeDell {Erin LeDell Dblpbiaxbahd}
+@talk AutoGluon and Distillation | Alex Smola {Alex Smola Dblpsxalexanderjsmola}
+@panel Panel discussion | Neil Lawrence {Neil Lawrence Dblplxneildlawrence}; Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}; Alex Smola {Alex Smola Dblpsxalexanderjsmola}; Valerio Perrone {Valerio Perrone Dblpcacxbcjh}; Jack Parker-Holder {Jack Parker-Holder Dblpcdhxjhjd}; Zhengying Liu {Zhengying Liu Dblpcebxbhic}
+@session Organizers |
+@talk Organizing committee | Frank Hutter {Frank Hutter Dblpijxfdid} [organizer]; Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef} [organizer]; Marius Lindauer {Marius Lindauer Dblpcixjbec} [organizer]; Charles Weill {Charles Weill Dblpcdixabdj} [organizer]; Katharina Eggensperger {Katharina Eggensperger Dblpbfcxgbfa} [organizer]; Matthias Feurer {Matthias Feurer Dblpcfxegcjyb} [organizer]

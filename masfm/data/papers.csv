@@ -1,0 +1,106 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Are LLMs Generalist Hanabi Agents?,Mahesh Ramesh; Pavan Thodima; Aswinkumar Ramkumar; Kaousheik Jayakumar,,,masfm2025.txt
+1,2025,paper,Inefficiencies of Meta Agents for Agent Design,Batu El; Mert Yuksekgonul; James Zou,,,masfm2025.txt
+1,2025,paper,OWLViz: An Open-World Benchmark for Visual Question Answering,Thuy Nguyen; Dang Nguyen; Nguyen Hoang; Thuan Luong; Franck Dernoncourt; Long Dang; Viet Lai,,,masfm2025.txt
+1,2025,paper,INDOORWORLD : Integrating Physical Task Solving and Social Simulation in A Heterogeneous Multi-Agent Environment,Dekun Wu; Frederik Brudy; Bang Liu; Yi Wang,,,masfm2025.txt
+1,2025,paper,CooT: Learning to Coordinate In-Context with Coordination Transformers,Huai-Chih Wang; Hsiang-Chun Chuang; Hsi-Chun Cheng; Dai-Jie Wu; Shao-Hua Sun,,,masfm2025.txt
+1,2025,paper,Investigating the Adaptive Robustness with Knowledge Conflicts in LLM-based Multi-Agent Systems,Tianjie Ju; Bowen Wang; Hao Fei; Mong-Li Lee; Wynne Hsu; Yun Li; Qianren Wang; hai zhao; Pengzhou Cheng; Zongru Wu; Zhuosheng Zhang; Gongshen Liu,,,masfm2025.txt
+1,2025,paper,Wasserstein-Barycenter Consensus for Cooperative Multi-Agent Reinforcement Learning,Ali Baheri,,,masfm2025.txt
+1,2025,paper,MARL-GPT: Foundation Model for Multi-Agent Reinforcement Learning,Maria Nesterova; Mikhail Kolosov; Anton Andreychuk; Egor Cherepanov; Alexey Kovalev; Konstantin Yakovlev; Aleksandr Panov; Alexey Skrynnik,,,masfm2025.txt
+1,2025,paper,Generalizing Trust: Weak-to-Strong Trustworthiness in Language Models,Lillian Sun; Martin Pawelczyk; Zhenting Qi; Aounon Kumar; Himabindu Lakkaraju,,,masfm2025.txt
+1,2025,paper,Long Context Scaling: Divide and Conquer via Multi-Agent Question-driven Collaboration,Sibo Xiao; Zixin Lin; Wenyang Gao; Hui Chen; Yue Zhang,,,masfm2025.txt
+1,2025,paper,Performance Prediction for Agentic Workflows via Multi-View Encoding,Patara Trirat; Wonyong Jeong; Sung Ju Hwang,,,masfm2025.txt
+1,2025,paper,Revisiting Multi-Agent Debate as Test-Time Scaling: A Systematic Study of Conditional Effectiveness,Yongjin Yang; Euiin Yi; Jongwoo Ko; Kimin Lee; Zhijing Jin; Se-Young Yun,,,masfm2025.txt
+1,2025,paper,Ella: Embodied Social Agents with Lifelong Memory,Hongxin Zhang; Zheyuan Zhang; Zeyuan Wang; Zunzhe Zhang; Lixing Fang; Qinhong Zhou; Chuang Gan,,,masfm2025.txt
+1,2025,paper,MermaidFlow: Redefining Agentic Workflow Generation via Safety-Constrained Evolutionary Programming,Chengqi Zheng; Jianda Chen; Yueming LYU; Wen zheng terence Ng; Haopeng Zhang; Yew Soon ONG; Ivor Tsang; Haiyan Yin,,,masfm2025.txt
+1,2025,paper,Unlocking Multi-Agent Debate Potential: Enhancing Effective Scaling through Role Allocation Strategies,Qian Zhang; Yan Zheng; Jinyi Liu; Hebin Liang; Lanjun Wang; Jianye Hao,,,masfm2025.txt
+1,2025,paper,Modeling Earth-Scale Human-Like Societies with One Billion Agents,Haoxiang Guan; Jiyan He; Liyang Fan; Zhenzhen Ren; shaobin he; Xin Yu; Yuan Chen; Shuxin Zheng; Tie-Yan Liu; Liu Zhen,,,masfm2025.txt
+1,2025,paper,AgentsNet: Coordination and Collaborative Reasoning in Multi-Agent LLMs,Florian Grötschla; Luis Müller; Jan M Tönshoff; Mikhail Galkin; Bryan Perozzi,,,masfm2025.txt
+1,2025,paper,cMALC-D: Contextual Multi-Agent LLM-Guided Curriculum Learning with Diversity-Based Context Blending,Anirudh Satheesh; Keenan Powell; Hua Wei,,,masfm2025.txt
+1,2025,paper,General Modular Harness for LLM Agents in Multi-Turn Gaming Environments,Yuxuan Zhang; Haoyang Yu; Lanxiang Hu; Haojian Jin; Hao Zhang,,,masfm2025.txt
+1,2025,paper,Evaluating LLM Agent Collusion in Double Auctions,Kushal Agrawal; Verona Teo; Juan Vazquez; Sudarsh Kunnavakkam; Vishak Srikanth; Andy Liu,,,masfm2025.txt
+1,2025,paper,MIRAGE: Multi-Perspective Creative Language Model Reasoning with Reinforcement Learning Guidance,Arash Lagzian; Srinivas Anumasa; Dianbo Liu,,,masfm2025.txt
+1,2025,paper,TradingAgents: Multi-Agents LLM Financial Trading Framework,Yijia Xiao; Edward Sun; Di Luo; Wei Wang,,,masfm2025.txt
+1,2025,paper,MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Cultural Learning,Mircea Lică; Ojas Shirekar; Baptiste Colle; Chirag Raman,,,masfm2025.txt
+1,2025,paper,Principled Learning-to-Communicate in Cooperative Multi-Agent RL: An Information-Structure Perspective,Xiangyu Liu; Haoyi You; Kaiqing Zhang,,,masfm2025.txt
+1,2025,paper,MOSAIC: Modeling Social AI for Content Dissemination and Regulation in Multi-Agent Simulations,Liu; Vivian Le; Salman Rahman; Elisa Kreiss; Marzyeh Ghassemi; Saadia Gabriel,,,masfm2025.txt
+1,2025,paper,Communication and Verification in LLM Agents towards Collaboration under Information Asymmetry,Run Peng; Ziqiao Ma; Amy Pang; Sikai Li; Zhang Xi-Jia; Yingzhuo Yu; Cristian-Paul BARA; Joyce Chai,,,masfm2025.txt
+1,2025,paper,Modeling Human Behavior Without Humans: Prospect Theoretic Multi-Agent Reinforcement Learning,Sheyan Lalmohammed; Khush Gupta; Alok Shah; Keshav Ramji,,,masfm2025.txt
+1,2025,paper,Building Analyst-Like Agents: A Self-Improving Multi-Agent Framework for Financial Reasoning in the Enterprise,xiaoli zhang; Daksha Yadav; Boyang Jin,,,masfm2025.txt
+1,2025,paper,AgentSafe: Benchmarking the Safety of Embodied Agents on Hazardous Instructions,Aishan Liu; Zonghao Ying; Le Wang; Junjie Mu; Jinyang Guo; Jiakai Wang; Yuqing Ma; Siyuan Liang; Mingchuan Zhang; Xianglong Liu; Dacheng Tao,,,masfm2025.txt
+1,2025,paper,Advancing AI-Scientist Understanding: Multi-Agent LLMs with Interpretable Physics Reasoning,Yinggan XU; Hana KimLee; Yijia Xiao; Di Luo,,,masfm2025.txt
+1,2025,paper,MAEBE: Multi-Agent Emergent Behavior Framework,Ram Potham; Timothy Gothard; Sinem Erisken; Martin Leitgab,,,masfm2025.txt
+1,2025,paper,The Automated but Risky Game: Modeling Agent-to-Agent Negotiations and Transactions in Consumer Markets,Shenzhe Zhu; Jiao Sun; Yi Nian; Tobin South; Alex Pentland; Jiaxin Pei,,,masfm2025.txt
+1,2025,paper,Paper2Poster: Towards Multimodal Poster Automation from Scientific Papers,Wei Pang; Kevin Qinghong Lin; Xiangru Jian; Xi He; Phil Torr,,,masfm2025.txt
+1,2025,paper,AI Debate Aids Assessment of Controversial Claims,Salman Rahman; Issaka; Ashima Suvarna; Liu; James Shiffer; Jaeyoung Lee; Md Rizwan Parvez; Hamid Palangi; Shi Feng; Nanyun Peng; Yejin Choi; Julian Michael; Liwei Jiang; Saadia Gabriel,,,masfm2025.txt
+1,2025,paper,Reinforcing Question Answering Agents with Minimalist Policy Gradient Optimization,Yihong Wu; Liheng Ma; Muzhi Li; Jiaming Zhou; Ho-fung Leung; Jianye Hao; Irwin King; Yingxue Zhang; Jian-Yun Nie,,,masfm2025.txt
+1,2025,paper,MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning,Chanwoo Park; Seungju Han; Xingzhi Guo; Asuman Ozdaglar; Kaiqing Zhang; Joo-Kyung Kim,,,masfm2025.txt
+1,2025,paper,Advancing Learnable Multi-Agent Pathfinding Solvers with Active Fine-Tuning,Anton Andreychuk; Konstantin Yakovlev; Aleksandr Panov; Alexey Skrynnik,,,masfm2025.txt
+1,2025,paper,Graph-of-Agents: A Graph-Based Framework for Multi-Agent LLM Collaboration,Sukwon Yun; Jie Peng; Pingzhi Li; Wendong Fan; Jie Chen; James Zou; Guohao Li; Tianlong Chen,,,masfm2025.txt
+1,2025,paper,CARTS: Collaborative Agents for Recommendation Textual Summarization,Jiao Chen; Kehui Yao; Reza Yousefi Maragheh; Kai Zhao,,,masfm2025.txt
+1,2025,paper,AgentTaxo: Dissecting and Benchmarking Token Distribution of LLM Multi-Agent Systems,Qian Wang; Zhenheng Tang; ZICHEN JIANG; Nuo Chen; Tianyu Wang; Bingsheng He,,,masfm2025.txt
+1,2025,paper,Bidding for Influence: Auction-Driven Diffusion Image Generation,Lillian Sun; Henry Huang; Fucheng Zhu; Giannis Daras; Constantinos Daskalakis,,,masfm2025.txt
+1,2025,paper,ReasonRec: A Reasoning-Augmented Multimodal Agent for Unified Recommendation,Yihua Zhang; Xi Liu; Xihuan Zeng; Mingfu Liang; Jiyan Yang; Rong Jin; Wen-Yen Chen; Yiping Han; Bo Long; Huayu Li; Buyun Zhang; Liang Luo; Sijia Liu; Tianlong Chen,,,masfm2025.txt
+1,2025,paper,AGACCI : Affiliated Grading Agents for Criteria-Centric Interface in Educational Coding Contexts,Kwangsuk Park; JiWoong Yang,,,masfm2025.txt
+1,2025,paper,FlowReasoner: Reinforcing Query-Level Meta-Agents,Hongcheng Gao; Yue Liu; Yufei He; Longxu Dou; Chao Du; Zhijie Deng; Bryan Hooi; Min Lin; Tianyu Pang,,,masfm2025.txt
+1,2025,paper,"This Is Your Doge, If It Please You: Exploring Deception and Robustness in Mixture of LLMs",Lorenz Wolf; Sangwoong Yoon; Ilija Bogunovic,,,masfm2025.txt
+1,2025,paper,Self-Resource Allocation in Multi-Agent LLM Systems,Alfonso Amayuelas; Saaket Agashe; Jingbo Yang; Ashwin Nagarajan; Antonis Antoniades; Xin Eric Wang; William Wang,,,masfm2025.txt
+1,2025,paper,Fast and Slow Generating: An Empirical Study on Large and Small Language Models Collaborative Decoding,Kaiyan Zhang; Jianyu Wang; Ning Ding; Biqing Qi; Ermo Hua; Xingtai Lv; Bowen Zhou,,,masfm2025.txt
+1,2025,paper,X-Teaming: Multi-Turn Jailbreaks and Defenses with Adaptive Multi-Agents,Salman Rahman; Liwei Jiang; James Shiffer; Liu; Issaka; Md Rizwan Parvez; Hamid Palangi; Kai-Wei Chang; Yejin Choi; Saadia Gabriel,,,masfm2025.txt
+1,2025,paper,MONAQ: Multi-Objective Neural Architecture Querying for Time-Series Analysis on Resource-Constrained Devices,Patara Trirat; Jae-Gil Lee,,,masfm2025.txt
+1,2025,paper,Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition,Zheng Hui; Xiaokai Wei; Yexi Jiang; Kevin Gao; Chen Wang; Se-eun Yoon; Rachit Pareek; Michelle Gong,,,masfm2025.txt
+1,2025,paper,Talk Isn’t Always Cheap: Understanding Failure Modes in Multi-Agent Debate,Harsh Satija; Andrea Wynn; Gillian Hadfield,,,masfm2025.txt
+1,2025,paper,SafeScientist: Toward Risk-Aware Scientific Discoveries by LLM Agents,Kunlun Zhu; Jiaxun Zhang; Ziheng Qi; Zijia Liu; Peixuan Han; Yue Su; Haofei Yu; Jiaxuan You,,,masfm2025.txt
+1,2025,paper,Kaleidoscopic Teaming in Multi Agent Simulations,Ninareh Mehrabi; Tharindu Kumarage; Kai-Wei Chang; Aram Galstyan; Rahul Gupta,,,masfm2025.txt
+1,2025,paper,Unfixing the Mental Set: Granting Early-Stage Reasoning Freedom in Multi-Agent Debate,Jing Wu; Suiyao Chen; Inseok Heo; Alexander Gutfraind; Shengjie Liu; Chen Li; Bharathi Srinivasan; Xian Zhang; Michael Sharps,,,masfm2025.txt
+1,2025,paper,An Architecture Search Framework for Inference-Time Techniques,Jon Saad-Falcon; Adrian Lafuente; Shlok Natarajan; Nahum Maru; Hristo Todorov; Etash Guha; Estefany Kelly Buchanan; Mayee Chen; Neel Guha; Christopher Re; Azalia Mirhoseini,,,masfm2025.txt
+1,2025,paper,Fleet of Agents: Coordinated Problem Solving with Large Language Models,Lars Klein; Nearchos Potamitis; Roland Aydin; Robert West; Caglar Gulcehre; Akhil Arora,,,masfm2025.txt
+1,2025,paper,Towards a Cascaded LLM Framework for Cost-effective Human-AI Decision-Making,Claudio Fanconi; Mihaela van der Schaar,,,masfm2025.txt
+1,2025,paper,Modeling Cognitive and Implicit Biases in Multi-Agent Medical Systems for Clinical Diagnoses,Niyel Hassan; Benjamin Liu; Raghav Thallapragada; Ryan Bui; Roi Dupart; Fiona Hu; Kevin Zhu,,,masfm2025.txt
+1,2025,paper,AGENT KB: A Hierarchical Memory Framework for Cross-Domain Agentic Problem Solving,Robert Tang; Tianrui Qin; Tianhao Peng; Ziyang Zhou; Daniel Shao; Tingting Du; Xinming Wei; He Zhu; Ge Zhang; Jiaheng Liu; Xingyao Wang; Sirui Hong; Chenglin Wu; Wangchunshu Zhou,,,masfm2025.txt
+1,2025,paper,CoopetitiveV: Leveraging LLM-powered Coopetitive Multi-Agent Prompting for High-quality Verilog Generation,Zhendong Mi; Renming Zheng; Haowen Zhong; Yue Sun; Sayan Moitra; Ken Kutzer; Zhaozhuo Xu; Shaoyi Huang,,,masfm2025.txt
+1,2025,paper,MALT: Improving Reasoning with Multi-Agent LLM Training,Sumeet Motwani; Chandler Smith; Rocktim Das; Rafael Rafailov; Ivan Laptev; Phil Torr; Fabio Pizzati; Ronald Clark; Christian Schroeder de Witt,,,masfm2025.txt
+1,2025,paper,Unanchoring the Mind: DAE-Guided Counterfactual Reasoning for Rare Disease Diagnosis,Yuting Yan; Yinghao Fu; Wendi Ren; Shuang Li,,,masfm2025.txt
+1,2025,paper,Data-efficient Multi-agent Spatial Planning with LLMs,Huangyuan Su; Aaron Walsman; Daniel Garces; Sham Kakade; Stephanie Gil,,,masfm2025.txt
+1,2025,paper,Online Learning and Equilibrium Computation with Ranking Feedback,Mingyang Liu; Yongshan Chen; Zhiyuan Fan; Gabriele Farina; Asuman Ozdaglar; Kaiqing Zhang,,,masfm2025.txt
+1,2025,paper,OAgents: An Empirical Study of Building Effective Agents,He Zhu; Tianrui Qin; Fucheng Zhu; Heyuan Huang; Yeyi Guan; Jinxiang Xia; Hanhao Li; Yi Yao; Ningning Wang; Pai Liu; Tianhao Peng; Sunny Gui; Yuhui Liu; Robert Tang; Jian Yang; Ge Zhang; Xitong Gao; Yuchen Jiang; Changwang Zhang; Jun Wang; Jiaheng Liu; Wangchunshu Zhou,,,masfm2025.txt
+1,2025,paper,Agent WARPP: Workflow Adherence via Runtime Parallel Personalization,Maria Emilia Mazzolenis; Ruirui Zhang,,,masfm2025.txt
+1,2025,paper,TAMAS: A Dataset for Investigating Security Risks in Multi-Agent LLM Systems,Ishan Kavathekar; Hemang Jain; Ameya Rathod; Ponnurangam Kumaraguru; Tanuja Ganu,,,masfm2025.txt
+1,2025,paper,When Autonomy Turns Rogue: Simulating and Preparing for the Risks of Large-scale Multi-Agent Collusion in Digital Environments,Qibing Ren; Sitao Xie; Longxuan Wei; Zhenfei Yin; Junchi Yan; Lizhuang Ma; Jing Shao,,,masfm2025.txt
+1,2025,paper,EconEvals: Benchmarks and Litmus Tests for LLM Agents in Unknown Environments,Sara Fish; Julia Shephard; Minkai Li; Ran Shorrer; Yannai A. Gonczarowski,,,masfm2025.txt
+1,2025,paper,PulseReddit: A Novel Reddit Dataset for Benchmarking MAS in High-Frequency Cryptocurrency Trading,Qiuhan Han; Qian Wang; Atsushi Yoshikawa; Masayuki Yamamura,,,masfm2025.txt
+1,2025,paper,ReAgent-V: A Reward-Driven Multi-Agent Framework for Video Understanding,Yiyang Zhou; Yangfan He; Yaofeng Su; Siwei Han; Joel Jang; Gedas Bertasius; Mohit Bansal; Huaxiu Yao,,,masfm2025.txt
+1,2025,paper,Measuring Competition and Cooperation in LLM Bargaining: An Empirical Meta-Game Analysis,Gabriel Smithline; Chris Mascioli; Mithun Chakraborty; Michael Wellman,,,masfm2025.txt
+1,2025,paper,Collaborative Memory: Multi-User Memory Sharing in LLM Agents with Dynamic Access Control,Alireza Rezazadeh; Zichao Li; Ange Lou; Yuying Zhao; Wei Wei; Yujia Bao,,,masfm2025.txt
+1,2025,paper,"Cache Saver: A Modular Framework for Efficient, Affordable, and Reproducible LLM Inference",Nearchos Potamitis; Lars Klein; Chongyang Xu; Attreyee Mukherjee; Bardia Mohammadi; Niket Tandon; Laurent Bindschaedler; Akhil Arora,,,masfm2025.txt
+1,2025,paper,Who Should Be Consulted? Targeted Expert Selection for Rare Disease Diagnosis,Yinghao Fu; Chao Yang; Xinye Chen; Yuting Yan; Shuang Li,,,masfm2025.txt
+1,2025,paper,Shrinking the Generation-Verification Gap with Weak Verifiers,Jon Saad-Falcon; Estefany Kelly Buchanan; Mayee Chen; Tzu-Heng Huang; Brendan McLaughlin; Tanvir Bhathal; Shang Zhu; Ben Athiwaratkun; Frederic Sala; Scott Linderman; Azalia Mirhoseini; Christopher Re,,,masfm2025.txt
+1,2025,paper,Tiered Agentic Oversight: A Hierarchical Multi-Agent System for AI Safety in Healthcare,Yubin Kim; Hyewon Jeong; Chanwoo Park; MingYu Lu; Eugene Park; Haipeng Zhang; Xin Liu; Hyeonhoon Lee; Daniel McDuff; Cynthia Breazeal; Samir Tulebaev; Hae Park,,,masfm2025.txt
+1,2025,paper,Distilling Tool Knowledge into Language Models via Back-Translated Traces,Xingyue Huang; Xianglong Hu; Zifeng Ding; Yuan He; Rishabh; Waleed Alzarooni; Ziyu Ye; Wendong Fan; Bailan He; Haige Bo; Changran Hu; Guohao Li,,,masfm2025.txt
+1,2025,paper,Infected Smallville: How Disease Threat Shapes Sociality in LLM Agents,Soyeon Choi; Kangwook Lee; Oliver Sng; Joshua Ackerman,,,masfm2025.txt
+1,2025,paper,Learning to Communicate Locally for Large-Scale Multi-Agent Pathfinding,Alsu Sagirova; Anton Andreychuk; Yuri Kuratov; Konstantin Yakovlev; Aleksandr Panov; Alexey Skrynnik,,,masfm2025.txt
+1,2025,paper,LLMSELECTOR: Learning to Select Models in Compound AI Systems,Lingjiao Chen; Jared Davis; Boris Hanin; Peter Bailis; Matei Zaharia; James Zou; Ion Stoica,,,masfm2025.txt
+1,2025,paper,MorphAgent: Empowering Agents through Self-Evolving Profiles and Decentralized Collaboration,Siyuan Lu; Jiaqi Shao; Luo; Tao LIN,,,masfm2025.txt
+1,2025,paper,Reimagining ABM with LLM Agents via Shachi,So Kuroki; Yingtao Tian; Kou Misaki; Takashi Ikegami; Takuya Akiba; Yujin Tang,,,masfm2025.txt
+1,2025,paper,Weak-for-Strong: Training Weak Meta-Agent to Harness Strong Executors,Fan Nie; Lan Feng; Haotian Ye; Weixin Liang; Pan Lu; Huaxiu Yao; Alexandre Alahi; James Zou,,,masfm2025.txt
+1,2025,paper,MARSHA: Multi-Agent RAG System for Hazard Adaptation,Yangxinyu Xie; Bowen Jiang; Tanwi Mallick; Joshua Bergerson; John Hutchison; Jordan Branham; Weijie Su; Camillo Taylor,,,masfm2025.txt
+1,2025,paper,SECCODEPLT: A Unified Benchmark for Evaluating the Security Risks and Capabilities of Code Agents,Yuzhou Nie; Zhun Wang; Yu Yang; Ruizhe Jiang; Yuheng Tang; Xander Davies; Yarin Gal; Bo Li; Wenbo Guo; Dawn Song,,,masfm2025.txt
+1,2025,paper,Optimizing Sequential Multi-Step Tasks with Parallel LLM Agents,Enhao Zhang; Erkang Zhu; Gagan Bansal; Adam Fourney; Hussein Mozannar; Jack Gerrits,,,masfm2025.txt
+1,2025,paper,xChemAgents: Agentic AI for Explainable Quantum Chemistry,Can Polat; Mehmet Tuncel; HASAN KURBAN; Erchin Serpedin; Mustafa Kurban,,,masfm2025.txt
+1,2025,paper,It’s Rational for AI Agents to Procrastinate,Nico Schiavone; Eldan Cohen; Sheila McIlraith,,,masfm2025.txt
+1,2025,paper,MIND: Towards Immersive Psychological Healing with Multi-Agent Inner Dialogue,Yujia Chen; Changsong Li; Yiming Wang; Tianjie Ju; Qingqing Xiao; Nan Zhang; Zifan Kong; PengWang; Binyu Yan,,,masfm2025.txt
+1,2025,paper,MEAL: A Benchmark for Continual Multi-Agent Reinforcement Learning,Tristan Tomilin; Luka van den Boogaard; Samuel Garcin; Bram Grooten; Meng Fang; Mykola Pechenizkiy,,,masfm2025.txt
+1,2025,paper,Chasing Moving Targets with Online Self-Play Reinforcement Learning for Safer Language Models,Mickel Liu; Liwei Jiang; Yancheng Liang; Simon Du; Yejin Choi; Tim Althoff; Natasha Jaques,,,masfm2025.txt
+1,2025,paper,scAgents: A Multi-Agent Framework for Fully Autonomous End-to-End Single-Cell Perturbation Analysis,Robert Tang; Zhuoyun Yu; Jiapeng Chen; Yan Cui; Daniel Shao; Fang Wu; Kexu Li; Wangchunshu Zhou; Weixu Wang; Zhi Huang; Arman Cohan; Smita Krishnaswamy; Mark Gerstein,,,masfm2025.txt
+1,2025,paper,CHESS: Contextual Harnessing for Efficient SQL Synthesis,Shayan Talaei; Mohammadreza Pourreza; Yu-Chen Chang; Azalia Mirhoseini; Amin Saberi,,,masfm2025.txt
+1,2025,paper,Is Your LLM-Based Multi-Agent a Reliable Real-World Planner? Exploring Fraud Detection in Travel Planning,Junchi Yao; Jianhua Xu; Tianyu Xin; Ziyi Wang; Shenzhe Zhu; Shu Yang; Di Wang,,,masfm2025.txt
+1,2025,session,Talks and panels,,,,masfm2025.txt
+1,2025,talk,Self-play for safety and reasoning,Natasha Jaques,Talks and panels,,masfm2025.txt
+1,2025,talk,Multi-agent Reasoning Systems,Yilun Du,Talks and panels,,masfm2025.txt
+1,2025,talk,Automation or Augmentation? Optimizing Human-Agent Collaboration,Diyi Yang,Talks and panels,,masfm2025.txt
+1,2025,talk,Safety and Ethics of LLM Agents in HealthDomains,Yulia Tsvetkov,Talks and panels,,masfm2025.txt
+1,2025,talk,Evaluating Vulnerabilities in Multi-Agent Systems through Text-Based Attacks,Dur e Najaf Amjad,Talks and panels,,masfm2025.txt
+1,2025,talk,Can Memory-Augmented Large Language Model Agents Help Journalism in News Interpretation and Cognitive Framing Across Diverse Audiences?,Leyi Ouyang,Talks and panels,,masfm2025.txt
+1,2025,panel,Panel discussion,Joon Sung Park; Mingchen Zhuge; Chen Qian; Mengyue Yang; Alex Remedios; Ramesh Sarukkai; Yali Du,Talks and panels,,masfm2025.txt
+1,2025,session,Organizers,,,,masfm2025.txt
+1,2025,talk,Organizing committee,Yue Hu (organizer); Zhenfei Yin (organizer); Siheng Chen (organizer); Bernadette Bucher (organizer); Juan Carlos Niebles (organizer); Dawn Song (organizer); Phil Torr (organizer); Rui Ye (organizer),Organizers,,masfm2025.txt

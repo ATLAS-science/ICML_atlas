@@ -1,0 +1,13 @@
+# PADL 2017, held with ICML 2017
+# source: https://icml.cc/Conferences/2017/Schedule?showEvent=13 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+The Shattered Gradients Problem: If resnets are the answer, then what is the question? | David Balduzzi {David Balduzzi Dblpgdxjghc}; Marcus Frean {Marcus Frean Dblpbcexchej}; Lennox Leary {Lennox Leary Dblpbjfxgbhj}; J. P. Lewis {J. P. Lewis Dblpidxgdaf}; Kurt Wan-Duo Ma {Kurt Wan-Duo Ma Dblpbjfxfihc}; Brian McWilliams {Brian McWilliams Dblpeexjaf}
+Towards Deep Learning Models Resistant to Adversarial Attacks | Aleksander Madry {Aleksander Madry Dblpghxcefe}; Aleksandar Makelov {Aleksandar Makelov Dblpcacxceeh}; Ludwig Schmidt {Ludwig Schmidt Dblpbebxchca}; Dimitris Tsipras {Dimitris Tsipras Dblpbgixehfc}; Adrian Vladu {Adrian Vladu Dblpeixjafg}
+@session Talks and panels |
+@invited Talk | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
+@invited Talk | Surya Ganguli {Surya Ganguli Dblpfgxbaefd}
+@invited Talk | Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}
+@invited Talk | Pedro Domingos {Pedro Domingos Dblpcfjxjjcc}
+@invited Talk | Nathan Srebro {Nathan Srebro Dblpfaxdgdd}
+@session Organizers |
+@talk Organizing committee | Andrzej Pronobis {Andrzej Pronobis Dblpdjxbeee} [organizer]; Robert Gens {Robert Gens Dblpbcgxbgjf} [organizer]; Sham Kakade {Sham Kakade Dblpsxsmkakade} [organizer]; Pedro Domingos {Pedro Domingos Dblpcfjxjjcc} [organizer]

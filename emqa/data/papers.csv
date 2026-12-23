@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Multimodal Robustness Under Distribution Shift,Naman Goyal; Jenny Ni,,,emqa2026.txt
+1,2026,paper,PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation,Yichuan Wang; Zhifei Li; Zirui Wang; Paul Teiletche; Lesheng Jin; Matei Zaharia; Joseph E Gonzalez; Sewon Min,,,emqa2026.txt
+1,2026,paper,🟨 Mirage Probes: How Vision Models Fake Visual Understanding — Daniel Ben-Levi et al,Daniel Ben-Levi; Judah A Goldfeder; Weiliang Zhao; Raz Lapid; Amit LeVi; Allen Roush; Ravid Shwartz-Ziv; Hod Lipson,,,emqa2026.txt
+1,2026,paper,🟨 VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following — Hyesoo Hong et al,Hyesoo Hong; Min Soo Kim; Wonje Jeung; Sangyeon Yoon; Dongjae Jeon; Albert No,,,emqa2026.txt
+1,2026,paper,🟨 DistortBench: Benchmarking Vision Language Models on Image Distortion Identification — Divyanshu Goyal et al,Divyanshu Goyal; Akhil Eppa; Vanya Bannihatti Kumar,,,emqa2026.txt
+1,2026,paper,🟨 CCDiff: Inverse Canonical Correlation Analysis for Discovering Visual Differences in Natural Language — Neelesh Bisht et al,Neelesh Bisht; Xingjian Li; Zihan Li; Bo Jiang; RUNMIN JIANG; Mostofa Rafid Uddin; Yang Liu; Min Xu,,,emqa2026.txt
+1,2026,paper,One Token per Multimodal Evidence: Latent Memory for Resource-Constrained QA,Zhi Zheng; Ziqiao Meng; Hao Luan; Wei Liu; Wee Sun Lee,,,emqa2026.txt
+1,2026,paper,A Picture is Worth a Thousand Tokens: A Practitioner’s Guide to Visual Token Compression,Vipul Joshi; Vikash Sharma; Amir Raza; Peyush Jain; Mayank Jauhari; Anurag Tripathi,,,emqa2026.txt
+1,2026,paper,DistortBench: Benchmarking Vision Language Models on Image Distortion Identification,Divyanshu Goyal; Akhil Eppa; Vanya Bannihatti Kumar,,,emqa2026.txt
+1,2026,paper,WorldMemArena: Evaluating Multimodal Agent Memory Through Action–World Interaction,Chengzhi Liu; Yuzhe YANG; Sophia X Pu; Yepeng Liu; Lin Long; Yichen Guo; Nuo Chen; zhaotian Weng; yiheng zhong; Angxiao Zong; Elena Kochkina; Simerjot Kaur; Charese Smiley; Xiaomo Liu; James Zou; Sheng Liu; Yuheng Bu; Songyou Peng; Xin Wang,,,emqa2026.txt
+1,2026,paper,Context-Aware Conformal Prediction for VLM-Based Driving Scene QA,Yang-Jun Joo; Younggun Kim; Sung-Yeon Park; Mohamed Abdel-Aty,,,emqa2026.txt
+1,2026,paper,VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following,Hyesoo Hong; Min Soo Kim; Wonje Jeung; Sangyeon Yoon; Dongjae Jeon; Albert No,,,emqa2026.txt
+1,2026,paper,Position: Efficient Dual-View AI-Generated Video Detection Needs a Visual-Language Dual View,Dylan Xinming Hou; Juntian Zhang; Xu Gu; Yichen WU; Nils Lukas; Gus xia; Xiuying Chen; Yuhan Liu,,,emqa2026.txt
+1,2026,paper,Mirage Probes: Selective Construction of False Images in Vision Language Model Inference,Daniel Ben-Levi; Judah A Goldfeder; Weiliang Zhao; Raz Lapid; Amit LeVi; Allen Roush; Ravid Shwartz-Ziv; Hod Lipson,,,emqa2026.txt
+1,2026,paper,FAGER: Factually Grounded Evaluation and Refinement of Text-to-Image Models,Youngsun Lim; Cusuh Ham; Pin-Yu Chen; Deepti Ghadiyaram,,,emqa2026.txt
+1,2026,paper,Salient Knowledge Pathways: Sparse Cross-Modal Routing for Efficient Knowledge-Intensive Multimodal Question Answering,Noor Islam S. Mohammad; Ulug Bayazit,,,emqa2026.txt
+1,2026,paper,AMVICC: A Novel Benchmark for Cross-Modal Failure Mode Profiling for VLMs and IGMs,Pranay Goel; Aahana Basappa; Anusri Karra; Anish Karra; Kevin Zhu,,,emqa2026.txt
+1,2026,paper,CCDiff: Inverse Canonical Correlation Analysis for Discovering Visual Differences in Natural Language,Neelesh Bisht; Xingjian Li; Zihan Li; Bo Jiang; RUNMIN JIANG; Mostofa Rafid Uddin; Yang Liu; Min Xu,,,emqa2026.txt
+1,2026,paper,Latent Abstraction for Retrieval-Augmented Generation,Ha-Lan Nguyen; Nguyen A Minh; Dung D. Le,,,emqa2026.txt
+1,2026,paper,Efficient Visual Token Compression for 3D Question Answering,Changwoo Baek; Kyeongbo Kong,,,emqa2026.txt
+1,2026,paper,Co-LoRA: Collaborative Model Personalization on Heterogeneous Multi-Modal Clients,Minhyuk Seo; Taeheon Kim; Hankook Lee; Jonghyun Choi; Tinne Tuytelaars,,,emqa2026.txt
+1,2026,paper,Data-Efficient Curation for Multimodal Reasoning under Fixed Training Protocols,Yosub Shin; Michael Buriek; Boris Sobolev; Pavel Bushuyeu; Vikas Kumar; Samuel Watson; Haoyang Xu; Igor Molybog,,,emqa2026.txt
+1,2026,paper,Confidence-Aware Incremental Multimodal QA with Early Exit Reasoning,kaustubha V; Harini Shravan; Harini Shravan,,,emqa2026.txt
+1,2026,paper,Efficient Multimodal Clinical Question Answering for Pulmonary Embolism Risk Assessment,Xiangyuan Xue; Yang Yu; Yan Gao; Junyan Wang; Bin Chen; Lingyan Ruan; Ting Dang; Hong Jia,,,emqa2026.txt
+1,2026,paper,Recovering a Missing Modality in Multimodal QA via Low-Rank Completion,Jing Wang; Huan Xu; Jie Shen,,,emqa2026.txt
+1,2026,paper,"Answer, Clarify, or Abstain: Fine-Grained Selective Prediction for Medical VLMs",Duy A Nguyen; Tuan T Nguyen; Minh Do; Khoa Doan,,,emqa2026.txt
+1,2026,paper,Augmenting Video Models with Pose Tokens for Human-Centric Understanding,Isabella Zhu; Stella Su; David Dai; Paul Pu Liang,,,emqa2026.txt
+1,2026,paper,Look Before You Zoom: Adaptive Routing for the Resolution-Context Trade-off in Visual RAG,Oanh N Tran; Thanh Quoc Hung Le; Oscar Chew; Kuan-Hao Huang; Khoa Doan,,,emqa2026.txt
+1,2026,paper,Coherence Under Commitment: Probing Generalization and Vacuous Memorization in LLM Logical Reasoning,Noor Islam S. Mohammad; Mahmudul Hasan,,,emqa2026.txt
+1,2026,paper,Any2Poster: Any-Source Poster Generation Across Modalities and Domains,Amogh Vinaykumar; Suozhi Huang; Aiden Y Li; Shilong Liu,,,emqa2026.txt
+1,2026,paper,[Archival] Detection-Guided Attention Steering for Vision Language Models,Alan W Zhang; Rui Pan; Mike Wong; Ravi Netravali,,,emqa2026.txt
+1,2026,paper,Pocket-Dentist: Efficient Multimodal QA for On-Device Dental Image Understanding,Kai Bian; Xucheng Guo; Lingyan Ruan; Bin Chen; Yiran Shen; Ting Dang; Hong Jia,,,emqa2026.txt
+1,2026,paper,Multimodal Hidden Markov Models for Persistent Emotional State Tracking,Anamika Ragu; Aneesh Jonelagadda,,,emqa2026.txt
+1,2026,paper,Pop-Up Distractions Reveal Bag-of-Events Behavior in Video Large Language Models,Oscar Chew; Serhii Honcharenko; Qian-Hui Chen; Patricia Lu; Dishant P Zaveri; Khoa Doan; Kuan-Hao Huang,,,emqa2026.txt
+1,2026,paper,PixelRAG: Retrieval and Reading in Pixel Space over Millions of Web Screenshots,Yichuan Wang; Zhifei Li; Zirui Wang; Paul Teiletche; Lesheng Jin; Matei Zaharia; Joseph E Gonzalez; Sewon Min,,,emqa2026.txt
+1,2026,paper,The Shape of Overthinking: Backtracking Bursts in Long Reasoning Traces,Navid Rezazadeh; Arash Gholamidavoodi,,,emqa2026.txt
+1,2026,paper,"Stop Thinking, Start Looking: Efficient Post-Training for Multimodal Document Question Answering via Reasoning-Free Alignment [Archival]",HARIKRISHNAN PUTHAN MADATHIL; Goutham Vignesh; Ganesh Parab; Saisubramaniam Gopalakrishnan; Vishal Vaddina; Varun V; Rohit Agrawal,,,emqa2026.txt
+1,2026,paper,Iterative Multimodal Retrieval-Augmented Generation for Medical Question Answering,Xupeng Chen; Binbin Shi; Chenqian Le; Jiaqi Zhang; Kewen Wang; Ran Gong; Jinhan Zhang; Chihang Wang,,,emqa2026.txt
+1,2026,paper,Does Verbose Chain-of-Thought Really Help? A Dual-Validator Replication and Mechanistic Analysis,Wenlong Wang; Fergal Reid,,,emqa2026.txt
+1,2026,paper,SOTAlign: Semi-Supervised Alignment of Unimodal Vision and Language Models via Optimal Transport,Simon Roschmann; Paul KRZAKALA; Sonia Mazelet; Quentin Bouniot; Zeynep Akata,,,emqa2026.txt
+1,2026,paper,MMDiff: Multimodal Model Diffing for Feature Discovery and Control,Lachin Naghashyar; Hunar Batra; Ashkan Khakzar; Phil Torr; Ronald Clark; Christian Schroeder de Witt; Constantin Venhoff,,,emqa2026.txt
+1,2026,paper,Talk,Xu Gu; Yuhan Liu; Wei Ji; Ruihua Song; Roger Zimmermann,,,emqa2026.txt
+1,2026,paper,LARE: Low-Attention Region Encoding for Text--Image Retrieval,Muhammad K Khan; Abdulmalik Alquwayfili; Faisal AlMeshal; Jumanah Almajnouni; Leena Alotaibi; Huda A Alamri; Raied Aljadaany; Faisal alhajari; Alreem Almuhrij; Mohammed Alkhrashi; Abdullah Aldwyish,,,emqa2026.txt
+1,2026,session,Talks and panels,,,,emqa2026.txt
+1,2026,talk,Behavioral Shortcuts and Cross-Modal Alignment Failures of Multimodal Large Language Models,Mrinmaya Sachan,Talks and panels,,emqa2026.txt
+1,2026,talk,The Golden Age of Adversarial Evaluation,Robin Jia,Talks and panels,,emqa2026.txt
+1,2026,talk,"🟨 Stop Thinking, Start Looking: Efficient Post-Training for Multimodal Document Question Answering via Reasoning-Free Alignment — Harikrishnan Puthan Madathil et al",HARIKRISHNAN PUTHAN MADATHIL,Talks and panels,,emqa2026.txt
+1,2026,talk,🟨 FAGER: Factually Grounded Evaluation and Refinement of Text-to-Image Models — Youngsun Lim et al,Youngsun Lim,Talks and panels,,emqa2026.txt
+1,2026,talk,Visual Evidence Collapse as the Missing Signal in Adaptive Multimodal Retrieval: A Position,Göktuğ Aslanoğlu,Talks and panels,,emqa2026.txt
+1,2026,talk,Scaling Down: Multi-Hop Information Retrieval in Resource-Constrained Environments,Nikolay Staroverov,Talks and panels,,emqa2026.txt
+1,2026,talk,Cheap When Confident: The Per-Model Limits of Selective Answering in Multimodal Geometry QA,Vipra Bindal,Talks and panels,,emqa2026.txt
+1,2026,talk,Calibrated Confidence Is Hard to Beat: A Negative Result on Evidence-Accumulation Buzzing for Zero-Shot Incremental Question Answering,Arihant Jain,Talks and panels,,emqa2026.txt
+1,2026,talk,Auditable Step Verification for Vision-Language Reasoning,Shervin Ghasemlou,Talks and panels,,emqa2026.txt
+1,2026,talk,Read or Look? Textification Safety Boundaries for Efficient Multimodal Document QA,Pan Xie,Talks and panels,,emqa2026.txt
+1,2026,talk,What Do Chart Question Answering Benchmarks Measure? Task-Specific Visual Dependence in Efficient Multimodal QA,Mary Le,Talks and panels,,emqa2026.txt
+1,2026,talk,Can LLMs Reconstruct Why an Answer Is Correct? A Step-Level Evaluation of Answer-Conditioned Reasoning,Lei Sun,Talks and panels,,emqa2026.txt
+1,2026,session,Organizers,,,,emqa2026.txt
+1,2026,talk,Organizing committee,Jordan L Boyd-Graber (organizer); Martin Fajčík (organizer); Chen Zhao (organizer); Ikuya Yamada (organizer); George Boateng (organizer),Organizers,,emqa2026.txt

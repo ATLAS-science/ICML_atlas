@@ -1,0 +1,71 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Getting Monosemantic About Monosemanticity,Kola Ayonrinde; Raphaël Millière,,,philml2026.txt
+1,2026,paper,Before Normative and Moral Alignment: Causal Contract Faithfulness as a Precondition for Trustworthy AI,Amine M'Charrak; Thong Pham; Thomas Lukasiewicz; Yuxiao Dong; Shohei Shimizu,,,philml2026.txt
+1,2026,paper,The Concept of Representation in ML: Beyond Plato and Aristotle,Gilad Landau; Aviv Keren,,,philml2026.txt
+1,2026,paper,A Definition of Good Explanations and the Challenges Explaining LLM Outputs,Louis Mahon; Elliot Ford; Callum Hackett,,,philml2026.txt
+1,2026,paper,"Why Sampling Is Not Choosing: Intentionality, Agency, and Moral Responsibility in Large Language Models",Joseph Keshet,,,philml2026.txt
+1,2026,paper,When Do Transformer Components Compose? Validating a Log-Pool Decomposition Criterion,Junyu Ren; Su Hyeong Lee; Risi Kondor,,,philml2026.txt
+1,2026,paper,Can LLMs Navigate Beliefs and Facts? Depends on How You Phrase It,Quang Minh Nguyen; Luis Frentzen Salim,,,philml2026.txt
+1,2026,paper,Proleptic Epistemology for Societal Impacts of AGI,Priyansh Singhal; Sandeep Kumar; Piyush Joshi,,,philml2026.txt
+1,2026,paper,DeepSWIP: Single-World Counterfactual Semantics for DeepProbLog,Saimun Habib; Vaishak Belle; Fengxiang He,,,philml2026.txt
+1,2026,paper,Towards Automated Evaluation of Socio-Technical Harms in LLMs: A Normative Taxonomy and Multi-Turn Red-Teaming Framework,Byeongho Lee; Hyundeuk Cheon,,,philml2026.txt
+1,2026,paper,Self-Reports Do Not Identify Self-Models: An Identifiability Test for Counterfactual Reports,Phongsakon Mark Konrad; Toygar Tanyel; Serkan Ayvaz,,,philml2026.txt
+1,2026,paper,Can Standard MARL Metrics Distinguish Communicative from Strategic Action?,Majid Ghasemi; Mark Crowley,,,philml2026.txt
+1,2026,paper,Lifted Representation Hypothesis in Language Models,Bumjin Park; Jaesik Choi,,,philml2026.txt
+1,2026,paper,Noticing the Watcher: LLM Agents Can Infer CoT Monitoring from Blocking Feedback,Thomas Jiralerspong; Flemming Kondrup; Yoshua Bengio,,,philml2026.txt
+1,2026,paper,Privileged Self-Access Matters for Introspection in AI,Siyuan Song; Harvey Lederman; Jennifer Hu; Kyle Mahowald,,,philml2026.txt
+1,2026,paper,Unsafe Consensus in Diagnostic Deliberation,Yuting Yan; Yinghao Fu; Haozhou Gao; Tianjian Zhang; Aoxi Liu; Shuang Li,,,philml2026.txt
+1,2026,paper,"Reliability, Faithfulness, and the Limits of Post-hoc Explanations of Opaque Scientific Models",Nick Oh; Helen Jin,,,philml2026.txt
+1,2026,paper,Online Boundary-Aware Memory for Case-Based Reasoning Agents,Zheng Dong; Luming Shang,,,philml2026.txt
+1,2026,paper,Dignity as Answerability: How World-Model AI Reframes Human Moral Standing,Junghoon Justin Park; Jiook Cha,,,philml2026.txt
+1,2026,paper,Talk,Leonard Engmann; Christian M Adriano; Holger Giese,,,philml2026.txt
+1,2026,paper,Efficient Counterfactual Reasoning in ProbLog via Single-World Intervention Programs,Saimun Habib; Vaishak Belle; Fengxiang He,,,philml2026.txt
+1,2026,paper,AI Review Is a Systemic Risk to Peer Review: Toward a Blockchain-Supported Claim-Level Ledger for Accountability,Yibo Miao; Yichi Zhang; Yinpeng Dong,,,philml2026.txt
+1,2026,paper,Where Does Prediction Error Come From When the Data Is Perfect? A Decomposition of the Model–World Gap in Predictive Uncertainty,Johanna Einsiedler; Rosa Lavelle-Hill; Constantin T Wiegand,,,philml2026.txt
+1,2026,paper,Vision-Language Asymmetry in Bistable Image Captioning,Arohan Agate,,,philml2026.txt
+1,2026,paper,Procedural Generalization: A Resource-Sensitive Account of Knowing-How,Tomer Galanti; Saharsh Koganti; Priyadarsi Mishra; Pierfrancesco Beneventano,,,philml2026.txt
+1,2026,paper,Fair Learning with Biased Labels: When Observed Accuracy Is the Wrong Target,Heng-Chien Liou; I-Hsiang Wang,,,philml2026.txt
+1,2026,paper,On the Detectability of LLM-Generated Text: What Exactly Is LLM-Generated Text?,Mingmeng Geng; Thierry Poibeau,,,philml2026.txt
+1,2026,paper,Reconciling Causality and Non-Equilibrium Thermodynamics with Hamiltonian Causal Models,Dario Rancati; Max Welling; Francesco Locatello,,,philml2026.txt
+1,2026,paper,Savage Without Monotonicity,Shuo L Liu; Jingni Yang,,,philml2026.txt
+1,2026,paper,Explanations are a Means to an End: Decision Theoretic Explanation Evaluation,Ziyang Guo; Berk Ustun; Jessica Hullman,,,philml2026.txt
+1,2026,paper,AI Wellbeing: Measuring and Improving the Functional Pleasure and Pain of AIs,Richard Ren; Kunyang Li; Mantas Mazeika; Wenyu Zhang; Yury Orlovskiy; Rishub Tamirisa; Wenjie Mo; Thuy Dung Nguyen; Long Phan; Steven Basart; Austin Meek; Aditya Mehta; Oliver Ingebretsen; Alice Blair; Brianna Adewinmbi; Vy Phan; Alice Gatti; Adam Khoja; Jason Hausenloy; Devin Kim; Dan Hendrycks,,,philml2026.txt
+1,2026,paper,Beyond Accuracy: Epistemic Justification in Trustworthy Machine Learning,Poojak Patel; Maneth Perera; Kaustubh Bukkapatnam,,,philml2026.txt
+1,2026,paper,Articulate Intuition or Genuine Analysis? Benchmarking Epistemic Reliability in LLM-as-a-Judge Peer Review,Nuo Chen; Bingsheng He,,,philml2026.txt
+1,2026,paper,On Epistemic Diversity in Large Language Models,Elisabeth Kirsten; Nicole C Krämer; Muhammad Bilal Zafar,,,philml2026.txt
+1,2026,paper,Constituting What Counts: A Phenomenological Approach to Human-AI Ontological Translation,Prerna Luthra; Manojshyaam C J,,,philml2026.txt
+1,2026,paper,Operative Contexts: Belief Revision and Memory in Agentic AI,Emma Cabale; Selina Guter; Philippe Beraud; Philippe Limantour,,,philml2026.txt
+1,2026,session,Talks and panels,,,,philml2026.txt
+1,2026,talk,Surrogate Metric Evaluation is a Causal Inference Problem,Naftali Weinberger,Talks and panels,,philml2026.txt
+1,2026,talk,75 years of Turing’s AGI,Mikhail Belkin,Talks and panels,,philml2026.txt
+1,2026,talk,A Bayesian epistemology for LLM evaluation,Raphaël Millière,Talks and panels,,philml2026.txt
+1,2026,talk,Thinking about humans in the era of AI,Been Kim,Talks and panels,,philml2026.txt
+1,2026,talk,"Reasoning” models, philosophy of inference, and artificial epistemic agency",Cameron Buckner,Talks and panels,,philml2026.txt
+1,2026,talk,(How) Does Accountability Require Understanding ML Models?,Alice C.W. Huang,Talks and panels,,philml2026.txt
+1,2026,talk,A Relativistic Perspective of Reliability in Machine Learning,Rajeev Verma,Talks and panels,,philml2026.txt
+1,2026,talk,Uncertainty as Perceptual Testimony in Vision-Language Models,Ahmad A. Rushdi,Talks and panels,,philml2026.txt
+1,2026,talk,Belief Without Justification: Sycophancy as a Single-Layer Truth–Compliance Tension in LLMs,Valentin NOËL,Talks and panels,,philml2026.txt
+1,2026,talk,Reality and Practice: A Relational Reading of the Platonic Representation Hypothesis,Sebastian Schmon,Talks and panels,,philml2026.txt
+1,2026,talk,Towards Formalizing Skepticism of Autoregressive Language Models: A Taxonomy in the Language of the Theory of Computation,Michael Guerzhoy,Talks and panels,,philml2026.txt
+1,2026,talk,Epistemic Misalignment in Human-AI Systems: A Four-Quadrant Taxonomy of Uncertainty,Mayank Kejriwal,Talks and panels,,philml2026.txt
+1,2026,talk,Interpretability Should Prioritise Use-Inspired Basic Research for AI Safety,Kola Ayonrinde,Talks and panels,,philml2026.txt
+1,2026,talk,Explanation for Whom? Hospitable Interpretability for Machine Learning,Abutalib Namazov,Talks and panels,,philml2026.txt
+1,2026,talk,Explaining What Machine Learning Learns through Explainable AI,Jinyeong Gim,Talks and panels,,philml2026.txt
+1,2026,talk,Reliable for Whom? Directional Reliability in AI-Mediated Political Dialogue,Jaeyoun You,Talks and panels,,philml2026.txt
+1,2026,talk,Trust as Predictive Precision: Reliability and Influence in Representation Alignment,Hidenori Tanaka,Talks and panels,,philml2026.txt
+1,2026,talk,The Hawk Effect: Why We Need a Two-Dimensional Measure of Machine Intelligence,Fryderyk Kuzma,Talks and panels,,philml2026.txt
+1,2026,talk,Factuality Beyond Reference in LLMs,Thierry Poibeau,Talks and panels,,philml2026.txt
+1,2026,talk,Trustworthiness and co-cognition in artificial intelligence systems,Silvère Gangloff,Talks and panels,,philml2026.txt
+1,2026,talk,Do LLMs Really Represent the World? A Challenge from Teleosemantics,Eliot Du Sordet,Talks and panels,,philml2026.txt
+1,2026,talk,Mistakes as Epistemic Signatures: An Efficiency-Modulated Cumulative Error Framework for Comparison and Diagnosis of AI Errors,Darshini N,Talks and panels,,philml2026.txt
+1,2026,talk,The Wrong Question? Artificial Consciousness and the Politics of AI Agency,Thierry Poibeau,Talks and panels,,philml2026.txt
+1,2026,talk,An Evolutionary Epistemology of Post-Training,Nicholas Clark,Talks and panels,,philml2026.txt
+1,2026,talk,Counterfactuals Without Worlds: When ML Counterfactual Explanations Are Ill-Posed,Muhammet A Yagiz,Talks and panels,,philml2026.txt
+1,2026,talk,Measuring the Ruler: Reading Benchmark Saturation as Evidence,Sebastian Schmon,Talks and panels,,philml2026.txt
+1,2026,talk,"The Opacity of Descent: Optimization, Epistemic Asymmetry, and the Semantics of Convergence in Deep Learning",Mahdi Ghaznavi,Talks and panels,,philml2026.txt
+1,2026,talk,Fictionalism about Personas: Folk Psychology as an Interpretability Strategy,Weiming Sheng,Talks and panels,,philml2026.txt
+1,2026,talk,Talk,Junyu Ren,Talks and panels,,philml2026.txt
+1,2026,talk,Explanation in an Emerging Science of Large Language Models,James Ming Liang Ang,Talks and panels,,philml2026.txt
+1,2026,panel,Panel discussion,Been Kim; Alice C.W. Huang; Mikhail Belkin; Raphaël Millière; Naftali Weinberger; Cameron Buckner,Talks and panels,,philml2026.txt
+1,2026,session,Organizers,,,,philml2026.txt
+1,2026,talk,Organizing committee,Junhyung Park (organizer); Fanny Yang (organizer); Bernhard Schölkopf (organizer); Konstantin Genin (organizer); Thomas Icard (organizer); Vincent Fortuin (organizer); Jaesik Choi (organizer),Organizers,,philml2026.txt

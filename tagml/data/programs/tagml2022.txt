@@ -1,0 +1,44 @@
+# TAG-ML 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13447 (read 2026-12-23)
+Sign and Basis Invariant Networks for Spectral Graph Representation Learning | Derek Lim {Derek Lim Dblpcghxfedd}; Joshua Robinson {Joshua Robinson Dblpcjfxfdji}; Lingxiao Zhao {Lingxiao Zhao Dblpehxfgij}; Tess Smidt {Tess Smidt Dblpcbfxejhi}; Suvrit Sra {Suvrit Sra Dblpjaxjda}; Haggai Maron {Haggai Maron Dblpbibxggcj}; Stefanie Jegelka {Stefanie Jegelka Dblpdixhaad}
+Fast Proximal Gradient Descent for Support Regularized Sparse Graph | Dongfang Sun {Dongfang Sun Dblpcjcxdifb}; Yingzhen Yang {Yingzhen Yang Dblpggxdidi}
+The Shape of Words - topological structure in natural language data | Stephen Fitz {Stephen Fitz Dblpcjexddif}
+Stochastic Parallelizable Eigengap Dilation for Large Graph Clustering | Elise van der Pol {Elise van der Pol Dblpbigxieha}; Ian Gemp {Ian Gemp Dblpggxbajjg}; Yoram Bachrach {Yoram Bachrach Dblphaxcghb}; Richard Everett {Richard Everett Dblpcbfxeiff}
+Multiresolution Matrix Factorization and Wavelet Networks on Graphs | Truong Son Hy {Truong Son Hy Dblpcjexebha}; Risi Kondor {Risi Kondor Dblpjaxigj}
+A simple and universal rotation equivariant point-cloud network | Ben Finkelshtein {Ben Finkelshtein Dblpchixceej}; Chaim Baskin {Chaim Baskin Dblpcafxcdai}; Haggai Maron {Haggai Maron Dblpbibxggcj}; Nadav Dym {Nadav Dym Dblpbghxbbhg}
+Robust Graph Representation Learning for Local Corruption Recovery | Bingxin Zhou {Bingxin Zhou Dblpcdgxeiid}; Yu Guang Wang {Yu Guang Wang Dblpadxbaacdyb}; Jingwei Liang {Jingwei Liang Dblpfcxegjiyb}; Junbin Gao {Junbin Gao Dblpdaxdjid}; Shirui Pan {Shirui Pan Dblpjbxibhb}; Xiaoqun Zhang {Xiaoqun Zhang Dblphgxiebe}
+Invariance-adapted decomposition and Lasso-type contrastive learning | Masanori Koyama {Masanori Koyama Dblpbfbxgbbd}; Takeru Miyato {Takeru Miyato Dblpbggxbfde}; Kenji Fukumizu {Kenji Fukumizu Dblpjgxege}
+EXACT: How to Train Your Accuracy | Ivan Karpukhin {Ivan Karpukhin Dblpdbdxjdah}; Stanislav Dereka {Stanislav Dereka Dblpdbdxjihe}; Sergey Kolesnikov {Sergey Kolesnikov Dblpbjbxbjef}
+On the Surprising Behaviour of node2vec | Celia Hacker {Celia Hacker Dblpchgxfcga}; Bastian Rieck {Bastian Rieck Dblpbbjxiiga}
+Riemannian Residual Neural Networks | Isay Katsman {Isay Katsman Dblpcbbxgiab}; Eric Chen {Eric Chen Dblpeexhfa}; Sidhanth Holalkere {Sidhanth Holalkere Dblpdefxieeh}; Aaron Lou {Aaron Lou Dblpcdcxdifi}; Ser Nam Lim {Ser Nam Lim Dblpaexggdd}; Christopher De Sa {Christopher De Sa Dblpbfexgddg}
+The PWLR graph representation: A Persistent Weisfeiler-Lehman scheme with Random walks for graph classification | Sun Woo Park {Sun Woo Park Dblpdaixejjd}; YUN YOUNG CHOI {YUN YOUNG CHOI Dblpbjfxbgha}; U Jin Choi {U Jin Choi Dblpegxdfdf}; Youngho Woo {Youngho Woo Dblpchgxehfe}
+Higher-order Clustering and Pooling for Graph Neural Networks | ALEXANDRE DUVAL {ALEXANDRE DUVAL Dblpcidxefjf}; Fragkiskos Malliaros {Fragkiskos Malliaros Dblpccxjefi}
+Hypergraph Convolutional Networks via Equivalence Between Hypergraphs and Undirected Graphs | Jiying Zhang {Jiying Zhang Dblpcihxjedc}; fuyang li {fuyang li Dblpbcdxhbde}; Xi Xiao {Xi Xiao Dblpidxggecyb}; Tingyang Xu {Tingyang Xu Dblpbfhxajea}; Yu Rong {Yu Rong Dblpcexbaadgyb}; Junzhou Huang {Junzhou Huang Dblpccxbbha}; Yatao Bian {Yatao Bian Dblpcccxcgje}
+A Geometrical Approach to Finding Difficult Examples in Language | Debo Datta {Debo Datta Dblpbehxidef}; Shashwat Kumar {Shashwat Kumar Dblpccbxfacc}; Laura Barnes {Laura Barnes Dblpcdxccbi}; P. Thomas Fletcher {P. Thomas Fletcher Dblpcaxfeg}
+Rethinking Persistent Homology for Visual Recognition | Ekaterina Khramtsova {Ekaterina Khramtsova Dblpcigxfedi}; Guido Zuccon {Guido Zuccon Dblpccxgfgc}; Xi Wang {Xi Wang Dblpaixfhgaycb}; Mahsa Baktashmotlagh {Mahsa Baktashmotlagh Dblpbbjxbfah}
+Sheaf Neural Networks with Connection Laplacians | Federico Barbero {Federico Barbero Dblpchgxbfia}; Cristian Bodnar {Cristian Bodnar Dblpccaxdcde}; Haitz Sáez de Ocáriz Borde {Haitz Sáez de Ocáriz Borde Dblpdafxefbf}; Michael Bronstein {Michael Bronstein Dblpahxcggi}; Petar Veličković {Petar Veličković Dblpbiexehig}; Pietro Lió {Pietro Lió Dblplxpietrolio}
+Score Matching for Truncated Density Estimation of Spherical Distributions | Daniel Williams; Song Liu
+Local distance preserving autoencoders using continuous kNN graphs | Nutan Chen {Nutan Chen Dblpbcbxechi}; Patrick van der Smagt {Patrick van der Smagt Dblpcexgfhd}; Botond Cseke {Botond Cseke Dblpifxbebi}
+Riemannian CUR Decompositions for Robust Principal Component Analysis | Keaton Hamm {Keaton Hamm Dblpbfexfica}; Mohamed Meskini {Mohamed Meskini Dblpdccxjhfj}; HanQin Cai {HanQin Cai Dblpdjdxcaih}
+For Manifold Learning, Deep Neural Networks can be Locality Sensitive Hash Functions | Nishanth Dikkala {Nishanth Dikkala Dblpbdixiajc}; Gal Kaplun {Gal Kaplun Dblpcdhxjibg}; Rina Panigrahy {Rina Panigrahy Dblppxrinapanigrahy}
+Nearest Class-Center Simplification through Intermediate Layers | Ido Ben Shaul {Ido Ben Shaul Dblpchaxiccg}; Shai Dekel {Shai Dekel Dblphcxghfi}
+Deoscillated Adaptive Graph Collaborative Filtering | Zhiwei Liu {Zhiwei Liu Dblpjaxjejjyb}; Lin Meng {Lin Meng Dblpghxdjcfyd}; Fei Jiang {Fei Jiang Dblpiaxefgh}; Jiawei Zhang {Jiawei Zhang Dblpbaxcdjyb}; Philip Yu {Philip Yu Dblpyxphilipsyu}
+Robust Lp-Norm Linear Discriminant Analysis with Proxy Matrix Optimization | Navya Nagananda {Navya Nagananda Dblpcifxiaie}; Breton Minnehan; Andreas Savakis
+A Topological characterisation of Weisfeiler-Leman equivalence classes | Jacob Bamberger {Jacob Bamberger Dblpdccxijfg}
+GALE: Globally Assessing Local Explanations | Peter Xenopoulos {Peter Xenopoulos Dblpbjexhejg}; Gromit Yeuk-Yin Chan {Gromit Yeuk-Yin Chan Dblpcdbxgdga}; Harish Doraiswamy {Harish Doraiswamy Dblpafxcge}; Luis Nonato {Luis Nonato Dblpfjxbh}; Brian Barr {Brian Barr Dblpchaxiegd}; Claudio Silva {Claudio Silva Dblpsxclaudiotsilva}
+Neural Geometric Embedding Flows | Aaron Lou {Aaron Lou Dblpcdcxdifi}; Yang Song {Yang Song Dblpcexeehaybb}; Jiaming Song {Jiaming Song Dblpbhdxfbae}; Stefano Ermon {Stefano Ermon Dblpehxibdf}
+Neural Implicit Manifold Learning for Topology-Aware Generative Modelling | Brendan Ross {Brendan Ross Dblpcjfxaaji}; Gabriel Loaiza-Ganem {Gabriel Loaiza-Ganem Dblpcdixbgbh}; Anthony Caterini {Anthony Caterini Dblpbghxedid}; Jesse Cresswell {Jesse Cresswell Dblpchjxghge}
+Geodesic Properties of a Generalized Wasserstein Embedding for Time Series Analysis | Shiying Li {Shiying Li Dblpbjxdbbayc}; Abu Hasnat Mohammad Rubaiyat {Abu Hasnat Mohammad Rubaiyat Dblpbjdxecci}; Gustavo Rohde {Gustavo Rohde Dblpfixgdah}
+Evaluating Disentanglement in Generative Models Without Knowledge of Latent Factors | Chester Holtz {Chester Holtz Dblpbgbxjjbg}; Gal Mishne {Gal Mishne Dblpbcfxdcbe}; Alexander Cloninger {Alexander Cloninger Dblpbecxdcif}
+The Power of Recursion in Graph Neural Networks for Counting Substructures | Behrooz Tahmasebi {Behrooz Tahmasebi Dblpccdxaiie}; Derek Lim {Derek Lim Dblpcghxfedd}; Stefanie Jegelka {Stefanie Jegelka Dblpdixhaad}
+The Manifold Scattering Transform for High-Dimensional Point Cloud Data | Joyce Chew; Holly Steach; Siddharth Viswanath {Siddharth Viswanath Dblpdccxjafc}; Deanna Needell {Deanna Needell Dblpadxcgjb}; Smita Krishnaswamy {Smita Krishnaswamy Dblphexcefh}; Michael Perlmutter {Michael Perlmutter Dblpbedxcfff}
+Zeroth-Order Topological Insights into Iterative Magnitude Pruning | Aishwarya H. Balwani {Aishwarya H. Balwani Dblpchfxgjij}; Jakob Krzyston {Jakob Krzyston Dblpchbxdcda}
+Approximate Equivariance SO(3) Needlet Convolution | Kai Yi {Kai Yi Dblpbdxbfij}; Yu Guang Wang {Yu Guang Wang Dblpadxbaacdyb}; Bingxin Zhou {Bingxin Zhou Dblpcdgxeiid}; Pietro Lió {Pietro Lió Dblplxpietrolio}; Yanan Fan {Yanan Fan Dblpgixigai}; Jan Hamann {Jan Hamann Dblpcfhxfaaj}
+@session Talks and panels |
+@talk The Memory of Persistence | Bastian Rieck {Bastian Rieck Dblpbbjxiiga}
+@talk A Brief History of Geometric Data Science | Michael Kirby {Michael Kirby Dblphjxcjhg}
+@talk Equivariant Machine Learning with Classical Invariant Theory | Soledad Villar {Soledad Villar Dblpbfaxgfcc}
+@talk Recent Advances in Equivariant Learning | Shubhendu Trivedi {Shubhendu Trivedi Dblpjhxjhdf}
+@talk Geometric Properties of Graph Convolutional Networks from the Perspective of Sheaves and the Neural Tangent Kernel | Thomas Gebhart {Thomas Gebhart Dblpcbaxcejb}
+@session Organizers |
+@talk Organizing committee | Tegan Emerson {Tegan Emerson Dblpbfjxjfja} [organizer]; Tim Doster {Tim Doster Dblpbecxdcbg} [organizer]; Henry Kvinge {Henry Kvinge Dblpccdxedfg} [organizer]; Alexander Cloninger {Alexander Cloninger Dblpbecxdcif} [organizer]; Sarah Tymochko {Sarah Tymochko Dblpcdgxfbfh} [organizer]

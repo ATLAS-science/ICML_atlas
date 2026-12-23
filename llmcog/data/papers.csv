@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Talks and panels,,,,llmcog2024.txt
+1,2024,talk,Can LLMs Reason and Plan?,Subbarao Kambhampati,Talks and panels,,llmcog2024.txt
+1,2024,talk,Identifying and Exploiting Pseudo-cognitive Processes in Large Language Models,Antoine Bosselut,Talks and panels,,llmcog2024.txt
+1,2024,talk,Language Modeling in People and Machines,Ethan Wilcox,Talks and panels,,llmcog2024.txt
+1,2024,talk,Evaluating the Robustness of LLMs on Abstract Reasoning and Analogy,Melanie Mitchell,Talks and panels,,llmcog2024.txt
+1,2024,session,Organizers,,,,llmcog2024.txt
+1,2024,talk,Organizing committee,Payel Das (organizer); Anna Ivanova (organizer); Aurelie Lozano (organizer); Subhajit Chaudhury (organizer); Ilia Sucholutsky (organizer); Badr AlKhamissi (organizer),Organizers,,llmcog2024.txt

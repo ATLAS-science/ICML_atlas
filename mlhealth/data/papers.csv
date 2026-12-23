@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Machine learning techniques in intensive care monitoring,Wiebke Sieben; Karen Schettlinger; Silvia Kuhls; Michael Imhoff; Ursula Gather,,,mlhealth2008.txt
+1,2008,paper,Probabilistic modeling of sensor artifacts in critical care,Norm Aleks; Stuart Russell; Michael G. Madden; Diane Morabito; Geoffrey Manley; Kristan Staudenmayer; Mitchell Cohen,,,mlhealth2008.txt
+1,2008,paper,Machine Learning to Automate the Assignment of Diagnosis Codes to Free-text Radiology Reports: a Method Description,Hanna Suominen; Filip Ginter; Sampo Pyysalo; Antti Airola; Tapio Pahikkala; Sanna Salanterä; Tapio Salakoski,,,mlhealth2008.txt
+1,2008,paper,Conditional anomaly detection methods for patient-management alert systems,Michal Valko; Gregory F. Cooper; Melissa Saul; Amy Seybert; Shyam Visweswaran; Milos Hauskrecht,,,mlhealth2008.txt
+1,2008,paper,Bayesian Modelling of Multi-View Mammography,Nivea Ferreira; Marina Velikova; Peter J. F. Lucas,,,mlhealth2008.txt
+1,2008,paper,Facilitating Clinico-Genomic Knowledge Discovery by Automatic Selection of KDD Processes,Natalja Punko; Stefan Rüping,,,mlhealth2008.txt
+1,2008,paper,Identifying Active Compounds from Chinese Medicinal Plants via Causal Variable Selection,Xuewei Wang,,,mlhealth2008.txt
+1,2008,paper,Optimizing Treatment Strategies for Epilepsy Using Reinforcement Learning,Joelle Pineau; Arthur Guez; Robert D. Vincent; Massimo Avoli,,,mlhealth2008.txt
+1,2008,session,Talks and panels,,,,mlhealth2008.txt
+1,2008,invited,Methods and tools for mining multivariate temporal data in clinical and research applications,Riccardo Bellazzi,Talks and panels,,mlhealth2008.txt
+1,2008,invited,Machine Learning for in vivo Central Nervous System (CNS) Drug Discovery,Jeff G. Schneider,Talks and panels,,mlhealth2008.txt
+1,2008,session,Organizers,,,,mlhealth2008.txt
+1,2008,talk,Organizing committee,Milos Hauskrecht (organizer); Csaba Szepesvári (organizer); Dale Schuurmans (organizer),Organizers,,mlhealth2008.txt

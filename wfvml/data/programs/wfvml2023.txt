@@ -1,0 +1,38 @@
+# WFVML 2023, held with ICML 2023
+# source: https://icml.cc/virtual/2023/workshop/21471 (read 2026-12-23)
+Formal Verification for Counting Unsafe Inputs in Deep Neural Networks | Luca Marzari {Luca Marzari Dblpciexiiag}; Davide Corsi {Davide Corsi Dblpbiexghad}; Ferdinando Cicalese {Ferdinando Cicalese Dblpecxdhig}; Alessandro Farinelli {Alessandro Farinelli Dblpfxalessandrofarinelli}
+Formal Control Synthesis for Stochastic Neural Network Dynamic Models | Steven Adams {Steven Adams Dblpdfxfgde}; Morteza Lahijanian {Morteza Lahijanian Dblpjdxhhdg}; Luca Laurenti {Luca Laurenti Dblpbgexfiga}
+Probabilistic Global Robustness Verification of Arbitrary Supervised Machine Learning Models | Max-Lion Schumacher {Max-Lion Schumacher Dblpdiixfgfa}; Marco Huber {Marco Huber Dblphgxeddc}
+DeepBern-Nets: Taming the Complexity of Certifying Neural Networks using Bernstein Polynomial Activations and Precise Bound Propagation | Haitham Khedr {Haitham Khedr Dblpccjxebfh}; Yasser Shoukry {Yasser Shoukry Dblpbcdxhicj}
+Stability Guarantees for Feature Attributions with Multiplicative Smoothing | Anton Xue {Anton Xue Dblpcecxefee}; Rajeev Alur {Rajeev Alur Dblpaxralur}; Eric Wong {Eric Wong Dblpgexbibbyb}
+Towards Verifying Monotonicity and Robustness Properties for Domain-Specific DRL Algorithms | Mohammad Zangooei {Mohammad Zangooei Dblpdebxaedf}; Mina Tahmasbi Arashloo {Mina Tahmasbi Arashloo Dblpbhdxfaag}; Raouf Boutaba {Raouf Boutaba Dblpbxraoufboutaba}
+Toward Continuous Verification of DNNs | Shubham Ugare {Shubham Ugare Dblpcchxdabe}; Debangshu Banerjee {Debangshu Banerjee Dblpcgixghfgyb}; Tarun Suresh {Tarun Suresh Dblpdeixhbae}; Sasa Misailovic {Sasa Misailovic Dblpaaxehde}; Gagandeep Singh {Gagandeep Singh Dblpgexdhehyb}
+A Toolbox for Fast Interval Arithmetic in numpy with an Application to Formal Verification of Neural Network Controlled Systems | Akash Harapanahalli {Akash Harapanahalli Dblpddixhche}; Saber Jafarpour {Saber Jafarpour Dblpbfixfbje}; Samuel Coogan {Samuel Coogan Dblpiixbbaeg}
+Fast Feature Selection with Fairness Constraints | Francesco Quinzan {Francesco Quinzan Dblpbidxjbfd}; Rajiv Khanna {Rajiv Khanna Dblpdbxegce}; Moshik Hershcovitch {Moshik Hershcovitch Dblpjhxffaa}; Sarel Cohen {Sarel Cohen Dblpbdbxghgf}; Daniel Waddington {Daniel Waddington Dblpbbjxbgfj}; Tobias Friedrich {Tobias Friedrich Dblpbibxcdbayb}; Michael Mahoney {Michael Mahoney Dblpbaxgjhi}
+Formal Verification for Neural Networks with General Nonlinearities via Branch-and-Bound | Zhouxing Shi {Zhouxing Shi Dblpcdcxcbgj}; Qirui Jin {Qirui Jin Dblpdfexgafj}; Huan Zhang {Huan Zhang Dblpcdxbhjhyb}; Zico Kolter {Zico Kolter Dblpghxcfcg}; Suman Jana {Suman Jana Dblphexci}; Cho-Jui Hsieh {Cho-Jui Hsieh Dblpbexchha}
+Benchmarking Formal Verification for Autonomous Driving in the Wild | Yonggang Luo {Yonggang Luo Dblpcigxjdaa}; Jinyan Ma {Jinyan Ma Dblpccbxbhif}; Sanchu Han {Sanchu Han Dblpchaxaafh}
+Understanding Certified Training with Interval Bound Propagation | Yuhao Mao {Yuhao Mao Dblpcefxfjab}; Mark Müller {Mark Müller Dblpcihxecfe}; Marc Fischer {Marc Fischer Dblpdhxjdhdyc}; Martin Vechev {Martin Vechev Dblpjdxcbij}
+and Yuhao Zhang (UW-Madison): Certifying Robustness: From Training to Inference | Aws Albarghouthi {Aws Albarghouthi Dblpjaxicjf}; Yuhao Zhang {Yuhao Zhang Dblpbdjxfihg}
+Provably Correct Physics-Informed Neural Networks | Francisco Girbal Eiras {Francisco Girbal Eiras Dblpcbixfied}; Adel Bibi {Adel Bibi Dblpbhgxajge}; Rudy Bunel {Rudy Bunel Dblpbiaxfebj}; Krishnamurthy Dvijotham {Krishnamurthy Dvijotham Dblpbgxihfi}; Phil Torr {Phil Torr Dblptxphiliphstorr}; M. Pawan Kumar {M. Pawan Kumar Dblpefxcfch}
+(Almost) Provable Error Bounds Under Distribution Shift via Disagreement Discrepancy | Elan Rosenfeld {Elan Rosenfeld Dblpcdgxefai}; Saurabh Garg {Saurabh Garg Dblpiaxcai}
+One Pixel Adversarial Attacks via Sketched Programs | Tom Yuviler {Tom Yuviler Dblpdfexbeab}; Dana Drachsler-Cohen {Dana Drachsler-Cohen Dblpbffxbgci}
+Your Value Function is a Control Barrier Function | Daniel Tan {Daniel Tan Dblpcaxfbjiyb}; Fernando Acero {Fernando Acero Dblpdabxjbgf}; Zhibin Li {Zhibin Li Dblpijxgaddyb}
+Constraint Satisfied Sampling for Formal Verification in Geometric Deep Learning and Molecular Modelling | Justin Diamond {Justin Diamond Dblpccgxjiah}; Markus Lill
+Learning Counterfactually Invariant Predictors | Francesco Quinzan {Francesco Quinzan Dblpbidxjbfd}; Cecilia Casolo {Cecilia Casolo Dblpdcexhjfj}; Krikamol Muandet {Krikamol Muandet Dblpdexbcea}; Yucen Luo {Yucen Luo Dblpbicxcefj}; Niki Kilbertus {Niki Kilbertus Dblpcacxbjgg}
+Efficient Estimation of Local Robustness of Machine Learning Models | Tessa Han {Tessa Han Dblpdbdxbhai}; Suraj Srinivas {Suraj Srinivas Dblpbeexafie}; Hima Lakkaraju {Hima Lakkaraju Dblpgixjdhg}
+Robustness Verification for Perception Models against Camera Motion Perturbations | Hanjiang Hu {Hanjiang Hu Dblpcejxfhge}; Changliu Liu {Changliu Liu Dblpbggxdfgd}; Ding Zhao {Ding Zhao Dblpbdfxhcac}
+Interpreting Robustness Proofs of Deep Neural Networks | Debangshu Banerjee {Debangshu Banerjee Dblpcgixghfgyb}; Avaljot Singh {Avaljot Singh Dblpddjxajdg}; Gagandeep Singh {Gagandeep Singh Dblpgexdhehyb}
+Meaning in Language Models: A Formal Semantics Approach | Charles Jin {Charles Jin Dblpcefxfgbb}; Martin Rinard {Martin Rinard Dblpedcxjjgg}
+Connecting Certified and Adversarial Training | Yuhao Mao {Yuhao Mao Dblpcefxfjab}; Mark Müller {Mark Müller Dblpcihxecfe}; Marc Fischer {Marc Fischer Dblpdhxjdhdyc}; Martin Vechev {Martin Vechev Dblpjdxcbij}
+@session Talks and panels |
+@talk Robustness Guarantees for Bayesian Neural Networks | Marta Kwiatkowska {Marta Kwiatkowska Dblpkxmartazkwiatkowska}
+@talk Trust and Safety with Certified AI | Gagandeep Singh {Gagandeep Singh Dblpgexdhehyb}
+@talk Prof. Sam Coogan (GA Tech): Contraction-guided safety and reachability analysis of neural network controlled systems | Samuel Coogan {Samuel Coogan Dblpiixbbaeg}
+@talk Outstanding Paper: Interpreting Robustness Proofs of Deep Neural Networks - Debangshu Banerjee, Avaljot Singh, Gagandeep Singh | Debangshu Banerjee {Debangshu Banerjee Dblpcgixghfgyb}
+@talk Outstanding Paper: Provably Correct Physics-Informed Neural Networks - Francisco Eiras, Adel Bibi, Rudy Bunel, Krishnamurthy Dj Dvijotham, Philip H.S. Torr, M. Pawan Kumar | Francisco Girbal Eiras {Francisco Girbal Eiras Dblpcbixfied}
+@talk Density of Reachable States for Safe Autonomous Motion Planning | Chuchu Fan {Chuchu Fan Dblpbchxbhfg}
+@talk Outstanding Paper: Formal Control Synthesis for Stochastic Neural Network Dynamic Models - Steven Adams, Morteza Lahijanian, Luca Laurenti | Steven Adams {Steven Adams Dblpdfxfgde}
+@talk Outstanding Paper: Your Value Function is a Control Barrier Function - Daniel C.H. Tan, Fernando Acero, Robert McCarthy, Dimitrios Kanoulas, Zhibin Li | Daniel Tan {Daniel Tan Dblpcaxfbjiyb}
+@talk Neurosymbolic Learning as a Path to Learning with Guarantees | Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+@session Organizers |
+@talk Organizing committee | Mark Müller {Mark Müller Dblpcihxecfe} [organizer]; Brendon G. Anderson {Brendon G. Anderson Dblpccfxgbae} [organizer]; Leslie Rice {Leslie Rice Dblpbjaxhbgh} [organizer]; Zhouxing Shi {Zhouxing Shi Dblpcdcxcbgj} [organizer]; Shubham Ugare {Shubham Ugare Dblpcchxdabe} [organizer]; Huan Zhang [organizer]; Martin Vechev {Martin Vechev Dblpjdxcbij} [organizer]; Zico Kolter {Zico Kolter Dblpghxcfcg} [organizer]; Somayeh Sojoudi {Somayeh Sojoudi Dblpagxhaaa} [organizer]; Cho-Jui Hsieh {Cho-Jui Hsieh Dblpbexchha} [organizer]

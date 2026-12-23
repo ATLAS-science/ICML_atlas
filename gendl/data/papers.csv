@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,A Meta-Analysis of Overfitting in Machine Learning,Rebecca Roelofs; Vaishaal Shankar; Benjamin Recht; Sara Fridovich-Keil; Moritz Hardt; John Miller; Ludwig Schmidt,,,gendl2019.txt
+1,2019,paper,Uniform convergence may be unable to explain generalization in deep learning,Vaishnavh Nagarajan; J. Zico Kolter,,,gendl2019.txt
+1,2019,paper,Towards Task and Architecture-Independent Generalization Gap Predictors,Scott Yak; Javier Gonzalvo; Hanna Mazzawi,,,gendl2019.txt
+1,2019,paper,Data-Dependent Sample Complexity of Deep Neural Networks via Lipschitz Augmentation,Colin Wei; Tengyu Ma,,,gendl2019.txt
+1,2019,session,Talks and panels,,,,gendl2019.txt
+1,2019,invited,Progress on Nonvacuous Generalization Bounds,Dan Roy,Talks and panels,,gendl2019.txt
+1,2019,invited,Training for Generalization,Chelsea Finn,Talks and panels,,gendl2019.txt
+1,2019,invited,"Prediction, Learning, and Memory",Sham Kakade,Talks and panels,,gendl2019.txt
+1,2019,invited,A Hard Look at Generalization and its Theories,Mikhail Belkin,Talks and panels,,gendl2019.txt
+1,2019,invited,Are All Features Created Equal?,Aleksander Mądry,Talks and panels,,gendl2019.txt
+1,2019,invited,"On the Foundations of Deep Learning: SGD, Overparametrization, and Generalization",Jason Lee,Talks and panels,,gendl2019.txt
+1,2019,panel,Panel discussion,Nati Srebro; Dan Roy; Chelsea Finn; Mikhail Belkin; Aleksander Mądry; Jason Lee,Talks and panels,,gendl2019.txt
+1,2019,session,Organizers,,,,gendl2019.txt
+1,2019,talk,Organizing committee,Dilip Krishnan (organizer); Hossein Mobahi (organizer); Behnam Neyshabur (organizer); Peter Bartlett (organizer); Dawn Song (organizer); Nati Srebro (organizer),Organizers,,gendl2019.txt

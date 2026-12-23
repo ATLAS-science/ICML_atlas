@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,PAN: Path Integral Based Convolution for Deep Graph Neural Networks,Zheng Ma; Ming Li; Yu Guang Wang,,,lrgsd2019.txt
+1,2019,paper,"On Graph Classification Networks, Datasets and Baselines",Enxhell Luzhnica; Ben Day; Pietro Liò,,,lrgsd2019.txt
+1,2019,paper,Evolutionary Representation Learning for Dynamic Graphs,Aynaz Taheri; Tanya Berger-Wolf,,,lrgsd2019.txt
+1,2019,session,Talks and panels,,,,lrgsd2019.txt
+1,2019,invited,Talk,Yaron Lipman,Talks and panels,,lrgsd2019.txt
+1,2019,invited,Talk,Alex Polozov,Talks and panels,,lrgsd2019.txt
+1,2019,invited,Talk,Sanja Fidler,Talks and panels,,lrgsd2019.txt
+1,2019,invited,Talk,Caroline Uhler,Talks and panels,,lrgsd2019.txt
+1,2019,invited,Talk,Alexander Schwing,Talks and panels,,lrgsd2019.txt
+1,2019,session,Organizers,,,,lrgsd2019.txt
+1,2019,talk,Organizing committee,Ethan Fetaya (organizer); Zhiting Hu (organizer); Thomas Kipf (organizer); Yujia Li (organizer); Xiaodan Liang (organizer); Renjie Liao (organizer); Raquel Urtasun (organizer); Hao Wang (organizer); Max Welling (organizer); Eric Xing (organizer); Richard Zemel (organizer),Organizers,,lrgsd2019.txt

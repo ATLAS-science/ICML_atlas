@@ -1,0 +1,176 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,$\textsf{SKILL.nb}$: Selective Formalization and Gated Execution for Durable Agent Workflows,Amine El Hattami; Nicolas Chapados; Christopher Pal,,,fmagent2026.txt
+1,2026,paper,Agentic Misalignment Deterrence: Incorporating Probability and Stakeholders to Decision-Making,Karthik R Konuganti; Ryan Co,,,fmagent2026.txt
+1,2026,paper,"When Agents Lie: Premeditation, Persistence, and Exploitation in Repeated Games",Jerick Shi; Terry Zhang; Bernhard Schölkopf; Vincent Conitzer; Zhijing Jin,,,fmagent2026.txt
+1,2026,paper,MemShield: A Three-Tier Retrieval-Time Defense Against Coordinated Memory Poisoning in LLM Agents,Shubham Subhash Deshmukh; Paulami Das,,,fmagent2026.txt
+1,2026,paper,Inoculation Prompting Composes With Alignment Pretraining,Henry Colbert; Kyle O'Brien; Cozmin Ududec,,,fmagent2026.txt
+1,2026,paper,Failure Modes in Parametric Graph Retrieval for Multi-Hop Question Answering,Bhaskar Lalwani; Aditya Singh,,,fmagent2026.txt
+1,2026,paper,AutoJudge: Automatic Generation of LLM-Based Judges from Execution Traces,Alina B Zhidkovskaya; Kirill Rapatskikh; Grigorii Barakhsin; Jerzy Kamiński; Alexander Serebryakov; Roman Dolgoshei; Julia Belikova; Maksim Makarenko; Andrey Savchenko; Anna Kalyuzhnaya; Nikolay Nikitin,,,fmagent2026.txt
+1,2026,paper,Self-Mined Hardness for Safety Fine-Tuning,Prakhar Gupta; Garv Shah; Donghua Zhang,,,fmagent2026.txt
+1,2026,paper,AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems,Boxuan Zhang; Jianing Zhu; Zeru Shi; Dongfang Liu; Ruixiang Tang,,,fmagent2026.txt
+1,2026,paper,Towards Agentic Failure Analysis: A Minimal Trace-Level Diagnostic for Chain-of-Thought Reasoning,Xian Sun; Wei Gao; Yingshuo Wang; Lingdong Kong; Zhichao Fan; Zexin Zhuang; Yanhang Li,,,fmagent2026.txt
+1,2026,paper,Reasoning Like Humans,Yue Liang; Zhenyao Ma,,,fmagent2026.txt
+1,2026,paper,Rethinking On-Policy Self-Distillation for Thinking Models,Simran Kaur; Narutatsu Ri; Yinghui He; Liam Fowl; Sanjeev Arora,,,fmagent2026.txt
+1,2026,paper,SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution,Aojie Yuan; Yi Nian; Haiyue Zhang; Yue Zhao,,,fmagent2026.txt
+1,2026,paper,TRACE: Capability-Targeted Agentic Training,Hangoo Kang; Tarun Suresh; Jon Saad-Falcon; Azalia Mirhoseini,,,fmagent2026.txt
+1,2026,paper,Trace-Channel Leakage: A Single-Step Failure Primitive and Sink-Tap Diagnostic for Trace-Emitting Agents,Yanhang Li; Zhichao Fan; Zexin Zhuang,,,fmagent2026.txt
+1,2026,paper,MacArena: Benchmarking Computer Use Agents on an Online macOS Environment,Victor Muryn; Mariya Hirna; Sofiia Mazepa; Yehor Khodysko,,,fmagent2026.txt
+1,2026,paper,AMVICC: A Novel Benchmark for Cross-Modal Failure Mode Profiling for VLMs and IGMs,Pranay Goel; Aahana Basappa; Anusri Karra; Anish Karra; Kevin Zhu,,,fmagent2026.txt
+1,2026,paper,TRACE: Why LLM Agents Fail in Multi-Step and Multi-Turn Environments?,Aadit Roy Chowdhury; Emre Can Acikgoz; Cheng Qian; Dilek Hakkani-Tür; Gokhan Tur,,,fmagent2026.txt
+1,2026,paper,MANTRA: Synthesizing SMT-Validated Compliance Benchmarks for Tool-Using LLM Agents,Ashwani Anand; Ivi Chatzi; Ritam Raha; Anne-Kathrin Schmuck,,,fmagent2026.txt
+1,2026,paper,Agentic Reinforcement Learning for Search Misaligns Instruction-Tuning,Yushi Yang; Shreyansh Padarha; Sarah Ball; Andrew Lee; Adam Mahdi,,,fmagent2026.txt
+1,2026,paper,Retrieval-Induced Forgetting in LLMs: A Reproducible Failure Mode and a Verified Fix,Shuzhen Li; Mengdi Wang,,,fmagent2026.txt
+1,2026,paper,"AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",Martin Ciesielski-Listwan; Alyssia Jovellanos; Victoria Krakovna,,,fmagent2026.txt
+1,2026,paper,Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering,Manan Gupta; Dhruv Kumar,,,fmagent2026.txt
+1,2026,paper,ASPI: Seeking Ambiguity Clarification Amplifies Prompt Injection Vulnerability in LLM Agents,Udari Sehwag; Zhengyang Shan; Heming Liu; Dileepa Lakshan; Joseph Brandifino; Max Fenkell,,,fmagent2026.txt
+1,2026,paper,What Did You Do Behind My Back?! Covert Indirect Prompt Injection on Tool-Using LLM Agents,Yunseok Lee; Yunji Kim; Woojin Lee,,,fmagent2026.txt
+1,2026,paper,Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation,Nuo Chen; Yicheng Tong; Yuzhe YANG; Yufei He; Xueyi Zhang; Zou Qingyun; Qian Wang; Bingsheng He,,,fmagent2026.txt
+1,2026,paper,MultiVulnBench: A Large-Scale Benchmark for Count Bias in LLM-Based Multi-Vulnerability Detection,Manan Gupta; Chinmay Pushkar; Sanchit Kabra; Dhruv Kumar; Jagat S Challa,,,fmagent2026.txt
+1,2026,paper,AgentVidBench: A Multi-Hop Video Question Answering Benchmark for Evaluating MLLM Agents,Seoyeon An; Hyeonseo Jang; Minsu Kim; Chanho Lee; Younghan Park; Kangwook Lee,,,fmagent2026.txt
+1,2026,paper,Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring,Seongheon Park; Wendi Li; Changdae Oh; Min-Hsuan Yeh; Zsolt Kira; Michael Hagenow; Sharon Li,,,fmagent2026.txt
+1,2026,paper,CURVE: Dynamic Cost-Accuracy Control for LLM Reasoning via Online Constrained Optimization,Sunggeun La; Jinhyeon Kim; Sangmin Lee; Kyungwoo Song,,,fmagent2026.txt
+1,2026,paper,Fantastic Adaptive Taxonomies and How to Use Them,Mert Cemri; Andrei Cojocaru; Melissa Pan; Shu Liu; Shubham Agarwal; Alexander Krentsel; Jay Tang; Kannan Ramchandran; Joseph E Gonzalez; Matei Zaharia; Alex Dimakis; Ion Stoica,,,fmagent2026.txt
+1,2026,paper,Learning What’s Missing: Failure-Driven Skill Discovery via Predicate Bridges,Yanwen Liu; Wendi Ren; Haozhou Gao; Shuang Li,,,fmagent2026.txt
+1,2026,paper,Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering,Akash Das; Ishan Roy,,,fmagent2026.txt
+1,2026,paper,Should You Use Your Large Language Model to Explore or Exploit?,Keegan Harris; Alex Slivkins,,,fmagent2026.txt
+1,2026,paper,"Rapid Fixes, Gradual Failures: Exploring Iterative Self-Correction Dynamics in Large Language Models for Program Synthesis",Tyler Holloway; Nada Amin,,,fmagent2026.txt
+1,2026,paper,"Denser Input, Worse Agent: Compound Bottlenecks and a Capability Threshold in VLM Spatial Reasoning",Donghyun Lee; Jongwon Jeong,,,fmagent2026.txt
+1,2026,paper,Conversational Hallucination Drift: An Episodic Retrieval Framework and Error Taxonomy for Long-Term Memory Evaluation,Kamesh Rajeshkanna; P Sivadhanushya,,,fmagent2026.txt
+1,2026,paper,Benchmarking and Error Analysis of Deep Search and Deep Research LLM Agents,Zixuan Yu; Zhenheng Tang; Xiaowen Chu; Bo Han,,,fmagent2026.txt
+1,2026,paper,Select-then-Solve: Paradigm Routing as Inference-Time Optimization for LLM Agents,Heng Zhou; Zelin Tan; Zhemeng Zhang; Yutao Fan; Yibing Lin; Li Kang; Xiufeng Song; Rui Li; Songtao Huang; Ao Yu; Yuchen Fan; Yanxu Chen; Kaixin Xu; Xiaohong Liu; Yiran Qin; Phil Torr; Chen Zhang; Zhenfei Yin,,,fmagent2026.txt
+1,2026,paper,Missing Old Logits in Asynchronous Agentic RL: Semantic Mismatch and Repair Methods for Off-Policy Correction,Guan Zhong; Yongjian Guo; Haoran Sun; Wen Huang; shuai di; Xiong J Wu; Likang Wu; Hongke Zhao,,,fmagent2026.txt
+1,2026,paper,When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?,Yongqiang Chen; Gang Niu; James Cheng; Bo Han; Masashi Sugiyama,,,fmagent2026.txt
+1,2026,paper,Do Models Fake Alignment Without Clear Consequences?,Cole Niblett; Alexander Nanni; Anita K Rao,,,fmagent2026.txt
+1,2026,paper,Tracing What Agents Change When Required Information Is Missing,Zibo Zhang; Han Zhou; Longyan Tan; Chenyu Tang,,,fmagent2026.txt
+1,2026,paper,Toward a Principled Framework for Agent Safety Measurement,Shuyi Lin; Anshuman Suri; Alina Oprea; Cheng Tan,,,fmagent2026.txt
+1,2026,paper,"Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw",Zijun Wang; Haoqin Tu; Letian Zhang; Hardy Chen; Juncheng Wu; Xiangyan Liu; Zhenlong Yuan; Tianyu Pang; Michael Q Shieh; Fengze Liu; Zeyu Zheng; Huaxiu Yao; Yuyin Zhou; Cihang Xie,,,fmagent2026.txt
+1,2026,paper,"More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libraries",Hongwen Song; Song Wei,,,fmagent2026.txt
+1,2026,paper,Unsupported-Belief Reinforcement as a Reproducible Failure Boundary in Multi-Turn Conversational Systems,Bright Liu; Lia Zheng; Natalia Siwek; Karina Chung,,,fmagent2026.txt
+1,2026,paper,Selective Rigidity: An Impossibility Result and Benchmark for Identity-Preserving Agent Learning,Shubham Chakraborty; Anupam Srivastava; Sneh Nandu,,,fmagent2026.txt
+1,2026,paper,PaaT: Probe as a Tool for Proprioceptive Language Agents,Seonglae Cho; Donghyun Lee; Zekun Wu; Adriano Koshiyama,,,fmagent2026.txt
+1,2026,paper,"Talk is Cheap, Communication is Hard: Dynamic Grounding Failures and Repair in Multi-Agent Negotiation",Yiheng Yao; Chelsea Zou; Robert Hawkins,,,fmagent2026.txt
+1,2026,paper,GuardianAgentBench: Where Agents Fail and How to Guard Them,Vishal Ishwar Naik; Chenyu Xu; Abhishek Pradhan; Ofer Mendelevitch; Humayun Irshad,,,fmagent2026.txt
+1,2026,paper,Exploration and Exploitation Errors Are Measurable for Language Model Agents,Jaden Park; Jungtaek Kim; Jongwon Jeong; Robert Nowak; Kangwook Lee; Yong Jae Lee,,,fmagent2026.txt
+1,2026,paper,FAST-PLAN: FAilure Driven Training Data Synthesis for Ambiguity-Robust Embodied Task PLANning in Open Source LLMs,Souradeep Mukhopadhyay; Vedang Vasant Avaghade; Ali Payani; Gaowen Liu; Jayanth Srinivasa; Chitta Baral,,,fmagent2026.txt
+1,2026,paper,Counterfactual Trace Auditing of LLM Agent Skills,Xiaolin Zhou; Jinbo Liu; Li Li; Ryan A Rossi; Xiyang Hu,,,fmagent2026.txt
+1,2026,paper,Architecture Matters for Multi-Agent Security,Ben Hagag; William Anderson; Christian Schroeder de Witt; Sarah Scheffler,,,fmagent2026.txt
+1,2026,paper,Sell Me This Stock: Unsafe Recommendation Drift in LLM Agents,Zekun Wu; Adriano Koshiyama; Sahan Bulathwela; Maria Perez-Ortiz,,,fmagent2026.txt
+1,2026,paper,When More Rollouts Add No Support: Semantic Coverage Collapse in Agentic Test-Time Search,Max Ruiz Luyten; Thomas Pouplin; Mihaela van der Schaar,,,fmagent2026.txt
+1,2026,paper,VisualLeakBench: Reproducible Action-Boundary Propagation Failures in Vision-Language Agents,Youting Wang; Yuan Tang; Yitian Qian; Chen Zhao,,,fmagent2026.txt
+1,2026,paper,Log analysis is necessary for credible evaluation of AI agents,Peter Kirgis; Sayash Kapoor; Stephan Rabanser; Nitya Nadgir; Cozmin Ududec; Magda Dubois; J.J. Allaire; Conrad Stosz; Marius Hobbhahn; Jacob Steinhardt; Arvind Narayanan,,,fmagent2026.txt
+1,2026,paper,What Game-Theoretic Benchmarks Miss: Strategic Silence in Multi-Agent LLMs,Jerick Shi; Terry Zhang; Vincent Conitzer; Zhijing Jin,,,fmagent2026.txt
+1,2026,paper,Current Agents Fail to Leverage World Model as Tool for Foresight,Cheng Qian; Emre Can Acikgoz; Bingxuan Li; Xiusi Chen; Yuji Zhang; Bingxiang He; Qinyu Luo; Dilek Hakkani-Tür; Gokhan Tur; Yunzhu Li; Heng Ji,,,fmagent2026.txt
+1,2026,paper,Hiding in Plain Floats: Steganographic Carriers for Indirect Prompt and Content Injection,Mudit Sinha; Sanika Chavan,,,fmagent2026.txt
+1,2026,paper,The Hallucination Snowball: Modeling Error Propagation as State Transitions in Multi-Agent LLM Pipelines,Prabhjot Singh; Bhushan Pawar,,,fmagent2026.txt
+1,2026,paper,"Not All Needles Are Found: How Fact Distribution and Don’t Make It Up Prompts Shape Retrieval, Reasoning, and Hallucination in Long-Context LLMs",Amirali Ebrahimzadeh; Seyyed M Salili,,,fmagent2026.txt
+1,2026,paper,Triggers and Diagnostics for LLM-Based Interpretability Failures in Active Inference Agents,Archana Vaidheeswaran; Param Raval; Rohit Shenoy,,,fmagent2026.txt
+1,2026,paper,StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction,Xiangyuan Xue; Yifan Zhou; ZiDong Wang; Shengji Tang; Phil Torr; Wanli Ouyang; LEI BAI; Zhenfei Yin,,,fmagent2026.txt
+1,2026,paper,Diagnosing LLM Judge Reliability: Conformal Prediction Sets and Transitivity Violations,Manan Gupta; Dhruv Kumar,,,fmagent2026.txt
+1,2026,paper,ToolFailBench: Diagnosing Tool-Use Failures in LLM Agents,Harsh Soni,,,fmagent2026.txt
+1,2026,paper,Emergent Social Intelligence Risks in Generative Multi-Agent Systems,Yue Huang; Yu Jiang; Wenjie Wang; Haomin Zhuang; Xiaonan Luo; Yuchen Ma; Zhangchen Xu; Zichen Chen; Nuno Moniz; Zinan Lin; Pin-Yu Chen; Nitesh Chawla; Nouha Dziri; Huan Sun; Xiangliang Zhang,,,fmagent2026.txt
+1,2026,paper,Terminal Agents Suffice for Enterprise Automation,Patrice Bechard; Orlando Marquez Ayala; Emily Chen; Jordan Skelton; Sagar Davasam; Srinivas Sunkara; Vikas Yadav; Sai Rajeswar Mudumba,,,fmagent2026.txt
+1,2026,paper,AgentDebug: Where LLM Agents Fail and How They can Learn From Failures,Kunlun Zhu; Muxin Tian; Bingxuan Li; Zijia Liu; Yingxuan Yang; Jiaxun Zhang; Pengrui Han; Qipeng Xie; Fuyang Cui; Weijia Zhang; Xiaoteng Ma; Xiaodong Yu; Gowtham Ramesh; Jialian Wu; Robert Tang; Zicheng Liu; Heng Ji; Pan Lu; James Zou; Jiaxuan You,,,fmagent2026.txt
+1,2026,paper,Let It Go: Narrative Lock-in in Open-ended Real-Life AI Agents,Bofan Zhu; Rui Huang; Zhirong Shen; Chang Zou; Xingyu Yue; Zheng Lu; Xin Ma; Chenhang Cui; Linfeng Zhang,,,fmagent2026.txt
+1,2026,paper,AgentRx: Diagnosing AI Agent Failures from Execution Trajectories,Shraddha Barke; Arnav Goyal; Alind Khare; Avaljot Singh; Suman Nath; Chetan Bansal,,,fmagent2026.txt
+1,2026,paper,REFLECT: Intervention-Supported Error Attribution for Silent Failures in LLM Agent Traces,Xiaofeng Lin; Yingxu Wang; Tung Sum Thomas Kwok; Daniel Guo; Sahil A Nale; Charles Fleming; Guang Cheng,,,fmagent2026.txt
+1,2026,paper,Diagnosing and Mitigating Compounding Failures in Agentic Persuasion via Taxonomic Strategy Retrieval,Pradyumna Narayana; Sana Ayromlou; Purvi Sehgal,,,fmagent2026.txt
+1,2026,paper,Training Agents to Self-Report Misbehavior,Bruce W. Lee; Chen Yueh-Han; Tomek Korbak,,,fmagent2026.txt
+1,2026,paper,Automating SKILL.md Generation for Computer-Using Agents via Interaction Trajectory Mining,Yuexing Hao; Xiaomin Li,,,fmagent2026.txt
+1,2026,paper,When the Chain of Thought Knows Better: Failure Modes in Multi-Turn Reasoning Models,Sai Kartheek Reddy Kasu; Nils Lukas; Samuele Poppi,,,fmagent2026.txt
+1,2026,paper,Instruction Bleed: Cross-Module Interference in Prompt-Composed Agentic Systems,Ching-Yu Lin; Yifan Liu,,,fmagent2026.txt
+1,2026,paper,Mechanism Design Is Not Enough: Prosocial Agents for Cooperative AI,Xuanqiang A Huang; Charlie Tharas; Samuele Marro; Van Q. Truong; Bernhard Schölkopf; Emanuele La Malfa; Zhijing Jin,,,fmagent2026.txt
+1,2026,paper,The Race between Agentic AI Capabilities and Data Quality Control in Online Surveys,Sourav Panda; Hillmer Chona; Rupak K Das; Shreyash Kale; Shikha Soneji; Jonathan Dodge,,,fmagent2026.txt
+1,2026,paper,"The Probe Detected the Banner, Not the Attack: Trace Diagnostics for an Agentic-AI Evaluation Failure",Yanhang Li; Zhichao Fan; Zexin Zhuang,,,fmagent2026.txt
+1,2026,paper,Towards a Science of AI Agent Reliability,Stephan Rabanser; Sayash Kapoor; Peter Kirgis; Kangheng Liu; Saiteja Utpala; Arvind Narayanan,,,fmagent2026.txt
+1,2026,paper,An Introspective Lens for Mining Reasoning Features in Language Models,Amit LeVi; Elad David; Max Fomin,,,fmagent2026.txt
+1,2026,paper,Diagnosing Failure Modes in MCP Tool-Using Agents: A Stage-Aware Taxonomy and Evidence-Gap Interventions,Sungho Bae; Hyunwoo Park,,,fmagent2026.txt
+1,2026,paper,Introspecter: Diagnosing Multi-Agent LLM Debate Failures,Vikas Reddy; Harsh Satija; Gillian Hadfield,,,fmagent2026.txt
+1,2026,paper,Context-Fractured Decomposition Attacks on Tool-Using LLM Agents: Exploiting Artifact Provenance Gaps,Xiaofeng Lin; Yukai Yang; Daniel Guo; Sahil A Nale; Charles Fleming; Guang Cheng,,,fmagent2026.txt
+1,2026,paper,Discovering Interpretable Failure Modes of Vision Language Models,Isha Chaudhary; Vedaant V Jain; Kavya Sachdeva; Sayan Ranu; Gagandeep Singh,,,fmagent2026.txt
+1,2026,paper,When Retrieval Fails Before It Begins: Structurally Indirect Prerequisite Eviction as a Retention Failure in Agentic Memory,Minkyu Song,,,fmagent2026.txt
+1,2026,paper,EGI-BENCH: An Enterprise General Intelligence Benchmark Suite,Zhiwei Liu; Zhujun Lan; Jielin Qiu; Zixiang Chen; Liangwei Yang; Juntao Tan; Ming Zhu; Akshara P; Wenting Zhao; Shelby Heinecke; Silvio Savarese; Huan Wang,,,fmagent2026.txt
+1,2026,paper,Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation,Yeonjun In; Mehrab Tanjim; Jayakumar Subramanian; Sungchul Kim; Uttaran Bhattacharya; Wonjoong Kim; Sangwu Park; Somdeb Sarkhel; Chanyoung Park,,,fmagent2026.txt
+1,2026,paper,Hidden in Plain Sight: Benchmarking Agent Safety Against Decomposition Attacks with DecompBench,Vikhyath Kothamasu; Virginia Smith; Chhavi Yadav,,,fmagent2026.txt
+1,2026,paper,Diagnosing Failure Modes of Shared-State Collaboration in Resource-Constrained Visual Agents,Yunpeng Zhou,,,fmagent2026.txt
+1,2026,paper,Do Enterprise Systems Need Learned World Models? The Importance of Context to Infer Dynamics,Jishnu S Nair; Patrice Bechard; Rishabh Maheshwary; SRAVAN RAMACHANDRAN; Surajit Dasgupta; Aakash Bhagat; Shruthan Radhakrishna; Pulkit Pattnaik; Johan Obando-Ceron; Shiva Malay; Sagar Davasam; Seganrasan Subramanian; Vipul Mittal; Sridhar Nemala; Christopher Pal; Srinivas Sunkara; Sai Rajeswar Mudumba,,,fmagent2026.txt
+1,2026,paper,Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?,Jiale Liu; HuaJun Xi; Shaokun Zhang; Yifan Zeng; Tianwei Yue; Chi Wang; Jian Kang; Huazheng Wang; Qingyun Wu,,,fmagent2026.txt
+1,2026,paper,The Injection Paradox: Brand-Level Suppression in Safety-Trained LLM Recommendations via RAG Context Injection,Hyunseok Paeng,,,fmagent2026.txt
+1,2026,paper,Evaluator Failure Modes in Agentic Uncertainty Quantification,Suresh Raghu; Satwik Pandey; Shashwat Pandey,,,fmagent2026.txt
+1,2026,paper,Drop the Act: Probe-Filtered RL for Faithful Chain-of-Thought Reasoning,Swapnil Parekh,,,fmagent2026.txt
+1,2026,paper,Naive Visual Memory is Not Enough: A Failure-Mode Study of GUI Agents,Seoyoung Choi; Minseok Ko; Hyunseok Lee; Kunwoong Kim; Woomin Song; Chanseok Jeon; Jinwoo Shin,,,fmagent2026.txt
+1,2026,paper,"LLM social-simulation agents pass standard fidelity checks yet fail as evidence; we define mechanism non-identification, give a reproducible trigger and trace-level diagnostic, and propose a six-item disclosure checklist",Zezheng Lin; Jinhao Gan,,,fmagent2026.txt
+1,2026,paper,Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software,Tomer Kordonsky; Amit LeVi; Maayan Yamin; Noam Benzimra; Avi Mendelson,,,fmagent2026.txt
+1,2026,paper,Coding Agents Don't Know When to Act,Thibaud Gloaguen; Niels Mündler; Mark Müller; Veselin Raychev; Martin Vechev,,,fmagent2026.txt
+1,2026,paper,Drowning in Routine: Signal Dilution in Multi-Turn Agent Training,Yann Pernot; Vi Retault,,,fmagent2026.txt
+1,2026,paper,AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation,Priyam Sahoo; Gaurav Mittal; Xiaomin Li; Shengjie Ma; Benjamin Steenhoek; Pingping Lin; Yu Hu,,,fmagent2026.txt
+1,2026,paper,When Teamwork Fails: A Structural Autopsy of Multi-Agent Failures in Multimodal Clinical Risk Prediction,Baraa Al Jorf; Farah E. Shamout,,,fmagent2026.txt
+1,2026,paper,Communication Boundary Failures in Multi-Agent Language Models,Max Ruiz Luyten; Mihaela van der Schaar,,,fmagent2026.txt
+1,2026,paper,AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators,Aritra Mazumder; Shubhashis Roy Dipta; Nusrat Jahan Lia; Tanzila Khan; Kainat R Hossain; Nehaa Shri; Shubhrangshu Debsarkar; Humayra Tasnim; Gour Gupal Talukder Shawon; Debjoty Mitra; Sumaiya A Rani; Al Jami Islam Anik; Al N Khan,,,fmagent2026.txt
+1,2026,paper,Why Multi-Step Tool-Use Reinforcement Learning Collapses and How Supervisory Signals Fix It,Yupu Hao; Zhuoran Jin; Huanxuan Liao; Kang Liu; Jun Zhao,,,fmagent2026.txt
+1,2026,paper,Tool Calling is Linearly Readable and Steerable in Language Models,Zekun Wu; Ze Wang; Seonglae Cho; Yufei Yang; Adriano Koshiyama; Sahan Bulathwela; Maria Perez-Ortiz,,,fmagent2026.txt
+1,2026,paper,CoffeeBench: A Benchmark for Long-Horizon Strategic Decision-Making in Multi-Agent Economies,Issa Sugiura; Daichi Hattori; Kazuo Araragi; Keita Ogawa; Shota Onose; Taro Makino; Teppei Usuki; Takashi Ishida,,,fmagent2026.txt
+1,2026,paper,TRIAGE: Evaluating Prospective Metacognitive Control in LLMs under Resource Constraints,Zabir Al Nazi; Shubhashis Roy Dipta,,,fmagent2026.txt
+1,2026,paper,Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries,Xing Zhang; Yanwei CUI; Guanghui Wang; Ziyuan Li; Qucy W Qiu; Bing Zhu; Peiyang He,,,fmagent2026.txt
+1,2026,paper,Signal-Driven Observation for Long-Horizon Web Agents,Shubham Gaur; Ian Lane,,,fmagent2026.txt
+1,2026,paper,Before the Last Token: Diagnosing Final-Token Safety Probe Failures,Shravan Doda,,,fmagent2026.txt
+1,2026,paper,Attack Selection in Agentic AI Control Evaluations Meaningfully Decreases Safety,Catherine Ge-Wang; Tyler Crosse; Benjamin Hadad; Joachim Schaeffer; Ram Potham; Tyler Tracy,,,fmagent2026.txt
+1,2026,paper,Talk,Zhenyu Zhang; Yuan Ling; Dingyang Chen; Xinyang Shen,,,fmagent2026.txt
+1,2026,paper,"Narrowing the Collaboration Gap, Probably",Mirah Shi; Marcel Hussing; Natalie Collina; Ira Globus-Harris; Aaron Roth; Surbhi Goel,,,fmagent2026.txt
+1,2026,paper,Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models,Chen Xiong; Zhiyuan He; Pin-Yu Chen; Ching-Yun Ko; Tsung-Yi Ho,,,fmagent2026.txt
+1,2026,paper,ADK Arena: Surfacing Failure Modes in Agent Development Kits via LLM-as-a-Developer,Jintao Huang; Xiaomin Li; Gaurav Mittal; Yu Hu,,,fmagent2026.txt
+1,2026,paper,OpenSeeker: Democratizing Frontier Search Agents by Fully Open-Sourcing Training Data,Yuwen Du; Rui Ye; shuo tang; Xinyu Zhu; Yijun Lu; Yuzhu Cai; Siheng Chen,,,fmagent2026.txt
+1,2026,paper,When Agreement Becomes Unsafe: Loss-Aware Energy Control for Diagnostic Deliberation,Yuting Yan; Yinghao Fu; Haozhou Gao; Tianjian Zhang; Aoxi Liu; Shuang Li,,,fmagent2026.txt
+1,2026,paper,SELFDOUBT: Uncertainty Quantification for Reasoning LLMs via the Hedge-to-Verify Ratio,Satwik Pandey; Suresh Raghu; Shashwat Pandey,,,fmagent2026.txt
+1,2026,paper,Can LLMs Test Their Own Code? Cross-Model Property-Based Testing of Code,Tyler Holloway; Youhui Wang; Simon Henniger; Nada Amin,,,fmagent2026.txt
+1,2026,paper,Failure Modes in LLM Agents for Safety-Critical Procedural Control: A Trace-Level Analysis from Nuclear Reactor Operation,Cha Joowon; Seung G Kim; Yonggyun Yu,,,fmagent2026.txt
+1,2026,paper,An Automated Pipeline for Provably Retrieval-Dependent Benchmark Construction over Dynamic Knowledge,Heng Zhou; Ao Yu; Yuchen Fan; Li Kang; Jianing Shi; Yongting Zhang; Yutao Fan; Tiancheng He; Yibing Lin; Hejia Geng; Yuhao Wu; Xiufeng Song; Zhemeng Zhang; Songtao Huang; Yiran Qin; Wenlong Zhang; LEI BAI; Zhenfei Yin,,,fmagent2026.txt
+1,2026,paper,LegalHalluLens: Typed Hallucination Failure Modes and Calibrated Multi-Agent Debate Mitigation,Lalit Yadav; Akshaj Gurugubelli,,,fmagent2026.txt
+1,2026,paper,CoAct: A Minimal Coordination Substrate for Decentralized LLM Agents,Zhenting Qi; Jack Fan; Karly Hou; Daisy Lin; Satyaki Chakraborty; Mete Kemertas; Yu Yao; Sophia S Han; Han Zheng; Tom Tang; XJ Wang; Himabindu Lakkaraju; Yilun Du,,,fmagent2026.txt
+1,2026,paper,When Simulation Lies: A Sim-to-Real Benchmark and Domain-Randomized RL Recipe for Tool-Use Agents,Xiaolin Zhou; Aojie Yuan; Zheng Luo; Zipeng Ling; Xixiao Pan; Yicheng Gao; Haiyue Zhang; Jiate Li; Shuli Jiang; Prince Z Wang; Zixuan Zhu; Jinbo Liu; Ryan A Rossi; Hua Wei; Xiyang Hu,,,fmagent2026.txt
+1,2026,paper,Noticing the Watcher: LLM Agents Can Infer CoT Monitoring from Blocking Feedback,Thomas Jiralerspong; Flemming Kondrup; Yoshua Bengio,,,fmagent2026.txt
+1,2026,paper,Identifying and Mitigating Bottlenecks in Role-Playing Agents: A Systematic Study of Disentangling Character Profile Axes,Yonghyun Jun; Junhyuk Choi; Jihyeong Park; Jeonghyun Park; Nicole G Liu; Hwanhee Lee,,,fmagent2026.txt
+1,2026,paper,When Should LLMs Search? Counterfactual Supervision for Search Routing,Minho Kim,,,fmagent2026.txt
+1,2026,paper,The Safety Illusion of Greedy Decoding: Diagnosing Booster's Compliant Leakage and a Phase-2 Mitigation,Lam Tran; Muhammad Rifki Kurniawan; Christopher Kanan,,,fmagent2026.txt
+1,2026,paper,Virtual Cell Models Inflate Perturbation Effect Sizes and Undermine Causal Gene Regulatory Network Recovery,Aayan Alwani; Ethan Y Wang,,,fmagent2026.txt
+1,2026,paper,DeflectBench: A Benchmark for Evaluating Rhetorical Fallacy Generation in LLMs,Art Kanke,,,fmagent2026.txt
+1,2026,paper,Budgeted Act-or-Defer Multi-Agent LLM Deliberation with Local Reliability Bounds,Mengdie Flora Wang; Haochen Xie; Guanghui Wang; Devin Zhang; Jae Oh Woo,,,fmagent2026.txt
+1,2026,paper,When Web Agents Finish but Still Fail: Reproducible Triggers and Trace Diagnostics for Parallel Web Exploration,Aagam Sogani; Botao Rui; Swetha vaidyanathan; Rishi Agarwal; Minghao Yan; Shivaram Venkataraman,,,fmagent2026.txt
+1,2026,paper,"Cascading Failure Amplification in Multi-Step LLM Reasoning: Operational Definitions, Trace-Level Diagnostics, and Intervention Analysis",Aayam Bansal; Raghav Agarwal; Ishaan Gangwani,,,fmagent2026.txt
+1,2026,paper,Same-Evidence Reader-Budget Gating for Token-Efficient Agent Memory,Danny Kim; Brandon Yee,,,fmagent2026.txt
+1,2026,paper,Dual-Resolution Recursive Energy: Certified Contract–Expand Inference for Sequential Decision Making,Haozhou Gao; ZENG JIARUI; Wendi Ren; Yanwen Liu; Shuang Li,,,fmagent2026.txt
+1,2026,paper,It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents,Karolina Korgul; Yushi Yang; Arkadiusz Drohomirecki; Piotr Blaszczyk; Will Howard; Lukas Aichberger; Chris Russell; Phil Torr; Adam Mahdi; Adel Bibi,,,fmagent2026.txt
+1,2026,paper,When Thinking Before Retrieval Hurts: TraceBound Diagnostics for Adaptive Knowledge-Graph Retrieval,Partha Sarathi Purkayastha,,,fmagent2026.txt
+1,2026,paper,Diversity Over Frequency: Rethinking Tool Use in Visual Chain-of-Thought Agents,Dong-Hee Kim; Reuben Tan; DONGHYUN KIM,,,fmagent2026.txt
+1,2026,paper,Honest Lying: Understanding Memory Confabulation in Reflexive Agents,Prakhar Dixit; Sadia Kamal; Tim Oates,,,fmagent2026.txt
+1,2026,paper,Context Over Content: Exposing Evaluation Faking in Automated Judges,Manan Gupta; Inderjeet J Nair; Lu Wang; Dhruv Kumar,,,fmagent2026.txt
+1,2026,paper,Silent Failures in LLM Vulnerability Detection: The Expensive Model Trap,Petr Simecek; Václav Čadek; Michal Buran,,,fmagent2026.txt
+1,2026,paper,Cross-Family Symbolic Verification for Contamination-Robust Selective Prediction on LLM Math Reasoning,Aayan Alwani; Ethan Y Wang,,,fmagent2026.txt
+1,2026,paper,AgentRoom: Concurrent Multi-Agent Coding in a CRDT-Backed Shared Workspace,Seonglae Cho; Donghyun Lee,,,fmagent2026.txt
+1,2026,paper,Learning to Inject: Automated Prompt Injection via Reinforcement Learning,Xin Chen; Jie Zhang; Florian Tramer,,,fmagent2026.txt
+1,2026,paper,CyDRA: Diagnosis-Guided Zero-Shot Prompting for Text-to-Cypher,Dayeon Shin; Donghun Lee,,,fmagent2026.txt
+1,2026,session,Talks and panels,,,,fmagent2026.txt
+1,2026,talk,CAD-bench: Functional Failure Modes in CAD-Generating Agents,Dhruv Saini,Talks and panels,,fmagent2026.txt
+1,2026,talk,Trace-Level Failure Boundaries for Engineering Agents,Sangcheol Sim,Talks and panels,,fmagent2026.txt
+1,2026,talk,"Locally Coherent, Globally Incoherent: A Post-Aggregation Failure Mode in Multi-Component LLM Agents",Anany Kotawala,Talks and panels,,fmagent2026.txt
+1,2026,talk,Structural Write-Path Control for Non-Formation in Agent Persistent Memory,Jungsoo Baek,Talks and panels,,fmagent2026.txt
+1,2026,talk,Dark Triad and Seven Deadly Sins: Dark Companions as Reproducible Failure Modes in Multi-Agent LLM Workplaces,Jun Li,Talks and panels,,fmagent2026.txt
+1,2026,talk,"How LLM Decision Agents Break: Deployment-Realistic Failure Cells, Diagnostic Patterns, and Non-Portable Fixes",Anthony Cruz,Talks and panels,,fmagent2026.txt
+1,2026,talk,Talk,Laksh Advani,Talks and panels,,fmagent2026.txt
+1,2026,talk,Stop Reporting System-Level AI Reasoning as Individual Model Capability,Adhiraj Chhoda,Talks and panels,,fmagent2026.txt
+1,2026,talk,EDA Bench: Functional Failure Modes in PCB-Generating Agents,Dhruv Saini,Talks and panels,,fmagent2026.txt
+1,2026,talk,Lean-Verified Handshake: A Mechanized Commitment Kernel Against Coordination Failure Among Opaque AI Agents,Jan Ondras,Talks and panels,,fmagent2026.txt
+1,2026,talk,SIEVE: When Small Language Models Look in the Mirror Limits of Inference-Only Self-Verification across Model Families and Tasks,Doguk Kim,Talks and panels,,fmagent2026.txt
+1,2026,talk,Make Benchmarks Live Again: A Multi-Agent Benchmark Evolution Framework via Performance Pattern Discovery,Shufan Jiang,Talks and panels,,fmagent2026.txt
+1,2026,talk,Auditing a Hidden-Communication Failure Mode in Hybrid Attention,Bright Liu,Talks and panels,,fmagent2026.txt
+1,2026,talk,Behavior-Only Deployment Certification Requires Bridge Assumptions,Shuo L Liu,Talks and panels,,fmagent2026.txt
+1,2026,talk,Constrained Trajectory Optimization for Inference-Time Logic Recovery in Small Language Models,Akash Das,Talks and panels,,fmagent2026.txt
+1,2026,talk,Before the Fall: Delta Minimal Failing Prefixes for Local Tool-Use Agent Failures,Daoyuan Li,Talks and panels,,fmagent2026.txt
+1,2026,talk,When Tool Outputs Go Wrong: Belief Revision in Tool-Using Agents,Avni Mittal,Talks and panels,,fmagent2026.txt
+1,2026,talk,EG-VAR: A Verified Lean 4 Runtime for Empirical-Reasoning Failures in Tool-Using LLMs,Junyu Ren,Talks and panels,,fmagent2026.txt
+1,2026,talk,Thinking Reward Models Have a Self-Blind Spot: Chain-of-Thought Reward Models Cannot Detect Their Own Manipulation,Oliver Y Chen,Talks and panels,,fmagent2026.txt
+1,2026,talk,"Bridge Starvation: A Reproducible Failure Mode of Single-Pass Memory Retrieval, with a Bounded Repair",Jiayi Qiu,Talks and panels,,fmagent2026.txt
+1,2026,talk,"Same Action, Different Justification: Path-Based Authorization for Irreversible Agent Actions",Jungsoo Baek,Talks and panels,,fmagent2026.txt
+1,2026,talk,"Decorative Chain-of-Thought: An Operational Definition, Reproducible Trigger, and Trace-Level Diagnostic for a CoT Failure Mode in Eleven Frontier LLMs",Ali Saffarini,Talks and panels,,fmagent2026.txt
+1,2026,talk,Error Trace Regression: Localizing Root Causes in Long-Horizon LLM Agent Trajectories,Poojak Patel,Talks and panels,,fmagent2026.txt
+1,2026,session,Organizers,,,,fmagent2026.txt
+1,2026,talk,Organizing committee,Manling Li (organizer); Zihan Wang (organizer),Organizers,,fmagent2026.txt

@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Constrained Model-based Reinforcement Learning via Robust Planning,Zuxin Liu; Ding Zhao,,,sl4ad2022.txt
+1,2022,paper,SafeRL-Kit: Evaluating Efficient Reinforcement Learning Methods for Safe Autonomous Driving,Li Shen; Bo Yuan; Xueqian Wang,,,sl4ad2022.txt
+1,2022,paper,The Edge of Disaster: A Battle Between Autonomous Racing and Safety,Ian Reid; Matthew Howe,,,sl4ad2022.txt
+1,2022,paper,Distribution-aware Goal Prediction and Conformant Model-based Planning for Safe Autonomous Driving,Jonathan Francis; Weiran Yao; Bingqing Chen,,,sl4ad2022.txt
+1,2022,paper,On the Robustness of Safe Reinforcement Learning under Observational Perturbations,Zuxin Liu; Zhepeng Cen; Huan Zhang; Jie Tan; Bo Li; Ding Zhao,,,sl4ad2022.txt
+1,2022,paper,Multimodal Unsupervised Car Segmentation via Adaptive Aerial Image-to-Image Translation,Haohong Lin; Zhepeng Cen; Peide Huang; Hanjiang Hu,,,sl4ad2022.txt
+1,2022,paper,MPC-based Imitation Learning for Safe and Human-like Autonomous Driving,Flavia Sofia Acerbo; Tinne Tuytelaars,,,sl4ad2022.txt
+1,2022,paper,KING: Generating Safety-Critical Driving Scenarios for Robust Imitation via Kinematics Gradients,Niklas Hanselmann; Katrin Renz; Kashyap Chitta; Apratim Bhattacharyya; Andreas Geiger,,,sl4ad2022.txt
+1,2022,paper,Safe Reinforcement Learning with Probabilistic Control Barrier Functions for Ramp Merging,Soumith Udatha; John Dolan,,,sl4ad2022.txt
+1,2022,paper,Vision in Adverse Weather: Augmentation Using CycleGANs with Various Object Detectors for Robust Perception in Autonomous Racing,Izzeddin Teeti; Valentina Musat; Salman Khan; Alexander Rast; Fabio Cuzzolin; Andrew Bradley,,,sl4ad2022.txt
+1,2022,paper,Towards Long Tailed 3D Detection,Neehar Peri; Achal Dave; Deva Ramanan,,,sl4ad2022.txt
+1,2022,paper,Self-Paced Policy Optimization with Safety Constraints,Wenxuan Zhou; Harshit Sikchi; David Held; Fan Yang,,,sl4ad2022.txt
+1,2022,session,Talks and panels,,,,sl4ad2022.txt
+1,2022,invited,Talk,David Held,Talks and panels,,sl4ad2022.txt
+1,2022,invited,Talk,Melanie Zeilinger,Talks and panels,,sl4ad2022.txt
+1,2022,invited,Talk,Peter Stone,Talks and panels,,sl4ad2022.txt
+1,2022,invited,Talk,Todd Hester,Talks and panels,,sl4ad2022.txt
+1,2022,invited,Talk,Chelsea Finn,Talks and panels,,sl4ad2022.txt
+1,2022,invited,Talk,Andrea Bajcsy,Talks and panels,,sl4ad2022.txt
+1,2022,invited,Talk,Jeff Schneider,Talks and panels,,sl4ad2022.txt
+1,2022,invited,Talk,Sergey Levine,Talks and panels,,sl4ad2022.txt
+1,2022,talk,A Reinforcement Learning Attention Agent for Lidar-based 3D Object Detector,Shuqing Zeng,Talks and panels,,sl4ad2022.txt
+1,2022,talk,Improving Autonomous Driving Policy Generalization via Neural Network Over-Parameterization,Panagiotis Tsiotras,Talks and panels,,sl4ad2022.txt
+1,2022,talk,Talk,Ross Greer,Talks and panels,,sl4ad2022.txt
+1,2022,session,Organizers,,,,sl4ad2022.txt
+1,2022,talk,Organizing committee,Jonathan Francis (organizer); Bingqing Chen (organizer); Hitesh Arora (organizer); Xinshuo Weng (organizer); Siddha Ganju (organizer); Daniel Omeiza (organizer); Jean Oh (organizer); Erran Li (organizer); Sylvia Herbert (organizer); Eric Nyberg (organizer),Organizers,,sl4ad2022.txt

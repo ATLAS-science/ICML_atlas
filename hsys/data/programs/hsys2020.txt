@@ -1,0 +1,16 @@
+# HSYS 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5726 (read 2026-12-23)
+Predicting Length of Stay in the Intensive Care Unit with Temporal Pointwise Convolutional Networks | Emma Rocheteau {Emma Rocheteau Dblpcgixfgdh}; Pietro Liò {Pietro Liò Dblplxpietrolio}; Stephanie L. Hyland {Stephanie L. Hyland Dblpbhaxaacc}
+MPC-guided Imitation Learning of Neural Network Policies for the Artificial Pancreas | Hongkai Chen {Hongkai Chen Dblpdgxiejdyb}; Nicola Paoletti {Nicola Paoletti Dblpbfxbacgd}; Scott A. Smolka {Scott A. Smolka Dblpsxscottasmolka}; Shan Lin {Shan Lin Dblpbcxdjbcyb}
+Deep Claim: Payer Response Prediction from Claims Data with Deep Learning | Byung-Hak Kim {Byung-Hak Kim Dblpfjxiadg}; Seshadri Sridharan {Seshadri Sridharan Dblpbcaxeadb}; Andy Atwal {Andy Atwal Dblpchaxcbgc}; Varun Ganapathi {Varun Ganapathi Dblphdxdjee}
+@session Talks and panels |
+@invited Talk | Barbara Engelhardt {Barbara Engelhardt Dblpfdxdci}
+@invited Talk | Rumi Chunara {Rumi Chunara Dblpbdaxaeha}
+@invited Talk | Noa Dagan {Noa Dagan Dblpciixjggf}
+@invited & Mohammad Jouni -- Invited Talk | Trishan Panch {Trishan Panch Dblpbbhxjffj}
+@invited Robert Morris -- Invited Talk | Robert JT Morris
+@talk Monitoring Mental Health: Identifying Depressive and Suicidal Sentiments on Online Forums using Deep Learning | Meha Kumar {Meha Kumar Dblpciaxficj}
+@talk Enabling autonomous clinical decision support systems in space through AI-enhanced wearables | Eleni Antoniadou
+@talk Who Should We Test for COVID-19? A Triage Model Built from National Symptom Surveys | Saar Shoer
+@session Organizers |
+@talk Organizing committee | Creighton Heaukulani {Creighton Heaukulani Dblpbdhxdchh} [organizer]; Konstantina Palla {Konstantina Palla Dblpdixcigf} [organizer]; Katherine Heller {Katherine Heller Dblpdcxeead} [organizer]; Niranjani Prasad {Niranjani Prasad Dblpbfjxcbcc} [organizer]; Marzyeh Ghassemi {Marzyeh Ghassemi Dblpbefxgfgd} [organizer]

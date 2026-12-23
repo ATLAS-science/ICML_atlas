@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Fine-tuning the ESM2 protein language model to understand the functional impact of missense variants,Ali Saadat; Jacques Fellay,,,aieb2024.txt
+1,2024,paper,MiniMol: A Parameter-Efficient Foundation Model for Molecular Learning,Kerstin Klaser; Błażej Banaszewski; Samuel Maddrell-Mander; Callum McLean; Luis Müller; Ali Parviz; Shenyang Huang; Andrew Fitzgibbon,,,aieb2024.txt
+1,2024,paper,Graph2Token: Make LLMs Understand Molecule Graphs,Runze Wang; Mingqi Yang; Yanming Shen,,,aieb2024.txt
+1,2024,paper,MSA Pairing Transfomer: protein interaction partner prediction with few-shot contrastive learning,Alex Hawkins-Hooker; Daniel Burkhardt Cerigo; Umberto Lupo; David Jones; Brooks Paige,,,aieb2024.txt
+1,2024,paper,Training Compute-Optimal Protein Language Models,Xingyi Cheng; Bo Chen; Pan Li; Jing Gong; Jie Tang; Le Song,,,aieb2024.txt
+1,2024,paper,xMINT: A Multimodal Integration Transformer for Xenium Gene Imputation,Xiaohui Jiang; Yuxia Xie; Jichun Xie,,,aieb2024.txt
+1,2024,paper,SWUS: Active Learning with Structure Weighted Uncertainty Score,Andrea Karlova; Brooks Paige,,,aieb2024.txt
+1,2024,paper,ABodyBuilder3: Improved and scalable antibody structure predictions,Henry Kenlay; Frederic Dreyer; Daniel Cutting; Daniel Nissley; Charlotte Deane,,,aieb2024.txt
+1,2024,paper,BioinformaticsBench: A collaboratively built large language model benchmark for Bioinformatics reasoning,Varuni Sarwal; Seungmo Lee; Rosemary He; Aingela Kattapuram; Mandy Wang; Eleazar Eskin; Wei Wang; Serghei Mangul,,,aieb2024.txt
+1,2024,paper,RFamLlama: an efficient conditional language model for RNA sequence generation across diverse structural families,Jinyuan Sun; Han Li; Yifan Deng,,,aieb2024.txt
+1,2024,paper,Compressing the Latent Space of Single-Sequence Protein Predictors for Multimodal Generation,Amy X. Lu; Wilson Yan; Vladimir Gligorijevic; Pieter Abbeel; Kevin Yang; Nathan Frey,,,aieb2024.txt
+1,2024,paper,2Bits of Protein: Efficient Protein Language Models at the Scale of 2-bits,Ollie Turnbull; Mohamed Baioumy; Charlotte Deane,,,aieb2024.txt
+1,2024,paper,Rethinking Molecular Design: Integrating Latent Variable and Auto-Regressive Models for Enhanced Goal Directed Generation,Arthur-Louis Heath; maolaaisha aminanmu; Michael Krauthammer,,,aieb2024.txt
+1,2024,paper,Caduceus: Bi-Directional Equivariant Long-Range DNA Sequence Modeling,Yair Schiff; Chia Hsiang Kao; Aaron Gokaslan; Tri Dao; Albert Gu; Volodymyr Kuleshov,,,aieb2024.txt
+1,2024,paper,Are Protein Language Models Compute Optimal?,Yaiza Serrano; Alvaro Ciudad Serrano; Alexis Molina,,,aieb2024.txt
+1,2024,paper,Identifying Biological Priors and Structure in Single-Cell Foundation Models,Flavia Pedrocchi; Stefan Stark; Gunnar Ratsch; Amir Joudaki,,,aieb2024.txt
+1,2024,paper,Cramming Protein Language Model Training in 24 GPU Hours,Nathan Frey; Taylor Joren; Aya Ismail; Allen Goodman; Richard Bonneau; Kyunghyun Cho; Vladimir Gligorijevic,,,aieb2024.txt
+1,2024,paper,Learning Generative Population Models From Multiple Clinical Datasets Via Probabilistic Programming,João Loula; Katie Collins; Ulrich Schaechtle; Josh Tenenbaum; Adrian Weller; Feras Saad; Timothy O'Donnell; Vikash Mansinghka,,,aieb2024.txt
+1,2024,paper,Pre-training of Single-cell Language Models through Genetic Pathway Learning,Xuxi Chen; Zhangyang “Atlas” Wang; Marinka Zitnik; Manolis Kellis; Tianlong Chen,,,aieb2024.txt
+1,2024,paper,Interactome-scale comparison of co-immunoprecipitation and yeast two-hybrid assays for protein interaction prediction,Kapil Devkota; Lenore Cowen; Rohit Singh,,,aieb2024.txt
+1,2024,paper,Generative Model for Small Molecules with Latent Space RL Fine-Tuning to Protein Targets,Ulrich Armel Mbou Sob; Qiulin Li; Miguel Arbesú; Oliver Bent; Andries Smit; Arnu Pretorius,,,aieb2024.txt
+1,2024,paper,Likelihood-based fine-tuning of protein language models for few-shot fitness prediction and design,Alex Hawkins-Hooker; Jakub Kmec; Oliver Bent; Paul Duckworth,,,aieb2024.txt
+1,2024,paper,One-Versus-Others Attention: Scalable Multimodal Integration for Biomedical Data,Michal Golovanevsky; Eva Schiller; Akira Nair; Ritambhara Singh; Carsten Eickhoff,,,aieb2024.txt
+1,2024,paper,Geometric Algebra based encoding for graph prompting,Sotirios Panagiotis Chytas; Rudrasis Chakraborty; Vikas Singh,,,aieb2024.txt
+1,2024,paper,FusOn-pLM: A Fusion Oncoprotein-Specific Language Model via Focused Probabilistic Masking,Sophia Vincoff; Shrey Goel; Kseniia Kholina; Pranam Chatterjee,,,aieb2024.txt
+1,2024,paper,Injecting Hierarchical Biological Priors into Graph Neural Networks for Flow Cytometry Prediction,Fatemeh Nassajian Mojarrad; Lorenzo Bini; Thomas Matthes; Stephane Marchand-Maillet,,,aieb2024.txt
+1,2024,paper,ProtMamba: a homology-aware but alignment-free protein state space model,Damiano Sgarbossa; Cyril Malbranke; Anne-Florence Bitbol,,,aieb2024.txt
+1,2024,paper,Simple and Effective Masked Diffusion Language Models,Subham Sekhar Sahoo; Marianne Arriola; Aaron Gokaslan; Edgar Marroquin; Alexander Rush; Yair Schiff; Justin Chiu; Volodymyr Kuleshov,,,aieb2024.txt
+1,2024,paper,MolEval: An Evaluation Toolkit for Molecular Embeddings via LLMs,Shaghayegh Sadeghi; Ali Forooghi; Jianguo Lu; Alioune Ngom,,,aieb2024.txt
+1,2024,paper,scTree: Discovering Cellular Hierarchies in the Presence of Batch Effects in scRNA-seq Data,Moritz Vandenhirtz; Florian Barkmann; Laura Manduchi; Valentina Boeva; Julia Vogt,,,aieb2024.txt
+1,2024,paper,Prot2Token: A multi-task framework for protein language processing using autoregressive language modeling,Pourmirzaei; Farzaneh Esmaili; Mohammadreza Pourmirzaeioliaei; Duolin Wang; Dong Xu,,,aieb2024.txt
+1,2024,paper,Multi-Task Training Increases Native Sequence Recovery of Antigen-Specific T-cell Receptor Sequences,Dhuvarakesh Karthikeyan; Alex Rubinsteyn,,,aieb2024.txt
+1,2024,paper,A generative foundation model for antibody sequence understanding,Justin Barton; Aretas Gaspariunas; David Yadin; Jorge Dias; Francesca Nice; Danielle Minns; Olivia Snudden; Chelsea Povall; Sara Tomas; Harry Dobson; James Farmery; Jinwoo Leem; Jacob Galson,,,aieb2024.txt
+1,2024,paper,PLUTO: Pathology-Universal Transformer,Dinkar Juyal; Harshith Padigela; Chintan Shah; Daniel Shenker; Natalia Harguindeguy; Yi Liu; Blake Martin; Yibo Zhang; Michael Nercessian; Miles Markey; Isaac Finberg; Kelsey Luu; Daniel Borders; Syed Ashar Javed; Emma Krause; Raymond Biju; Aashish Sood; Allen Ma; Jackson Nyman; John Shamshoian; Guillaume Chhor; Darpan Sanghavi; Marc Thibault; Limin Yu; Fedaa Najdawi; Jennifer Hipp; Darren Fahy; Benjamin Glass; Eric Walk; John Abel; Harsha pokkalla; Andrew Beck; Sean Grullon,,,aieb2024.txt
+1,2024,paper,Enhancing Single-Cell VAE Latent Space via Semi-Supervision,Meichen Gong; Konstantin Ivanov; Merja Heinäniemi; Ville Hautamäki,,,aieb2024.txt
+1,2024,paper,Towards generalizable particle picking in Cryo-EM images by leveraging Masked AutoEncoders,Andreas Zamanos; Panagiotis Koromilas; Giorgos Bouritsas; Panagiotis Kastritis; Yannis Panagakis,,,aieb2024.txt
+1,2024,session,Talks and panels,,,,aieb2024.txt
+1,2024,invited,Burkhard Rost (Artificial Intelligence Deciphers the Code of Life Written in Proteins),Prof. Burkhard Rost,Talks and panels,,aieb2024.txt
+1,2024,invited,Talk,David Page,Talks and panels,,aieb2024.txt
+1,2024,invited,Talk,Lenore Cowen,Talks and panels,,aieb2024.txt
+1,2024,talk,High-Resolution In Silico Painting with Generative Models,Trang Le,Talks and panels,,aieb2024.txt
+1,2024,session,Organizers,,,,aieb2024.txt
+1,2024,talk,Organizing committee,Navid NaderiAlizadeh (organizer); Samuel Sledzieski (organizer); Kanchan Jha (organizer); Meghana Kshirsagar (organizer); Rohit Singh (organizer); Quincey Justman (organizer),Organizers,,aieb2024.txt

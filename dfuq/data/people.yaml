@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aaditya-ramdas-dblpbbhxdfbi, dblp: "117/3518"}
+  - {id: name:adam-fisch-dblpbicxccbb, dblp: "182/2211"}
+  - {id: name:aldo-solari-dblpfixdbdj, dblp: "58/3139"}
+  - {id: name:anastasios-angelopoulos-dblpcedxfiff, dblp: "243/5855"}
+  - {id: name:benjamin-kompa-dblpcbixfdac, dblp: "218/5302"}
+  - {id: name:chirag-gupta-dblpgexehfg, dblp: "64/4756"}
+  - {id: name:christopher-jung-dblpaixighgyb, dblp: "08/8676-1"}
+  - {id: name:emmanuel-j-candes-dblpcixjdc, dblp: "28/932"}
+  - {id: name:eyke-hullermeier-dblphxeykehullermeier, dblp: "h/EykeHullermeier"}
+  - {id: name:giovanni-cherubin-dblpbgaxjdic, dblp: "160/9382"}
+  - {id: name:gregoire-martinon-dblpebdxgjed, dblp: "413/6943"}
+  - {id: name:kilian-q-weinberger-dblpiixeiab, dblp: "88/4801"}
+  - {id: name:konstantinos-chatzikokolakis-dblpdcxifi, dblp: "32/858"}
+  - {id: name:martin-jaggi-dblpbhxeeac, dblp: "17/4402"}
+  - {id: name:matteo-fontana-dblpcfbxdccb, dblp: "251/3221"}
+  - {id: name:michael-jordan-dblpjxmichaelijordan, dblp: "j/MichaelIJordan"}
+  - {id: name:nicolas-j-b-brunel-dblpcehxbdij, dblp: "247/1389"}
+  - {id: name:peter-hoff-dblpcbgxedde, dblp: "216/4334"}
+  - {id: name:richard-berk-dblpbdhxfdah, dblp: "137/5307"}
+  - {id: name:ryan-tibshirani-dblpjfxdach, dblp: "95/3027"}
+  - {id: name:sharon-li-dblpbeexgaihyb, dblp: "144/6087-1"}
+  - {id: name:shengjia-zhao-dblpbhdxfbcc, dblp: "173/5122"}
+  - {id: name:stephen-bates-dblpehxghic, dblp: "47/6782"}
+  - {id: name:vera-djordjilovic-dblpbjhxibga, dblp: "197/8160"}
+  - {id: name:vianney-taquet-dblpdcfxfffe, dblp: "325/5554"}
+  - {id: name:yiyou-sun-dblpcbbxfgda, dblp: "211/5630"}

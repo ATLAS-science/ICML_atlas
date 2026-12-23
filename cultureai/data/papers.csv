@@ -1,0 +1,73 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Evaluating AI as a Cultural Technology,Cody Kommers; Drew Hemment,,,cultureai2026.txt
+1,2026,paper,Spoiler Alert: Narrative Forecasting as a Metric for Tension in LLM Storytelling,Peiqi Sui; Yutong Zhu; Tianyi Cheng; Peter West; Richard J So; Hoyt Long; Ari Holtzman,,,cultureai2026.txt
+1,2026,paper,Does Persona Make LLM a K-pop Fan? A Pilot Study of LLM-Based Online Concert Audience Agents,Kirak Kim; Hyojin Kim; Yejin Son; Sungyoung Kim; Kyung Myun Lee,,,cultureai2026.txt
+1,2026,paper,Where Models Concentrate and Humans Spread: Toward Cultural Reach in Generative AI,Zini Yang; Richard J So; Emily Wenger,,,cultureai2026.txt
+1,2026,paper,Reading Models’ Self-Defense: Narratology as Legibility Instrument for Cultural AI Evaluation,Seohyon Jung; Songeun Chae; Donghoon Jung; Jiwoo Choi,,,cultureai2026.txt
+1,2026,paper,"A Charter for Cultural AI Evaluation: Methodological Principles for Long-Tail, Cross-Cultural Tasks",Federico Pianzola; Arianna Graciotti,,,cultureai2026.txt
+1,2026,paper,IndicDB - Benchmarking Multilingual Text-to-SQL Capabilities in Indian Languages,Aviral Dawar; Roshan Karanth; Vikram Goyal; Dhruv Kumar,,,cultureai2026.txt
+1,2026,paper,What Could Cézanne Have Painted? Geometric Search for Stylistic Gaps in Embedding Spaces,Fernando Javier Aguilar Canto; Hiram Calvo; Ricardo Menchaca-Mendez,,,cultureai2026.txt
+1,2026,paper,What Gets Lost When Memory Becomes Media? Evaluating AI-Generated Oral History Visualization,Kwangsuk Park; jaehyun koo; Jiyeon Lee; Anjung Tan; Hyoungchul park,,,cultureai2026.txt
+1,2026,paper,"What If Chinese Were Latinized? A Counterfactual Study of Script, Tokenization, and Language Modeling",Zijie Zheng; Ej Zhou,,,cultureai2026.txt
+1,2026,paper,Korean Culture into LLM Alignment: From Refusal to Cultural Coherence,MIN JAE JUNG; Minwoo Kim,,,cultureai2026.txt
+1,2026,paper,GlotOCR Bench: OCR Models Still Struggle Beyond a Handful of Unicode Scripts,Amir Hossein Kargaran; Nafiseh Nikeghbal; Jana Diesner; François Yvon; Hinrich Schuetze,,,cultureai2026.txt
+1,2026,paper,Whose Interpretation Counts? Reading Generative AI as an Interpretive Technology Across UK and Indian Households,Varad Vishwarupe; Marina Jirotka; Samruddhi Saoji; Shwetanshu Shekhar; Gururaj Shinde; Ritu Kuklani; Meshari M Alwazae; Haazique Sayyed,,,cultureai2026.txt
+1,2026,paper,Detecting and Mitigating Bias by Treating Fairness as a Symmetry Operation,Nishit Singh,,,cultureai2026.txt
+1,2026,paper,The Language of Bargaining: Linguistic Effects in LLM Negotiations,Stuti Sinha; Himanshu Kumar; Aryan R Mandapati; Rakshit Sakhuja; Dhruv Kumar,,,cultureai2026.txt
+1,2026,paper,LLMs Exhibit Significantly Lower Uncertainty in Creative Writing Than Professional Writers,Peiqi Sui,,,cultureai2026.txt
+1,2026,paper,AI as Cultural Mediation: Agentic Sanskrit–English Translation with Linguistic Grounding,Jintao Ma; Junwen SHEN; Xinyue WANG; Leqi LIU; Dengkui Hou; lingxiang hu; nicolas turenne; Dun Li,,,cultureai2026.txt
+1,2026,paper,Fine-Tuning as Repair? Care Ethics and Situated Knowledges in LLM Alignment Cultures,Lara Dal Molin; Jacqueline Rowe,,,cultureai2026.txt
+1,2026,paper,"Cultural Fermentation: on Craft, Ecology, Listening, and Safety",Lu Yao; Luisa Ji,,,cultureai2026.txt
+1,2026,paper,PAUSE: Editable Strategy Artifacts for Long-Form Cultural Story Adaptation,Taaha Kazi; Vasu Sharma; Mohammad Saifullah; Abdur Rahman,,,cultureai2026.txt
+1,2026,paper,NarrativeWorldBench: A Frontier-Saturated Benchmark and a Latent World Model for Long-Horizon Co-Creative Audio Drama,Logan Mann; Abdur Rahman; Mohammad Saifullah; Taaha Kazi; Vasu Sharma,,,cultureai2026.txt
+1,2026,paper,KG-FairDiff: Knowledge Graph-Guided Prompt Refinement for Demographically Fair Text-to-Image Generation,Farbod Davoodi; seyedreza tavakoli; Pooriya Safaei; Sana Harighi; Parsa Gholami; Amirali Amini; Kimia Vanaei; Emad Firoozi; Parham Abed Azad; Babak Khalaj; Siavash Ahmadi; Amir Payberah; Mohammad H Rohban; Mehdi Noroozi; Soheil Kolouri; Ali Diba,,,cultureai2026.txt
+1,2026,paper,AI-Assisted Video Montage as Coordination: Design Guidelines for Platforms of Interactive Agent-based Multimodal Synthesis,Luís Arandas; Mick Grierson,,,cultureai2026.txt
+1,2026,paper,Environmental Slow AI: Design Principles for Generative Systems,Vanessa Utz,,,cultureai2026.txt
+1,2026,paper,Talk,Ying Tang; Argya Hanisi; Tia D Setiani; Irfani A Salsabila; Inria A Zahra,,,cultureai2026.txt
+1,2026,paper,Injecting Knowledge from Social Science Journals to Improve Indonesian Cultural Understanding by LLMs,Adimulya Kartiyasa; Bao Gia Cao; Albert Boyang Li,,,cultureai2026.txt
+1,2026,paper,Interpretive Anchoring for Culturally Situated LLM Evaluation,Cheng Wu; Vishal Anand; Jaya Krishna Mandivarapu; Xiya Liu; Rui Zhuang,,,cultureai2026.txt
+1,2026,paper,"Repertoires, Not Scores: Instability as Signal in Cultural Evaluation of LLMs",Suchir Salhan; Filip Trhlík; Diana Galvan-Sosa; Paula Buttery,,,cultureai2026.txt
+1,2026,paper,SEA-MU: Cultural Meme Understanding Benchmark for Southeast Asia,Bao Gia Cao; Adimulya Kartiyasa; Ponpavi Sangsuradej; Albert Boyang Li,,,cultureai2026.txt
+1,2026,paper,AI is (not) the new..”: A Diagnostic Analogy Framework for Generative AI’s Cultural Impacts,Rida Qadri; Vinodkumar Prabhakaran; Remi Denton,,,cultureai2026.txt
+1,2026,paper,Culturally-Adapted Red-Teaming Across East and Southeast Asian Contexts: A Methodological and Comparative Analysis,Hyeji Choi; YongTaek Lim; Minwoo Kim,,,cultureai2026.txt
+1,2026,paper,Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data,Jessica Dai; Sean Garcia; Emma Pierson; Benjamin Recht; Nika Haghtalab,,,cultureai2026.txt
+1,2026,paper,Stress-Testing Emotional Support Models: Moving from Homogeneous to Diverse Help Seekers,Chaewon Heo; Cheyon Jin; Yohan Jo,,,cultureai2026.txt
+1,2026,paper,Operative Contexts: Belief Revision and Memory in Agentic AI,Emma Cabale; Selina Guter; Philippe Beraud; Philippe Limantour,,,cultureai2026.txt
+1,2026,paper,Manga109-v2026: Revisiting Manga109 Annotations for Modern Manga Understanding,Jeonghun Baek; Atsuyuki Miyai; Shota Onohara; Hikaru Ikuta; Kiyoharu Aizawa,,,cultureai2026.txt
+1,2026,paper,SAFE: Segment-Aware Filtering and Evaluation for Lyric Content Moderation,Peng Zhang; Jiawen Xie; Zihan Su,,,cultureai2026.txt
+1,2026,paper,When Perspective Becomes Control: Verifying Role-Conditioned Image Generation,HYUNSUK CHUNG; Caren Han; Kyungreem Han; Sang-Wook Yi,,,cultureai2026.txt
+1,2026,paper,Code-Switching Reveals Anchor Bias in Multilingual Large Language Models,Jeonghyun Park; Seunghyun Yoon; Hwanhee Lee,,,cultureai2026.txt
+1,2026,paper,Plural Voices: A Cultural Contestability Framework for Evaluating AI-Mediated Service Work,Adrian Mak; Supheakmungkol Sarin; Edward Tsoi; Wing-Yee Lau; Alejandro Reyes,,,cultureai2026.txt
+1,2026,paper,"Toward a 21st Century Turing Test: Games, Authority, and Interpretive Intelligence in AI",Thomas Gaskin; Richard J So; Milena Tsvetkova,,,cultureai2026.txt
+1,2026,paper,A Vision for Cultural Alignment: Opportunities and Safety Imperatives for AI in Mental Health Support,Nirupama Sri Ranga Ratna Kandala; Akshata Moharir; Niva Manchanda; Samantha Adorno,,,cultureai2026.txt
+1,2026,paper,Robustness of Cultural Norm Reasoning Under Language and Context Perturbations,Ankita Maity; Sajag Swami; Van Ngo; Akhil Arora; Nikita Moghe,,,cultureai2026.txt
+1,2026,paper,Causal Mechanisms of the Gender Pay Gap,Sarah Razack; Brandon Yee; Pairie Koh; Jiayi Fu,,,cultureai2026.txt
+1,2026,paper,StylisticBias: A Few Human Visual Cues Drive Most Social Bias in MLLMs,Shaghayegh kolli; Timo Cavelius; Nafiseh Nikeghbal; Samantha Dalal; Jana Diesner,,,cultureai2026.txt
+1,2026,paper,When East Asia Loses Its Names: Interpreting Neighborhood Effect and Cultural Generalization in Vision-Language Models,Youngsik Yun; Yusang Cho; Jihie Kim,,,cultureai2026.txt
+1,2026,paper,CuPS: Measuring Cultural Preference Signatures in LLM/VLM Agents and Their Steering by Profile Memories,Kyeongseon Kim; GeonU Kim; Joohyun Chang; Hyeyeon Kim; Tae-Hyun Oh,,,cultureai2026.txt
+1,2026,paper,Cultural Fidelity in English-to-Hindi Translation: A Preservation–Fluency Frontier for Gender Recoverability,Samyak Savi; Chavi Gupta; Shreyas Gantayet; Tanay Sodha; Dhruv Kumar,,,cultureai2026.txt
+1,2026,session,Talks and panels,,,,cultureai2026.txt
+1,2026,invited,"Panel: ""What do we want from AI in the cultural dimension?",Cody Kommers; Lauren Klein; Ted Underwood; Maria Antoniak; Joel Z Leibo,Talks and panels,,cultureai2026.txt
+1,2026,talk,Talk,Lauren Klein,Talks and panels,,cultureai2026.txt
+1,2026,talk,Talk,Ted Underwood,Talks and panels,,cultureai2026.txt
+1,2026,talk,Talk,Maria Antoniak,Talks and panels,,cultureai2026.txt
+1,2026,talk,Talk,Joel Z Leibo,Talks and panels,,cultureai2026.txt
+1,2026,talk,Caesar Speaks Again: Bringing Historical Characters to Life using AI-Driven Avatars for Immersive Cultural Heritage in AR,Stephen Uzor,Talks and panels,,cultureai2026.txt
+1,2026,talk,Beyond Hallucination: Evaluating Cultural and Institutional Misinterpretation in Public-Facing LLMs,Oleh Bohatov,Talks and panels,,cultureai2026.txt
+1,2026,talk,Agonistic AI: Advancing Interpretive Pluralism in the Cultural AI Value Space,Tessa Haining,Talks and panels,,cultureai2026.txt
+1,2026,talk,"Mise en Place for Taste: Recipes, Connoisseurship, and Cultural Competence in Generative AI",Jun Li,Talks and panels,,cultureai2026.txt
+1,2026,talk,Tokenization as Cultural Erasure: How Corpus Composition Shapes the Representation of Aymara Morphology in NLP Systems,BRUNO FERNANDO SILVA PLATA,Talks and panels,,cultureai2026.txt
+1,2026,talk,The Modular Encyclopedia: LLMs and the Assemblage of Cultural Knowledge,Giulia Taurino,Talks and panels,,cultureai2026.txt
+1,2026,talk,What Makes AI a Good Cultural Mediator? Evidence from Literary Paratexts,Mengyuan Zhou,Talks and panels,,cultureai2026.txt
+1,2026,talk,Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation,Archana Prasad,Talks and panels,,cultureai2026.txt
+1,2026,talk,What Do Historical Language Models Model?,Thierry Poibeau,Talks and panels,,cultureai2026.txt
+1,2026,talk,Consensus Is Not Enough: Disagreement-Preserving Evaluation for Cultural AI,Robert Sneiderman,Talks and panels,,cultureai2026.txt
+1,2026,talk,Towards A New Toolkit for Measuring AI-Enabled Influence Operations,Shannon Yang,Talks and panels,,cultureai2026.txt
+1,2026,talk,The Homogenization Problem in LLMs: Towards Meaningful Diversity in AI Safety,Ian Rios-Sialer,Talks and panels,,cultureai2026.txt
+1,2026,talk,Care Is Not a Style Transfer Task: Evaluating Culturally Grounded Clinical AI,Priyanshi Garg,Talks and panels,,cultureai2026.txt
+1,2026,talk,The Time of the Latent: Evaluating Cultural AI Through Human–AI Creative Trajectories,Manuela Violi,Talks and panels,,cultureai2026.txt
+1,2026,talk,Talk,Jiahang Luo,Talks and panels,,cultureai2026.txt
+1,2026,talk,What does a surplus of interpretations consume?,Andrew Buzzell,Talks and panels,,cultureai2026.txt
+1,2026,talk,Evolution of Cooperation in LLM Societies : A Multi-Lingual Examination,Kriti Mahajan,Talks and panels,,cultureai2026.txt
+1,2026,session,Organizers,,,,cultureai2026.txt
+1,2026,talk,Organizing committee,Cody Kommers (organizer); Drew Hemment (organizer); Meredith Martin (organizer); Canfer Akbulut (organizer); Matthew Wilkens (organizer); Adam Sobey (organizer),Organizers,,cultureai2026.txt

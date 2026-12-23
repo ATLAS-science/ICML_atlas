@@ -1,0 +1,30 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:gerhard-widmer-dblpwxgerhardwidmer,Gerhard Widmer,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:hossein-taghavi-dblpchdxabde,Hossein Taghavi,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:jongpil-lee-dblpjfxecbf,Jongpil Lee,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:juhan-nam-dblpbgxidai,Juhan Nam,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:minz-won-dblpcaixedde,Minz Won,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:nagendra-kamath-dblpcefxjcec,Nagendra Kamath,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:sanghyuk-chun-dblpcbdxbajf,Sanghyuk Chun,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:seungheon-doh-dblpchbxhibf,Seungheon Doh,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:shervin-ardeshir-dblpbfaxecdi,Shervin Ardeshir,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:shreyan-chowdhury-dblpcbcxgehi,Shreyan Chowdhury,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:tae-hong-park-dblpigxjaae,Tae Hong Park,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:verena-haunschmid-dblpbijxiaai,Verena Haunschmid,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:xavier-serra-dblpabxcgia,Xavier Serra,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
+name:erik-schmidt-dblpcccxcibg,Erik Schmidt,,0,0,0,0,0,3,0,2017,2020,2017 2019 2020,0,-1,medium,"speaker or session chair only, known by name"
+name:fabien-gouyon-dblpfbxcaig,Fabien Gouyon,,0,0,0,0,0,3,0,2017,2020,2017 2019 2020,0,-1,medium,"speaker or session chair only, known by name"
+name:gert-lanckriet-dblpccxcdgi,Gert Lanckriet,,0,0,0,0,0,3,0,2017,2020,2017 2019 2020,0,-1,medium,"speaker or session chair only, known by name"
+name:oriol-nieto-dblpbcaxdied,Oriol Nieto,,0,0,0,0,0,3,0,2017,2020,2017 2019 2020,0,-1,medium,"speaker or session chair only, known by name"
+name:katherine-kinnaird,Katherine Kinnaird,,0,0,0,0,0,2,0,2019,2020,2019 2020,0,-1,medium,"speaker or session chair only, known by name"
+name:barbara-rychalska-dblpbigxhcfh,Barbara Rychalska,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:beici-liang-dblpcaixcedh,Beici Liang,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:delia-fano-yela-dblpbigxhjca,Delia Fano Yela,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:ed-chi-dblpbdxdba,Ed Chi,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:elena-georgieva-dblpdedxifcj,Elena Georgieva,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:eva-zangerle-dblpdbxibjj,Eva Zangerle,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:joseph-o-cleveland,Joseph O Cleveland,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:jure-leskovec-dblplxjureleskovec,Jure Leskovec,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:matthias-mauch-dblpfbxhgef,Matthias Mauch,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:shiva-ebrahimi-dblpdgjxigej,Shiva Ebrahimi,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yves-raimond-dblpidxffda,Yves Raimond,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

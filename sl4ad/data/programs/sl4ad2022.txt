@@ -1,0 +1,28 @@
+# SL4AD 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13475 (read 2026-12-23)
+Constrained Model-based Reinforcement Learning via Robust Planning | Zuxin Liu {Zuxin Liu Dblpcchxdbdh}; Ding Zhao {Ding Zhao Dblpbdfxhcac}
+SafeRL-Kit: Evaluating Efficient Reinforcement Learning Methods for Safe Autonomous Driving | Li Shen {Li Shen Dblpjbxdgiayi}; Bo Yuan {Bo Yuan Dblpebxbggcyd}; Xueqian Wang {Xueqian Wang Dblpedxdfgdyb}
+The Edge of Disaster: A Battle Between Autonomous Racing and Safety | Ian Reid; Matthew Howe {Matthew Howe Dblpdaexibai}
+Distribution-aware Goal Prediction and Conformant Model-based Planning for Safe Autonomous Driving | Jonathan Francis {Jonathan Francis Dblpdjxjjfc}; Weiran Yao {Weiran Yao Dblpbjcxdcjf}; Bingqing Chen {Bingqing Chen Dblpcfcxdeda}
+On the Robustness of Safe Reinforcement Learning under Observational Perturbations | Zuxin Liu {Zuxin Liu Dblpcchxdbdh}; Zhepeng Cen {Zhepeng Cen Dblpcfexgbic}; Huan Zhang {Huan Zhang Dblpcdxbhjhyb}; Jie Tan {Jie Tan Dblpibxhebjyb}; Bo Li {Bo Li Dblpfaxdeacycg}; Ding Zhao {Ding Zhao Dblpbdfxhcac}
+Multimodal Unsupervised Car Segmentation via Adaptive Aerial Image-to-Image Translation | Haohong Lin {Haohong Lin Dblpbfexhjhc}; Zhepeng Cen {Zhepeng Cen Dblpcfexgbic}; Peide Huang {Peide Huang Dblpcjfxigef}; Hanjiang Hu {Hanjiang Hu Dblpcejxfhge}
+MPC-based Imitation Learning for Safe and Human-like Autonomous Driving | Flavia Sofia Acerbo {Flavia Sofia Acerbo Dblpccfxacce}; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic}
+KING: Generating Safety-Critical Driving Scenarios for Robust Imitation via Kinematics Gradients | Niklas Hanselmann {Niklas Hanselmann Dblpcghxffgg}; Katrin Renz {Katrin Renz Dblpchjxgfhj}; Kashyap Chitta {Kashyap Chitta Dblpccaxdhgf}; Apratim Bhattacharyya {Apratim Bhattacharyya Dblpbiaxfjgi}; Andreas Geiger {Andreas Geiger Dblpeaxficfyb}
+Safe Reinforcement Learning with Probabilistic Control Barrier Functions for Ramp Merging | Soumith Udatha {Soumith Udatha Dblpchgxifjj}; John Dolan {John Dolan Dblpfdxbahbj}
+Vision in Adverse Weather: Augmentation Using CycleGANs with Various Object Detectors for Robust Perception in Autonomous Racing | Izzeddin Teeti {Izzeddin Teeti Dblpdajxhdhg}; Valentina Musat {Valentina Musat Dblpcfaxfeci}; Salman Khan {Salman Khan Dblpdcxghdfye}; Alexander Rast {Alexander Rast Dblpchfxheja}; Fabio Cuzzolin {Fabio Cuzzolin Dblpgaxcjbj}; Andrew Bradley {Andrew Bradley Dblpjfxbiab}
+Towards Long Tailed 3D Detection | Neehar Peri {Neehar Peri Dblpcebxfaje}; Achal Dave {Achal Dave Dblpbfgxbbgb}; Deva Ramanan {Deva Ramanan Dblpejxeii}
+Self-Paced Policy Optimization with Safety Constraints | Wenxuan Zhou {Wenxuan Zhou Dblphixjjhfyb}; Harshit Sikchi {Harshit Sikchi Dblpchbxeggd}; David Held {David Held Dblpccxbbbeh}; Fan Yang
+@session Talks and panels |
+@invited Talk | David Held {David Held Dblpccxbbbeh}
+@invited Talk | Melanie Zeilinger {Melanie Zeilinger Dblpebxhbec}
+@invited Talk | Peter Stone {Peter Stone Dblpsxpeterstone}
+@invited Talk | Todd Hester {Todd Hester Dblpdexgdcf}
+@invited Talk | Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+@invited Talk | Andrea Bajcsy {Andrea Bajcsy Dblpcaixajjh}
+@invited Talk | Jeff Schneider {Jeff Schneider Dblpdixceh}
+@invited Talk | Sergey Levine {Sergey Levine Dblpiaxhfje}
+@talk A Reinforcement Learning Attention Agent for Lidar-based 3D Object Detector | Shuqing Zeng {Shuqing Zeng Dblpbgxdfhj}
+@talk Improving Autonomous Driving Policy Generalization via Neural Network Over-Parameterization | Panagiotis Tsiotras {Panagiotis Tsiotras Dblpedxfjfg}
+@talk Talk | Ross Greer {Ross Greer Dblpchixifjh}
+@session Organizers |
+@talk Organizing committee | Jonathan Francis {Jonathan Francis Dblpdjxjjfc} [organizer]; Bingqing Chen {Bingqing Chen Dblpcfcxdeda} [organizer]; Hitesh Arora {Hitesh Arora Dblpbddxhgbb} [organizer]; Xinshuo Weng {Xinshuo Weng Dblpbjcxbjfc} [organizer]; Siddha Ganju {Siddha Ganju Dblpbjjxcdde} [organizer]; Daniel Omeiza {Daniel Omeiza Dblpcdaxdehb} [organizer]; Jean Oh {Jean Oh Dblpgcxeiga} [organizer]; Erran Li [organizer]; Sylvia Herbert {Sylvia Herbert Dblpbjcxdcec} [organizer]; Eric Nyberg {Eric Nyberg Dblpafxfjf} [organizer]

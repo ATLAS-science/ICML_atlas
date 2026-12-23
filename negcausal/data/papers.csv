@@ -1,0 +1,43 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Hölder Bounds for Sensitivity Analysis in Causal Reasoning,Serge Assaad; Shuxi Zeng; Henry Pfister; Fan Li; Lawrence Carin,,,negcausal2021.txt
+1,2021,paper,Causal Gradient Boosting: Boosted Instrumental Variables Regression,Edvard Bakhitov; Amandeep Singh,,,negcausal2021.txt
+1,2021,paper,Strategic Instrumental Variable Regression: Recovering Causal Relationships From Strategic Responses,Keegan Harris; Dung Ngo; Logan Stapleton; Hoda Heidari; Steven Wu,,,negcausal2021.txt
+1,2021,paper,Deep Causal Inequalities: Demand Estimation in Differentiated Products Markets,Edvard Bakhitov; Amandeep Singh; Jiding Zhang,,,negcausal2021.txt
+1,2021,paper,Causal Inference Struggles with Agency on Online Platforms,Smitha Milli; Luca Belli; Moritz Hardt,,,negcausal2021.txt
+1,2021,paper,Variational Causal Networks: Approximate Bayesian Inference over Causal Structures,Yashas Annadani; Jonas Rothfuss; Alexandre Lacoste; Nino Scherrer; Anirudh Goyal; Yoshua Bengio; Stefan Bauer,,,negcausal2021.txt
+1,2021,paper,Optimal transport for causal discovery,Ruibo Tu; Kun Zhang; Hedvig Kjellström; Cheng Zhang,,,negcausal2021.txt
+1,2021,paper,Doing Great at Estimating CATE? On the Neglected Assumptions in Benchmark Comparisons of Treatment Effect Estimators,Alicia Curth; Mihaela van der Schaar,,,negcausal2021.txt
+1,2021,paper,Under-exploring in Bandits with Confounded Data,Nihal Sharma; Soumya Basu; Karthikeyan Shanmugam; Sanjay Shakkottai,,,negcausal2021.txt
+1,2021,paper,The Adaptive Doubly Robust Estimator for Policy Evaluation in Adaptive Experiments,Masahiro Kato; Shota Yasui; Kenichiro McAlinn,,,negcausal2021.txt
+1,2021,paper,Causal-BALD: Deep Bayesian Active Learning of Outcomes to Infer Treatment-Effects from Observational Data,Andrew Jesson; Panagiotis Tigas; Joost van Amersfoort; Andreas Kirsch; Uri Shalit; Yarin Gal,,,negcausal2021.txt
+1,2021,paper,VICAUSE: Simultaneous missing value imputation and causal discovery,Pablo Morales-Alvarez; Angus Lamb; Simon Woodhead; Simon Pyton Jones; Miltiadis Allamanis; Cheng Zhang,,,negcausal2021.txt
+1,2021,paper,Typing assumptions improve identification in causal discovery,Philippe Brouillard; Perouz Taslakian; Alexandre Lacoste; Sébastien Lachapelle; Alexandre Drouin,,,negcausal2021.txt
+1,2021,paper,Understanding the Role of Prognostic Factors and Effect Modifiers in Heterogeneity of Treatment Effect using a Within-Subjects Analysis of Variance,Rianne Schouten; Mykola Pechenizkiy,,,negcausal2021.txt
+1,2021,paper,Discovering Latent Causal Variables via Mechanism Sparsity: A New Principle for Nonlinear ICA,Sébastien Lachapelle; Pau Rodriguez; Remi Le Priol; Alexandre Lacoste,,,negcausal2021.txt
+1,2021,paper,Bayesian Inference for Partial Identification of Multiple Treatment Effects,Alexander Franks; Jiajing Zheng,,,negcausal2021.txt
+1,2021,paper,DRTCI: Learning Disentangled Representations for Temporal Causal Inference,Garima Gupta; Lovekesh Vig; Gautam Shroff,,,negcausal2021.txt
+1,2021,paper,Data-Driven Exclusion Criteria for Instrumental Variables,Tong Liu; Lyle Ungar; Konrad Kording,,,negcausal2021.txt
+1,2021,paper,A Topological Perspective on Causal Inference,Duligur Ibeling; Thomas Icard,,,negcausal2021.txt
+1,2021,paper,Scalable Algorithms for Nonlinear Causal Inference,Gokul Swamy; Sanjiban Choudhury; James Bagnell; Steven Wu,,,negcausal2021.txt
+1,2021,paper,DoWhy: Addressing Challenges in Expressing and Validating Causal Assumptions,Amit Sharma; Vasilis Syrgkanis; Cheng Zhang; Emre Kiciman,,,negcausal2021.txt
+1,2021,paper,On formalizing causal off-policy sequential decision-making,Sonali Parbhoo; Shalmali Joshi; Finale Doshi-Velez,,,negcausal2021.txt
+1,2021,paper,Lie interventions in complex systems with cycles,Michel Besserve; Bernhard Schölkopf,,,negcausal2021.txt
+1,2021,paper,A Survey on Deep Learning of Potential Outcomes From a Social Science Perspective,Bernard Koch; Niki Kilbertus,,,negcausal2021.txt
+1,2021,session,Talks and panels,,,,negcausal2021.txt
+1,2021,invited,Talk,Noam Barda; Noa Dagan,Talks and panels,,negcausal2021.txt
+1,2021,invited,Talk,Lina Montoya,Talks and panels,,negcausal2021.txt
+1,2021,invited,Talk,Lihua Lei; Avi Feller,Talks and panels,,negcausal2021.txt
+1,2021,invited,Talk,Frederick Eberhardt,Talks and panels,,negcausal2021.txt
+1,2021,invited,Talk,Margarita Moreno-Betancur,Talks and panels,,negcausal2021.txt
+1,2021,invited,Talk,Daniel Malinsky,Talks and panels,,negcausal2021.txt
+1,2021,talk,"Nonparametric identification is not enough, but randomized controlled trials are",Theo Saarinen,Talks and panels,,negcausal2021.txt
+1,2021,talk,Randomization does not imply unconfoundedness,Fredrik Savje,Talks and panels,,negcausal2021.txt
+1,2021,talk,"Models, identifiability, and estimability in causal inference",Oliver Maclaren,Talks and panels,,negcausal2021.txt
+1,2021,talk,Leveraging molecular negative controls for effect estimation in non-randomized human health and disease studies: a demonstrative simulation study,Jon Huang,Talks and panels,,negcausal2021.txt
+1,2021,talk,On the Distinction Between ``Conditional Average Treatment Effects'' (CATE) and ``Individual Treatment Effects'' (ITE) Under Ignorability Assumptions,Brian Vegetabile,Talks and panels,,negcausal2021.txt
+1,2021,talk,Signal Manipulation and the Causal Status of Race,Naftali Weinberger,Talks and panels,,negcausal2021.txt
+1,2021,talk,"Nonparametric identification is not enough, but randomized controlled trials are",P Aronow,Talks and panels,,negcausal2021.txt
+1,2021,talk,When Can We Achieve Small Error in Observational Causal Inference?,David Bruns-Smith,Talks and panels,,negcausal2021.txt
+1,2021,talk,"Statistical Decidability in Confounded, Linear Non-Gaussian Models",Konstantin Genin,Talks and panels,,negcausal2021.txt
+1,2021,session,Organizers,,,,negcausal2021.txt
+1,2021,talk,Organizing committee,Niki Kilbertus (organizer); Lily Hu (organizer); Laura Balzer (organizer); Uri Shalit (organizer); Alexander D'Amour (organizer); Razieh Nabi (organizer),Organizers,,negcausal2021.txt

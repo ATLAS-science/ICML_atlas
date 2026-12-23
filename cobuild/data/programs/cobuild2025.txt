@@ -1,0 +1,14 @@
+# CO-BUILD 2025, held with ICML 2025
+# source: https://icml.cc/virtual/2025/workshop/39975 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk One Policy to Rule Them All: Towards Foundation Models for Building Control | Anaïs Berkes {Anaïs Berkes Dblpdhaxeaei}
+@talk Harvard HouseZero Project | Na Li
+@talk Safe, Robust, and Generalizable Machine Learning for Power Systems | Priya Donti {Priya Donti Dblpbjixafaa}
+@talk Interpretable LLM Control for Sustainable Liquid Cooling in HPC Data Centers | Soumyendu Sarkar {Soumyendu Sarkar Dblpdabxicbg}
+@talk Reinforcement Learning with Transfer Learning for Cross-Context Building Design Optimization | Piragash Manmatharasan {Piragash Manmatharasan Dblpedcxbhgi}
+@talk BESTOpt: A Physics-Informed Machine Learning Based Building Simulation, Control and Optimization Platform | Bing Dong {Bing Dong Dblpffxhfhj}
+@talk Scalable Attention-based Reinforcement Learning Method for Multi-asset Control | Chris Develder {Chris Develder Dblphexbieg}
+@panel Fostering Collaboration: Dynamic Systems, AI, and Buildings | John Sipple {John Sipple Dblpchbxagch}; Bianca Howard {Bianca Howard Dblpdjixdcba}; Michael Kane {Michael Kane Dblpddxbbbbj}; Chris Develder {Chris Develder Dblphexbieg}; Donna Vakalis {Donna Vakalis Dblpecgxhejh}
+@session Organizers |
+@talk Organizing committee | Judah A Goldfeder {Judah A Goldfeder Dblpceaxidfb} [organizer]; Philippe M. Wyder {Philippe M. Wyder Dblpdjcxjejd} [organizer]; J. Nathan Kutz {J. Nathan Kutz Dblphexbfbg} [organizer]; John Sipple {John Sipple Dblpchbxagch} [organizer]; Victoria Dean {Victoria Dean Dblpchaxaehd} [organizer]; Hod Lipson {Hod Lipson Dblplxhodlipson} [organizer]; Na Li [organizer]; Bing Dong {Bing Dong Dblpffxhfhj} [organizer]

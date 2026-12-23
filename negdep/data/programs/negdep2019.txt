@@ -1,0 +1,15 @@
+# Negative Dependence 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3518 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+On Two Ways to use Determinantal Point Processes for Monte Carlo Integration | Guillaume Gautier {Guillaume Gautier Dblpbjfxdbch}; Rémi Bardenet {Rémi Bardenet Dblpajxiebc}; Michal Valko {Michal Valko Dblpadxfeff}
+Submodular Batch Selection for Training Deep Neural Networks | K. J. Joseph {K. J. Joseph Dblpcchxdbgf}; Vamshi Teja R {Vamshi Teja R Dblpcedxdfdb}; Krishnakant Singh {Krishnakant Singh Dblpcedxdbhd}; Vineeth N. Balasubramanian {Vineeth N. Balasubramanian Dblpiixegjb}
+Exact Sampling of Determinantal Point Processes with Sublinear Time Preprocessing | Michal Derezinski {Michal Derezinski Dblpbffxbjag}; Daniele Calandriello {Daniele Calandriello Dblpbcjxbfec}; Michal Valko {Michal Valko Dblpadxfeff}
+Seq2Slate: Re-ranking and Slate Optimization with RNNs | Irwan Bello {Irwan Bello Dblpbjaxhfcj}; Sayali Kulkarni {Sayali Kulkarni Dblpabxhbcc}; Sagar Jain {Sagar Jain Dblpicxhagc}; Craig Boutilier {Craig Boutilier Dblpbaxdebb}; Ed Huai-hsin Chi {Ed Huai-hsin Chi Dblpbdxdba}; Elad Eban {Elad Eban Dblpdgxifda}; Xiyang Luo {Xiyang Luo Dblpbhjxdebe}; Alan Mackey {Alan Mackey Dblpbgbxbjai}; Ofer Meshi {Ofer Meshi Dblpjbxiebb}
+Gaussian Process Optimization with Adaptive Sketching: Scalable and No Regret | Daniele Calandriello {Daniele Calandriello Dblpbcjxbfec}; Luigi Carratino {Luigi Carratino Dblpcaaxieig}; Alessandro Lazaric {Alessandro Lazaric Dblpdgxdcb}; Michal Valko {Michal Valko Dblpadxfeff}; Lorenzo Rosasco {Lorenzo Rosasco Dblpabxghii}
+@session Talks and panels |
+@invited Negative Association and Discrete Determinantal Point Processes | Victor-Emmanuel Brunel {Victor-Emmanuel Brunel Dblpcadxebhf}
+@invited Experimental Design | Aarti Singh {Aarti Singh Dblpgexfdci}
+@invited How Negative Dependence Broke the Quadratic Barrier for Learning with Graphs and Kernels | Michal Valko {Michal Valko Dblpadxfeff}
+@invited Active Mini-Batch Sampling using Repulsive Point Processes | Cheng Zhang
+@session Organizers |
+@talk Organizing committee | Mike Gartrell {Mike Gartrell Dblphfxdacb} [organizer]; Jennifer Gillenwater {Jennifer Gillenwater Dblphdxdici} [organizer]; Alex Kulesza {Alex Kulesza Dblpgbxefbc} [organizer]; Zelda Mariet {Zelda Mariet Dblpbgexhdbj} [organizer]

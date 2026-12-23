@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,DeepCABAC: Context-adaptive binary arithmetic coding for deep neural network compression,Simon Wiedemann; Heiner Kirchhoffer; Stefan Matlage; Paul Haase; Arturo Marbán; Talmaj Marinc; David Neumann; Ahmed Osman; Detlev Marpe; Heiko Schwarz; Thomas Wiegand; Wojciech Samek,,,odml2019.txt
+1,2019,paper,Dream Distillation: A Data-Independent Model Compression Framework,Kartikeya Bhardwaj; Naveen Suda; Radu Marculescu,,,odml2019.txt
+1,2019,paper,The State of Sparsity in Deep Neural Networks,Trevor Gale; Erich Elsen; Sara Hooker,,,odml2019.txt
+1,2019,paper,Learning Compact Neural Networks Using Ordinary Differential Equations as Activation Functions,MohamadAli Torkamani; Phillip Wallis; Shiv Shankar; Amirmohammad Rooshenas,,,odml2019.txt
+1,2019,paper,Triplet Distillation for Deep Face Recognition,Yushu Feng; Huan Wang; Daniel T. Yi; Roland Hu,,,odml2019.txt
+1,2019,paper,Single-Path NAS: Device-Aware Efficient ConvNet Design,Dimitrios Stamoulis; Ruizhou Ding; Di Wang; Dimitrios Lymberopoulos; Bodhi Priyantha; Jie Liu; Diana Marculescu,,,odml2019.txt
+1,2019,session,Organizers,,,,odml2019.txt
+1,2019,talk,Organizing committee,Sujith Ravi (organizer); Zornitsa Kozareva (organizer); Lixin Fan (organizer); Max Welling (organizer); Yurong Chen (organizer); Werner Bailer (organizer); Brian Kulis (organizer); Roland Hu (organizer); Jonathan Dekhtiar (organizer); Yingyan Lin (organizer); Diana Marculescu (organizer),Organizers,,odml2019.txt

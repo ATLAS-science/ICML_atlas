@@ -1,0 +1,46 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amy-seybert-dblpcjdxbjdh, dblp: "293/1937"}
+  - {id: name:antti-airola-dblpfaxeeeg, dblp: "50/4446"}
+  - {id: name:arthur-guez-dblphjxghbd, dblp: "79/6713"}
+  - {id: name:csaba-szepesvari-dblpgcxfgh, dblp: "62/567"}
+  - {id: name:dale-schuurmans-dblpjgxggga, dblp: "96/6660"}
+  - {id: name:diane-morabito-dblpdcxcgih, dblp: "32/2687"}
+  - {id: name:filip-ginter-dblpacxcgie, dblp: "02/2684"}
+  - {id: name:gregory-f-cooper-dblpjgxchag, dblp: "96/2706"}
+  - {id: name:hanna-suominen-dblpcixdagh, dblp: "28/3067"}
+  - {id: name:jeff-g-schneider-dblpdixceh, dblp: "38/247"}
+  - {id: name:joelle-pineau-dblppxjoellepineau, dblp: "p/JoellePineau"}
+  - {id: name:karen-schettlinger-dblpbhxbgfh, dblp: "17/1657"}
+  - {id: name:kristan-staudenmayer-dblpehxdebj, dblp: "47/3419"}
+  - {id: name:marina-velikova-dblpbdxecci, dblp: "13/4228"}
+  - {id: name:massimo-avoli-dblpddxbed, dblp: "33/143"}
+  - {id: name:michael-g-madden-dblpccxfaah, dblp: "22/5007"}
+  - {id: name:michael-imhoff-dblphexbdif, dblp: "74/1385"}
+  - {id: name:michal-valko-dblpadxfeff, dblp: "03/5455"}
+  - {id: name:milos-hauskrecht-dblpfexeiji, dblp: "54/4898"}
+  - {id: name:natalja-punko-dblpdgxbhjd, dblp: "36/1793"}
+  - {id: name:nivea-ferreira-dblphfxfcga, dblp: "75/5260"}
+  - {id: name:norm-aleks-dblphcxdiia, dblp: "72/3880"}
+  - {id: name:peter-j-f-lucas-dblplxpeterjflucas, dblp: "l/PeterJFLucas"}
+  - {id: name:riccardo-bellazzi-dblpchxdahc, dblp: "27/3072"}
+  - {id: name:robert-d-vincent-dblpdexefjh, dblp: "34/4597"}
+  - {id: name:sampo-pyysalo-dblpbjxcihh, dblp: "19/2877"}
+  - {id: name:sanna-salantera-dblpbjxcgfe, dblp: "19/2654"}
+  - {id: name:shyam-visweswaran-dblpfexbba, dblp: "54/110"}
+  - {id: name:stefan-ruping-dblpcgxedfcyb, dblp: "26/4352-1"}
+  - {id: name:stuart-russell-dblprxsjrussell, dblp: "r/SJRussell"}
+  - {id: name:tapio-pahikkala-dblpjaxhja, dblp: "90/790"}
+  - {id: name:tapio-salakoski-dblpgbxbhig, dblp: "61/1786"}
+  - {id: name:ursula-gather-dblpiaxgab, dblp: "80/601"}
+  - {id: name:wiebke-sieben-dblpaexdbbh, dblp: "04/3117"}

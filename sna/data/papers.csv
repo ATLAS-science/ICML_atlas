@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Age and Geographic Inferences of the LiveJournal Social Network,Ian MacKinnon; Robert H. Warren,,,sna2006.txt
+1,2006,paper,Exploratory Study of a New Model for Evolving Networks,Anna Goldenberg; Alice X. Zheng,,,sna2006.txt
+1,2006,paper,A Brief Survey of Machine Learning Methods for Classification in Networked Data and an Application to Suspicion Scoring,Sofus Attila Macskassy; Foster J. Provost,,,sna2006.txt
+1,2006,paper,Structural Inference of Hierarchies in Networks,Aaron Clauset; Cristopher Moore; Mark E. J. Newman,,,sna2006.txt
+1,2006,paper,Discovering Functional Communities in Dynamical Networks,Cosma Rohilla Shalizi; Marcelo F. Camperi; Kristina Lisa Klinkner,,,sna2006.txt
+1,2006,paper,Panel Discussion,David M. Blei,,,sna2006.txt
+1,2006,paper,A Latent Space Model for Rank Data,Isobel Claire Gormley; Thomas Brendan Murphy,,,sna2006.txt
+1,2006,paper,Statistical Models for Networks: A Brief Review of Some Recent Research,Stanley Wasserman; Garry Robins; Douglas L. Steinley,,,sna2006.txt
+1,2006,paper,Discrete Temporal Models of Social Networks,Steve Hanneke; Eric P. Xing,,,sna2006.txt
+1,2006,paper,Inferring Organizational Titles in Online Communication,Galileo Mark S. Namata Jr.; Lise Getoor; Christopher P. Diehl,,,sna2006.txt
+1,2006,paper,A Simple Model for Complex Networks with Arbitrary Degree Distribution and Clustering,Mark S. Handcock; Martina Morris,,,sna2006.txt
+1,2006,paper,Approximate Kalman Filters for Embedding Author-Word Co-occurrence Data over Time,Purnamrita Sarkar; Sajid M. Siddiqi; Geoffrey J. Gordon,,,sna2006.txt
+1,2006,paper,Combining Stochastic Block Models and Mixed Membership for Statistical Network Analysis,Edoardo M. Airoldi; David M. Blei; Stephen E. Fienberg; Eric P. Xing,,,sna2006.txt
+1,2006,paper,Heider vs Simmel: Emergent Features in Dynamic Structures,David Krackhardt; Mark S. Handcock,,,sna2006.txt
+1,2006,paper,Joint Group and Topic Discovery from Relations and Text,Andrew McCallum; Xuerui Wang; Natasha Mohanty,,,sna2006.txt
+1,2006,paper,Empirical Analysis of a Dynamic Social Network Built from PGP Keyrings,Robert H. Warren; Dana F. Wilkinson; Mike Warnecke,,,sna2006.txt
+1,2006,paper,Learning Approximate MRFs from Large Transactional Data,Chao Wang; Srinivasan Parthasarathy,,,sna2006.txt
+1,2006,session,Organizers,,,,sna2006.txt
+1,2006,talk,Organizing committee,Edoardo M. Airoldi (organizer); David M. Blei (organizer); Stephen E. Fienberg (organizer); Anna Goldenberg (organizer); Eric P. Xing (organizer); Alice X. Zheng (organizer),Organizers,,sna2006.txt

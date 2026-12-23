@@ -1,0 +1,24 @@
+# Settings of the Artemiss atlas. It has no repository of its own: it lives in
+# the folder artemiss/ of this conference atlas, and its page is docs/artemiss/
+# (build: ATLAS_SUB=artemiss). Made by tools/import_workshops.py.
+id: artemiss
+short: "Artemiss"
+name: "Workshop on the Art of Learning with Missing Values"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICML_atlas
+site: https://atlas-science.github.io/ICML_atlas/artemiss/
+intro: >-
+  Every circle is a person who took part in Artemiss (Workshop on the Art of Learning with Missing Values).
+  It is about learning when a part of the data is lost.
+  It was held together with ICML, the International Conference on Machine Learning (2020), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2020 (the page of the workshop does not name them or their authors).
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,SmoothGrad: removing noise by adding noise Daniel Smilkov,Nikhil Thorat; Been Kim,,,vizdl2017.txt
+1,2017,paper,Towards Visual Explanations for Convolutional Neural Networks via Input Resampling,Benjamin J Lengerich; Sandeep Konam; Eric Xing; Stephanie Rosenthal; Manuela Veloso,,,vizdl2017.txt
+1,2017,paper,Deep saliency: What is learnt by a deep network about saliency?,Sen He; Nicolas Pugeault,,,vizdl2017.txt
+1,2017,paper,Visualizing Feature Maps in Deep Neural Networks using DeepResolve - A Genomics Case Study,Ge Liu; David Gifford,,,vizdl2017.txt
+1,2017,paper,Evolutionary Visual Analysis of Deep Neural Networks,Wen Zhong; Cong Xie; Yuan Zhong; Yang Wang; Wei Xu; Shenghui Cheng; Klaus Mueller,,,vizdl2017.txt
+1,2017,session,Talks and panels,,,,vizdl2017.txt
+1,2017,invited,Becoming friends with every pixel,Phillip Isola,Talks and panels,,vizdl2017.txt
+1,2017,invited,Understanding Generative Models in Google Brain Magenta,Cinjon Resnick,Talks and panels,,vizdl2017.txt
+1,2017,invited,Self-supervised attention for Deep Learning explanations,Nathan Hodas,Talks and panels,,vizdl2017.txt
+1,2017,invited,Quantifying the Interpretability of Deep Visual Representations,Bolei Zhou,Talks and panels,,vizdl2017.txt
+1,2017,invited,Visual Explanations from Deep Networks,Dhruv Batra,Talks and panels,,vizdl2017.txt
+1,2017,invited,ActiVis: Visual Exploration of Industry-Scale Deep Neural Network Models,Pierre Andrews,Talks and panels,,vizdl2017.txt
+1,2017,talk,Skip-Frame Embeddings for Feature Adaptation and Visualization,Zain Shah,Talks and panels,,vizdl2017.txt
+1,2017,session,Organizers,,,,vizdl2017.txt
+1,2017,talk,Organizing committee,Biye Jiang (organizer); John Canny (organizer); Polo Chau (organizer); Xiangmin Fan (organizer); Junyan Zhu (organizer),Organizers,,vizdl2017.txt

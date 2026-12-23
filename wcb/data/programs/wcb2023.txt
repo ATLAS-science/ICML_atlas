@@ -1,0 +1,9 @@
+# WCB 2023, held with ICML 2023
+# source: https://icml.cc/virtual/2023/workshop/21483 (read 2026-12-23)
+Genomic Interpreter: A Hierarchical Genomic Deep Neural Network with 1D Shifted Window Transformer | William Beardall; Zehui Li {Zehui Li Dblpeexdebe}
+@session Talks and panels |
+@talk Geometric ML for designing new molecules | Michael M. Bronstein {Michael M. Bronstein Dblpahxcggi}
+@talk Denoising single-cell RNA-seq data using Feature Propagation | Sukwon Yun {Sukwon Yun Dblpdchxdege}
+@talk Veridical data science for reliable, reproducible, and transparent data analysis and decision-making | Bin Yu
+@session Organizers |
+@talk Organizing committee | Yubin Xie {Yubin Xie Dblpabxjjaa} [organizer]; Cassandra Burdziak {Cassandra Burdziak Dblpcdgxgadj} [organizer]; Dana Pe'er {Dana Pe'er Dblpdhxgjgg} [organizer]; Debora Marks {Debora Marks Dblphhxfaaj} [organizer]; Alexander Anderson {Alexander Anderson Dblpbjbxdifi} [organizer]; Elham Azizi {Elham Azizi Dblpbegxaeje} [organizer]; Abdoulaye Baniré Diallo {Abdoulaye Baniré Diallo Dblpbbxbehi} [organizer]; Wesley Tansey {Wesley Tansey Dblpcdxgcje} [organizer]; Bianca Dumitrascu {Bianca Dumitrascu Dblpccaxffbb} [organizer]; Sandhya Prabhakaran {Sandhya Prabhakaran Dblpjexiebb} [organizer]; Maria Brbic {Maria Brbic Dblpbdaxdcdd} [organizer]; Mafalda Dias {Mafalda Dias Dblpdcbxbgja} [organizer]; Cameron Park {Cameron Park Dblpdhgxijgd} [organizer]; Pascal Notin {Pascal Notin Dblpchaxjadc} [organizer]; Joy Fan {Joy Fan Dblpecixdgai} [organizer]; Ruben Weizman [organizer]; Lingting Shi [organizer]; Siyu He {Siyu He Dblpbgdxidfj} [organizer]; Yinuo Jin {Yinuo Jin Dblpdfhxiaaj} [organizer]

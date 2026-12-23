@@ -1,0 +1,15 @@
+# Stein's Method 2019, held with ICML 2019
+# source: https://icml.cc/Conferences/2019/Schedule?showEvent=3513 (read 2026-12-23)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Overview of the day | Jeanna Neefe Matthews {Jeanna Neefe Matthews Dblpibxfacf}
+@session Talks and panels |
+@invited Stein’s method for understanding optimization in neural networks | Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+@invited Relative goodness-of-fit tests for models with latent variables | Arthur Gretton {Arthur Gretton Dblpfgxcfhe}
+@invited Talk | Andrew Duncan {Andrew Duncan Dblpbiixiage}
+@invited Gradient estimation for implicit models with Stein's method | Yingzhen Li {Yingzhen Li Dblpbbhxjcda}
+@invited On Wasserstein Gradient Flows and Particle-Based Variational Inference | Ruiyi Zhang
+@invited How the Ornstein-Uhlenbeck process drives generalization for deep learning | Paul Valiant {Paul Valiant Dblpicxcebh}
+@invited Palm theory, random measures and Stein couplings | Louis Chen {Louis Chen Dblpchhxfeie}
+@talk The Many Faces of a Simple Identity | Larry Goldstein {Larry Goldstein Dblpjcxdggg}
+@session Organizers |
+@talk Organizing committee | Francois-Xavier Briol {Francois-Xavier Briol Dblpbhdxejic} [organizer]; Lester Mackey {Lester Mackey Dblpafxcjgb} [organizer]; Chris Oates {Chris Oates Dblpcexjgef} [organizer]; Qiang Liu {Qiang Liu Dblpgbxdcdeyb} [organizer]; Larry Goldstein {Larry Goldstein Dblpjcxdggg} [organizer]

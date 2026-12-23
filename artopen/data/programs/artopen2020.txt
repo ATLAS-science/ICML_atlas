@@ -1,0 +1,12 @@
+# LAOW 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5722 (read 2026-12-23)
+The NetHack Learning Environment | Heinrich Küttler {Heinrich Küttler Dblpbhixhagb}; Nantas Nardelli {Nantas Nardelli Dblpbhdxgcie}; Alexander H. Miller {Alexander H. Miller Dblpbjaxhbbh}; Roberta Raileanu {Roberta Raileanu Dblpcbfxffhj}; Marco Selvatici {Marco Selvatici Dblpcfaxdbhc}; Edward Grefenstette {Edward Grefenstette Dblpijxjafi}; Tim Rocktäschel {Tim Rocktäschel Dblpedxbbfdh}
+@session Talks and panels |
+@talk Open-ended environments for advancing RL | Max Jaderberg {Max Jaderberg Dblpbegxaiaa}
+@talk Collaborative Construction and Communication in Minecraft | Julia Hockenmaier {Julia Hockenmaier Dblpgexceei}
+@talk Collaboration in Situated Instruction Following | Yoav Artzi {Yoav Artzi Dblpdcxbaeij}
+@talk What an Agent Knows: Evaluation in Open Worlds | Alex Kearney {Alex Kearney Dblpbdfxgcgc}
+@talk Endless Frontiers? | Julian Togelius {Julian Togelius Dblpehxhgh}
+@panel Panel discussion | Kavya Srinet {Kavya Srinet Dblpcahxichj}; Katja Hofmann {Katja Hofmann Dblpjhxdfaa}; Yoav Artzi {Yoav Artzi Dblpdcxbaeij}; Alex Kearney {Alex Kearney Dblpbdfxgcgc}; Julia Hockenmaier {Julia Hockenmaier Dblpgexceei}
+@session Organizers |
+@talk Organizing committee | Arthur Szlam {Arthur Szlam Dblpccxghdd} [organizer]; Katja Hofmann {Katja Hofmann Dblpjhxdfaa} [organizer]; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie} [organizer]; Noboru Kuno {Noboru Kuno Dblpdgixeefc} [organizer]; William Guss [organizer]; Kavya Srinet {Kavya Srinet Dblpcahxichj} [organizer]; Brandon Houghton {Brandon Houghton Dblpcdjxgagf} [organizer]

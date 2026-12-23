@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Predicting Length of Stay in the Intensive Care Unit with Temporal Pointwise Convolutional Networks,Emma Rocheteau; Pietro Liò; Stephanie L. Hyland,,,hsys2020.txt
+1,2020,paper,MPC-guided Imitation Learning of Neural Network Policies for the Artificial Pancreas,Hongkai Chen; Nicola Paoletti; Scott A. Smolka; Shan Lin,,,hsys2020.txt
+1,2020,paper,Deep Claim: Payer Response Prediction from Claims Data with Deep Learning,Byung-Hak Kim; Seshadri Sridharan; Andy Atwal; Varun Ganapathi,,,hsys2020.txt
+1,2020,session,Talks and panels,,,,hsys2020.txt
+1,2020,invited,Talk,Barbara Engelhardt,Talks and panels,,hsys2020.txt
+1,2020,invited,Talk,Rumi Chunara,Talks and panels,,hsys2020.txt
+1,2020,invited,Talk,Noa Dagan,Talks and panels,,hsys2020.txt
+1,2020,invited,& Mohammad Jouni -- Invited Talk,Trishan Panch,Talks and panels,,hsys2020.txt
+1,2020,invited,Robert Morris -- Invited Talk,Robert JT Morris,Talks and panels,,hsys2020.txt
+1,2020,talk,Monitoring Mental Health: Identifying Depressive and Suicidal Sentiments on Online Forums using Deep Learning,Meha Kumar,Talks and panels,,hsys2020.txt
+1,2020,talk,Enabling autonomous clinical decision support systems in space through AI-enhanced wearables,Eleni Antoniadou,Talks and panels,,hsys2020.txt
+1,2020,talk,Who Should We Test for COVID-19? A Triage Model Built from National Symptom Surveys,Saar Shoer,Talks and panels,,hsys2020.txt
+1,2020,session,Organizers,,,,hsys2020.txt
+1,2020,talk,Organizing committee,Creighton Heaukulani (organizer); Konstantina Palla (organizer); Katherine Heller (organizer); Niranjani Prasad (organizer); Marzyeh Ghassemi (organizer),Organizers,,hsys2020.txt

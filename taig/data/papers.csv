@@ -1,0 +1,149 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Measuring What Matters: A Framework for Evaluating Safety Risks in Real-World LLM Applications,Jia Goh; Shaun Khoo; Gabriel Chua; Leanne Tan; Nyx Iskandar; Jessica Foo,,,taig2025.txt
+1,2025,paper,Trends in AI Supercomputers,Konstantin Pilz; James Sanders; Robi Rahman; Lennart Heim,,,taig2025.txt
+1,2025,paper,Deprecating Benchmarks: Criteria and Framework,Ayrton Justin San Joaquin; Rokas Gipiškis; Leon Staufer; Ariel Gil,,,taig2025.txt
+1,2025,paper,LLMs Can Covertly Sandbag On Capability Evaluations Against Chain-of-Thought Monitoring,Chloe Li; Noah Siegel; Mary Phuong,,,taig2025.txt
+1,2025,paper,Distributed and Decentralised Training: Technical Governance Challenges in a Shifting AI Landscape,Jakub Kryś; Yashvardhan Sharma; Janet Egan,,,taig2025.txt
+1,2025,paper,CALMA: Context‑Aligned Axes for Language Model Alignment,Prajna Soni; Deepika Raman; Dylan Hadfield-Menell,,,taig2025.txt
+1,2025,paper,Hardware-Enabled Mechanisms for Verifying Responsible AI Development,Aidan O'Gara; Gabriel Kulp; Will Hodgkins; James Petrie; Vincent Immler; Aydin Aysu; Kanad Basu; Shivam Bhasin; Stjepan Picek; Ankur Srivastava,,,taig2025.txt
+1,2025,paper,Talk,Jessica Dai; Paula Gradu; Inioluwa Raji; Benjamin Recht,,,taig2025.txt
+1,2025,paper,Practical Principles for AI Cost and Compute Accounting,Stephen Casper; Luke Bailey; Tim Schreier,,,taig2025.txt
+1,2025,paper,Proofs of Autonomy: Scalable and Practical Verification of AI Autonomy,Artem Grigor; Christian Schroeder de Witt; Ivan Martinovic,,,taig2025.txt
+1,2025,paper,Detecting Compute Structuring in AI Governance is likely feasible,Emmanouil Seferis; Timothy Fist,,,taig2025.txt
+1,2025,paper,Compute Requirements for Algorithmic Innovation in Frontier AI Models,Peter Barnett,,,taig2025.txt
+1,2025,paper,Attestable Audits: Verifiable AI Safety Benchmarks Using Trusted Execution Environments,Chris Schnabl; Daniel Hugenroth; Bill Marino; Alastair Beresford,,,taig2025.txt
+1,2025,paper,A Taxonomy for Design and Evaluation of Prompt-Based Natural Language Explanations,Isar Nejadgholi; Mona Omidyeganeh; Marc-Antoine Drouin; Jonathan Boisvert,,,taig2025.txt
+1,2025,paper,Probing Evaluation Awareness of Language Models,Jord Nguyen; Hoang Khiem; Carlo Attubato; Felix Hofstätter,,,taig2025.txt
+1,2025,paper,Fallacies of Data Transparency: Rethinking Nutrition Facts for AI,Judy Hanwen Shen; Ken Ziyu Liu; Angelina Wang; Sarah Cen; Andy Zhang; Caroline Meinhardt; Daniel Zhang; Kevin Klyman; Rishi Bommasani; Daniel Ho,,,taig2025.txt
+1,2025,paper,Exploring an Agenda on Memorization-based Copyright Verification,Harry Jiang; Aster Plotnik; Carlee Joe-Wong,,,taig2025.txt
+1,2025,paper,Robust ML Auditing using Prior Knowledge,Jade Garcia Bourrée; Augustin Godinot; Martijn de Vos; Milos Vujasinovic; Sayan Biswas; Gilles Tredan; Erwan Le Merrer; Anne-Marie Kermarrec,,,taig2025.txt
+1,2025,paper,Scaling Limits to AI Chip Production,Maximilian Negele; Lennart Heim; Peter Ruschhaupt,,,taig2025.txt
+1,2025,paper,"The Strong, weak and benign Goodhart's law. An independence-free and paradigm-agnostic formalisation",Adrien Majka; El-Mahdi El-Mhamdi,,,taig2025.txt
+1,2025,paper,Access Controls Will Solve the Dual-Use Dilemma,Evzen Wybitul,,,taig2025.txt
+1,2025,paper,Locking Open Weight Models with Spectral Deformation,Domenic Rosati; Sebastian Dionicio; Xijie Zeng; Subhabrata Majumdar; Frank Rudzicz; Hassan Sajjad,,,taig2025.txt
+1,2025,paper,Watermarking Without Standards Is Not AI Governance,Alexander Nemecek; Yuzhou Jiang; Erman Ayday,,,taig2025.txt
+1,2025,paper,Methodological Challenges in Agentic Evaluations of AI Systems,Kevin Wei; Stephen Guth; Gabriel Wu; Patricia Paskov,,,taig2025.txt
+1,2025,paper,Trends in Frontier AI Model Count: A Forecast to 2028,Iyngkarran Kumar; Sam Manning,,,taig2025.txt
+1,2025,paper,Meek Models Shall Inherit The Earth,Hans Gundlach; Jayson Lynch; Neil Thompson,,,taig2025.txt
+1,2025,paper,AI Benchmarks: Interdisciplinary Issues and Policy Considerations,Maria Eriksson; Erasmo Purificato; Arman Noroozian; João Vinagre; Guillaume Chaslot; Emilia Gomez; David Fernández-Llorca,,,taig2025.txt
+1,2025,paper,Position: Generative AI Regulation Can Learn From Social Media Regulation,Ruth Elisabeth Appel,,,taig2025.txt
+1,2025,paper,Reproducibility: The New Frontier in AI Governance,Israel Mason-Williams; Gabryel Mason-Williams,,,taig2025.txt
+1,2025,paper,ExpProof : Operationalizing Explanations for Confidential Models with ZKPs,Chhavi Yadav; Evan Laufer; Dan Boneh; Kamalika Chaudhuri,,,taig2025.txt
+1,2025,paper,Exploring Functional Similarities of Backdoored Models,Yufan Feng; Benjamin Tan; Yani Ioannou,,,taig2025.txt
+1,2025,paper,LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries,Zekun Wu; Seonglae Cho; Umar Mohammed; CRISTIAN VILLALOBOS; Kleyton Da Costa; Xin Guan; Theo King; Ze Wang; Emre Kazim; Adriano Koshiyama,,,taig2025.txt
+1,2025,paper,Technical Requirements for Halting Dangerous AI Activities,Peter Barnett; Aaron Scher; David Abecassis,,,taig2025.txt
+1,2025,paper,A Conceptual Framework for AI Capability Evaluations,María Carro; Denise Mester; Francisca Selasco; Luca Gangi; Matheo Musa; Lola Pereyra; Mario Leiva; Juan Corvalan; Maria Vanina Martinez; Gerardo Simari,,,taig2025.txt
+1,2025,paper,Relative Bias: A Comparative Approach for Quantifying Bias in LLMs,Alireza Arbabi; Florian Kerschbaum,,,taig2025.txt
+1,2025,paper,Distinguishing Pre-AI and Post-AI Baselines in Marginal Risk Reporting,Jide Alaga; Michael Chen,,,taig2025.txt
+1,2025,paper,In-House Evaluation Is Not Enough: Towards Robust Third-Party Flaw Disclosure for General-Purpose AI,Shayne Longpre; Kevin Klyman; Ruth Elisabeth Appel; Sayash Kapoor; Rishi Bommasani; Michelle Sahar; Sean McGregor; Avijit Ghosh; Borhane Blili-Hamelin; Nathan Butters; Alondra Nelson; Amit Elazari; Andrew Sellars; Casey Ellis; Dane Sherrets; Dawn Song; Harley Geiger; Ilona Cohen; Lauren McIlvenny; Madhulika Srikumar; Mark Jaycox; Markus Anderljung; Nadine Johnson; Nicholas Carlini; Nicolas Miailhe; Nik Marda; Peter Henderson; Rebecca Portnoff; Rebecca Weiss; Victoria Westerhoff; Yacine Jernite; Rumman Chowdhury; Percy Liang; Arvind Narayanan,,,taig2025.txt
+1,2025,paper,"Societal Capacity Assessment Framework: Measuring Vulnerability, Resilience, and Transformation from Advanced AI",Milan Gandhi; Peter Cihon; Owen Larter,,,taig2025.txt
+1,2025,paper,Position: Formal Methods are the Principled Foundation of Safe AI,Gagandeep Singh; Deepika Chawla,,,taig2025.txt
+1,2025,paper,Fragile by Design: Formalizing Watermarking Tradeoffs via Paraphrasing,Ali Falahati; Lukasz Golab,,,taig2025.txt
+1,2025,paper,Expert Survey: AI Safety & Security Research Priorities,Joe O'Brien; Jeremy Dolan; Jeba Sania; Jay Kim; Rocio Labrador; Jonah Dykhuizen; Sebastian Becker; Jam Kraprayoon,,,taig2025.txt
+1,2025,session,Talks and panels,,,,taig2025.txt
+1,2025,talk,Beyond Pass/Fail: Extracting Behavioral Insights from Large-Scale AI Agent Safety Evaluations,Cozmin Ududec,Talks and panels,,taig2025.txt
+1,2025,talk,EU Policy for General Purpose AI under the AI Act,Lucilla Sioli,Talks and panels,,taig2025.txt
+1,2025,talk,"Technical AI Governance in Practice: What Tools Miss, and Where We Go Next",Victor Ojewale,Talks and panels,,taig2025.txt
+1,2025,talk,Evaluating LLM Agent Adherence to Hierarchical Principles: A Lightweight Benchmark for Verifying AI Safety Plan Components,Ram Potham,Talks and panels,,taig2025.txt
+1,2025,talk,Guaranteeable Memory: An HBM-Based Chiplet for Verifiable AI Workloads,James Petrie,Talks and panels,,taig2025.txt
+1,2025,talk,Acceleration potential in the GPU design-to-manufacturing pipeline,Maximilian Negele,Talks and panels,,taig2025.txt
+1,2025,talk,A Blueprint for a Secure EU AI Audit Ecosystem,Alejandro Tlaie Boria,Talks and panels,,taig2025.txt
+1,2025,session,Organizers,,,,taig2025.txt
+1,2025,talk,Organizing committee,Ben Bucknall (organizer); Lisa Soder (organizer); Carlos Mougan (organizer); Siddharth Swaroop (organizer); Fazl Barez (organizer); Anka Reuel (organizer); Michael A Osborne (organizer); Robert F Trager (organizer),Organizers,,taig2025.txt
+2,2026,paper,Transferable Multi-Bit Watermarking Across Frozen Diffusion Models via Latent Consistency Bridges,Hong-Hanh Nguyen-Le; Van-Tuan Tran; Thuc D Nguyen; Nhien-An Le-Khac,,,taig2026.txt
+2,2026,paper,Beyond Harmful Fine-Tuning: Evaluating Open-Weight Safeguards Under Training-Free Tampering,Guo Yu; Han-Jia Ye,,,taig2026.txt
+2,2026,paper,What Does It Mean to Break a Distillation Defense?,Lena Libon; Pura Peetathawatchai; Michael Aerni; Daniel Paleka; Florian Tramer,,,taig2026.txt
+2,2026,paper,Is Multilingual LLM Watermarking Truly Multilingual? Scaling Robustness to 100+ Languages via Back-Translation,Asim Mohamed; Martin Gubri,,,taig2026.txt
+2,2026,paper,Protecting the Trace: A Principled Black-Box Approach Against Distillation Attacks,Max Hartman; Vidhata Jayaraman; Moulik Choraria; Lav Varshney,,,taig2026.txt
+2,2026,paper,What Should Frontier AI Developers Disclose About Internal Deployments?,Jacob Charnock; Raja Moreno; Justin Miller; William Anderson,,,taig2026.txt
+2,2026,paper,A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring,Usman Anwar; Julianna Piskorz; David Baek; David Africa; Jim Weatherall; Max Tegmark; Christian Schroeder de Witt; Mihaela van der Schaar; David Krueger,,,taig2026.txt
+2,2026,paper,The Perception Gap: A Survey of VLM Robustness Defenses for Computer-Use Agent Safety,Anna-Alina Bondarets; Taras Rumezhak; Volodymyr Karpiv,,,taig2026.txt
+2,2026,paper,Cove: Compositional Multi-Party Confidential Workflows for Verifiable AI Governance,Stephanie Ding; Erika Lee; Robin Cheng; Daniel Kang,,,taig2026.txt
+2,2026,paper,When Can We Conclude a Dangerous Capability is Absent? Statistical Foundations for AI Capability Evaluation,Kaustubh Bukkapatnam; Siddharth Karuturi,,,taig2026.txt
+2,2026,paper,Detecting Hidden ML Training With Zero-Overhead Telemetry,Robi Rahman; Sabiha Tajdari,,,taig2026.txt
+2,2026,paper,Verifying AI Compute by Bounding Unexplained Information Exfiltration,James Petrie; Yannick Mühlhäuser,,,taig2026.txt
+2,2026,paper,Spiking the training data to adjust for test set contamination,Johnny Wei; Jerry Li; Ameya Godbole; Robin Jia,,,taig2026.txt
+2,2026,paper,Bridging the Gap Between Tort Law and Unforeseeable AI Errors,Mitchell Johnston; Brian Matejek,,,taig2026.txt
+2,2026,paper,Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data,Jessica Dai; Sean Garcia; Emma Pierson; Benjamin Recht; Nika Haghtalab,,,taig2026.txt
+2,2026,paper,NEST: Nascent Encoded Steganographic Thoughts,Artem Karpov,,,taig2026.txt
+2,2026,paper,Beyond Model Readiness: Institutional Readiness for AI Deployment in Public Systems,Erika F Legara; Paula J Martinez; Elmo D Jose,,,taig2026.txt
+2,2026,paper,Government AI Use as a Monitoring Primitive: A Public Document Pilot Study,David Atkinson; Joan E O'Bryan,,,taig2026.txt
+2,2026,paper,On the Origin of Algorithmic Progress in AI,Hans Gundlach; Alex Fogelson; Jayson Lynch; Ana Trisovic; Jonathan S Rosenfeld; Anmol Sandhu; Neil Thompson,,,taig2026.txt
+2,2026,paper,Mecha-nudges for Machines,Giulio Frey; Kawin Ethayarajh,,,taig2026.txt
+2,2026,paper,It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents,Karolina Korgul; Yushi Yang; Arkadiusz Drohomirecki; Piotr Blaszczyk; Will Howard; Lukas Aichberger; Chris Russell; Phil Torr; Adam Mahdi; Adel Bibi,,,taig2026.txt
+2,2026,paper,GPU Fingerprinting for Location Verification,Wayne Tee; Jonathan Happel,,,taig2026.txt
+2,2026,paper,Defenses Against Stealing Reasoning Must Consider the Reasoning Boundary,Shidan Javaheri; Oliver Britton; Yarin Gal; Yonatan Gideoni,,,taig2026.txt
+2,2026,paper,Activation Probes Surface Code-Security Signals that the Model's Output Misses,Ivan Wiryadi,,,taig2026.txt
+2,2026,paper,The Illusion of Choice: Assessing Impact of Manipulated LLMs,Yee Man Choi; Abdul B Ali; Krzysztof Czarnecki; Freda Shi,,,taig2026.txt
+2,2026,paper,What Can Passive API Access Verify About Model Provenance?,Jeewoo Kim; Su Hyeong Lee,,,taig2026.txt
+2,2026,paper,Mapping Human Anti-Collusion Mechanisms to Multi-agent AI Systems,Jamiu Idowu; Ahmed S Almasoud; Ayman Alfahid,,,taig2026.txt
+2,2026,paper,Verifiable constraints on frontier training via proofs of compartmentalization,Daniel Reuter; Luke Marks; Aurelio Carlucci; Jonathan Ng; James Petrie; Jason Hausenloy; Adam Karvonen; Mauricio Baker,,,taig2026.txt
+2,2026,paper,Does Distributed Training Undermine Compute Governance?,Robi Rahman,,,taig2026.txt
+2,2026,paper,International Agreements to Limit Frontier AI: Objectives and Exit,Lennart Finke,,,taig2026.txt
+2,2026,paper,Stress-testing AI incident escalation: design patterns that drive systematic under-detection,Francesca Gomez; Michael Harré; Lydia Preston; Josephine Schwab; Matthew Ball; Caio V Machado,,,taig2026.txt
+2,2026,paper,Sample-Level White-Box Auditing of Alignment Faking,Lakshya Chaudhry; Tianqin Meng; Anthony Nguyen; Yashraj Panwar; Yuqi Sun; Zhuofan Ying,,,taig2026.txt
+2,2026,paper,Second Opinions: Human Review Beyond Algorithmic Credit Pricing,Henry Woo; Kyoungwon Kim; Dean Ryu,,,taig2026.txt
+2,2026,paper,AI Incident Monitoring through a Public Health Lens,Sophia Abraham; Taiye Chen; Cyril Chhun; Giovanna J Gutierrez; Simon Mylius; Sayash Raaj Hiraou; Peter Slattery; Sean McGregor,,,taig2026.txt
+2,2026,paper,Scaling Policy Compliance Assessment with Policy Reasoning Traces,Joseph Marvin Imperial; Harish Tayyar Madabushi,,,taig2026.txt
+2,2026,paper,Open Problems in AI Incident Governance,Harleen Sidhu; Rebecca Scholefield; Nour Annan; Kevin Hernandez; Isabel N Hou; Abdulrahman Alshaikhi; Ze Shen Chin; Rokas Gipiškis,,,taig2026.txt
+2,2026,paper,A Pragmatic Classification Framework for AI Incident Monitoring,Isaak A Mengesha; Branwen Owen; Charlie E Collins; Tina Wong; Simon Mylius; Peter Slattery; Sean McGregor,,,taig2026.txt
+2,2026,paper,Lessons from External Review of DeepMind’s Scheming Inability Safety Case,Stephen Barrett; Francisco J Zabala; Sean Fillingham; Umair Siddique; James Walpole; Robin Bloomfield; Henry Papadatos,,,taig2026.txt
+2,2026,paper,Towards Predictive Models of Strategic Behaviour in Large Language Model Agents,Jennifer Za; Aristeidis Panos; Jan Čuhel,,,taig2026.txt
+2,2026,paper,Macro-Prudential AI Governance: A Two-Layer Early Warning and Response System for Frontier AI,Pranav Mehta,,,taig2026.txt
+2,2026,paper,The Closing Window: How Governments Could Lose Their Ability to Restrain Advanced AI,Peter Barnett,,,taig2026.txt
+2,2026,paper,Defining AI Models and AI Systems: A Framework to Resolve the Boundary Problem,Yuanyuan Sun; Timothy Parker; Lara Gierschmann; Sana Shams; Teo Canmetin; Mathieu Duteil; Rokas Gipiškis; Ze Shen Chin,,,taig2026.txt
+2,2026,paper,Position: Strategic Resilience Requires the Targeted Maintenance of Human Technical Capacities,Joan E O'Bryan; David Atkinson,,,taig2026.txt
+2,2026,paper,Plausible Deniability Guarantees for Whistleblowers,Leo Richter; Matt Kusner,,,taig2026.txt
+2,2026,paper,Auditing the Audit: Five Failure Modes in Benchmark-Validity Audits,Yanhang Li; Zhichao Fan; Zexin Zhuang,,,taig2026.txt
+2,2026,paper,ClawNet: Human-Symbiotic Agent Network for Cross-User Autonomous Cooperation,Zhiqin Yang; Zhenyuan Zhang; Jia Xianzhang; Jun Song; Wei Xue; Yonggang Zhang; Yike Guo,,,taig2026.txt
+2,2026,paper,DiFR: Inference Verification Despite Nondeterminism,Adam Karvonen; Daniel Reuter; Roy Rinberg; Luke Marks; Adrià Garriga-Alonso; Keri Warr,,,taig2026.txt
+2,2026,paper,AIs with Secret Loyalties are a Serious but Addressable Threat,Joe Kwon; Alfie Lamerton; Andrew Draganov; Dave Banerjee; Bronson Schoen; Matteo Pistillo; Daniel Kokotajlo; Ryan Greenblatt; Owain Evans; Markus Anderljung; Fabien Roger; Tom Davidson,,,taig2026.txt
+2,2026,paper,The Three-Axis Audit Problem in Iterative LLM Safety Hardening,Seong Pyo Hong; Taejoon Eo; Hye Sang Lee; Hyeyeon Won; Daemyung Youn,,,taig2026.txt
+2,2026,paper,The Moving Target: A Longitudinal Audit of Trustworthiness Drift Across Twelve Generations of Open-Source Chat LLMs,Zhichao Fan; Yanhang Li; Zexin Zhuang; Xian Sun; Yingshuo Wang,,,taig2026.txt
+2,2026,paper,Two AI Metrics Diverged: Will it Make All the Difference?,Alex Fogelson; Zachary A Brown; Hans Gundlach; Jayson Lynch; Neil Thompson,,,taig2026.txt
+2,2026,paper,Minionese: Comprehensive Benchmark and Mechanistic Study of Multilingual LLM Safety,Chigozirim Ifebi; Brent Kong; Ayushi Mehrotra,,,taig2026.txt
+2,2026,paper,Exploring Systems-Thinking Approaches to Loss of Control Risk,Aurelio Carlucci; Sean Fillingham; James Walpole; Jakub Kryś,,,taig2026.txt
+2,2026,paper,AI-Mediated Communication Can Steer Collective Opinion,Stratis Tsirtsis; Kai Rawal; Chris Russell; Brent Mittelstadt; Sandra Wachter,,,taig2026.txt
+2,2026,paper,Evidence-Grounded Verified Agentic Reasoning: A Path Toward Eliminating LLM Hallucination in Empirical Inference via Tool-Attested Kernel Proofs,Junyu Ren,,,taig2026.txt
+2,2026,paper,White Box Evidence Packages for Policy Audit Reports,Seunghyun Yoo,,,taig2026.txt
+2,2026,paper,ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety,Mike Lee; Yash Maurya; Drew Rein; Bert Herring; Jonathan Nguyen; Kyungho Song; Udari Sehwag; Jiyeon Cho; Kaustubh Deshpande; Yeongkyun Jang; Jiyeon Joo; Minn S Choi; Evi Fuelle; Christina Knight; Joseph Brandifino; Max Fenkell,,,taig2026.txt
+2,2026,paper,Transparency Disclosures for Chain-of-Thought Monitorability,Jacob Davies; Oliver Guest,,,taig2026.txt
+2,2026,paper,Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation,Shayan Talaei; Abhinav Chinta; Fnu Devvrit; Amin Karbasi; Azalia Mirhoseini; Amin Saberi,,,taig2026.txt
+2,2026,paper,Bit-Exact AI Inference Verification Without Performance Tradeoffs,Naci Cankaya,,,taig2026.txt
+2,2026,paper,Quantamination: Dynamic Quantization Can Leak Your Data Across the Batch,Hanna Foerster; Ilia Shumailov; Cheng Zhang; Aaron Zhao; Jamie Hayes; Robert Mullins,,,taig2026.txt
+2,2026,paper,Fingerprinting All AI Cluster I/O Without Mutually Trusted Processors,Naci Cankaya; Jakub Kryś; Jonathan Ng; Luke Marks; Felix Krueckel,,,taig2026.txt
+2,2026,paper,Principles and Guidelines for Randomized Controlled Trials in AI Evaluation,Christopher Kelly; Angelica Chowdhury; Alexandra Campili; Bimpe Ayoola; Devin Barbour; Thomas C Dawson; Ze Shen Chin; Rokas Gipiškis,,,taig2026.txt
+2,2026,paper,Enabling Verifiably-Scoped Monitoring through Large Language Models and Trusted Compute,Benjamin Penchas; G Zhao; Roy Rinberg,,,taig2026.txt
+2,2026,paper,Restitution Over Deterrence: Formal Enforcement for LLM Commons Governance,Phil Bell; Vijay K Madisetti,,,taig2026.txt
+2,2026,paper,PolicyLLM: Neuro-Symbolic Policy Extraction and Enforcement for Runtime AI Governance,Syed A Haider; Benjamin Huh; Hak Hyun Kim; Goutham Nalagatla; Carlos G Alvarez; Yash Raj; Soroush Vosoughi,,,taig2026.txt
+2,2026,paper,The Model You Evaluated Is Not the Model Being Served: Measuring Deployment-Layer Safety in an Era of Silent Updates,Sophia Abraham; Ben Bucknall,,,taig2026.txt
+2,2026,paper,Direct Causation in International Humanitarian Law and the Challenge of AI-Mediated Civilian Cyber Operations,Alice Saito; Harold Godsoe; Tan Phan Xuan,,,taig2026.txt
+2,2026,paper,EU AI Act Article 12 and the Interaction-Trace Gap: Logging Human–AI Workflows for High-Risk AI Compliance,Varad Vishwarupe; Nigel Shadbolt; Ivan Flechais; Darcy C Mueller; Lina van Hunen; Meshari M Alwazae,,,taig2026.txt
+2,2026,paper,AI Safety Evaluations Need To Consider Cascading Effects,Anna Neumann; Jat Singh,,,taig2026.txt
+2,2026,paper,The Foreign Policy AI Governance Gap,Charles Pozniak; Jeba Sania,,,taig2026.txt
+2,2026,paper,What AI Governance Needs from Mechanistic Auditing,Fazl Barez; Niloofar Mireshghallah; Michael A Osborne; Stella Biderman; Seth Lazar; Robert F Trager,,,taig2026.txt
+2,2026,paper,Backchaining Loss of Control Mitigations from Mission-Specific Benchmarks in National Security,Matteo Pistillo; Samantha Faraone; Joshua Herman,,,taig2026.txt
+2,2026,paper,Bargaining Over Bias: Cooperative Contracts for AI Fairness,Aishika Manu; Pratishtha Batra,,,taig2026.txt
+2,2026,paper,Mechanisms for Aggregated Individual Reporting Should be Established for Post-Deployment Evaluation,Jessica Dai; Inioluwa Raji; Benjamin Recht; Irene Y. Chen,,,taig2026.txt
+2,2026,paper,Intelligence Is Not the Bottleneck: Structural Barriers to Automating Alignment Research,Aidan Kierans; Stephen Casper; Avijit Ghosh,,,taig2026.txt
+2,2026,paper,Causal Effects with Unobserved Unit Types in Interacting Human–AI Systems,William Overman; Mohamad Sadegh Shirani Faradonbeh; Mohsen Bayati,,,taig2026.txt
+2,2026,session,Talks and panels,,,,taig2026.txt
+2,2026,invited,Talk,Sarah Cen,Talks and panels,,taig2026.txt
+2,2026,invited,Talk,Peter Henderson,Talks and panels,,taig2026.txt
+2,2026,talk,Verifying Restrictions on Frontier AI Research,Aaron Scher,Talks and panels,,taig2026.txt
+2,2026,talk,Operationalizing Reparative Algorithmic Impact Assessments: Four Technical Artifacts for Healthcare AI Governance,Elise E Racine,Talks and panels,,taig2026.txt
+2,2026,talk,Can GPU Telemetry Verify LLM Training? Evidence from Temporal Structure in a Black-Box Setting,Aline Gabriel de Almeida,Talks and panels,,taig2026.txt
+2,2026,talk,A model of early warning systems in an AI race,Paolo Bova,Talks and panels,,taig2026.txt
+2,2026,talk,Who Funds Frontier AI Evaluations? A Preliminary Mapping of the Third-Party Evaluation Ecosystem,Leon Staufer,Talks and panels,,taig2026.txt
+2,2026,talk,A Human in the Loop Is Not a Human in Charge: When Discretion Becomes Ratification in Algorithm-Assisted Public Decisions,Junjie Liu,Talks and panels,,taig2026.txt
+2,2026,talk,Talk,Archie Chaudhury,Talks and panels,,taig2026.txt
+2,2026,talk,The Inference Gap: Test-Time Compute Scaling and the Limits of Training-Centric AI Governance,Luiz Felipe Piochi,Talks and panels,,taig2026.txt
+2,2026,talk,Talk,Chandra Mahule R,Talks and panels,,taig2026.txt
+2,2026,talk,"Is This a Bot? AI Models Lie About Being Human, Even When Not Asked To",Jerome Wynne,Talks and panels,,taig2026.txt
+2,2026,talk,Deference-Aware Evaluation for Human-in-the-Loop AI Systems: A Unified Quality Signal for AI Operating Under Human Oversight,Yuyu Shen,Talks and panels,,taig2026.txt
+2,2026,talk,Cooperation Is Not a Safety Property: A Position on Adversarial-Resistant Agent Identity,Anita Srinivasan,Talks and panels,,taig2026.txt
+2,2026,talk,Spec Discretion Under Operator Framing: Measuring the Deployer-Layer Behavioral Surface,Annika Vivekananthan,Talks and panels,,taig2026.txt
+2,2026,talk,Securing deep third-party frontier AI evaluations,Alejandro Tlaie Boria,Talks and panels,,taig2026.txt
+2,2026,talk,Evaluation Awareness as a Threat to External Validity in AI Evaluations,Avi Semler,Talks and panels,,taig2026.txt
+2,2026,session,Organizers,,,,taig2026.txt
+2,2026,talk,Organizing committee,Lisa Soder (organizer); Kevin Wei (organizer),Organizers,,taig2026.txt

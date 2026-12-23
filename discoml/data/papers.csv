@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Networked Restless Bandits with Positive Externalities,Christine Herlihy; John P. Dickerson,,,discoml2022.txt
+1,2022,paper,Disinformation in the Russia-Ukraine War,Andrii Shapovalov; Ludmilla Huntsman,,,discoml2022.txt
+1,2022,paper,Multilingual Disinformation Detection for Digital Advertising,Zofia Trstanova; Nadir El Manouzi; Maryline Chen; Andre L. V. da Cunha; Sergei Ivanov,,,discoml2022.txt
+1,2022,paper,"Progress, Problems, and Prospects for Countering Disinformation Using ML",Hany Farid; Eugene Santos; Rand Waltzman; Anatolii Marushchak; George Cybenko,,,discoml2022.txt
+1,2022,session,Talks and panels,,,,discoml2022.txt
+1,2022,talk,The Need for Intentions Behind Disinformation,Eugene Santos,Talks and panels,,discoml2022.txt
+1,2022,talk,Disrupting Disinformation,Hany Farid,Talks and panels,,discoml2022.txt
+1,2022,talk,Defense against Disinformation on Social Media and Its Challenges,Huan Liu,Talks and panels,,discoml2022.txt
+1,2022,talk,Learning News Outlet Veracity Using Relationship Graphs,Ben Horne,Talks and panels,,discoml2022.txt
+1,2022,talk,Early Detection of Fake News on Social Media Through Propagation Path Classification,Yang Liu,Talks and panels,,discoml2022.txt
+1,2022,talk,"Privacy, Security, and Obfuscation in Reporting Technologies",Benjamin Laufer,Talks and panels,,discoml2022.txt
+1,2022,session,Organizers,,,,discoml2022.txt
+1,2022,talk,Organizing committee,George Cybenko (organizer); Ludmilla Huntsman (organizer); Steve Huntsman (organizer); Paul Vines (organizer),Organizers,,discoml2022.txt

@@ -1,0 +1,9 @@
+# Forecasting 2026, held with ICML 2026
+# source: https://icml.cc/virtual/2026/workshop/54091 (read 2026-12-23)
+Agentic Forecasting using Sequential Bayesian Updating of Linguistic Beliefs | Kevin Murphy {Kevin Murphy Dblpidxig}
+Allocation, Not Volume: Test-Time Compute for Agentic Forecasting | Atin Aboutorabi {Atin Aboutorabi Dblpeddxdhdf}; Gaétan de Rassenfosse {Gaétan de Rassenfosse Dblpbeexhdce}; Nicolas Flammarion {Nicolas Flammarion Dblpbgexhebh}; Maksym Andriushchenko {Maksym Andriushchenko Dblpcaaxiigf}
+Forecasting Emerges from Auto-Regressive Pretraining: Latent Predictive Structure in Language Models | Alexis Roger {Alexis Roger Dblpddbxdeig}; Prateek Humane {Prateek Humane Dblpcicxdhfa}; Zhenghan Tai {Zhenghan Tai Dblpeafxfbeb}; Gwen Legate {Gwen Legate Dblpdeexfecc}; Andrei Mircea {Andrei Mircea Dblpciaxjddd}; Vasilii Feofanov {Vasilii Feofanov Dblpcefxddgb}; Irina Rish {Irina Rish Dblprxirinarish}
+Forecasting Motion in the Wild | Neerja Thakkar {Neerja Thakkar Dblpcebxdbbg}; Shiry Ginosar {Shiry Ginosar Dblpjaxfgii}; Jacob C Walker {Jacob C Walker Dblpcjfxfbjh}; Jitendra Malik {Jitendra Malik Dblpfixcjee}; Joao Carreira {Joao Carreira Dblpgbxfgcbyb}; Carl Doersch {Carl Doersch Dblpbcxigfe}
+FutureSim: Replaying World Events to Evaluate Adaptive Agents | Shashwat Goel {Shashwat Goel Dblpdaaxiddd}; Nikhil Chandak {Nikhil Chandak Dblpdbjxjjga}; Arvindh Arun {Arvindh Arun Dblpdccxgifb}; Ameya Pandurang Prabhu {Ameya Pandurang Prabhu Dblpbibxefbc}; Steffen Staab {Steffen Staab Dblpsxsteffenstaab}; Moritz Hardt {Moritz Hardt Dblpcgxegid}; Maksym Andriushchenko {Maksym Andriushchenko Dblpcaaxiigf}; Jonas Geiping {Jonas Geiping Dblpbjaxhccj}
+@session Organizers |
+@talk Organizing committee | Haifeng Xu [organizer]; Jibang Wu {Jibang Wu Dblpcfixaeib} [organizer]; Anri Gu {Anri Gu Dblpdjaxadbg} [organizer]

@@ -1,0 +1,33 @@
+# ML4data 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8356 (read 2026-12-23)
+MetaDataset: A Dataset of Datasets for Evaluating Distribution Shifts and Training Conflicts | Weixin Liang {Weixin Liang Dblpcdbxbiad}; James Zou {James Zou Dblphcxidjj}
+Towards Principled Disentanglement for Domain Generalization | Hanlin Zhang {Hanlin Zhang Dblpgaxhihcyc}; Yi-Fan Zhang {Yi-Fan Zhang Dblpfhxehahye}; Weiyang Liu {Weiyang Liu Dblpbdhxbfdc}; Adrian Weller {Adrian Weller Dblphdxidce}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Eric Xing {Eric Xing Dblpdgxdiff}
+An Efficient DP-SGD Mechanism for Large Scale NLP Models | Christophe Dupuy {Christophe Dupuy Dblpbhhxjbfg}; Radhika Arava {Radhika Arava Dblpiaxbadif}; Rahul Gupta {Rahul Gupta Dblpcexdcbdyb}; Anna Rumshisky {Anna Rumshisky Dblpgdxihd}
+CDCGen: Cross-Domain Conditional Generation via Normalizing Flows and Adversarial Training | Hari Prasanna Das {Hari Prasanna Das Dblpccixidgc}; Ryan Tran {Ryan Tran Dblpdaaxefef}; Japjot Singh {Japjot Singh Dblpdaaxeafe}; Yu Wen Lin {Yu Wen Lin Dblpccxbabdi}; Costas J. Spanos {Costas J. Spanos Dblpjfxbieg}
+Measuring Fairness in Generative Models | Christopher Teo {Christopher Teo Dblpcjhxedah}; Ngai-Man Cheung {Ngai-Man Cheung Dblpicxdgaf}
+BRR: Preserving Privacy of Text Data Efficiently on Device | Ricardo Silva Carvalho {Ricardo Silva Carvalho Dblpbfgxdgfg}; Theodore Vasiloudis {Theodore Vasiloudis Dblpbhexccaf}; Oluwaseyi Feyisetan {Oluwaseyi Feyisetan Dblpbfdxfbea}
+AutoMixup: Learning mix-up policies with Reinforcement Learning | Long Luu {Long Luu Dblpdbbxgjii}; Zeyi Huang {Zeyi Huang Dblpbecxfaje}; Haohan Wang {Haohan Wang Dblpbdcxeagg}
+Deep Causal Inequalities: Demand Estimation in Differentiated Products Markets | Edvard Bakhitov {Edvard Bakhitov Dblpdcexdegb}; Amandeep Singh; Jiding Zhang {Jiding Zhang Dblpcjhxedaf}
+Regularization and False Alarms Quantification: Towards an Approach to Assess the Economic Value of Machine Learning | Nima Safaei {Nima Safaei Dblpefxgejg}; Pooria Assadi {Pooria Assadi Dblpacxjcfb}
+Model Mis-specification and Algorithmic Bias | Yangfan Liang {Yangfan Liang Dblpcjexaacg}; Peter Zhang {Peter Zhang Dblphjxfiai}
+Iterative Methods for Private Synthetic Data: Unifying Framework and New Methods | Terrance Liu {Terrance Liu Dblpcfgxajca}; Giuseppe Vietri {Giuseppe Vietri Dblpccdxaice}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Adversarial Stacked Auto-Encoders for Fair Representation Learning | Patrik Joslin Kenfack {Patrik Joslin Kenfack Dblpcgexbiag}; Adil Khan {Adil Khan Dblpffxgidhyb}; Rasheed Hussain {Rasheed Hussain Dblpgixhgda}
+An Analysis of the Deployment of Models Trained on Private Tabular Synthetic Data: Unexpected Surprises | Mayana Wanderley Pereira {Mayana Wanderley Pereira Dblpbhxjafh}; Rahul Dodhia {Rahul Dodhia Dblpchexfeje}; Juan Lavista Ferres {Juan Lavista Ferres Dblpbjaxheeh}
+Deep AutoAugment | Yu Zheng {Yu Zheng Dblpihxbfifycc}; Zhi Zhang {Zhi Zhang Dblpdgxffje}; Shen Yan {Shen Yan Dblpfbxijdjyi}; Mi Zhang {Mi Zhang Dblpiexcfbjyc}
+SNoB: Social Norm Bias of “Fair” Algorithms | Myra Cheng {Myra Cheng Dblpccgxhagh}; Maria De-Arteaga {Maria De-Arteaga Dblpbfaxfbee}; Lester Mackey {Lester Mackey Dblpafxcjgb}; Adam Tauman Kalai {Adam Tauman Kalai Dblpkxadamtaumankalai}
+A Standardized Data Collection Toolkit for Model Benchmarking | Avanika Narayan {Avanika Narayan Dblpcfaxchdd}; Piero Molino {Piero Molino Dblphhxhidh}; Karan Goel {Karan Goel Dblpbhfxbcja}; Christopher Re {Christopher Re Dblprxchristopherre}
+Bayesian Regression from Multiple Sources of Weak Supervision | Putra Manggala {Putra Manggala Dblpjjxfahb}; Holger Hoos {Holger Hoos Dblphxholgerhhoos}; Eric Nalisnick {Eric Nalisnick Dblpbdgxeafh}
+Data Considerations in Graph Representation Learning for Supply Chain Networks | Edward Kosasih; Ryan-Rhys Griffiths {Ryan-Rhys Griffiths Dblpcebxhaah}; Alexandra Brintrup {Alexandra Brintrup Dblpifxbdad}; Ajmal Aziz {Ajmal Aziz Dblpcdfxeagj}
+DP-SGD vs PATE: Which Has Less Disparate Impact on Model Accuracy? | Archit Uniyal {Archit Uniyal Dblpcgfxhjei}; Rakshit Naidu {Rakshit Naidu Dblpcgixfiai}; Sasikanth Kotti {Sasikanth Kotti Dblpcjfxjihj}; Patrik Joslin Kenfack {Patrik Joslin Kenfack Dblpcgexbiag}; Sahib Singh {Sahib Singh Dblpceexcdcj}; FatemehSadat Mireshghallah {FatemehSadat Mireshghallah Dblpcebxjeda}
+Benchmarking Differential Privacy and Federated Learning for BERT Models | Priyam Basu {Priyam Basu Dblpchhxcadg}; Rakshit Naidu {Rakshit Naidu Dblpcgixfiai}; Zumrut Muftuoglu {Zumrut Muftuoglu Dblpchexgceg}; Sahib Singh {Sahib Singh Dblpceexcdcj}; FatemehSadat Mireshghallah {FatemehSadat Mireshghallah Dblpcebxjeda}
+@session Talks and panels |
+@invited . Comparing, Transforming, and Optimizing Datasets with Optimal Transport | David Alvarez-Melis {David Alvarez-Melis Dblpbgixicff}
+@invited Talk | Lora Aroyo {Lora Aroyo Dblpecxgbaa}
+@invited Eric P. Xing. A Data-Centric View for Composable Natural Language Processing | Eric Xing {Eric Xing Dblpdgxdiff}
+@invited Talk | Kamalika Chaudhuri {Kamalika Chaudhuri Dblpfgxgedf}
+@invited . Task-Specific Self-Supervised Learning for Precision Medicine | Hoifung Poon {Hoifung Poon Dblphixegaj}
+@invited . Towards building a responsible data economy | Dawn Song {Dawn Song Dblpsxdxsong}
+@invited . Programmatic weak supervision for data-centric AI | Alex Ratner {Alex Ratner Dblpbiaxffbd}
+@invited . Machine Learning with Humans-in-the-loop (HITL) | Kumar Chellapilla {Kumar Chellapilla Dblphfxddd}
+@session Organizers |
+@talk Organizing committee | Zhiting Hu {Zhiting Hu Dblpbdexeadb} [organizer]; Li Erran Li {Li Erran Li Dblplxerranlli} [organizer]; Willie Neiswanger {Willie Neiswanger Dblpbcaxhfjd} [organizer]; Benedikt Boecking {Benedikt Boecking Dblpbegxabgi} [organizer]; Yi Xu [organizer]; Belinda Zeng {Belinda Zeng Dblpchhxdjfg} [organizer]
